@@ -17764,6 +17764,40 @@ Author: ColorBlack
 Icon: https://huayuarc.github.io/icon/123.jpg
 
 Package: com.colorblack.pan123noads
+Architecture: iphoneos-arm64
+Version: 1.0.17-1+debug
+Section: Tweaks
+Maintainer: ColorBlack
+Installed-Size: 532
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/com.colorblack.pan123noads_1.0.17-1+debug_iphoneos-arm64_f6266cb8f03025b503cb24f017a00e95c304c87dba7e71712d136951f58d3eee.deb
+Size: 68552
+MD5sum: f04439e8cddda13229730095f914b2b1
+SHA1: 9d17f3b0cbefc8a5edafd13beef507108f1631fe
+SHA256: f6266cb8f03025b503cb24f017a00e95c304c87dba7e71712d136951f58d3eee
+SHA512: f83f4d04a18ccf98918d2ecba9982553042822030f7553c4a56aee0c3277247d315b41494f43b535c51dd29a7ff60ebd2de0030c86a6dc9afb84004cff157688
+Description: 移除123盘启动广告及一些内置广告弹窗等   QQ 群：205928931
+Name: 123PanNoAds
+Author: ColorBlack
+
+Package: com.colorblack.pan123noads
+Architecture: iphoneos-arm64e
+Version: 1.0.17-2+debug
+Section: Tweaks
+Maintainer: ColorBlack
+Installed-Size: 532
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.colorblack.pan123noads_1.0.17-2+debug_iphoneos-arm64e_75db8f950463faca6f276f65f4ae2556efe604a7dceec499e4f16cfc47226f88.deb
+Size: 68776
+MD5sum: cfe972f6ad118b5f62b15a80f1a71185
+SHA1: 919fabbce6b4ab9fccaf72dda0aba72abb565a7c
+SHA256: 75db8f950463faca6f276f65f4ae2556efe604a7dceec499e4f16cfc47226f88
+SHA512: 1ca41f374042bea0f273fe716c7d0614502121ad1c47e674f2dd60e9d7d961dd4daa848bee17bcd83043f20e40dae8b85eee529b8896e82ae02535bff3914e04
+Description: 移除123盘启动广告及一些内置广告弹窗等   QQ 群：205928931
+Name: 123PanNoAds
+Author: ColorBlack
+
+Package: com.colorblack.pan123noads
 Architecture: iphoneos-arm64e
 Version: 1.0.17-2+debug
 Section: Tweaks
@@ -21974,12 +22008,54 @@ Section: Tweaks
 Maintainer: 季伯腾
 Installed-Size: 712
 Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.doubao.weatherclock_2.2.3_iphoneos-arm64_e558683d2925c1e2e4838d53c8a9f1253fc9ea67ff6179c04fe448c3bffa00a3.deb
+Size: 96232
+MD5sum: 7b35a3693ed480526334cef6bfdf016d
+SHA1: d23075360905872df25997cf15216c639d35c60d
+SHA256: e558683d2925c1e2e4838d53c8a9f1253fc9ea67ff6179c04fe448c3bffa00a3
+SHA512: a48c77fcae8e0f3f6af9fc40d29839ef5b65e9b62c2d9b9bcd604aa33cd6ef1928ccb23c7941c0b5c3462c4bb0bebb0a60883639fb4bd3613781dd6ffd6aeb40
+Description: 点击状态栏时间弹出时间卡片，展示秒级时钟、实时网速、开机时长、充电功率与电池温度。
+  可选开启天气预报：当前天气、体感温度、未来三天预报与穿衣提醒，按设置填写的天气城市查询。
+  支持自定义卡片背景色与字体颜色；各信息项可在设置中独立开关，可填写个性名称。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Name: 时间卡片
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+
+Package: com.doubao.weatherclock
+Architecture: iphoneos-arm64
+Version: 2.2.3
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 712
+Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/iphoneos-arm64/com.doubao.weatherclock_2.2.3_iphoneos-arm64_e70de909f3582c343c7bd3c7f315de7e3cd39989451cb02ae653542a83514761.deb
 Size: 96828
 MD5sum: 04942ed90f3205ecb8d9f5693b6e1236
 SHA1: 8c61df93de33fef75136ea895ad1f98bb44df1c4
 SHA256: e70de909f3582c343c7bd3c7f315de7e3cd39989451cb02ae653542a83514761
 SHA512: 8a436e80e07c353d30f1851978df48ef8c37451771b20c951c5236b2d21f316c3707175736c35e7119fe643a66aef4f9f97e9dd84423a5f57a6777cf24f7b857
+Description: 点击状态栏时间弹出时间卡片，展示秒级时钟、实时网速、开机时长、充电功率与电池温度。
+  可选开启天气预报：当前天气、体感温度、未来三天预报与穿衣提醒，按设置填写的天气城市查询。
+  支持自定义卡片背景色与字体颜色；各信息项可在设置中独立开关，可填写个性名称。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Name: 时间卡片
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+
+Package: com.doubao.weatherclock
+Architecture: iphoneos-arm64e
+Version: 2.2.3
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 712
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.doubao.weatherclock_2.2.3_iphoneos-arm64e_6bff1a47edb6dd45a9cc3e98b725ceb9e709c065baf7c5678a45724debe17075.deb
+Size: 97072
+MD5sum: b9c1436465ebe180fae172ad1c1aec6e
+SHA1: 72c990df6c25d8bf8d63f748245bb31b98428a01
+SHA256: 6bff1a47edb6dd45a9cc3e98b725ceb9e709c065baf7c5678a45724debe17075
+SHA512: 6c7e018667dcd65356cbe85cb5eca14e84f3ca5fbe3b00676c3a35b502964d8ee5c646c0e7f3f1e364b489cd654b94879f0f461f26c3159cf446cf4cc36e3c21
 Description: 点击状态栏时间弹出时间卡片，展示秒级时钟、实时网速、开机时长、充电功率与电池温度。
   可选开启天气预报：当前天气、体感温度、未来三天预报与穿衣提醒，按设置填写的天气城市查询。
   支持自定义卡片背景色与字体颜色；各信息项可在设置中独立开关，可填写个性名称。
@@ -43080,6 +43156,25 @@ Icon: https://huayuarc.github.io/icon/CCMusic.png
 Package: com.ms.openparticleanimation
 Architecture: iphoneos-arm64
 Version: 0.3.49
+Section: Tweaks
+Maintainer: ms
+Depends: preferenceloader, firmware (>= 15.0), mobilesubstrate, com.charlieleung.trollopenjb
+Conflicts: com.axs.trollliquidlaunch
+Replaces: com.axs.trollliquidlaunch
+Filename: debs/iphoneos-arm64/com.ms.openparticleanimation_0.3.49_iphoneos-arm64_b53651d58df13528dc3b92bd80eaa91058ad3aaa6d74e2808a60f4c9a9e6800e.deb
+Size: 205080
+MD5sum: fa7a924a5506d16b1c55a9100de4542c
+SHA1: b6667c57052c4f4c4d752466f7fe3995bf41bff6
+SHA256: b53651d58df13528dc3b92bd80eaa91058ad3aaa6d74e2808a60f4c9a9e6800e
+SHA512: a63e652123264a4789eae207d51310be31dcc040d2716ba578b16f59da08fc8b278cb7c9974e34a4a2084b548cef3d6fdf2a10fea1a07c2adaa8986510bb124a
+Description: Independent Metal dust dispersal and split-window assembly for TrollOpenJB
+Name: open粒子动画
+Author: ms
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+
+Package: com.ms.openparticleanimation
+Architecture: iphoneos-arm64
+Version: 0.3.49
 Section: ms-tweaks
 Maintainer: ms
 Depends: preferenceloader, firmware (>= 15.0), mobilesubstrate, com.charlieleung.trollopenjb
@@ -43091,6 +43186,25 @@ MD5sum: 0851d16b6292e368efc11d29074272f3
 SHA1: 1e1441ea9b1a98383854ff575fc88cfcc344709e
 SHA256: 4988265c4d787fd01189bf1d61d888d46fae1be0a29318a08c0c89846adc15fe
 SHA512: 8947060a65ed32baf3ad96c56ff4ce04e85d890c8bdf2c5d314d11beda15484a21697292b0f614aa2eb2ccce57d70de048ef4629db7708661ba9011756744528
+Description: Independent Metal dust dispersal and split-window assembly for TrollOpenJB
+Name: open粒子动画
+Author: ms
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+
+Package: com.ms.openparticleanimation
+Architecture: iphoneos-arm64e
+Version: 0.3.49
+Section: Tweaks
+Maintainer: ms
+Depends: preferenceloader, firmware (>= 15.0), mobilesubstrate, com.charlieleung.trollopenjb
+Conflicts: com.axs.trollliquidlaunch
+Replaces: com.axs.trollliquidlaunch
+Filename: debs/iphoneos-arm64e/com.ms.openparticleanimation_0.3.49_iphoneos-arm64e_e9e0728bf8ffc289f9e7ecb957be6df67b4583a41834fb970d55a30b6a4198f4.deb
+Size: 204952
+MD5sum: 7aa42905d42634864a90d3c96c75f19c
+SHA1: 6a7adf8396cda8bba21a09df0914b93323c16f67
+SHA256: e9e0728bf8ffc289f9e7ecb957be6df67b4583a41834fb970d55a30b6a4198f4
+SHA512: 9671e675fc96cc754e5cfd939b057599922eef7a565a45d78c4df00ad47ffce8aae5e74385eb601d0223d6c992f91ae83735063b85b626bb91a6fad851665477
 Description: Independent Metal dust dispersal and split-window assembly for TrollOpenJB
 Name: open粒子动画
 Author: ms
@@ -49326,6 +49440,53 @@ Author: 清野 <qingye@localhost>
 icon: https://huayuarc.github.io/icon/screenshot.png
 
 Package: com.qingye.screenshot
+Architecture: iphoneos-arm64
+Version: 4.9.1.6
+Section: Tweaks
+Maintainer: 清野 <qingye@localhost>
+Installed-Size: 2218
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.jontelang.snapper3, com.susudear.stayshot, com.axs.snapper3tag, com.iosdump.shellx, com.axs.snapper4
+Filename: debs/iphoneos-arm64/com.qingye.screenshot_4.9.1.6_iphoneos-arm64_6f67b9c50e3a5ec4acf899cfa280459073ca6f917f444491a277f1301fc56183.deb
+Size: 698340
+MD5sum: 19d3fb2c8114db1854b08e9847eb17b3
+SHA1: 4c877ec5851f864d117af84dfa4f02d822788b93
+SHA256: 6f67b9c50e3a5ec4acf899cfa280459073ca6f917f444491a277f1301fc56183
+SHA512: 2ff20c95ecd2485660b858180ef84220ffd35b80186ccb27004f48c26997e8cd8925f551961a0610d085545e32c0a7db998a9f68f02f7ca6cdb4e603d9305c8b
+Description: 一款集截图、冻结、长截图、标注、OCR、翻译与 AI 于一体的越狱截图插件。
+ * 一、核心功能
+ * 1、三路触发：音量增+电源键、长按音量减进入冻结模式、系统深链 prefs:root=qingye_freeze（插件截图）/ prefs:root=qingye_long（长截图）；
+ * 2、冻结截图：画面定格后自由取景与标注，标注内容可拖动调整位置；
+ * 3、长截图：滚动拼接 / 一镜到底两种方式，智能帧匹配自动去重拼接，清晰度 1.0x / 1.5x / 2.0x / 3.0x 可选；
+ * 4、标注工具：颜色、箭头、自由画线、文字、矩形、圆形、高亮、马赛克、撤回、删除、保存、复制；
+ * 5、文字识别 OCR：默认 PP-OCRv6 云服务，可选 PaddleOCR-VL 或改用 AI 视觉模型，半屏浮层、涂抹选择、一键复制；
+ * 6、翻译：Apple 系统翻译（免密钥）/ 百度 / 有道 / DeepL，百度另支持图片翻译通道；
+ * 7、AI 互译与问答：自填 Base URL / API Key / 模型，支持自定义提示词与对话模式，半屏浮层展示；
+ * 8、工具栏自定义：功能开关与排序、拖拽排序、图标主题（含 3 代透光）；
+ * 9、URL 联动：截图完成后点底部工具栏「URL」按钮，先收起浮层再打开任意 scheme；
+ * 10、截图仅复制：拍完只进剪贴板，不写相册。
+ * 二、使用方式
+ * 1、音量增+电源键：可选系统截图或插件截图；
+ * 2、长按音量减约 0.2 秒：进入冻结模式，取景框内可滚动，点「长截图」继续拼接；
+ * 3、截图后底部工具栏：标注 / OCR / 翻译 / 分享 / URL；
+ * 4、功能开关与排序：关闭某个动作后，对应工具栏按钮与设置行立即隐藏，打开即恢复，无需退出设置页；
+ * 5、顶部工具栏「URL」与底部工具栏「URL」是两条独立链接，各存各的，互不影响。
+ * 三、URL 联动（截图后打开链接）
+ * 1、填链接：功能开关与排序 → 底部工具栏 → URL 链接，任意 scheme 均可；
+ * 2、点「URL」按钮才会跳转；设置页那一行只负责保存，直接点它会由系统提示「不支持的 URL」，属正常现象；
+ * 3、通用写法（系统自带，任何越狱设备都能开）：prefs:root=WIFI、prefs:root=Bluetooth、shortcuts://、https://；
+ * 4、专用写法（需先装对应插件）：全局水印Pro 的 binglan://tk 仅套壳、binglan://tksy 套壳+水印、
+ *    binglan://tkwsy 套壳+全屏水印、binglan://tk&id=1 指定套壳、binglan://tk&gsmh/50 背景模糊；
+ * 5、该 scheme 没有任何接收方时，点按钮不会有反应，换一个有接收方的即可；
+ * 6、注意：全局水印Pro 收到链接后会自己再截一次图，与本插件的截图动作同时开启会重复截图。
+ * 四、兼容
+ * 1、iOS 14 及以上，rootless（/var/jb）与 roothide 双版本；
+ * 2、不依赖 CydiaSubstrate，纯运行时挂载。
+Name: Screenshot
+Author: 清野 <qingye@localhost>
+icon: https://huayuarc.github.io/icon/screenshot.png
+
+Package: com.qingye.screenshot
 Architecture: iphoneos-arm64e
 Version: 4.9.1.6
 Section: QingYe-Tweaks
@@ -49339,6 +49500,53 @@ MD5sum: 867c7833e3b0ad30c08151417b26153f
 SHA1: 3732469aca9433f116804610a9ffa34f92149760
 SHA256: 75f1a518a8a231ca49b64637b2ab0f3edaee42964b852c4effb0323eb21381f2
 SHA512: a93fb33fd3528a14ce22ad9c079dc1621070af912f1d32b8edef090918aa11ae9bbabaae35c82a9088a25e2692ba3426aefc1ec7e22a2d40f02b8e079174e60b
+Description: 一款集截图、冻结、长截图、标注、OCR、翻译与 AI 于一体的越狱截图插件。
+ * 一、核心功能
+ * 1、三路触发：音量增+电源键、长按音量减进入冻结模式、系统深链 prefs:root=qingye_freeze（插件截图）/ prefs:root=qingye_long（长截图）；
+ * 2、冻结截图：画面定格后自由取景与标注，标注内容可拖动调整位置；
+ * 3、长截图：滚动拼接 / 一镜到底两种方式，智能帧匹配自动去重拼接，清晰度 1.0x / 1.5x / 2.0x / 3.0x 可选；
+ * 4、标注工具：颜色、箭头、自由画线、文字、矩形、圆形、高亮、马赛克、撤回、删除、保存、复制；
+ * 5、文字识别 OCR：默认 PP-OCRv6 云服务，可选 PaddleOCR-VL 或改用 AI 视觉模型，半屏浮层、涂抹选择、一键复制；
+ * 6、翻译：Apple 系统翻译（免密钥）/ 百度 / 有道 / DeepL，百度另支持图片翻译通道；
+ * 7、AI 互译与问答：自填 Base URL / API Key / 模型，支持自定义提示词与对话模式，半屏浮层展示；
+ * 8、工具栏自定义：功能开关与排序、拖拽排序、图标主题（含 3 代透光）；
+ * 9、URL 联动：截图完成后点底部工具栏「URL」按钮，先收起浮层再打开任意 scheme；
+ * 10、截图仅复制：拍完只进剪贴板，不写相册。
+ * 二、使用方式
+ * 1、音量增+电源键：可选系统截图或插件截图；
+ * 2、长按音量减约 0.2 秒：进入冻结模式，取景框内可滚动，点「长截图」继续拼接；
+ * 3、截图后底部工具栏：标注 / OCR / 翻译 / 分享 / URL；
+ * 4、功能开关与排序：关闭某个动作后，对应工具栏按钮与设置行立即隐藏，打开即恢复，无需退出设置页；
+ * 5、顶部工具栏「URL」与底部工具栏「URL」是两条独立链接，各存各的，互不影响。
+ * 三、URL 联动（截图后打开链接）
+ * 1、填链接：功能开关与排序 → 底部工具栏 → URL 链接，任意 scheme 均可；
+ * 2、点「URL」按钮才会跳转；设置页那一行只负责保存，直接点它会由系统提示「不支持的 URL」，属正常现象；
+ * 3、通用写法（系统自带，任何越狱设备都能开）：prefs:root=WIFI、prefs:root=Bluetooth、shortcuts://、https://；
+ * 4、专用写法（需先装对应插件）：全局水印Pro 的 binglan://tk 仅套壳、binglan://tksy 套壳+水印、
+ *    binglan://tkwsy 套壳+全屏水印、binglan://tk&id=1 指定套壳、binglan://tk&gsmh/50 背景模糊；
+ * 5、该 scheme 没有任何接收方时，点按钮不会有反应，换一个有接收方的即可；
+ * 6、注意：全局水印Pro 收到链接后会自己再截一次图，与本插件的截图动作同时开启会重复截图。
+ * 四、兼容
+ * 1、iOS 14 及以上，rootless（/var/jb）与 roothide 双版本；
+ * 2、不依赖 CydiaSubstrate，纯运行时挂载。
+Name: Screenshot
+Author: 清野 <qingye@localhost>
+icon: https://huayuarc.github.io/icon/screenshot.png
+
+Package: com.qingye.screenshot
+Architecture: iphoneos-arm64e
+Version: 4.9.1.6
+Section: Tweaks
+Maintainer: 清野 <qingye@localhost>
+Installed-Size: 2218
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.jontelang.snapper3, com.susudear.stayshot, com.axs.snapper3tag, com.iosdump.shellx, com.axs.snapper4
+Filename: debs/iphoneos-arm64e/com.qingye.screenshot_4.9.1.6_iphoneos-arm64e_3381ce292f65a84accb6017e021806dcbd8ea9368773a023354105783b068784.deb
+Size: 698536
+MD5sum: f489b6c721cec58efd8831846f6c834c
+SHA1: dc2934bc03c7435e57caa5bff97455ac835d13a2
+SHA256: 3381ce292f65a84accb6017e021806dcbd8ea9368773a023354105783b068784
+SHA512: 8973ff8afc33a19ce394a81dc6c3b6ee840da8ec736dd6ca9dd79d89cdf1823cefc99a7e63a6759ae9c876b7055cfb62705223d584281565757955cf31744b36
 Description: 一款集截图、冻结、长截图、标注、OCR、翻译与 AI 于一体的越狱截图插件。
  * 一、核心功能
  * 1、三路触发：音量增+电源键、长按音量减进入冻结模式、系统深链 prefs:root=qingye_freeze（插件截图）/ prefs:root=qingye_long（长截图）；
@@ -52651,6 +52859,40 @@ Author: 777qwq
 
 Package: com.saihgupr.remotecompanioncn
 Architecture: iphoneos-arm64
+Version: 440
+Section: Tweaks
+Maintainer: 777qwq
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.saihgupr.remotecompanioncn_440_iphoneos-arm64_9458d05ce629621169c6533839ecbc7bd8aa800bced7a4fea30c004a179bdfec.deb
+Size: 118000
+MD5sum: 7e6d16c76e34ced4efe649b9958057c7
+SHA1: 2ead8ed663242f44f312fac112d1bc37c0867788
+SHA256: 9458d05ce629621169c6533839ecbc7bd8aa800bced7a4fea30c004a179bdfec
+SHA512: 4c0253c6d307dc530a0999b1cd6791d9424bb22fd74ee32357f2ce6ccd2a12788346cf1bdd2b123a0fe7654bb68953b5ffa69da64cc32535b026f9d3ed94be10
+Description: RemoteCompanion 4.4.0 外挂汉化：1012 条精确映射 + 107 条动态正则 + Web UI 中文版。运行时注入翻译，不改动原包文件。
+Name: RemoteCompanion CN (Externalized)
+Author: 777qwq
+
+Package: com.saihgupr.remotecompanioncn
+Architecture: iphoneos-arm64
+Version: 6.0.0-cn1
+Section: Tweaks
+Maintainer: 777qwq
+Installed-Size: 592
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.saihgupr.remotecompanioncn_6.0.0-cn1_iphoneos-arm64_25496eb9eee56f493bd0c358a2850e7c838f8006df8554de8548f2bb49c846d1.deb
+Size: 71192
+MD5sum: faa99f361f1c1b960ef9969e498132de
+SHA1: 5d2d43d92a183e50fbe9600515fd7556234b6d95
+SHA256: 25496eb9eee56f493bd0c358a2850e7c838f8006df8554de8548f2bb49c846d1
+SHA512: 146f420d91859b4272a3fbdd75087c0f79bc17b0aae759dcd0cf3f84e6e06ec158ff91fc4edf5113c273cf27ce67cc758069eb37298fcd21338641f1bed65afe
+Description: RemoteCompanion的中文本地化补丁。在运行时注入翻译的UI字符串。不修改原始文件。Chinese localization patch for RemoteCompanion. Injects translated UI strings at runtime. Does not modify original files.
+Name: RemoteCompanion CN (Externalized)
+Author: 777qwq
+icon: https://huayuarc.github.io/icon/remotecompanioncn.jpg
+
+Package: com.saihgupr.remotecompanioncn
+Architecture: iphoneos-arm64
 Version: 6.0.0-cn1
 Section: Tweaks
 Maintainer: 777qwq
@@ -52686,6 +52928,23 @@ Author: 777qwq
 
 Package: com.saihgupr.remotecompanioncn
 Architecture: iphoneos-arm64e
+Version: 440
+Section: Tweaks
+Maintainer: 777qwq
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.saihgupr.remotecompanioncn_440_iphoneos-arm64e_7a80c47344a257382518939c337a3140c4b5fb6b326adb6efc3e7ee36123c3ba.deb
+Size: 120224
+MD5sum: a1801b38119260dd2db2771322e232db
+SHA1: be8a9c44e2d171c87aa0c2c76b1a6c7e64894dc0
+SHA256: 7a80c47344a257382518939c337a3140c4b5fb6b326adb6efc3e7ee36123c3ba
+SHA512: ab2e6c92c6554f4d489d9dfe230528531926470eb1ec190ecdf3f467a9a241adc6f8db1da80fb00afa0d7d75a6bc3c80b9659ddd4c8b8aeb09cc03cecd6b6d55
+Description: RemoteCompanion 4.4.0 外挂汉化：1012 条精确映射 + 107 条动态正则 + Web UI 中文版。运行时注入翻译，不改动原包文件。
+Name: RemoteCompanion CN (Externalized)
+Author: 777qwq
+
+Package: com.saihgupr.remotecompanioncn
+Architecture: iphoneos-arm64e
 Version: 6.0.0-cn1
 Section: Tweaks
 Maintainer: 777qwq
@@ -52698,6 +52957,25 @@ MD5sum: f61dae5807a6f95dd56affcbfd9c6dd7
 SHA1: 84b76a3d87639aa18aaaa8e536858ec87c5e9c9e
 SHA256: 2dba1fb018306db9c15fcf4115e10b7e7bffc502ed1f17569e1c5ad7a8763b59
 SHA512: 130b979784c9735db373239fc80fb80042d97079010ccbad0f642bf67239aa08971ba07227d1f0d8797ba06d0aa55cdd6fefb811a4ec4b50c0a9d9efe45a104b
+Description: RemoteCompanion的中文本地化补丁。在运行时注入翻译的UI字符串。不修改原始文件。Chinese localization patch for RemoteCompanion. Injects translated UI strings at runtime. Does not modify original files.
+Name: RemoteCompanion CN (Externalized)
+Author: 777qwq
+icon: https://huayuarc.github.io/icon/remotecompanioncn.jpg
+
+Package: com.saihgupr.remotecompanioncn
+Architecture: iphoneos-arm64e
+Version: 6.0.0-cn1
+Section: Tweaks
+Maintainer: 777qwq
+Installed-Size: 592
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.saihgupr.remotecompanioncn_6.0.0-cn1_iphoneos-arm64e_9805688117e4b72ed3ede8c949a2fb39b896b296b737ea105f7e38dd22eda409.deb
+Size: 25384
+MD5sum: 4271a92322dafb5a866372e9c8f0aa6e
+SHA1: 3063910e1d010ffb006fb1bd791585903f18596f
+SHA256: 9805688117e4b72ed3ede8c949a2fb39b896b296b737ea105f7e38dd22eda409
+SHA512: e0e8a16f5aabcee12a1f93524a5e23e39c89a22c4eac842e6308833663959967df398c535faff9da56d5723468e5d6249eb2c07a9bf9bef6f0586e4ff6bf20c5
 Description: RemoteCompanion的中文本地化补丁。在运行时注入翻译的UI字符串。不修改原始文件。Chinese localization patch for RemoteCompanion. Injects translated UI strings at runtime. Does not modify original files.
 Name: RemoteCompanion CN (Externalized)
 Author: 777qwq
@@ -55015,6 +55293,26 @@ Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 
 Package: com.sharehotspotvpn.tweak
 Architecture: iphoneos-arm64
+Version: 1.1.7
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 752
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.sharehotspotvpn.tweak_1.1.7_iphoneos-arm64_9528f42bc2b1846e9a5a1a7fb35d9e13580cd8e534e3223248d6a3a6f8c24dce.deb
+Size: 83056
+MD5sum: e3e3265295353436c7b0e8156fa05451
+SHA1: 9b13d0726c3399b72c5cc77cee5b32bcdf761fd5
+SHA256: 9528f42bc2b1846e9a5a1a7fb35d9e13580cd8e534e3223248d6a3a6f8c24dce
+SHA512: 5e6867359593cdfabd817a5b8bc63f238db09e3b367926822f4120b776daa064054afb9c34a24955643536bdeaa26ee00d5f2672a80e4ba5457d68630b412a10
+Description: 一键通过个人热点共享本机 Shadowrocket/VPN，连入设备零配置，支持控制中心快捷开关、DNS/UDP 转发与防 IPv6 泄露，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64
 Version: 1.2.2
 Section: Networking
 Maintainer: zhuifeng
@@ -55026,6 +55324,26 @@ MD5sum: 95ba6a7c480747f24d84d03903abea55
 SHA1: ddffa7ad801ca1ce9f99bb71bcd12f6be1cb6d01
 SHA256: df81a94aca9082e54c534b39704f8e933d2d63eaa664a26cae565ecb6e85a154
 SHA512: 66028719a46bdaf506c45efdfa60367fd4a2b1d6eae48ac02e0fdef299c6cd5769d11614f077d5a0a72dd8010a50e6b7e64ec0bdcacbda927c4521e5599aedae
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持 Wi-Fi+VPN 叠加与状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64
+Version: 1.2.2
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 948
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.sharehotspotvpn.tweak_1.2.2_iphoneos-arm64_9426e664e84a50eb467294bde6685630f9e4effb5d6e173fb021adae9a2afe76.deb
+Size: 93976
+MD5sum: 325dd9c07c74e85bba256a7dd9a76bf7
+SHA1: dcba7230c46a5e89d25ee77bd70982f5d0ae642a
+SHA256: 9426e664e84a50eb467294bde6685630f9e4effb5d6e173fb021adae9a2afe76
+SHA512: ef78d880ee41173ebf51bc7f5268ccb2d6ab81c1699ac0c893e25e84423085fafa3950bec4f0cc987c6dac3c8249e1a898f0f2bf6979d84533c4609bdd389fa8
 Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持 Wi-Fi+VPN 叠加与状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
 Name: VPN热点共享
 Author: zhuifeng
@@ -55055,6 +55373,26 @@ Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 
 Package: com.sharehotspotvpn.tweak
 Architecture: iphoneos-arm64
+Version: 1.2.4
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 948
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.sharehotspotvpn.tweak_1.2.4_iphoneos-arm64_273e0418e4970f5b2ff7b195f9ef7ac978f93fd9382cf5ae7f8f958ad3d414a7.deb
+Size: 94416
+MD5sum: 15b1b03fa4802c0bfd7e31c7055cd6e6
+SHA1: 3b794eb44d2317e910b37c037f9549f44b025891
+SHA256: 273e0418e4970f5b2ff7b195f9ef7ac978f93fd9382cf5ae7f8f958ad3d414a7
+SHA512: 09c0f0e9c7879cc3d4d7291e7d0d74caf8a6d4fdd8df5737c8df80229272a5927957408237a2da3dc66648340c8d8f90183b92cf6d2f64b93c8c767baa2fbedf
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持 Wi-Fi+VPN 叠加与状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64
 Version: 1.3.1
 Section: Networking
 Maintainer: zhuifeng
@@ -55066,6 +55404,26 @@ MD5sum: 1709e2ae1ccb7ab385ec4dd1ac029cdf
 SHA1: 4caf6af75ed63f2028674486c59189ce32d08990
 SHA256: ee65bcc15725540ba53616472a562eb49545a1f9140d7b692d35a7cee28ccdc7
 SHA512: e34014eb274789b040abea0611626dae4a0f69dd15d1194bfd0204d537a7e3ed8e179965a43de402d13f5f2c556cf781582f3c28d4d6c9e942c3f740945f4465
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持无卡/关蜂窝/飞行模式共享 Wi-Fi 与 Wi-Fi+VPN 叠加、状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64
+Version: 1.3.1
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1116
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.sharehotspotvpn.tweak_1.3.1_iphoneos-arm64_7fadc17492c71d5aa0c1efe7cf3598be7426f8eb379816c7083ee5902b79a88c.deb
+Size: 99008
+MD5sum: 4a406baa29abddac696a75f2f33d69d4
+SHA1: 28a905d105c39ab31b72196531b2275f48760951
+SHA256: 7fadc17492c71d5aa0c1efe7cf3598be7426f8eb379816c7083ee5902b79a88c
+SHA512: e5e62e2fe1785169798d0f4b848980794166a2cf3d9131ba1daca9a4c06c2b9c592088540a609419c76b87cfb277ab0dd753ae9b78d1c3cdc0a4ab601947247f
 Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持无卡/关蜂窝/飞行模式共享 Wi-Fi 与 Wi-Fi+VPN 叠加、状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
 Name: VPN热点共享
 Author: zhuifeng
@@ -55095,6 +55453,26 @@ Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 
 Package: com.sharehotspotvpn.tweak
 Architecture: iphoneos-arm64e
+Version: 1.1.7
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 400
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.sharehotspotvpn.tweak_1.1.7_iphoneos-arm64e_64f43c696c6e185da803016304a232136ad80afccd32772426dbf9ecedab8baa.deb
+Size: 68972
+MD5sum: c8b4d8e944cf4f6d8cf72c9166cecf8f
+SHA1: b98ca8c8f68d049914c012c73b374b9c9e3eab82
+SHA256: 64f43c696c6e185da803016304a232136ad80afccd32772426dbf9ecedab8baa
+SHA512: 0edb7c809d30663f287b2c0e83561dfe06986d6303c67ac4e25c919e412a0290ac318327f1cfadcd1cf7d0371bdbdf729e3212096dc74f8a3e470c499a3672f2
+Description: 一键通过个人热点共享本机 Shadowrocket/VPN，连入设备零配置，支持控制中心快捷开关、DNS/UDP 转发与防 IPv6 泄露，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64e
 Version: 1.2.2
 Section: Networking
 Maintainer: zhuifeng
@@ -55106,6 +55484,26 @@ MD5sum: 70e8445f0902cfa74ce9ef3c8b58a72f
 SHA1: 32a882feff5c788ed94c81e5ba1587ad64182187
 SHA256: f12f6dba8925f3fd538e29402b00b14530480b8ba2706ed19667c0435fd26991
 SHA512: f021faa89bf3d535d7381a02d94106c3fac808949ff3a1bfcb7913c759905d8b0ff2ff9a89f41641df39f707e970ad60fff95ef4fb7738323861fee6e6980734
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持 Wi-Fi+VPN 叠加与状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64e
+Version: 1.2.2
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 484
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.sharehotspotvpn.tweak_1.2.2_iphoneos-arm64e_47a7c028f5437f490c551bd88bdf3fb578b7c37103271370f95e5cb971971796.deb
+Size: 77148
+MD5sum: e66c4f9d9e9380e0db7da2a3b7a386d2
+SHA1: 8f0db28eb70b3a075d4b22772416a3a5e06b07a5
+SHA256: 47a7c028f5437f490c551bd88bdf3fb578b7c37103271370f95e5cb971971796
+SHA512: ac89092f44c70a956311abc235cc47b81ec21a6f0379f9d6fcedabdada7f47cc9a20492df39655ab6514c4818ae913f49c1fb4431507e963f96c72eddd8fdcb3
 Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持 Wi-Fi+VPN 叠加与状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
 Name: VPN热点共享
 Author: zhuifeng
@@ -55135,6 +55533,26 @@ Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 
 Package: com.sharehotspotvpn.tweak
 Architecture: iphoneos-arm64e
+Version: 1.2.4
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 484
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.sharehotspotvpn.tweak_1.2.4_iphoneos-arm64e_26c83d496d3c73bc95d615416d5b77ea3864db1ad35b8bf8cb0ada8eca0d90ca.deb
+Size: 77372
+MD5sum: f8cc05c28584f8c5f61ade1d5ac24060
+SHA1: 60ec47908f13a66df192525af666baae561c36a3
+SHA256: 26c83d496d3c73bc95d615416d5b77ea3864db1ad35b8bf8cb0ada8eca0d90ca
+SHA512: db2deb000a93458c651b63bf3233f5488417a857676af595907eb45c16c8a51c52511e405bd65c6cf705284e7fcba2cf3e6d62360b551ca3d9d0df49ca9774e7
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持 Wi-Fi+VPN 叠加与状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64e
 Version: 1.3.1
 Section: Networking
 Maintainer: zhuifeng
@@ -55146,6 +55564,26 @@ MD5sum: 9eddc4aafceb3aa5825053f7fc24675a
 SHA1: f97fa85931cd0849958a1ab683ab0591a806fdd4
 SHA256: cb6219254c270e0bea5b7de84dd3f6b86b571c2a841a85ba0065e5ad79f9bc49
 SHA512: c910661099f97ce7237f86c44f841f84deba845e9220e1a1962f1d4893b5483c9c9e64114f4b2bce73e9203448f9914a465137ab726b3328198e5a38f645b28d
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持无卡/关蜂窝/飞行模式共享 Wi-Fi 与 Wi-Fi+VPN 叠加、状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64e
+Version: 1.3.1
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 556
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.sharehotspotvpn.tweak_1.3.1_iphoneos-arm64e_4db63ebf05a5eda179c3f1455eeaa7d82c3a3212fa5d7f91ce3927e59bb23277.deb
+Size: 81076
+MD5sum: 39f57c237e955c8be2c8f25175b5aab1
+SHA1: 5e4eb418a31c2a3d6e764f89d5ec3205b1430ed4
+SHA256: 4db63ebf05a5eda179c3f1455eeaa7d82c3a3212fa5d7f91ce3927e59bb23277
+SHA512: 2038753292d59c87ba529746389fd87999532e769d0f45d76e918790ef327f8ca7e30252aa40160ac9896be24034a8d3af60d79faac99810915b974883345535
 Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持无卡/关蜂窝/飞行模式共享 Wi-Fi 与 Wi-Fi+VPN 叠加、状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
 Name: VPN热点共享
 Author: zhuifeng
@@ -78506,6 +78944,84 @@ Description: 中国农业银行 App 屏蔽越狱检测，阻止越狱风险提�
 Name: 农行越狱检测屏蔽
 Author: Junhong
 icon: https://huayuarc.github.io/icon/nyyh.jpg
+
+Package: im.mjh.appbuyer
+Architecture: iphoneos-arm
+Version: 1.0.1
+Section: Tweaks
+Maintainer: Junhong
+Filename: debs/iphoneos-arm/im.mjh.appbuyer_1.0.1_iphoneos-arm_d8c687f903c51ed358d5044ce896a7ffdedba8c35a2f59be5fb037ae77ba51eb.deb
+Size: 787028
+MD5sum: 899035d76ac6a8d613998e290110d91c
+SHA1: fee58ea8e727f976ee0875bff776c8f9c8468927
+SHA256: d8c687f903c51ed358d5044ce896a7ffdedba8c35a2f59be5fb037ae77ba51eb
+SHA512: f2042513983985a6214888616ca7b5edc4dab841ecca587b55396f7dd83872d61b4d342422d4c4b51f5199a1b8ce23cff90b8e10554be7bf08a7672cd1770610
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：iOS 16.3 roothide，iOS 26 roothide
+  再次重申：
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+Name: AppBuyer
+Author: Junhong
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+
+Package: im.mjh.appbuyer
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: Junhong
+Filename: debs/iphoneos-arm64/im.mjh.appbuyer_1.0.1_iphoneos-arm64_99698ac3856740b0a88f7b966d3028d9d65cd41c12117040c6b8bfee644ff851.deb
+Size: 791400
+MD5sum: ccda4ad69cda89ffa2e2b42db900848e
+SHA1: abc33fd678a6841365d10e7fd3d8b8f244ce0ff7
+SHA256: 99698ac3856740b0a88f7b966d3028d9d65cd41c12117040c6b8bfee644ff851
+SHA512: 5784bb30dd9d5f1cb2de693b32c0b419693f18b6088033bb1acd2d9afaca4bbf1c046d304eefcfcdb744685dcbd2dae89f0b9f419751b523ec101e7dc640eac4
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：iOS 16.3 roothide，iOS 26 roothide
+  再次重申：
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+Name: AppBuyer
+Author: Junhong
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+
+Package: im.mjh.appbuyer
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: Junhong
+Filename: debs/iphoneos-arm64e/im.mjh.appbuyer_1.0.1_iphoneos-arm64e_5d08a8fdf492f933043e26d0a3ad114d21d47e2981b100c6d238b1909ae2f406.deb
+Size: 795408
+MD5sum: 4a25480fb3ca162d0e9431ec55bccdbd
+SHA1: 32ad09a4ffa64e755d9b7d628cc41d5ae8d961c4
+SHA256: 5d08a8fdf492f933043e26d0a3ad114d21d47e2981b100c6d238b1909ae2f406
+SHA512: 66e19699439673bfc54af264776d1b8eedbab7cb1024b3ef4c6b1df59c201611f47c4d979ef293ed95f7f11abc8258e38992b1433bc5d33da5a4e7229c3d2d75
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：iOS 16.3 roothide，iOS 26 roothide
+  再次重申：
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+Name: AppBuyer
+Author: Junhong
+icon: https://huayuarc.github.io/icon/appstoretroller.png
 
 Package: im.mjh.bodianadkiller
 Architecture: iphoneos-arm64
