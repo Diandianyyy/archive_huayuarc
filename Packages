@@ -19036,6 +19036,42 @@ Name: iOS27 Animation
 Author: crctdd
 
 Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64
+Version: 0.1.2
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/iphoneos-arm64/com.crctdd.ios27animation_0.1.2_iphoneos-arm64_71b8f1c37f1ef131dd19b24de85b4fe7dbf0bd7e78e139221bc3228e563d40a3.deb
+Size: 40276
+MD5sum: 1fb5addfa4e7399f2ec736553f8270fc
+SHA1: a5d066b21c5be59854e2d28c81c73f7a3d0cd3d0
+SHA256: 71b8f1c37f1ef131dd19b24de85b4fe7dbf0bd7e78e139221bc3228e563d40a3
+SHA512: 7f827b9f41dfddf4c6fa8dd11b62b2e0e6a6b263d6d50085032efe9e9b60d0b79fed0f7a2f6ae1994cef87b4f5ea585c2a27550164817cc4e6baa919ace7267b
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64
+Version: 0.1.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/iphoneos-arm64/com.crctdd.ios27animation_0.1.3_iphoneos-arm64_184e46046053d33d8013df195218ddc57f23a9de9665df4b378d747c7c6daff2.deb
+Size: 40552
+MD5sum: e5df0a1250b8cc8dbd8d1c62376e8c7d
+SHA1: b364bd8108604872904c0823ec5ad480cb493619
+SHA256: 184e46046053d33d8013df195218ddc57f23a9de9665df4b378d747c7c6daff2
+SHA512: c8f86f428fb5fdee3fe1e693ac81ef16a2a5d8d02e9b5a27850dd16ea0b6e955f9f0d2fcdc8ef7e8573adcdb8df749802d5fac65b8e9f62f2e91afa45314373d
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.ios27animation
 Architecture: iphoneos-arm64e
 Version: 0.0.9
 Section: Tweaks
@@ -19049,6 +19085,42 @@ MD5sum: 8f236c8ee64cc3820c27c83fa15995bf
 SHA1: 3a618dd0caf65a2a4fe5f5811033bf53f843ea2c
 SHA256: 6fb1fb653ba4e96d02f6457c8a00536570776bc13ed9341751777d22b36a6646
 SHA512: f973d42ea04c2e1b31e5267449a6fa045ed354279d63c6c046d67db323e3c7f394aa57a605aee994eb272218174e3b2638bbf9530425b0f5aaef992077a70923
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/iphoneos-arm64e/com.crctdd.ios27animation_0.1.2_iphoneos-arm64e_6ecf04f05ee46325eed3e9a11398cfac7ff2aba4c6ee298646901c96f831aa6d.deb
+Size: 40316
+MD5sum: afec52377e249920d1817e1168f3686c
+SHA1: 9cf298330819ef1029026551a6b69eab1513a3d0
+SHA256: 6ecf04f05ee46325eed3e9a11398cfac7ff2aba4c6ee298646901c96f831aa6d
+SHA512: 77af4128c5dd4b77b8d0f1cbe87c4b051168f6b1510b8caca08e20b201a478e7b814570b6a08c6fde4d0abebed768d0601f7c53ff82f7dde922a9841b61ec6bf
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64e
+Version: 0.1.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/iphoneos-arm64e/com.crctdd.ios27animation_0.1.3_iphoneos-arm64e_6ea7e3ee73b9751463053581f27f26f7c06a7ef82b12505d94ef2c3cf4090dca.deb
+Size: 40340
+MD5sum: e1e0506b5ea8af2ce182d25ca671df8a
+SHA1: 5a4836b678b194f34f1c58eb0396a6e01d8094b6
+SHA256: 6ea7e3ee73b9751463053581f27f26f7c06a7ef82b12505d94ef2c3cf4090dca
+SHA512: f68f85c98e5fdcc5a07237d9303550c0edd47a6ba69b82d23e69c401ed7512f0d6e8213c835f8c3cb07ec9e4f60df2e7e03f912c407de7759f2ee0c5e92823b8
 Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Name: iOS27 Animation
 Author: crctdd
@@ -43103,6 +43175,23 @@ Name: 快捷时间 · 节日版
 Author: mowang
 
 Package: com.mowang.quicktimefestival
+Architecture: iphoneos-arm64
+Version: 0.2.9
+Section: Tweaks
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/iphoneos-arm64/com.mowang.quicktimefestival_0.2.9_iphoneos-arm64_e7a10d6916bffdffefc6cad347b30dab2f943783e9b961d1ae478c726e22ce8d.deb
+Size: 108868
+MD5sum: b7ab90bf09d8fce61eb183499e29d573
+SHA1: 9b3b9150d98287ac695f60def43ec6a74ed408d2
+SHA256: e7a10d6916bffdffefc6cad347b30dab2f943783e9b961d1ae478c726e22ce8d
+SHA512: 9ed53102eff3e7af5b6ffcd6d8eae4ec69e6f6df10fb032126072db9c5683e4705f1b9201e3934b985a229274355690f4395f36987a4a4cec60a5e2cb6abbefd
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Name: 快捷时间 · 节日版
+Author: mowang
+
+Package: com.mowang.quicktimefestival
 Architecture: iphoneos-arm64e
 Version: 0.2.1
 Section: Tweaks
@@ -43115,6 +43204,23 @@ MD5sum: f8fd157cc557331461df14e67bbb553d
 SHA1: 6eb528609dddc6711813a3be250db0fc93ca484b
 SHA256: 7721a322241c559658a3c96001fe48761a2e68fd5f09aafc98c331bc846299b1
 SHA512: 7b0184c3e128dd19efa3aee44ae415deea24acd4c665c513bf6db99d936f607a519eb211264db6a260214596a8f60b0faaff6349db9d1b5d26e662ea5e7aae15
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Name: 快捷时间 · 节日版
+Author: mowang
+
+Package: com.mowang.quicktimefestival
+Architecture: iphoneos-arm64e
+Version: 0.2.9
+Section: Tweaks
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/iphoneos-arm64e/com.mowang.quicktimefestival_0.2.9_iphoneos-arm64e_cf4dc2480bb5e2768dfad36b4435f60d7307fa6ae2acc055ba5f6e56c5088668.deb
+Size: 76668
+MD5sum: b4f40afa856cc449c3fb3d5802adba06
+SHA1: 8e5e4129900e93ce4c80f9e90303af3863e465c2
+SHA256: cf4dc2480bb5e2768dfad36b4435f60d7307fa6ae2acc055ba5f6e56c5088668
+SHA512: 80d212a3399bfc29531d6c523af9aa2475e2400d7871a61e8389931e4d821c1d8147916300fd4912538da7557c4dd1d47e7c469c508fd0f0741d2c4bf45298ab
 Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
 Name: 快捷时间 · 节日版
 Author: mowang
@@ -75607,6 +75713,24 @@ Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.sp
 Author: ZengNiu
 
 Package: com.zengniu.splitview
+Architecture: iphoneos-arm64
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 6766
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.zengniu.splitview_5.4.8_iphoneos-arm64_80223fed549dbd82181da67a83f08b56be599b1f97040796099244b611949f85.deb
+Size: 1500632
+MD5sum: e029a7cc613224c80542c216b191f878
+SHA1: 4a00cd225a216824cc03e1352c5736a1a4355680
+SHA256: 80223fed549dbd82181da67a83f08b56be599b1f97040796099244b611949f85
+SHA512: 0ee2f69aed4c031e2b49ee5033343ff965c55226339ba2497b0f1df217ee803ca847f9b8ce50635321ec266f0d131d648131715aee6d86fcaa34659470214ca6
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+
+Package: com.zengniu.splitview
 Architecture: iphoneos-arm64e
 Version: 0.7.130
 Section: Tweaks
@@ -75787,6 +75911,24 @@ Name: 曾牛-分屏🐮
 Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
 Author: ZengNiu
 
+Package: com.zengniu.splitview
+Architecture: iphoneos-arm64e
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 3437
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.zengniu.splitview_5.4.8_iphoneos-arm64e_8509ee15b45f44f8a1fcf1aa746ff2a76993506c12d5915c3e957852decdcb45.deb
+Size: 965024
+MD5sum: 203a14533bc13d3524ff63df4e180544
+SHA1: 2d1b7004ff4d88a5c6418ed52813dde1b47c7623
+SHA256: 8509ee15b45f44f8a1fcf1aa746ff2a76993506c12d5915c3e957852decdcb45
+SHA512: d3cdab44dc11dec7d43afeb2e7cb050039d8f58a4cc893f31367b48cd2b15bc4628448231f92df8ac42a2d86304a41aa0100f0a73c02fe8bbd4cb8076d67e808
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+
 Package: com.zengniu.splitview.compat
 Architecture: iphoneos-arm64
 Version: 0.8.25
@@ -75868,6 +76010,26 @@ Depiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengn
 SileoDepiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/depiction.json
 
 Package: com.zengniu.splitview.compat
+Architecture: iphoneos-arm64
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Conflicts: com.zengniu.splitview
+Filename: debs/iphoneos-arm64/com.zengniu.splitview.compat_5.4.8_iphoneos-arm64_1eab930066e87ff4edb3bf0beeaee51cead2f642be23f79293f84a15a18a54cc.deb
+Size: 1784352
+MD5sum: 3e193b67528826eba5fa4462723ab6eb
+SHA1: 790219349f4e2ca218cf8c74c04e14c0b0744cca
+SHA256: 1eab930066e87ff4edb3bf0beeaee51cead2f642be23f79293f84a15a18a54cc
+SHA512: 40c55d0ab71b113b6b26aedfbaff4f7399bfd434dc753bd6948cf5130b52df7fb2ade27073c54153314b4e81680b1d2e103abf888f7cbf7793c2a684c28b9bbd
+Description: Experimental live app windows with Home Screen icon gestures and basic docking.
+Name: 曾牛分屏 iOS 15 专用版
+Author: ZengNiu
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Depiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/index.html
+SileoDepiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/depiction.json
+
+Package: com.zengniu.splitview.compat
 Architecture: iphoneos-arm64e
 Version: 0.8.25
 Section: Tweaks
@@ -75940,6 +76102,26 @@ MD5sum: e77eb037306a2987277f02eb8ebf5503
 SHA1: 7ce93b09feb0c3330cdf4c2650082d6cd1c6f85d
 SHA256: ef935faac68409ae776e818a9be309fcffce59d106269fba5ac02b285317ec9e
 SHA512: 7643fc5fa35e6af2ff1bce5b10172fd37360abd4705ba493e00b96ce70591c6669c0a32c256790ee1f9562e71c8b69a6d93931701d77602d8fe138b270d542e6
+Description: Experimental live app windows with Home Screen icon gestures and basic docking.
+Name: 曾牛分屏 iOS 15 专用版
+Author: ZengNiu
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Depiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/index.html
+SileoDepiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/depiction.json
+
+Package: com.zengniu.splitview.compat
+Architecture: iphoneos-arm64e
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Conflicts: com.zengniu.splitview
+Filename: debs/iphoneos-arm64e/com.zengniu.splitview.compat_5.4.8_iphoneos-arm64e_0e7f2f699b4f1c731fee1246fea189eaef6a7dc64fe96d13669c7436fb5e598c.deb
+Size: 1785028
+MD5sum: 201736cc62e38216ddf87b413376e0df
+SHA1: 39e2f8000addada5db57982a76365a88c211b0e1
+SHA256: 0e7f2f699b4f1c731fee1246fea189eaef6a7dc64fe96d13669c7436fb5e598c
+SHA512: 816c48a45ceccfbd9654c74bda34e0daf9bce0a2b00b472a014d5d4f8a95f7c5e8f655502c7cb5eef5df354112f42e2d095d6db47b0f9d0c5f52c2ba7fc6d685
 Description: Experimental live app windows with Home Screen icon gestures and basic docking.
 Name: 曾牛分屏 iOS 15 专用版
 Author: ZengNiu
@@ -79785,6 +79967,38 @@ Description: 喵眼精灵 / 乔安智联去广告：关闭开屏/插屏/信息�
 Name: 喵眼精灵去广告
 Author: Junhong
 icon: https://huayuarc.github.io/icon/myeyeclean.jpg
+
+Package: im.mjh.qishuiadkiller
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 76
+Filename: debs/iphoneos-arm64/im.mjh.qishuiadkiller_1.0.0_iphoneos-arm64_01fce4ec7427530607fd34b9d62606c080d48511cab49b586e1f9b1439294a86.deb
+Size: 9416
+MD5sum: 7f80e9c912ae852c204943732857e7d4
+SHA1: 79ed3ec66cc2dcc2575a5e36bebfd07ca52e54b7
+SHA256: 01fce4ec7427530607fd34b9d62606c080d48511cab49b586e1f9b1439294a86
+SHA512: 68210b10074648f5aa4c52d61d1981e4a4b772eab451067aa78fb50583809de15c4445c76e678612bff4de5f4d231ce7167f91e289ab777ebda764cc7c83eee9
+Description: 汽水音乐开屏广告移除、去硬控启动图与信息流/Banner广告屏蔽，注入即默认生效。
+Name: 汽水音乐去广告
+Author: junhong
+
+Package: im.mjh.qishuiadkiller
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 76
+Filename: debs/iphoneos-arm64e/im.mjh.qishuiadkiller_1.0.0_iphoneos-arm64e_f567ac42a5c58e9fde2c61f707b8c1230a7b13c3ca3645a0f5c5acdcda38ac01.deb
+Size: 9556
+MD5sum: 761a4d875874902ee493a83195adb4d0
+SHA1: c3f7e625d85bf8b783a424b73eb557d100a829ca
+SHA256: f567ac42a5c58e9fde2c61f707b8c1230a7b13c3ca3645a0f5c5acdcda38ac01
+SHA512: 31c13f3b38528362990a154c19684645327e3222a31ba859bd33ed118542f8e146615f08fc786be297eaf14399c1924dedbb80ff3c9aefa83431b6fb54153e6e
+Description: 汽水音乐开屏广告移除、去硬控启动图与信息流/Banner广告屏蔽，注入即默认生效。
+Name: 汽水音乐去广告
+Author: junhong
 
 Package: im.mjh.qqmusicadkiller
 Architecture: iphoneos-arm64
@@ -89255,6 +89469,29 @@ Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 
 Package: wiki.qaq.apelin
 Architecture: iphoneos-arm64
+Version: 0.4.12
+Priority: optional
+Section: Utilities
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 100292
+Depends: firmware (>= 16.0), uikittools, launchctl, wiki.qaq.irisin (>= 4.7.3), wiki.qaq.fila, wiki.qaq.ighostvt (>= 1.6.19), com.icli.icli (>= 0.11.0)
+Recommends: wiki.qaq.apelin.dev.app, wiki.qaq.apelin.dev.tweak, wiki.qaq.apelin.dev.cli, wiki.qaq.apelin.dev.preferences
+Filename: debs/iphoneos-arm64/wiki.qaq.apelin_0.4.12_iphoneos-arm64_353603f71d21aa9634829813ed0d0b5179ce7bffe6cc79585c218b21c0f1607c.deb
+Size: 23604976
+MD5sum: 1d3e5927da2510b86859152a16f0bf6f
+SHA1: 5b3ce76c2a9d6a66beef8dfc43f65f614138599f
+SHA256: 353603f71d21aa9634829813ed0d0b5179ce7bffe6cc79585c218b21c0f1607c
+SHA512: cdae4bf98adf9d6a413b57cc9af5a0c4b0dedd224ce50037cb718f7ca7bc3e034b435c65952503f0c963d8bd68c4693501f726bcd1ade57fe8c8dafe31a40744
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
+ Apelin is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Apelin
+Icon: https://owngoal-dev.github.io/Apelin/icon.png
+Depiction: https://owngoal-dev.github.io/Apelin/
+SileoDepiction: https://owngoal-dev.github.io/Apelin/depiction.json
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: wiki.qaq.apelin
+Architecture: iphoneos-arm64
 Version: 0.4.4
 Priority: optional
 Section: Utilities
@@ -89820,6 +90057,29 @@ MD5sum: 34cd5486c2e8b64dce7c61042a0263b0
 SHA1: 5ab9dc115b52d76cabfd5384ec70efbfad17999d
 SHA256: 2932c3870c9903121b240daa3f50ec42eb004ee4451839867c75d2ded06c6aee
 SHA512: 522dd42343e30398d8818991b2370c466a7ca428a898718e01d1cc68ef8fb16afe7a427bb7d8aa3f9eb50a46c7e0cde901c7c16b84449d0dd8c1d9856eece3c9
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
+ Apelin is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Apelin
+Icon: https://owngoal-dev.github.io/Apelin/icon.png
+Depiction: https://owngoal-dev.github.io/Apelin/
+SileoDepiction: https://owngoal-dev.github.io/Apelin/depiction.json
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: wiki.qaq.apelin
+Architecture: iphoneos-arm64e
+Version: 0.4.12
+Priority: optional
+Section: Utilities
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 100292
+Depends: firmware (>= 16.0), uikittools, launchctl, wiki.qaq.irisin (>= 4.7.3), wiki.qaq.fila, wiki.qaq.ighostvt (>= 1.6.19), com.icli.icli (>= 0.11.0)
+Recommends: wiki.qaq.apelin.dev.app, wiki.qaq.apelin.dev.tweak, wiki.qaq.apelin.dev.cli, wiki.qaq.apelin.dev.preferences
+Filename: debs/iphoneos-arm64e/wiki.qaq.apelin_0.4.12_iphoneos-arm64e_27b60666dc9fb0c8f9775eee6036e536468718306eb7b16061d350fa1da6c8b2.deb
+Size: 23608964
+MD5sum: 7d1c3802fe5edc98b0348f8827d51848
+SHA1: 5058229d01a65da8f185c984b947e9b395e5a367
+SHA256: 27b60666dc9fb0c8f9775eee6036e536468718306eb7b16061d350fa1da6c8b2
+SHA512: f3531e1c6af90133e572b8b03a346054851943edf0f75d1465ea306db16421d584c9ab00aaf52a6440c1b0dc01b6a2d5d0b54415d28aac93d970f299eb1b3fbc
 Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
  Apelin is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
 Name: Apelin
