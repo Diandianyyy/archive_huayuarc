@@ -19017,6 +19017,42 @@ Description: 为 Frida 增加启用开关，支持快捷添加 IPv4 / IPv6 网�
 Name: Frida Switch
 Author: crctdd
 
+Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64
+Version: 0.0.9
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/iphoneos-arm64/com.crctdd.ios27animation_0.0.9_iphoneos-arm64_71832e6e4f4b8f53e1fe848308f89148ec6472aebd7e71f0ab345203b98c421f.deb
+Size: 39888
+MD5sum: f8ea88b2ee2f0493427707e3027a7b36
+SHA1: ddceb7454cc99ad192d310555c49dfe4032612a6
+SHA256: 71832e6e4f4b8f53e1fe848308f89148ec6472aebd7e71f0ab345203b98c421f
+SHA512: a1d80edd4593aa8ea63f83625a596deb11beb4380e2c84d90c6ce58722b2361136aae0cb945eda47bb4d9201e9569aaebb0b2d8daf7a361ea36b6ad0f79ad55d
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64e
+Version: 0.0.9
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/iphoneos-arm64e/com.crctdd.ios27animation_0.0.9_iphoneos-arm64e_6fb1fb653ba4e96d02f6457c8a00536570776bc13ed9341751777d22b36a6646.deb
+Size: 39532
+MD5sum: 8f236c8ee64cc3820c27c83fa15995bf
+SHA1: 3a618dd0caf65a2a4fe5f5811033bf53f843ea2c
+SHA256: 6fb1fb653ba4e96d02f6457c8a00536570776bc13ed9341751777d22b36a6646
+SHA512: f973d42ea04c2e1b31e5267449a6fa045ed354279d63c6c046d67db323e3c7f394aa57a605aee994eb272218174e3b2638bbf9530425b0f5aaef992077a70923
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
 Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -35600,6 +35636,39 @@ Author: Joshua Seltzer
 Sponsor: Joshua Seltzer
 icon: https://huayuarc.github.io/icon/sleeperx.jpg
 
+Package: com.jumping.applock
+Architecture: iphoneos-arm64
+Version: 1.0.23
+Section: Tweaks
+Maintainer: Jumping <jumping@local>
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jumping.applock_1.0.23_iphoneos-arm64_6fd8aefed148a496a0595d178af7aa5c7057f5c81b41718517ec60f2c369b096.deb
+Size: 33268
+MD5sum: 1495d87e0126cb302da347c786e14dd6
+SHA1: 77dcb6145dee2e574afb1cafa0df65671298579d
+SHA256: 6fd8aefed148a496a0595d178af7aa5c7057f5c81b41718517ec60f2c369b096
+SHA512: b5a771e9fdc1ea1d678493ec7eab4d8e9e1b42445c450fdedfd104dfae4af87e9b9ab6b27ed0743e35548b0fd4171920e1dae31106d02a040e36c154ec678167
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Name: AppLock
+
+Package: com.jumping.applock
+Architecture: iphoneos-arm64e
+Version: 1.0.23
+Section: Tweaks
+Maintainer: Jumping <jumping@local>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jumping.applock_1.0.23_iphoneos-arm64e_2e9bb4c4cfcc610051e4f316445619249d8763ac465da80498b09ca118b1ff49.deb
+Size: 33240
+MD5sum: abf9ab8a3e87a06920f5d3eccea06458
+SHA1: 198518bcde9ff6df8623c9ae3f1da4ba24c04be1
+SHA256: 2e9bb4c4cfcc610051e4f316445619249d8763ac465da80498b09ca118b1ff49
+SHA512: d58f176bcdef5560a2ab54fbca4264a78d47d2760022a392de4ded2446caa5e87b30cefa6c31b604b806104be6d15d60dfc18dde485269bae98b6f2e216a2785
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Name: AppLock
+
 Package: com.jumping.thermaldetect
 Architecture: iphoneos-arm64
 Version: 1.0.32
@@ -43015,6 +43084,40 @@ Description: iOS IPS 日志搜索、进程分组与证据分析
 Name: AI 日志分析
 Author: MoWang
 icon: https://huayuarc.github.io/icon/crashanalyzer.png
+
+Package: com.mowang.quicktimefestival
+Architecture: iphoneos-arm64
+Version: 0.2.1
+Section: Tweaks
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/iphoneos-arm64/com.mowang.quicktimefestival_0.2.1_iphoneos-arm64_303ebd432bc59652eb66e17211d8c8d04ddd2164c05b19ffece110d4e14c6c9c.deb
+Size: 101540
+MD5sum: 7728f21927276385bbec899f1164dcbc
+SHA1: 2523e38c68528ce0d1422a2bf9a7558de5defd4e
+SHA256: 303ebd432bc59652eb66e17211d8c8d04ddd2164c05b19ffece110d4e14c6c9c
+SHA512: 188645e82983315d02f31a4bb46bd136cf5aa36073e9a2af4bd4b4811a9b601065d8e6d33e540d2a6ffd1d476b5362cca262c05910608b8eee1fbbfa4d114604
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Name: 快捷时间 · 节日版
+Author: mowang
+
+Package: com.mowang.quicktimefestival
+Architecture: iphoneos-arm64e
+Version: 0.2.1
+Section: Tweaks
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/iphoneos-arm64e/com.mowang.quicktimefestival_0.2.1_iphoneos-arm64e_7721a322241c559658a3c96001fe48761a2e68fd5f09aafc98c331bc846299b1.deb
+Size: 72652
+MD5sum: f8fd157cc557331461df14e67bbb553d
+SHA1: 6eb528609dddc6711813a3be250db0fc93ca484b
+SHA256: 7721a322241c559658a3c96001fe48761a2e68fd5f09aafc98c331bc846299b1
+SHA512: 7b0184c3e128dd19efa3aee44ae415deea24acd4c665c513bf6db99d936f607a519eb211264db6a260214596a8f60b0faaff6349db9d1b5d26e662ea5e7aae15
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Name: 快捷时间 · 节日版
+Author: mowang
 
 Package: com.mowang.rainbowkeyboard
 Architecture: iphoneos-arm64
@@ -78458,6 +78561,23 @@ icon: https://huayuarc.github.io/icon/hongguo.png
 
 Package: hongguofn
 Architecture: iphoneos-arm64
+Version: 2.2.12
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 15776
+Filename: debs/iphoneos-arm64/hongguofn_2.2.12_iphoneos-arm64_f624e34b2168d704179b8e84e835299153d1370da7da6cc10430c027349516cd.deb
+Size: 8060664
+MD5sum: 62a37759a0a0d0eb517663c059e2d00a
+SHA1: ff541c243ea0d0433578f931f7586fefd0d82488
+SHA256: f624e34b2168d704179b8e84e835299153d1370da7da6cc10430c027349516cd
+SHA512: ae8b4d885ae940961212a1147ae9356e85831beba1cd3027eea894514d008e5623f83884ff2c7d18ee932869220202aba3463fd45c047263d5b2803afb9d18d3
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Name: 红果净化
+Author: Junhong
+icon: https://huayuarc.github.io/icon/hongguo.png
+
+Package: hongguofn
+Architecture: iphoneos-arm64
 Version: 2.2.2
 Section: Tweaks
 Maintainer: Junhong
@@ -78785,6 +78905,23 @@ icon: https://huayuarc.github.io/icon/hongguo.png
 
 Package: hongguofn
 Architecture: iphoneos-arm64e
+Version: 2.2.12
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 15920
+Filename: debs/iphoneos-arm64e/hongguofn_2.2.12_iphoneos-arm64e_e4f1e312ccc4d0027a60a30817d2fb4504326d3b0b988a53e9fd936da1b79a09.deb
+Size: 8109876
+MD5sum: 68d8bc4cafcc043cbb8e57634226fa2e
+SHA1: 007444d131081e82e231d35ca5146873687c7d66
+SHA256: e4f1e312ccc4d0027a60a30817d2fb4504326d3b0b988a53e9fd936da1b79a09
+SHA512: 766116a686868cfc01352e879bda6682690a13ecd7b47c2a6c06c7c65459a0c818278b1d885fb06c6bf2421c8a54b341511298d8b3db5113375696038e0fc020
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Name: 红果净化
+Author: Junhong
+icon: https://huayuarc.github.io/icon/hongguo.png
+
+Package: hongguofn
+Architecture: iphoneos-arm64e
 Version: 2.2.2
 Section: Tweaks
 Maintainer: Junhong
@@ -78972,6 +79109,34 @@ Author: Junhong
 icon: https://huayuarc.github.io/icon/appstoretroller.png
 
 Package: im.mjh.appbuyer
+Architecture: iphoneos-arm
+Version: 1.0.2
+Section: Tweaks
+Maintainer: Junhong
+Filename: debs/iphoneos-arm/im.mjh.appbuyer_1.0.2_iphoneos-arm_a5971dd794dacaebfc6d33031db09e0a9ff7794dc571c5d74be365877bfc8c0b.deb
+Size: 890496
+MD5sum: ddba03a511c900d18f381d5094623b3b
+SHA1: 0ffc63f079ffdfe421dcda84a706975e0f2c126a
+SHA256: a5971dd794dacaebfc6d33031db09e0a9ff7794dc571c5d74be365877bfc8c0b
+SHA512: cf9731c97eab053ec3110c8e3708fb5a1a75655d459dc8a0271e1924b3a36e8cf6ee9518cf151df22a6a0400f675b4fd095cdd87506c89d33b54e9d8b4a58c7c
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：
+  iOS 16.3 roothide，iOS 26 roothide
+  再次重申
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  新增长按“获取”按钮快速选择模式。
+Name: AppBuyer
+Author: Junhong
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+
+Package: im.mjh.appbuyer
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Section: Tweaks
@@ -78998,6 +79163,34 @@ Author: Junhong
 icon: https://huayuarc.github.io/icon/appstoretroller.png
 
 Package: im.mjh.appbuyer
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: Junhong
+Filename: debs/iphoneos-arm64/im.mjh.appbuyer_1.0.2_iphoneos-arm64_dd21471e7e2ed8f6522d885b1e46e85c3f220989cef1914dad2ba8f9b43f3a85.deb
+Size: 889136
+MD5sum: c47aff1355d073924cbc8aaf438222d3
+SHA1: a3a2ad7c3b50a157075a57abe01c99fd29491a2f
+SHA256: dd21471e7e2ed8f6522d885b1e46e85c3f220989cef1914dad2ba8f9b43f3a85
+SHA512: 856f37f2fc9eeca656ba109d5cfbb2a681fa82631452c46f00ca385e4cc8ec408bee22209f711a46148d7fb060d4073241214ba54248993090bcb83419327233
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：
+  iOS 16.3 roothide，iOS 26 roothide
+  再次重申
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  新增长按“获取”按钮快速选择模式。
+Name: AppBuyer
+Author: Junhong
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+
+Package: im.mjh.appbuyer
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Section: Tweaks
@@ -79019,6 +79212,34 @@ Description: 在系统商店购买流程中调整兼容性信息，辅助获取�
   低系统安装不了高版本 app！！！
   低系统安装不了高版本 app！！！
   低系统安装不了高版本 app！！！
+Name: AppBuyer
+Author: Junhong
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+
+Package: im.mjh.appbuyer
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: Junhong
+Filename: debs/iphoneos-arm64e/im.mjh.appbuyer_1.0.2_iphoneos-arm64e_491934a97bdd2d86e5afbf5cdefd069641f43d1f0f9c63a24af80ef1050d7139.deb
+Size: 889620
+MD5sum: 7028ca671508ed99f2d346f579de0cd1
+SHA1: e73989e7d2f50910e35af5d34e3a429d3e70db03
+SHA256: 491934a97bdd2d86e5afbf5cdefd069641f43d1f0f9c63a24af80ef1050d7139
+SHA512: a51cbbab52ebeb18e5cbf5672cf2785c0c02cbada3c2eacc31d2e216386bf05a00a4a19883485f5a1fedafbf5086963e41dead203b023a06aa0200b9c0c43ef3
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：
+  iOS 16.3 roothide，iOS 26 roothide
+  再次重申
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  新增长按“获取”按钮快速选择模式。
 Name: AppBuyer
 Author: Junhong
 icon: https://huayuarc.github.io/icon/appstoretroller.png
@@ -79314,6 +79535,26 @@ Author: Junhong
 icon: https://huayuarc.github.io/icon/fakeperm.png
 
 Package: im.mjh.fakeperm
+Architecture: iphoneos-arm
+Version: 9.0.1
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 6888
+Depends: firmware (>= 14.0), preferenceloader
+Filename: debs/iphoneos-arm/im.mjh.fakeperm_9.0.1_iphoneos-arm_8394919f4621a7aaca84163e57dbd14a3223f24bc97b5903aee72f4efead5e28.deb
+Size: 3076204
+MD5sum: cf1dd6ff49b33d8734fede302a8ebdee
+SHA1: 67a9e0667041eda96ef0741fcc321876c6f9b378
+SHA256: 8394919f4621a7aaca84163e57dbd14a3223f24bc97b5903aee72f4efead5e28
+SHA512: 704742805057a3d02e4b2e53f3ce955300742a12e172589327bd9ca06eb77a589514ab1c9a99f02b286c620493b8b959669c5437436e49100b5b64787519df7e
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Name: 虚拟权限 · Fake Permission
+Author: Junhong
+icon: https://huayuarc.github.io/icon/fakeperm.png
+
+Package: im.mjh.fakeperm
 Architecture: iphoneos-arm64
 Version: 8.9.3
 Section: Tweaks
@@ -79352,6 +79593,26 @@ Author: Junhong
 icon: https://huayuarc.github.io/icon/fakeperm.png
 
 Package: im.mjh.fakeperm
+Architecture: iphoneos-arm64
+Version: 9.0.1
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 6888
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/im.mjh.fakeperm_9.0.1_iphoneos-arm64_f24ef8187ae561d6855080df6e9cf100311ae8ad022b909e8724732010252205.deb
+Size: 3068248
+MD5sum: 5880131120e0f86544d79786b0a8461b
+SHA1: 2df050cace9f5225c03b52ab7c8fbe11acb2d59c
+SHA256: f24ef8187ae561d6855080df6e9cf100311ae8ad022b909e8724732010252205
+SHA512: db4cb19791065acf0c088508efafd65cd757489b28372fc96c7f9db3c51f874e4136b96fd2000cfeb6ddc3c6d1fecf13442e9c777241b695d81aee42b48843e2
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Name: 虚拟权限 · Fake Permission
+Author: Junhong
+icon: https://huayuarc.github.io/icon/fakeperm.png
+
+Package: im.mjh.fakeperm
 Architecture: iphoneos-arm64e
 Version: 8.9.3
 Section: Tweaks
@@ -79382,6 +79643,26 @@ MD5sum: b45d02bd613574b35df7f8dda8d4953e
 SHA1: d2786e572a9e07cea4d4d1352292e4127d0722e7
 SHA256: 6ed987411c1d2f06775146746d57f878c8207e1b74cd71f93b94832b881dd456
 SHA512: 7f1dd3f392e1aa298f463669a7cde81d19880d8a99e9529df51fc7758d504d17c04a79c1b995fe641e0e2801fd73dcab8d09a235b48e53ce1ceb20dac6562ab7
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Name: 虚拟权限 · Fake Permission (Roothide)
+Author: Junhong
+icon: https://huayuarc.github.io/icon/fakeperm.png
+
+Package: im.mjh.fakeperm
+Architecture: iphoneos-arm64e
+Version: 9.0.1
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 6952
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/im.mjh.fakeperm_9.0.1_iphoneos-arm64e_5975c32e93a72cface8f06837a1623f801117880665d40bb4a3b8238ae7a4e18.deb
+Size: 3091532
+MD5sum: 130463cbdbe26754b9f09412fc60b7ef
+SHA1: 4a29d120b53286c1f5947f99ed57d26c85281b3d
+SHA256: 5975c32e93a72cface8f06837a1623f801117880665d40bb4a3b8238ae7a4e18
+SHA512: 32abe7c873ef4663e9ec3606b82ff1b9e3c35684a544b9bfc4520135c67a51476d96aef1a8d8ace0e71c1318f00e673e60f8282c04ae25a679b55177bb873322
 Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
  支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
  Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
