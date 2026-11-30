@@ -19072,6 +19072,24 @@ Name: iOS27 Animation
 Author: crctdd
 
 Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64
+Version: 0.1.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/iphoneos-arm64/com.crctdd.ios27animation_0.1.5_iphoneos-arm64_d00bf0317585c0f06df90a0ad07d954fe069e1751d5e3ab56e007e841a27f4a8.deb
+Size: 21616
+MD5sum: 4a9495088f22d079a6b74fb9103f028e
+SHA1: 0f4691ef94dfaa85022d499ab6c8446ee84a9acc
+SHA256: d00bf0317585c0f06df90a0ad07d954fe069e1751d5e3ab56e007e841a27f4a8
+SHA512: 171d163e636e8e834316c989e4be7b1668813413b546664aae6cc5c63f905772e4f0a7172343e92906966025e2d3ee6754a65576c65bc6c81b270430ed61eabe
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.ios27animation
 Architecture: iphoneos-arm64e
 Version: 0.0.9
 Section: Tweaks
@@ -19121,6 +19139,24 @@ MD5sum: e1e0506b5ea8af2ce182d25ca671df8a
 SHA1: 5a4836b678b194f34f1c58eb0396a6e01d8094b6
 SHA256: 6ea7e3ee73b9751463053581f27f26f7c06a7ef82b12505d94ef2c3cf4090dca
 SHA512: f68f85c98e5fdcc5a07237d9303550c0edd47a6ba69b82d23e69c401ed7512f0d6e8213c835f8c3cb07ec9e4f60df2e7e03f912c407de7759f2ee0c5e92823b8
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64e
+Version: 0.1.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/iphoneos-arm64e/com.crctdd.ios27animation_0.1.5_iphoneos-arm64e_8bb8b232c1895976e29c9cdacf08a2448763b11fcb5a5775f79a7caa99a356a3.deb
+Size: 21440
+MD5sum: 23313127934101599b2b844cb8a36caf
+SHA1: 014baab03345b399278ab0002a2b375e8bfdf8da
+SHA256: 8bb8b232c1895976e29c9cdacf08a2448763b11fcb5a5775f79a7caa99a356a3
+SHA512: 9359cfa6b58f3114055cdbe036f0c45eef12a8b044248869fe0e6aca5d4887d02ef1e03587511bd524842ef8ec1f12daf14a29698a359814ac4629cde447d04c
 Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Name: iOS27 Animation
 Author: crctdd
@@ -23728,6 +23764,50 @@ SileoDepiction: https://1103945342.github.io/Luros/depiction.json
 Author: Fluoxetine <1103945342@users.noreply.github.com>
 
 Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 170292
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64/com.fluoxetine.luros_1.0.4_iphoneos-arm64_91776752f22e1603cd1591be17b345dc76d4854eaad51d358d39f1903235f1ec.deb
+Size: 31677956
+MD5sum: e3d8f4f8c2126b894749646f093e4b73
+SHA1: c114822e024136e5969e73aa2493d5b32705bcd6
+SHA256: 91776752f22e1603cd1591be17b345dc76d4854eaad51d358d39f1903235f1ec
+SHA512: 454d774df2714aa3675631d58874898ae3e073e9fb19579b9b38d1ef35448672b02ebc31b575e21e88e5d9a062cd8ecbe879e50b9d08fde16e89508434d909a2
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 170844
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64/com.fluoxetine.luros_1.0.5_iphoneos-arm64_e797cce08454f0c2f92e7dd03d182e0a9b88437e46aeb3ba86cd178cb6395158.deb
+Size: 31802648
+MD5sum: 785ff4b7d3c6291fd26917c1ff8a9bed
+SHA1: ddf5b5e03f3390fea0bb8388a0ac83b64cbe696d
+SHA256: e797cce08454f0c2f92e7dd03d182e0a9b88437e46aeb3ba86cd178cb6395158
+SHA512: 6b0216e01e1bd538ce6abae41e57e8beed34e9e2e97db709724f3e9a0eca9a65013446acc54942db1832573bcda8cc4eeb67e02060d2d77b889a22fb1e52dfdc
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Priority: optional
@@ -23741,6 +23821,50 @@ MD5sum: 4dd208905194322dbcbeb9d46dd5df57
 SHA1: f25e5f33c1a1bbd98832e70dc7d11dd44bae1676
 SHA256: 6d85e3e2cb4549afebc0610801cbd74deae746c886a5793f7adaea99573154b2
 SHA512: 69c4c9231a9cb8997887439f19556f27ed945fb477d0ce797b8394e34d0daeeb2643bb616ae074e4cd54e11e1f78e91ad242c74e2708b7d9eaa3f8976a00684f
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 170292
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64e/com.fluoxetine.luros_1.0.4_iphoneos-arm64e_590728ddda5d2317f4ddf5770480871e19663dfab1ad6806a15bd99a9b2cada0.deb
+Size: 31679652
+MD5sum: b757c747cedcf9b79d43d49bc827eff5
+SHA1: 8d2d2bf87f715fb990683c584e397d7e99ba6c75
+SHA256: 590728ddda5d2317f4ddf5770480871e19663dfab1ad6806a15bd99a9b2cada0
+SHA512: ffad6ca4b203f057359aadc61a29ee847c96fba36e6b8cdbae88d532e08f13c26e7e26a2efc989c7cbd93729656c3db0d9859fa23398b1039d1f840f64c00428
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 170844
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64e/com.fluoxetine.luros_1.0.5_iphoneos-arm64e_5081c5a8cbfa0084b28e635b6bf7ab852685ab0284a0ad275ba99b1fbd64ba83.deb
+Size: 31802856
+MD5sum: 4ad267172ff5e3e7978afc618a7ec6a8
+SHA1: 8e6d0b6aeb5510e88dabc2002c0fc27ad7fd06d2
+SHA256: 5081c5a8cbfa0084b28e635b6bf7ab852685ab0284a0ad275ba99b1fbd64ba83
+SHA512: a1c3e14338e5a547af36689e6ba3bed05219443599dea713969761dee1db5f9bd91bc7efd1207820e97ecb62aec717c289efdb983ced5bb5f4afc62f0e55f908
 Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
  Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
 Name: Luros
@@ -39479,6 +39603,25 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.mlgm.clippa
+Architecture: iphoneos-arm64
+Version: 1.2
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5388
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/iphoneos-arm64/com.mlgm.clippa_1.2_iphoneos-arm64_6c905cd393568e7ff86304070628e15ff37dfa286dd0b22c0e01c91784854f9c.deb
+Size: 813088
+MD5sum: c6a6944fc9c150e964d9f479d02a15cb
+SHA1: 2a1667545308a3fc679ac90a135fa64eb975ae95
+SHA256: 6c905cd393568e7ff86304070628e15ff37dfa286dd0b22c0e01c91784854f9c
+SHA512: f240048a26f00f5df452c0cf1bc9a6c1e0c19f7a4e630418eb5767b2b04f5d2113100ed7e3c0cb95ca91165a2a7ffd59786dbd6dab8259831089183fbc1eaf85
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.mlgm.clippa
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Priority: optional
@@ -39606,6 +39749,25 @@ MD5sum: 1bd6c2baede366f612bb604884fdc180
 SHA1: a2e9f1feedc3c077e572db4cfa673bd5308917f1
 SHA256: 7b688282f8e5cd8a87c05102eeeb4f18d5b3742c5e12d39402fd84b9053185ae
 SHA512: 27ae2555b9af55f03cbd40285a726dc4f79bcf00e5404f687f7c757c95c6a1e5ff56a4a21424fc9ba32ece767ee8e5a708e13f16cd466a4ca6d304be175c5582
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 1.2
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5404
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/iphoneos-arm64e/com.mlgm.clippa_1.2_iphoneos-arm64e_9a9771d2ed8930d69e9de21599c88dfe225010027b709d0baf6c1e1b3ec6b9c6.deb
+Size: 816660
+MD5sum: a70866b716e15643167fc6e29d44c0f7
+SHA1: db6ca800c8bd371229503e0f9c15b354971495f1
+SHA256: 9a9771d2ed8930d69e9de21599c88dfe225010027b709d0baf6c1e1b3ec6b9c6
+SHA512: 2bbc03221609500f59645b6496e9f2a16821c3e7141f7cce395ce3d920ccdd278223720cc7e09303bf1e4cc2cdaa554f10116f2643999885de3318da742295f2
 Description: 截图与悬浮贴图工具。
 Name: Clippa
 Author: mlgm
@@ -60045,6 +60207,24 @@ Author: ylr
 
 Package: com.sini921.appstoretroller
 Architecture: iphoneos-arm64
+Version: 0.1.2-11
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 1600
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.sini921.appstoretroller_0.1.2-11_iphoneos-arm64_21728a127945f76bf4e524bdf81e7fe229a58c778796cced34201f1af24f7aa4.deb
+Size: 263360
+MD5sum: 35e5d3ac45be328a757e90edf58748bc
+SHA1: 04f236c9489baa24a4cd959fd0b24c87c25efebc
+SHA256: 21728a127945f76bf4e524bdf81e7fe229a58c778796cced34201f1af24f7aa4
+SHA512: ae3d9bed5568861e028d1e9534d91fa2bb3388ea79e505e683b2d9ca1d042f8424313b1219481d1c00f7d49a0928a37ffff399a97f6262fac01f0a211157a720
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Name: AppStoreTroller
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+
+Package: com.sini921.appstoretroller
+Architecture: iphoneos-arm64
 Version: 0.1.2-5
 Section: Tweaks
 Maintainer: Mineek & Nathan & SINI
@@ -60080,6 +60260,24 @@ Name: AppStoreTroller
 Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/appstoretroller/js.json
+
+Package: com.sini921.appstoretroller
+Architecture: iphoneos-arm64e
+Version: 0.1.2-11
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 1580
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.sini921.appstoretroller_0.1.2-11_iphoneos-arm64e_e632fc0e68ab4e4df4e85d1b966431942ac1edc6ecabebf78410a56500d6d122.deb
+Size: 261488
+MD5sum: 24835080ba89edad22c787d26c776a76
+SHA1: cc7564eb3b5b9497d1f0004888cb9ea5d2204366
+SHA256: e632fc0e68ab4e4df4e85d1b966431942ac1edc6ecabebf78410a56500d6d122
+SHA512: e9ed7fbfd8ad40cc14767fae61373f70f79d091b5d176c47ef2e6c9dedf8112d5b860a3ba01212383094c5146426ddddeab67617d050fa22f87e9b6d02e3dc4a
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Name: AppStoreTroller
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
 
 Package: com.sini921.appstoretroller
 Architecture: iphoneos-arm64e
@@ -61887,12 +62085,45 @@ Version: 1.0.2
 Section: Tweaks
 Maintainer: SJJ
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit | com.ex.substitute
+Filename: debs/iphoneos-arm64/com.sjj.douyin-update-block_1.0.2_iphoneos-arm64_5c13414d0f981d68ad4b866ae60b12b5694b6d074c30af2d023d7b9922736859.deb
+Size: 11992
+MD5sum: 42f556ba78656fde44709d06ed9e3805
+SHA1: 526513181ed21f1966e2804cd481ee9ea64e68d9
+SHA256: 5c13414d0f981d68ad4b866ae60b12b5694b6d074c30af2d023d7b9922736859
+SHA512: 1c6f689f82711a396397f8daf36990c13e9a3f192eb2edb6f59b362ace41d4e7fd17b993fa73a991327abda557ee9dec7228c57e38b50e4e539b0bacd973b490
+Description: 屏蔽抖音应用内更新提示，支持抖音多开，在抖音设置中管理。
+Name: 屏蔽抖音检测更新
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.sjj.douyin-update-block
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: SJJ
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit | com.ex.substitute
 Filename: debs/iphoneos-arm64/com.sjj.douyin-update-block_1.0.2_iphoneos-arm64_ef158f3f0f07225ad289612c9d5bc3f796691cc0b1115056db7997f55e6186d3.deb
 Size: 11976
 MD5sum: bab1ed03be8a3ddc05788484e8018f99
 SHA1: b76b2bfc683a0dbb4e791a734e9993916a375f1e
 SHA256: ef158f3f0f07225ad289612c9d5bc3f796691cc0b1115056db7997f55e6186d3
 SHA512: 33c6117b9d4c7f79236f35a8ca2fd163a5c0110f2ac6498b36e655d62ae7dfaa6baf4acf47ac183fe2ea28ffd90e0d1707428b37ad989a08eefbcf3a83cb7e83
+Description: 屏蔽抖音应用内更新提示，支持抖音多开，在抖音设置中管理。
+Name: 屏蔽抖音检测更新
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.sjj.douyin-update-block
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: SJJ
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit | com.ex.substitute
+Filename: debs/iphoneos-arm64e/com.sjj.douyin-update-block_1.0.2_iphoneos-arm64e_417d015b4907001d111b7a1095b336712b648670473b5058f6f22d3f3d6338c0.deb
+Size: 12060
+MD5sum: 2c0b089400e25a174a284cefef569501
+SHA1: d8a28dfa7491770971c9e0d4923f46ca036b8cbd
+SHA256: 417d015b4907001d111b7a1095b336712b648670473b5058f6f22d3f3d6338c0
+SHA512: 80f1c8e994f621ada088f3ab45ae025df3871b0fbcf5e0285d6dd2f57addbf9de1aea21ddf1b8095826345ae4278f6719bf43e0c02531398569db71deeb1393d
 Description: 屏蔽抖音应用内更新提示，支持抖音多开，在抖音设置中管理。
 Name: 屏蔽抖音检测更新
 icon: https://huayuarc.github.io/icon/douyin.jpg
@@ -76698,6 +76929,26 @@ SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.js
 icon: https://huayuarc.github.io/icon/swipedeck.png
 
 Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64
+Version: 0.6.8-8
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 8384
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.zooah.swipedeck_0.6.8-8_iphoneos-arm64_76257deb351ad6a1dc1e4ff87d288b8dd2b41c6ae1fe02bc408b725ae794d3fd.deb
+Size: 2667688
+MD5sum: 519e27b3e437ac0429bde5c9d9ae659e
+SHA1: 46cd3d56f9a244c2b5dd7b559520e724e907e748
+SHA256: 76257deb351ad6a1dc1e4ff87d288b8dd2b41c6ae1fe02bc408b725ae794d3fd
+SHA512: ce677d6609108513d233eaa416da398dc14a272e4fdeae3fa88d93504d3b5546a2cf6df04380738684945afd1941b7c5a2459449b6fe981420ef3b01b8920311
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
 Architecture: iphoneos-arm64e
 Version: 0.5.2-16
 Section: Tweaks
@@ -77035,6 +77286,27 @@ MD5sum: b41c31c51da672c0dc38eb0bd786f813
 SHA1: 56c4c183e2c0402ef6c40602aff5992b6ec482cd
 SHA256: 302967068d2ca8b32345c79cd23870656b1eda28a1b48cdccd737c3c31a3d652
 SHA512: 6fbddd90b3634db4aeeec8ff550d1b1198b2fe7847cca29dc5def18f5328854e53cd678c855c671d9d1b77546539c760943e708b458b62a33fbe14a20821be41
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64e
+Version: 0.6.8-8
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 8384
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.zooah.swipedeck_0.6.8-8_iphoneos-arm64e_56d342f0ac0628619eb36b9684819a00c1191b0783f247ee162d0ce6ab4476b0.deb
+Size: 2634344
+MD5sum: d3670b25bd8f1fd1c0883e639aae4f3c
+SHA1: 5ee9b336d6f55e5a6317fbc0d381e420ddbe7c10
+SHA256: 56d342f0ac0628619eb36b9684819a00c1191b0783f247ee162d0ce6ab4476b0
+SHA512: f6c7d98608d6f34a7e91acc5e83cacebe4bbda9aadbff06566fc4a08b4ac29b4a50adfbaca1c17c66f4cbca71d7ad69d2bfd871845cd556c6a0062eda3431d64
 Description: Quick action panel accessible by swiping up from the bottom-right corner.
              Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
 Name: SwipeDeck - 快捷助手
