@@ -23808,6 +23808,28 @@ SileoDepiction: https://1103945342.github.io/Luros/depiction.json
 Author: Fluoxetine <1103945342@users.noreply.github.com>
 
 Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64
+Version: 1.0.6
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 170908
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64/com.fluoxetine.luros_1.0.6_iphoneos-arm64_8543bff93a2a13fd20bcf5b1c7e3f1c28dbbd6035c47e6d1e6fb8ecb45a719c7.deb
+Size: 31824004
+MD5sum: 6367382f219c445b4d0a4b9cf2f6f853
+SHA1: aff9d61f2b6cde51638eb6d67c2722c766321d68
+SHA256: 8543bff93a2a13fd20bcf5b1c7e3f1c28dbbd6035c47e6d1e6fb8ecb45a719c7
+SHA512: 8b50694d87bc75d836ffbd5df14b5a716581e4db34de3e0de210e5e63a5a33457abf4d875cc4bf6d8e3d5ea914b183b573a3244fb865458a71ae9c5419312764
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Priority: optional
@@ -23865,6 +23887,28 @@ MD5sum: 4ad267172ff5e3e7978afc618a7ec6a8
 SHA1: 8e6d0b6aeb5510e88dabc2002c0fc27ad7fd06d2
 SHA256: 5081c5a8cbfa0084b28e635b6bf7ab852685ab0284a0ad275ba99b1fbd64ba83
 SHA512: a1c3e14338e5a547af36689e6ba3bed05219443599dea713969761dee1db5f9bd91bc7efd1207820e97ecb62aec717c289efdb983ced5bb5f4afc62f0e55f908
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64e
+Version: 1.0.6
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 170908
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64e/com.fluoxetine.luros_1.0.6_iphoneos-arm64e_9cc8cda3fd1934a6585e4c6452e15cec5848472f8b2cfc637c6783a267dc41f8.deb
+Size: 31816584
+MD5sum: 1dd8a0d87c55f079f2f6cbfa0ce3bc45
+SHA1: d68c024446e59e6b04dc1e8996a13aac6606eeaf
+SHA256: 9cc8cda3fd1934a6585e4c6452e15cec5848472f8b2cfc637c6783a267dc41f8
+SHA512: f6ca805e9c079629fc7be68282b23ac9509b37ec8d110438085e22c3c463efa5aa6a60e70681415d48b02c2d7b645577f84862845a72b5b3147efa0cc3660bcf
 Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
  Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
 Name: Luros
@@ -25009,6 +25053,25 @@ Author: hierarch
 icon: https://huayuarc.github.io/icon/douyin.jpg
 
 Package: com.hierarch.dykiller
+Architecture: iphoneos-arm
+Version: 0.7.4
+Priority: optional
+Section: Tweaks
+Maintainer: hierarch
+Installed-Size: 4772
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/iphoneos-arm/com.hierarch.dykiller_0.7.4_iphoneos-arm_265925aaeb75f6b9ff7e8cc3a4d12b828b72b82918d142fee7b8caa6a17d67a0.deb
+Size: 1168356
+MD5sum: 0800aa3dc2a136e6166a69447ac6b7c7
+SHA1: ffb19bb1061a24f669c135191ba44a3894f557a9
+SHA256: 265925aaeb75f6b9ff7e8cc3a4d12b828b72b82918d142fee7b8caa6a17d67a0
+SHA512: 89d0ae58b3c3f95afc5774f5654faa54771a0424daadbd60e605adc8efcf0d46355372b465b4ece7eeddbe02297123344ac6a2196d7980d3f849f54f5585bb5c
+Description: 抖音 UI 增强插件（模块化 hook 框架）
+Name: DYKiller
+Author: hierarch
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.hierarch.dykiller
 Architecture: iphoneos-arm64
 Version: 0.5.5
 Priority: optional
@@ -25370,6 +25433,25 @@ Author: hierarch
 icon: https://huayuarc.github.io/icon/douyin.jpg
 
 Package: com.hierarch.dykiller
+Architecture: iphoneos-arm64
+Version: 0.7.4
+Priority: optional
+Section: Tweaks
+Maintainer: hierarch
+Installed-Size: 4772
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/com.hierarch.dykiller_0.7.4_iphoneos-arm64_950788ef5b76ee80987b5cae987d2acebc264bcda1d8c2b8831bb2742781a4ba.deb
+Size: 1168280
+MD5sum: 75cb493815051b6fe0f2dc2ea05f4e35
+SHA1: b986e28a3cc9636bccc3911ca2ede5b34921cd2a
+SHA256: 950788ef5b76ee80987b5cae987d2acebc264bcda1d8c2b8831bb2742781a4ba
+SHA512: 5aded885dd5841b097f8a6002a2349c3d17fae4b429bf051f03643129c6733f64c78516644a7f9a155efe5efb98c5ea9a24db5dad62bb92402d780ae7095e9bd
+Description: 抖音 UI 增强插件（模块化 hook 框架）
+Name: DYKiller
+Author: hierarch
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.hierarch.dykiller
 Architecture: iphoneos-arm64e
 Version: 0.5.5
 Priority: optional
@@ -25725,6 +25807,25 @@ MD5sum: 5bf85d19d934d44afd45d046064aa764
 SHA1: eb4c647c4623fa5ae63c6589583e37464c275200
 SHA256: 73dbfe1cba256b65827ee058fbde6ca6e6585f17e749c67cb5f299772f4ec569
 SHA512: f4dfd6aa5ae5f3f201203973e2117f197e06d901161dbe1b4984b7a43afde788be5e450d8d9a9d46caa0285aadc3f45d99d97f6b9651fa4dffa218fdf2d4194e
+Description: 抖音 UI 增强插件（模块化 hook 框架）
+Name: DYKiller
+Author: hierarch
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.hierarch.dykiller
+Architecture: iphoneos-arm64e
+Version: 0.7.4
+Priority: optional
+Section: Tweaks
+Maintainer: hierarch
+Installed-Size: 4772
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.hierarch.dykiller_0.7.4_iphoneos-arm64e_e4cead480375662540f0a47659f428127b45d24ce0079bece8af1f90b84d07fc.deb
+Size: 1167552
+MD5sum: 141f172c0bbf44c04322b8a23119696a
+SHA1: db773033e4758e2cc134ec4f645a2ef3af4220d7
+SHA256: e4cead480375662540f0a47659f428127b45d24ce0079bece8af1f90b84d07fc
+SHA512: a85a52cf7eaf12c52706130e96a669159f9facd181ca18313243f28e12b1f6ea7f9b39b1339a62bb43925bcebb965b1ea0423c4ae1da5ec85b48ae9396ba9839
 Description: 抖音 UI 增强插件（模块化 hook 框架）
 Name: DYKiller
 Author: hierarch
@@ -55803,6 +55904,26 @@ SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.
 Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 
 Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64
+Version: 1.4.7
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1200
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.sharehotspotvpn.tweak_1.4.7_iphoneos-arm64_cb816c47242ad4a53c290f4ca80d98a6d1376e05f542fbf4f70dab28237e989f.deb
+Size: 119100
+MD5sum: eac34afdf9d031cad95210be90313cae
+SHA1: a69f4c6cc9ecb00cfe0fb6f16c75cfe1dba81378
+SHA256: cb816c47242ad4a53c290f4ca80d98a6d1376e05f542fbf4f70dab28237e989f
+SHA512: 374be46aab85539a8f4efae115b802f4f223da545481c7f0f0710d636028cf4531fcc6b9500c4509a5f1316db74954abfa62b922ef5c894cdeab7bdfe88ee996
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
 Architecture: iphoneos-arm64e
 Version: 1.1.7
 Section: Networking
@@ -55956,6 +56077,26 @@ SHA1: 5e4eb418a31c2a3d6e764f89d5ec3205b1430ed4
 SHA256: 4db63ebf05a5eda179c3f1455eeaa7d82c3a3212fa5d7f91ce3927e59bb23277
 SHA512: 2038753292d59c87ba529746389fd87999532e769d0f45d76e918790ef327f8ca7e30252aa40160ac9896be24034a8d3af60d79faac99810915b974883345535
 Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持无卡/关蜂窝/飞行模式共享 Wi-Fi 与 Wi-Fi+VPN 叠加、状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Name: VPN热点共享
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+
+Package: com.sharehotspotvpn.tweak
+Architecture: iphoneos-arm64e
+Version: 1.4.7
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1200
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.sharehotspotvpn.tweak_1.4.7_iphoneos-arm64e_572d31f210f6bab4fa50e690aec4d5ac2b50971903725c08d3289a56a4fa05f9.deb
+Size: 119512
+MD5sum: 35c48266795bcbe4325b89efbf28a42b
+SHA1: f3c0477cb9df9f5eeeecc9a3c65c51dc973190ed
+SHA256: 572d31f210f6bab4fa50e690aec4d5ac2b50971903725c08d3289a56a4fa05f9
+SHA512: e34e47ea3780ce71763438354c9d4b189360ee30be95ad2cf8210c8340433b6f76fe0a09e6bd36a102b03fa3a7151aeb24572aa6da5df5b3a747ee412e7d64cd
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
 Name: VPN热点共享
 Author: zhuifeng
 Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
@@ -61080,6 +61221,25 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
 
 Package: com.sini921.kayokolite
+Architecture: iphoneos-arm64
+Version: 4.3.3-7
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 3080
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/iphoneos-arm64/com.sini921.kayokolite_4.3.3-7_iphoneos-arm64_7cd3fb416bd30fd149a626324b98137d48f4135f6699def8de6cbe98564abdb7.deb
+Size: 796780
+MD5sum: 91ef024a82b1dff69b17d68e1b3741e9
+SHA1: 47e851d6a5bfa5647bfde70d836f89e7b568a566
+SHA256: 7cd3fb416bd30fd149a626324b98137d48f4135f6699def8de6cbe98564abdb7
+SHA512: f82780782d5a907855902fb170f60a70b4b6deff934a06f0ef22e763640370d408dea944c5dca4ff4045319f4bf2009a1c0c67cc84003352188d1f53b4742d04
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Name: KayokoLite
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+
+Package: com.sini921.kayokolite
 Architecture: iphoneos-arm64e
 Version: 4.3.3-2
 Section: Tweaks
@@ -61092,6 +61252,25 @@ MD5sum: 76e3587b00f2fabeff6ecd23b93f5512
 SHA1: 316ef2ee18be09e4b980738c80603fe8822d7cbd
 SHA256: 45d9fed42b23bf883bc2ff900bedf64b69e05e3f36affdc6e1c577afa82e1971
 SHA512: b06849b863fb443ff9fc61041799682ea62c79f70861845fca6f70c1e07e5d6e5b07aa020156793888298a2120670e9bd522ee968c29aa2d10aff9b0a16fa23f
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Name: KayokoLite
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+
+Package: com.sini921.kayokolite
+Architecture: iphoneos-arm64e
+Version: 4.3.3-7
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 3076
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/iphoneos-arm64e/com.sini921.kayokolite_4.3.3-7_iphoneos-arm64e_59a987c2c7da6bf954d58573eaaa3ed951cfa1ace8e811083e5d046ebc0b4e7c.deb
+Size: 796180
+MD5sum: 3057f4c843eedffa1af30a45d899b3c2
+SHA1: 29f2ef7f77ddf9b3144e2b7f9ececb2f167f4491
+SHA256: 59a987c2c7da6bf954d58573eaaa3ed951cfa1ace8e811083e5d046ebc0b4e7c
+SHA512: 05fc1c151f273a28b7593338248d6fc0ad6feda8d627b88624ae5b66e427fbf01bcf41adbbf56c64f94cb8e39d56d48981fffa653252f623cdd9e3f0f573ceb3
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Name: KayokoLite
 Author: SINI
@@ -62024,6 +62203,24 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.j
 Author: SINI
 
 Package: com.siwenjiajia.tweak
+Architecture: iphoneos-arm64
+Version: 41.4.0
+Section: Tweaks
+Maintainer: siwenjiajia
+Installed-Size: 19532
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/iphoneos-arm64/com.siwenjiajia.tweak_41.4.0_iphoneos-arm64_61448542ea42666dfb7749a1fc9c71035a41c469982b27c5fdbf571f63db8809.deb
+Size: 6729440
+MD5sum: 6362222d9311d4f03d9b390976ce0f68
+SHA1: 6003cfd9c8d4d1ae9da812b1a99c2701480aebd8
+SHA256: 61448542ea42666dfb7749a1fc9c71035a41c469982b27c5fdbf571f63db8809
+SHA512: 28a69ae2922be13ae5580c46f8c2fe6489c44e6b0034398276ec82b6d0464705e16ca1a608f3a720dfd7fe81b5d8c502304dc31bef191e0a984da8f63074ebe5
+Description: 抖音优化插件
+Name: 抖音优化
+Author: siwenjiajia
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.siwenjiajia.tweak
 Architecture: iphoneos-arm64e
 Version: 28.54
 Section: Tweaks
@@ -62039,6 +62236,25 @@ SHA256: 8408ab84022e7e1031ad00e5264df44559ac87855724049f8563b7a50246eff9
 SHA512: 792abd60dad020e44b2c7aec41c12fb71e48273e852a9098f1ce7e6acf5e8051fca72ed34b24299d95ec1cd20dff83491b4d11269b649b49c354520f3cc8b2c4
 Description: 抖音优化 交流版 28.54（免授权·完整版）。玻璃拟态、语音朗读、视频统计等，联网功能较多，仅自用。
 Name: 抖音优化（免授权）
+Author: siwenjiajia
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.siwenjiajia.tweak
+Architecture: iphoneos-arm64e
+Version: 41.4.0
+Section: Tweaks
+Maintainer: siwenjiajia
+Installed-Size: 19532
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/iphoneos-arm64e/com.siwenjiajia.tweak_41.4.0_iphoneos-arm64e_b4f5e25b1ecd29c7c8745509d817d626abc02cfcc89976a7ad5835bf270b0c20.deb
+Size: 6730488
+MD5sum: a05835117116c160c8d9e62c9dd37933
+SHA1: 04da0bb2507748af811f3d225abb04c5925f8015
+SHA256: b4f5e25b1ecd29c7c8745509d817d626abc02cfcc89976a7ad5835bf270b0c20
+SHA512: 54c26d68daf38cbfe239be65f0b1b656f5f23a9d41754c2f5b849cae4ccc529cb48593f2244a556a90359fdd27cbde2c3cefa01b9cf009ba3905f75f86b7e6c7
+Description: 抖音优化插件
+Name: 抖音优化
 Author: siwenjiajia
 icon: https://huayuarc.github.io/icon/douyin.jpg
 
@@ -71304,6 +71520,66 @@ Name: 系统键盘圆角
 Author: Tsangbaby
 icon: https://huayuarc.github.io/icon/kb.jpg
 
+Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 552
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/iphoneos-arm64/com.tsangbaby.pp_1.1.1_iphoneos-arm64_a07bf508892c7bb8a9fbd2d1eac4887d02c7c7b12ac4e95adf30468aa72c2787.deb
+Size: 101616
+MD5sum: 0fe47dd184568041ed49e4047050a54e
+SHA1: 209398b5ac509b94fc837733f0f725399d756ace
+SHA256: a07bf508892c7bb8a9fbd2d1eac4887d02c7c7b12ac4e95adf30468aa72c2787
+SHA512: 51cb87fcc1ef821fb25c31f87fc83c1d15908ad491688ac5321b3be12a9c11da3afb2ff6816f9f1e4ebd9b0d05410756ff951e0f0d724de471a458cea02dcceb
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 576
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/iphoneos-arm64e/com.tsangbaby.pp_1.0.7_iphoneos-arm64e_611944635402b69b8e7aa6104ccbedaf4a24cfa6ea0ba3cc5f6853b0729f6971.deb
+Size: 104328
+MD5sum: 9308f1ca9c0bc4ae6b360e0e859b49bd
+SHA1: cb23280e034159212bdc4fc97885fe47eaf364b0
+SHA256: 611944635402b69b8e7aa6104ccbedaf4a24cfa6ea0ba3cc5f6853b0729f6971
+SHA512: 9d664be915ae083f8cdbdded9a49ff59420f6081e6393239dc9996e2537337bf7b3422ea45ad90901f048eedea3be041c497a92525ec6518a7112547853c47a5
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 552
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/iphoneos-arm64e/com.tsangbaby.pp_1.1.1_iphoneos-arm64e_c843f6b135a34864c21f7b16c89c88a61bdf52332d0df3c84016e879a0fa1f69.deb
+Size: 100060
+MD5sum: 2b6733a56d67c343fe1c8fc636fd0f78
+SHA1: c8f53af0043b77df8af0a95640098003fb2d789e
+SHA256: c843f6b135a34864c21f7b16c89c88a61bdf52332d0df3c84016e879a0fa1f69
+SHA512: 16a18af0762c844a34fb2023bf22d5612ae0a358b0ab90e52b2a928a65abc281fd78d0fee8866e0581161fd476fe47e83a1609e3badcee8b75983cbc57dcc128
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
 Package: com.tsangbaby.pulloverx
 Architecture: iphoneos-arm64
 Version: 1.4.6
@@ -76422,6 +76698,22 @@ Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 
 Package: com.zhuifeng.dateinfo
 Architecture: iphoneos-arm64
+Version: 1.3.20
+Section: Tweaks
+Maintainer: zhuifeng
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64/com.zhuifeng.dateinfo_1.3.20_iphoneos-arm64_86d74e8980b971bd67dd9ecfb43f09a605cc69eb46f0096b2cc8b7c727121493.deb
+Size: 133960
+MD5sum: 52eead0e17029c5e8b4094530e761374
+SHA1: 7f2bdff85029c300b1a50605b0ea993e18b6071d
+SHA256: 86d74e8980b971bd67dd9ecfb43f09a605cc69eb46f0096b2cc8b7c727121493
+SHA512: a42dfc57c9e19d23d379c635d5d0912826796e366283088abf52eea5b237696d9363ee59b23178ec3de59b880eb333556de2a010c5032317ac2d61b7cb0d7596
+Description: 点击状态栏左上角时间弹出日期、星期、时分秒、天气与实时网速气泡，并显示节假日与调休。
+Name: 快捷时间胶囊
+Author: zhuifeng
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64
 Version: 1.3.8
 Section: Tweaks
 Maintainer: zhuifeng
@@ -76461,6 +76753,26 @@ SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 
 Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64
+Version: 1.4.0
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 904
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64/com.zhuifeng.dateinfo_1.4.0_iphoneos-arm64_5d1ef50874d4d47c7c3bce9b9065b087bddd7c2fbf580ccf5346197eba7aef35.deb
+Size: 138940
+MD5sum: 6c87c02d24d5a342796d1ab8ecd88060
+SHA1: 9038ae81fc4e4db68fe01780395ad5af93142c6d
+SHA256: 5d1ef50874d4d47c7c3bce9b9065b087bddd7c2fbf580ccf5346197eba7aef35
+SHA512: a0e602cbbfb904376479eae7c9e76456362fab785db2ea0a105d6b3b1a1bd8e1f932526e8bf0ea4eb20c6a3a85f9c999c623089a59a328e1e24fdc75d17e9419
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
 Architecture: iphoneos-arm64e
 Version: 1.3.10
 Section: Tweaks
@@ -76479,6 +76791,22 @@ Author: zhuifeng
 Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
 SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.3.20
+Section: Tweaks
+Maintainer: zhuifeng
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.zhuifeng.dateinfo_1.3.20_iphoneos-arm64e_1d17b2254c1478821eb28f5d907851cf86abf080eed5f08cc02e05f89496ecbb.deb
+Size: 133100
+MD5sum: 62ca08576611fabbd2fe93b1f9571ecc
+SHA1: cfadf569aaa1eaad89fa6daf91a9863dad933abb
+SHA256: 1d17b2254c1478821eb28f5d907851cf86abf080eed5f08cc02e05f89496ecbb
+SHA512: 438f7eac6e6972ffccb45330702e581ff65148010ec149364e262c8728ab3dbd0578a4729b6e836a3a09ed77489536cd7475200313d86b2a7c6ff924d72c8e5e
+Description: 点击状态栏左上角时间弹出日期、星期、时分秒、天气与实时网速气泡，并显示节假日与调休。
+Name: 快捷时间胶囊
+Author: zhuifeng
 
 Package: com.zhuifeng.dateinfo
 Architecture: iphoneos-arm64e
@@ -76513,6 +76841,26 @@ MD5sum: 0d55191de0738dccda8cfb4a3c3b6429
 SHA1: f309673cdda0b227a01026ae2c4bd391e75f5738
 SHA256: 81e277ee406ebf6fc783c63f583b1d1778b1d176f2495cc14b07ee054cf21e31
 SHA512: 86843bd0d311ff81f9f7f973b3173f7429a5c62d717f890eee8988463539b3a4a9361abcd7d1f779b683fb9293503be8c19484edfd96d27103ab0d69d4ad4936
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.4.0
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 888
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.zhuifeng.dateinfo_1.4.0_iphoneos-arm64e_4f79ded66cff1b3d983c92546abadf6facd179f6746682b24c8bef224b093ae1.deb
+Size: 138636
+MD5sum: 2782a3d6572b7b862e6db0af839387a9
+SHA1: 5516f5c58979fdddbc2bdce187a89329fcac1db1
+SHA256: 4f79ded66cff1b3d983c92546abadf6facd179f6746682b24c8bef224b093ae1
+SHA512: d05e3a06b008937b8275282299ca52da13c7b72cf748970238f15ed761b79d75b5ab5343da9423c4feae862735f6a4ea7355113e63b45b72e26edeace1bb4238
 Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
 Name: 快捷时间胶囊
 Author: zhuifeng
@@ -79730,6 +80078,70 @@ Description: 波点音乐开屏广告和首页横幅广告拦截。
 Name: 波点音乐去广告
 Author: Junhong
 
+Package: im.mjh.ccbjailbreakshield
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 480
+Filename: debs/iphoneos-arm64/im.mjh.ccbjailbreakshield_1.0.0_iphoneos-arm64_5488b2fdc84447005fab017ff0c3d72b0d07a1bf04bc1fea321e678db1a4876b.deb
+Size: 191220
+MD5sum: 4bcdc9a763eebdd94aec51b1d445e3fe
+SHA1: 79d0a5692c7f0618012231780977da8733278be4
+SHA256: 5488b2fdc84447005fab017ff0c3d72b0d07a1bf04bc1fea321e678db1a4876b
+SHA512: 6b61c22cbfe39ecf23081141dce5003e17d16bbf26d2ae46e9c47ed7c0b64bcdf228ab2b5aa08e7966384cf774ce0244f1a5be34a0ada310853571b04c004234
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Name: 建行越狱检测屏蔽
+Author: Junhong
+
+Package: im.mjh.ccbjailbreakshield
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 496
+Filename: debs/iphoneos-arm64/im.mjh.ccbjailbreakshield_1.0.4_iphoneos-arm64_890e42b4a7cd2e77e51ba0be1eeb8ececfb5874aecb640719f20c6eff5782b38.deb
+Size: 207052
+MD5sum: 4d54cbd595532d1de5e3adc2a4f3bdd8
+SHA1: 7e995b878b512bfb1efa8d4009df6faef2875946
+SHA256: 890e42b4a7cd2e77e51ba0be1eeb8ececfb5874aecb640719f20c6eff5782b38
+SHA512: 6c2a4130fd8b008895dc32ee2f62e2efb83fcb23315e10891d72e750534f78b98306d3cd73532420dbde68834ba7f08ba4cb80b9c2a789992d209a4912061b7d
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Name: 建行越狱检测屏蔽
+Author: Junhong
+
+Package: im.mjh.ccbjailbreakshield
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 464
+Filename: debs/iphoneos-arm64e/im.mjh.ccbjailbreakshield_1.0.0_iphoneos-arm64e_bb069305c2e2531d2b715cfb5e4bfb742a620f8532064883e153f4c6cf13033e.deb
+Size: 191208
+MD5sum: 16cbaad8dbf7339555262eea32c99a7f
+SHA1: f8d1da63b803371853e6cfa3c41f5ea6194dc8c3
+SHA256: bb069305c2e2531d2b715cfb5e4bfb742a620f8532064883e153f4c6cf13033e
+SHA512: d327fb1d2a61e0646879cd10b2ddcf6f64a208d7b0ef42aa2cff0f7f2472f48134d6529d9361de71027a4a1391d1ca9dce18e9a16d1ddfb42a46986113ef611a
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Name: 建行越狱检测屏蔽
+Author: Junhong
+
+Package: im.mjh.ccbjailbreakshield
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 512
+Filename: debs/iphoneos-arm64e/im.mjh.ccbjailbreakshield_1.0.4_iphoneos-arm64e_118a2af062bd357dcd1350234ce49d9a1107e35499b532d269dd6099c9c95b26.deb
+Size: 217720
+MD5sum: 2f32553574adb936435174a183eaf18b
+SHA1: 547b317369d11c67aed34dc91e717814a82a9981
+SHA256: 118a2af062bd357dcd1350234ce49d9a1107e35499b532d269dd6099c9c95b26
+SHA512: fabe642a950d999e4efa80f063009d0bc69dc170dff9603f7a327f01a2e36947e3874a108072630eddbd069fbf8a4430333b5d376a65a3dc5ea4cf4aeb220e90
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Name: 建行越狱检测屏蔽
+Author: Junhong
+
 Package: im.mjh.doleo
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -80518,6 +80930,23 @@ Author: junhong
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 
 Package: im.mjh.xianyuadblock
+Architecture: iphoneos-arm
+Version: 3.2.7
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 2584
+Filename: debs/iphoneos-arm/im.mjh.xianyuadblock_3.2.7_iphoneos-arm_dcf91550a6e6a10b3c5505b19d1a8459b43350deda066a367ae66478b205b445.deb
+Size: 861252
+MD5sum: cec38b6164f16e33abc75b6f4405d23f
+SHA1: 6be28f1ce7f4fb5ca73c7d733b11db43bd9d171c
+SHA256: dcf91550a6e6a10b3c5505b19d1a8459b43350deda066a367ae66478b205b445
+SHA512: 219b0d2fb966937ed6ca6eef258f73de1b34d7db1275769e63e9a8decf46b0c70ab7848f0bbd74bc7d63e4e1d5344fda212a37ea3ae0a76534ed32d8713c4a31
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Name: 闲鱼助手 Rootful
+Author: junhong
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+
+Package: im.mjh.xianyuadblock
 Architecture: iphoneos-arm64
 Version: 3.0.0
 Section: Tweaks
@@ -80717,6 +81146,23 @@ Author: junhong
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 
 Package: im.mjh.xianyuadblock
+Architecture: iphoneos-arm64
+Version: 3.2.7
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 2584
+Filename: debs/iphoneos-arm64/im.mjh.xianyuadblock_3.2.7_iphoneos-arm64_2943888cc2e9faf1e3fcfc2def6ba74bdc522c975f188dc1190f49af005cfa46.deb
+Size: 864500
+MD5sum: 54cf51d1329833d56d6323f157fdcb8c
+SHA1: 73337a24727cd0d1f77696af21a6051f0439300a
+SHA256: 2943888cc2e9faf1e3fcfc2def6ba74bdc522c975f188dc1190f49af005cfa46
+SHA512: 77e79512c1282458077dca2d557b19c11a4f8a043aac8ff3a7e9ccfcab9fa2331c5f032d41d0c555cbd35ffc81846ae3de1a341c502bff4ab5ae38ed1b17de5a
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Name: 闲鱼助手
+Author: junhong
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+
+Package: im.mjh.xianyuadblock
 Architecture: iphoneos-arm64e
 Version: 3.0.0
 Section: Tweaks
@@ -80910,6 +81356,23 @@ MD5sum: 74e3933b20bbca6ff4ffce9070cf5853
 SHA1: 7f57b7db2349b524fc714bf51c848d97f66f41c3
 SHA256: 6c1cab62cb6ee267851fd2e81285cdbb997d4ddca458f3cc9d853245d2017806
 SHA512: d14cfeda681f4794ba036c37354e74b1cca327c75deda21d04bf7ff8c9774c78f49b3bad026fd943dd486975972e9137a207b3d96cba15eba5e055740af14859
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Name: 闲鱼助手
+Author: junhong
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+
+Package: im.mjh.xianyuadblock
+Architecture: iphoneos-arm64e
+Version: 3.2.7
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 2584
+Filename: debs/iphoneos-arm64e/im.mjh.xianyuadblock_3.2.7_iphoneos-arm64e_136bc75792f74398b2b0dc07e3fb30275cbcdaafa96518653fd35ad211174cac.deb
+Size: 864500
+MD5sum: 66a968cef8f0a292261a4f7f960a3967
+SHA1: ca2a590904b647fcac986c4f74cdef53af0abd60
+SHA256: 136bc75792f74398b2b0dc07e3fb30275cbcdaafa96518653fd35ad211174cac
+SHA512: 1067aefc3dc011c2fba7ba0ef46b006d590fbe674da47d9fa1aff6df1eea92286c766dc61ab118e836d4bcc939b69ae4d90e1f82e2839bfc717a3bf9bae438ca
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Name: 闲鱼助手
 Author: junhong
