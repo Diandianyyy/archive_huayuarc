@@ -3623,6 +3623,24 @@ Name: 黄白助手(微信娱乐插件)
 Icon: https://huayuarc.github.io/icon/WeChat.jpg
 
 Package: com.HBWechatHelper.ailun
+Architecture: iphoneos-arm64
+Version: 2.2.1
+Section: Tweaks
+Maintainer: HuangBai <QQ:1343309363@qq.com>
+Depends: firmware (>= 7.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/com.HBWechatHelper.ailun_2.2.1_iphoneos-arm64_0861d7d3ce9e4eef24b9495eb9b6d3078eca65ec2f7f5838feb857a7b926395a.deb
+Size: 7904896
+MD5sum: 8ba96106db03741224ab142ba34e8729
+SHA1: 90ee57a80cfb8277756cd9533adf7e0debd56ac7
+SHA256: 0861d7d3ce9e4eef24b9495eb9b6d3078eca65ec2f7f5838feb857a7b926395a
+SHA512: a420aab448504408b26d9a35e40a337393a03bc0dd499ee0dfbb88fa3526b5486534788801459a7ef3f6e50d8b516146264a82b3aa496f9288f1574b57a5616c
+Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
+Author: HuangBai <QQ:1343309363@qq.com>
+dev: HuangBai
+Sponsor: Mao
+Name: 黄白助手(微信娱乐插件)
+
+Package: com.HBWechatHelper.ailun
 Architecture: iphoneos-arm64e
 Version: 2.1.7
 Section: Tweaks
@@ -3678,6 +3696,25 @@ dev: HuangBai
 Sponsor: Mao
 Name: 黄白助手(微信娱乐插件)
 Icon: https://huayuarc.github.io/icon/WeChat.jpg
+
+Package: com.HBWechatHelper.ailun
+Architecture: iphoneos-arm64e
+Version: 2.2.1
+Section: Tweaks
+Maintainer: HuangBai <QQ:1343309363@qq.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 7.0), mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.HBWechatHelper.ailun_2.2.1_iphoneos-arm64e_1531c246ea0ed87a8fd5c62c1bfa249d7f331bab82dab8f0b5c56034d45566f6.deb
+Size: 7764248
+MD5sum: 20246bcf5602b28e8713cb051f45855e
+SHA1: d3d0b3013bfc49cd359b42ede02e8b329ddce877
+SHA256: 1531c246ea0ed87a8fd5c62c1bfa249d7f331bab82dab8f0b5c56034d45566f6
+SHA512: ce5829c5f08553ba0bf96a390487f0e0a5094e044786a841de5915bd40c78838936bd5628804a4a758cb94b4d8e109cbad9779213b16088f82afe63c448b30a7
+Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
+Author: HuangBai <QQ:1343309363@qq.com>
+dev: HuangBai
+Sponsor: Mao
+Name: 黄白助手(微信娱乐插件)
 
 Package: com.MoWang.islanddigest
 Architecture: iphoneos-arm64
@@ -23830,6 +23867,28 @@ SileoDepiction: https://1103945342.github.io/Luros/depiction.json
 Author: Fluoxetine <1103945342@users.noreply.github.com>
 
 Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 170924
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64/com.fluoxetine.luros_1.0.7_iphoneos-arm64_090ec55f667ef38c0f9895dbaa77dc1f68b5e2e7a7da5069b94544ac81a30795.deb
+Size: 31826764
+MD5sum: d9fca116410318e637cf0ca11fabe328
+SHA1: 14478abbd55a98da568c0b77947cfafa59abb377
+SHA256: 090ec55f667ef38c0f9895dbaa77dc1f68b5e2e7a7da5069b94544ac81a30795
+SHA512: 6de75cc0cfee402793052261236fe6ea7d685b036e00fee0b942285b40261596df1036456b493f55d501dae7d4fabd4e014f1a68b71d38384e8454e2d0f5b25a
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Priority: optional
@@ -23909,6 +23968,28 @@ MD5sum: 1dd8a0d87c55f079f2f6cbfa0ce3bc45
 SHA1: d68c024446e59e6b04dc1e8996a13aac6606eeaf
 SHA256: 9cc8cda3fd1934a6585e4c6452e15cec5848472f8b2cfc637c6783a267dc41f8
 SHA512: f6ca805e9c079629fc7be68282b23ac9509b37ec8d110438085e22c3c463efa5aa6a60e70681415d48b02c2d7b645577f84862845a72b5b3147efa0cc3660bcf
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 170924
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64e/com.fluoxetine.luros_1.0.7_iphoneos-arm64e_b48069009e59fdfd949a7c40cabd99761a16675767a8978acb7c4a6a8c4b0d8a.deb
+Size: 31818608
+MD5sum: 8a4ae0b19542e6d0c14a163f8c10133c
+SHA1: bc7610cbd755fea1227bbfdff8c9eec418e5e479
+SHA256: b48069009e59fdfd949a7c40cabd99761a16675767a8978acb7c4a6a8c4b0d8a
+SHA512: c918e8cdf07ab90569dd95a2cf5fa76cd4723af5116870f13d671ec08c5530e144addd116138c0863469c4561176f7e04ce91486c5865b21d1bef0dca2527b06
 Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
  Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
 Name: Luros
@@ -35148,6 +35229,60 @@ Name: Sundiro BLE Unlock (SpringBoard)
 Author: jibamao
 icon: https://huayuarc.github.io/icon/spsundiro.jpg
 
+Package: com.jiboteng.weatherclock
+Architecture: iphoneos-arm64
+Version: 2.3.3
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 832
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jiboteng.weatherclock_2.3.3_iphoneos-arm64_3d126b30c812fa5928b1712b00f05342675252499f8665c4470c74a91387a333.deb
+Size: 107160
+MD5sum: 0740a19e825df6bf975e20d3493d2854
+SHA1: defa27c4ce69c2c545c0c84875508189230f6134
+SHA256: 3d126b30c812fa5928b1712b00f05342675252499f8665c4470c74a91387a333
+SHA512: 18dc8d82ef0310d9f916f2f39297c4bab9d185a60a9cda9c44bcb442638d9e453dc98cc39541700646129c15377a9835c8e446086aa0deb8d509b968a4fa7f25
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒（按设置填写天气城市查询）。
+  节假日倒计时、自定义纪念日倒计时、卡片最底部「机型 · iOS 版本」一行。
+  交互：轻点卡片收起、点空白处收起、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Name: 时间卡片
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Author: 季伯腾
+
+Package: com.jiboteng.weatherclock
+Architecture: iphoneos-arm64e
+Version: 2.3.3
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 832
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jiboteng.weatherclock_2.3.3_iphoneos-arm64e_0e5f7cd3c93cc68bb1479a9e9220bee3fb83fb246c61ca6abd8ed317f35a00a1.deb
+Size: 107460
+MD5sum: e1378f18283186b158da9d8e24a61335
+SHA1: 38a8cc4056638d82fcfc6770d4131e2c7dcb9ef0
+SHA256: 0e5f7cd3c93cc68bb1479a9e9220bee3fb83fb246c61ca6abd8ed317f35a00a1
+SHA512: 699bffe7da661a4ed3a17a13f08392dafc81760a40ff8174e1a3a2841f02d32616ff44cacc5053560ce27e27e81bc385796a01ba6587fc88a907dc7d615554ce
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒（按设置填写天气城市查询）。
+  节假日倒计时、自定义纪念日倒计时、卡片最底部「机型 · iOS 版本」一行。
+  交互：轻点卡片收起、点空白处收起、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Name: 时间卡片
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Author: 季伯腾
+
 Package: com.jiuyue.lightisle
 Architecture: iphoneos-arm64
 Version: 1.0.0-2
@@ -35184,6 +35319,42 @@ Description: 为iOS16添加灵岛手电筒控制
 Name: 灵动岛手电筒
 Author: 旧约
 icon: https://huayuarc.github.io/icon/lddsdt.jpg
+
+Package: com.jkclub.app
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Section: Tweaks
+Maintainer: JKClub
+Installed-Size: 2260
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jkclub.app_1.0.5_iphoneos-arm64_738e7b33417535031646851d79c51bdd544bdbefdf852cfff281a93268347291.deb
+Size: 1167116
+MD5sum: 79a6362dadadd5877e9e1ccdcbbf647d
+SHA1: 2fe0260564f48121b14eabdd65ad240b5a6b834d
+SHA256: 738e7b33417535031646851d79c51bdd544bdbefdf852cfff281a93268347291
+SHA512: cc735426fc611c86e5007d764e8d7703852241d4cdf926d224bef7c90e2634dd0b9e44ee2ce083d688e06b3a85d11be8674a4b62d8a60f3f7a64e5e0bd5e5efc
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+
+Package: com.jkclub.app
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Section: Tweaks
+Maintainer: JKClub
+Installed-Size: 2260
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jkclub.app_1.0.5_iphoneos-arm64e_ff06202a6e3e5dde8594ce926d62bfd298488857b94f9622508edc800bb89f93.deb
+Size: 1165528
+MD5sum: 402803041000a4fb302de78a323bdaf6
+SHA1: b0701600031690ee90a65c512939c0400e890dcf
+SHA256: ff06202a6e3e5dde8594ce926d62bfd298488857b94f9622508edc800bb89f93
+SHA512: 77c2deb97d6449f365d805a1552b9ddc4bbe99f1a79cef4e37c4e4f9a33e930fa39d8a3929118bec53d9dec85c740d76c29cfd3b8a07ae5dfdb8deb75606052a
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
 
 Package: com.johndie.anywhere
 Architecture: iphoneos-arm64
@@ -38036,6 +38207,42 @@ Description: View & Manage Applications Data from your Home Screen (iOS 15-16 Ro
 Name: App Pro
 Author: Milkway
 icon: https://huayuarc.github.io/icon/appro.png
+
+Package: com.minis.cclighttime
+Architecture: iphoneos-arm64
+Version: 0.1.18
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 244
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.minis.cclighttime_0.1.18_iphoneos-arm64_02b3c0e24857b6d485def148f1615db64ad82e64e9d3ba5f535c529ed366133b.deb
+Size: 32408
+MD5sum: 510036d1fea0c2d9ff73fc54ad7be3da
+SHA1: b286fcef1a86630d762c08fd1a59e08958ab8090
+SHA256: 02b3c0e24857b6d485def148f1615db64ad82e64e9d3ba5f535c529ed366133b
+SHA512: 9740a7b407df5cddd51273a2e90b3628069f08e35648ed98b7ca3d5ff5f0251a04800a54276684dae2d3a8a89941f657dd9dcf67afbe12df417ad5fdfff8758f
+Description: 自定义多少时间锁屏控制中心模块
+Name: 自动锁定cc模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Author: Ntonia
+
+Package: com.minis.cclighttime
+Architecture: iphoneos-arm64e
+Version: 0.1.18
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 244
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.minis.cclighttime_0.1.18_iphoneos-arm64e_55e39b74a8425b1f1eb8a8d00f9a8ac23734d63baac89ff2a95d3a576f45dae7.deb
+Size: 32272
+MD5sum: 72047c32e6c59f0b6d5fb0604eaff0e0
+SHA1: e2ecc5573b1e39ef63e8c1a22a13d892654fd83b
+SHA256: 55e39b74a8425b1f1eb8a8d00f9a8ac23734d63baac89ff2a95d3a576f45dae7
+SHA512: 8d780b8bcd8ebc36a368194bf15db8ea37dff1be29b1117cc66e2cf2b1eacdc27ab21d07a6ce43a5980086d233473f5c03237da3b759f7b41e0cd728128390c0
+Description: 自定义多少时间锁屏控制中心模块
+Name: 自动锁定cc模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Author: Ntonia
 
 Package: com.minis.fxxxksvideotool
 Architecture: iphoneos-arm64
@@ -46506,6 +46713,90 @@ SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.awemefullsc
 Name: AwemeFullScreen
 Author: Netskao
 Icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64
+Version: 0.2.2-4
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 345
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.netskao.batterycycletime_0.2.2-4_iphoneos-arm64_6e2d895eef2ba63fd424ae1ff152946b62fa2f8a8cde907a5e02ddb50200d07a.deb
+Size: 32564
+MD5sum: 6c49921a2f9f63c6fe5c4184442d7803
+SHA1: f7e8c90ea3e83671d0ec168aaa76634a3b707e53
+SHA256: 6e2d895eef2ba63fd424ae1ff152946b62fa2f8a8cde907a5e02ddb50200d07a
+SHA512: ead1eda7ce9664d1296773fb2c8c9081546de8fd99ba596b425fe2413437cd65fab932e39c47b3c7909d0861221f6b679aa1eb788d4539843e18a999a9056a40
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Author: NetSkao
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期-屏幕使用情况统计
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64
+Version: 0.2.2-6
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 404
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.netskao.batterycycletime_0.2.2-6_iphoneos-arm64_1b45e8f8b7a3c3e5f82cff5956ffc1a2b250720fb31b07c3d2407914eff39d1c.deb
+Size: 38520
+MD5sum: 0eecf91cd62e22fdde8f46e16a4d7fbd
+SHA1: e7ef48b9a03e8710b8865f199f23416658912932
+SHA256: 1b45e8f8b7a3c3e5f82cff5956ffc1a2b250720fb31b07c3d2407914eff39d1c
+SHA512: 38a6bf35b75fd46786b02c1d3e58b636b0444cc0ec1b895e3ddede60866ed14359433b96adb2c592f278ba2d185c91253bbc0f8b9d2da7c58102bab81200448d
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Name: 电池周期-屏幕使用情况统计
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64e
+Version: 0.2.2-4
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 368
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.netskao.batterycycletime_0.2.2-4_iphoneos-arm64e_b4c9992139db32a37eee29cbd6e7bfb59c41f21db2b41661016248ed027063ab.deb
+Size: 32272
+MD5sum: a98d3caf18e54a2db5cb02b6d77700d5
+SHA1: d1c6b5500d316337c97b11b6c2601e13c0e50d59
+SHA256: b4c9992139db32a37eee29cbd6e7bfb59c41f21db2b41661016248ed027063ab
+SHA512: c481dceb0b5b018ebf7fac19a178c39c6de135b90333e1b536b2ab17871e1ade262da4d0e48d9ae886d5ee05d672e086a3f3462ad37724b23b64ad721044f3f1
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Name: 电池周期-屏幕使用情况统计
+Author: NetSkao
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64e
+Version: 0.2.2-6
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 404
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.netskao.batterycycletime_0.2.2-6_iphoneos-arm64e_de272c9c90bc2f14d7fcd19de15992e751e26377e116e403be95ce47aceec0fa.deb
+Size: 38564
+MD5sum: 60ff83e52d1c794d55a9bdab71271208
+SHA1: a83ca8da2ca766e949b3d68d4da4f087018a062b
+SHA256: de272c9c90bc2f14d7fcd19de15992e751e26377e116e403be95ce47aceec0fa
+SHA512: 60fed29fb1181f461c6ec34733054a91fdf587aaec2b73476eefb62a3c686ce52e160c5c0d5ceb3484da6a0cddefe9c1e743f391156ccc0cf228cfbb1361d727
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Name: 电池周期-屏幕使用情况统计
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
 
 Package: com.netskao.ccbadgeclear
 Architecture: iphoneos-arm64
@@ -61240,6 +61531,25 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
 
 Package: com.sini921.kayokolite
+Architecture: iphoneos-arm64
+Version: 4.3.3-9
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 3112
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/iphoneos-arm64/com.sini921.kayokolite_4.3.3-9_iphoneos-arm64_bd6ec414f9cf78816f6ec5bc1d898188809725d1565e18852c3da7ea15f38c43.deb
+Size: 801068
+MD5sum: 4c72d8206b844a32064cb0bdc9793c7f
+SHA1: 3a8a6dc1bbb62bdcf752c75e6910b987f7ef339c
+SHA256: bd6ec414f9cf78816f6ec5bc1d898188809725d1565e18852c3da7ea15f38c43
+SHA512: d21b2ea714e2584e65018fa5f41dda23811425f5084fadfd8a02048cbb60bf5078e03717885c51fea8078fa401385c0f17e4f87542374819da17e0195ec15f0a
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Name: KayokoLite
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+
+Package: com.sini921.kayokolite
 Architecture: iphoneos-arm64e
 Version: 4.3.3-2
 Section: Tweaks
@@ -61271,6 +61581,25 @@ MD5sum: 3057f4c843eedffa1af30a45d899b3c2
 SHA1: 29f2ef7f77ddf9b3144e2b7f9ececb2f167f4491
 SHA256: 59a987c2c7da6bf954d58573eaaa3ed951cfa1ace8e811083e5d046ebc0b4e7c
 SHA512: 05fc1c151f273a28b7593338248d6fc0ad6feda8d627b88624ae5b66e427fbf01bcf41adbbf56c64f94cb8e39d56d48981fffa653252f623cdd9e3f0f573ceb3
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Name: KayokoLite
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+
+Package: com.sini921.kayokolite
+Architecture: iphoneos-arm64e
+Version: 4.3.3-9
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 3112
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/iphoneos-arm64e/com.sini921.kayokolite_4.3.3-9_iphoneos-arm64e_b3498ca01d11cfe071fca86bbaaf40b75389e1c3dcd8930640948b200247d516.deb
+Size: 798312
+MD5sum: a29a96949cc46da603a89fbaf8d9ed93
+SHA1: 889efbb9586bc0041010befcf91f42c1b4ecbda5
+SHA256: b3498ca01d11cfe071fca86bbaaf40b75389e1c3dcd8930640948b200247d516
+SHA512: 6fcc754697ca80bc1c420dd282da25d583b590b4f76d50ea495cf68baccd470b9172aef6b9d18609e9d62e96e46f0ea5a48a5e2745560296a22fecbb4045255e
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Name: KayokoLite
 Author: SINI
@@ -61411,6 +61740,25 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
 
 Package: com.sini921.lockscreenhelper
+Architecture: iphoneos-arm64
+Version: 0.0.1-21
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 732
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Filename: debs/iphoneos-arm64/com.sini921.lockscreenhelper_0.0.1-21_iphoneos-arm64_618412154a61f2530787c3661af4edf6b093b459fec285f3da8f080257c98450.deb
+Size: 91340
+MD5sum: 38283531980d3995ca3522a1b390b7d7
+SHA1: 6520df1fdcd4a9ed7fe173824e9330132512b009
+SHA256: 618412154a61f2530787c3661af4edf6b093b459fec285f3da8f080257c98450
+SHA512: 2d688a9c6b65b8960695826c55ab13c3eee893ca07a5e9b03c82c9d88d53911f2a85b50cfa20bc3c4457dc32df48a80215e3d6047827314bc70f8ed07dcaf6a9
+Description: 锁屏界面相关的简单优化
+Name: LockScreenHelper
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
+
+Package: com.sini921.lockscreenhelper
 Architecture: iphoneos-arm64e
 Version: 0.0.1-12
 Section: Tweaks
@@ -61461,6 +61809,25 @@ MD5sum: 04400261deb0cebe5dd491ec70ad3416
 SHA1: faed3ad833d438ee67fda5491f2341ced7e3f01c
 SHA256: 3233ec1079f8b730b00fb6edcb1a0653cfe6c87e778ff678973fd04107b1a2cc
 SHA512: 597bcfa80b9d6e7a9d98609f6dc2a1acc2f3c6e02d58fae5b9301830a581981fccbf12809c249d4dfb7fd475eea5dac2a1bedca2f4f7a4ecdc981a9c580d6999
+Description: 锁屏界面相关的简单优化
+Name: LockScreenHelper
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
+
+Package: com.sini921.lockscreenhelper
+Architecture: iphoneos-arm64e
+Version: 0.0.1-21
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 732
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Filename: debs/iphoneos-arm64e/com.sini921.lockscreenhelper_0.0.1-21_iphoneos-arm64e_4aaaa4f6c3ebd9c606bb242e99c566cc8273a4add89430e9d3e4ffb0e3e44d57.deb
+Size: 90888
+MD5sum: 88eb596b87cedcaae815fdb9e65dfa2f
+SHA1: 0d0b7b15feacf92d37a876e0d08e4d72009bdfbe
+SHA256: 4aaaa4f6c3ebd9c606bb242e99c566cc8273a4add89430e9d3e4ffb0e3e44d57
+SHA512: 9cd97a2cbecbac4b7e3b4a6f33044b6b219e7e469149aad111e410d7a21359fadf5b109d3f81f57e60d8f6dbd05d20d2ed479e45d7782deb41bac67cb37ad265
 Description: 锁屏界面相关的简单优化
 Name: LockScreenHelper
 Author: SINI
@@ -73073,6 +73440,42 @@ Name: Sileo 翻译
 Author: unknown
 Icon: https://getsileo.app/img/icon.png
 
+Package: com.user.autovpncontrol
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: Apelin User
+Installed-Size: 183
+Depends: firmware (>= 16.0), mobilesubstrate, com.huayuarc.vpncc
+Filename: debs/iphoneos-arm64/com.user.autovpncontrol_0.0.1_iphoneos-arm64_50d755c24310086e9dd1edf392177ef219c39643d5fa158baec748b8d830fecf.deb
+Size: 29620
+MD5sum: e24aa9d801cb4ece102004e474e1a984
+SHA1: a6841cbb864ec4a5efb9bb915f52e97f8dc9ec12
+SHA256: 50d755c24310086e9dd1edf392177ef219c39643d5fa158baec748b8d830fecf
+SHA512: 9cb1f0aec84f446d95f166582c0a306d804bb574f37b80b6d3e94ab1024dca1f3b4d0fc98bf0bdbed6ae847be2965b6bc64facbd80248588ed6c16dfa1822401
+Description: 根据应用规则自动连接或断开 Shadowrocket。需要安装 VPNCC 控制开关。
+Author: Apelin User
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Name: Auto VPN Control
+
+Package: com.user.autovpncontrol
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: Apelin User
+Installed-Size: 193
+Depends: firmware (>= 16.0), mobilesubstrate, com.huayuarc.vpncc
+Filename: debs/iphoneos-arm64e/com.user.autovpncontrol_0.0.1_iphoneos-arm64e_18f66ca382dee8069ebd97fd12e288ba2fd7bb723bbd8c3b657ddbf2e9f461b4.deb
+Size: 29272
+MD5sum: fb7b05fefc566f44461cd6cd47d75f08
+SHA1: 685591385e9cf71c7fcb735313bb34b123bd6a38
+SHA256: 18f66ca382dee8069ebd97fd12e288ba2fd7bb723bbd8c3b657ddbf2e9f461b4
+SHA512: 33dbdc907f207061520888250874ad57a0c0ca6ba6e115b323b498a7292fbaaf2ad08e9a626bde87a3d2b429539eabccde4d9a458da26b271253169baf9efe9a
+Description: 根据应用规则自动连接或断开 Shadowrocket。需要安装 VPNCC 控制开关。
+Name: Auto VPN Control
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Author: Apelin User
+
 Package: com.vanson.modifier
 Architecture: iphoneos-arm64
 Version: 2.8.3
@@ -75700,6 +76103,41 @@ Name: 键盘下方状态
 Author: yzdmm
 icon: https://huayuarc.github.io/icon/kb.jpg
 
+Package: com.yzdmm.sbtoggle
+Architecture: iphoneos-arm64
+Version: 1.1.0-2
+Section: Tweaks
+Maintainer: yzdmm <yzdmm@localhost>
+Installed-Size: 360
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64/com.yzdmm.sbtoggle_1.1.0-2_iphoneos-arm64_e0065e8f3452242933b7f9f94b7df3205a6c776dba123323baf3a0a4cc3d74f6.deb
+Size: 18464
+MD5sum: 926dbfb5ff0a6c9e31e6fb63c7217009
+SHA1: e2453e74e1b1df609b6290a92b6b50c9db385ea6
+SHA256: e0065e8f3452242933b7f9f94b7df3205a6c776dba123323baf3a0a4cc3d74f6
+SHA512: ecc3cde37b886d848425c948329e76551a8ef675bdd4ec1e40590adbb27a7e9a30b55b86335178e7414b31408df8b59cc620f4798ffde5388a7b23568469330a
+Description: 在 iOS 状态栏时间后面显示秒数，可在设置面板中开关。
+Name: 状态栏秒数 (SBToggle)
+Author: yzdmm <yzdmm@localhost>
+
+Package: com.yzdmm.sbtoggle
+Architecture: iphoneos-arm64e
+Version: 1.1.0-2
+Section: Tweaks
+Maintainer: yzdmm <yzdmm@localhost>
+Installed-Size: 360
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.yzdmm.sbtoggle_1.1.0-2_iphoneos-arm64e_b0f2b641f7a08787543e00fc1aaa4c92656c475a0b2dde4d32ca428e86126727.deb
+Size: 18592
+MD5sum: fedc49f0af12443fa4a5c65123e001b1
+SHA1: 3096a8a73381c2972010fff75a36e68e04d84874
+SHA256: b0f2b641f7a08787543e00fc1aaa4c92656c475a0b2dde4d32ca428e86126727
+SHA512: ee363de497c25bfe0ad1b0182ea87760360a34635b99bf8d2a052cdb7c68d27a6f75298530cac780e999eb38d14f187e15ac82dbf50e7d394d0568aa73ad420a
+Description: 在 iOS 状态栏时间后面显示秒数，可在设置面板中开关。
+Name: 状态栏秒数 (SBToggle)
+Author: yzdmm <yzdmm@localhost>
+
 Package: com.zege.liquidglaze
 Architecture: iphoneos-arm64
 Version: 2.0.0-150+rootless
@@ -76773,6 +77211,46 @@ SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 
 Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64
+Version: 1.4.2
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1112
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64/com.zhuifeng.dateinfo_1.4.2_iphoneos-arm64_f22836edea220c9f2ac9b485250e9a972c76b7215c17e8723bc5ce7f7e0dd823.deb
+Size: 201284
+MD5sum: 94225e44c4ef209628b2752e6b931435
+SHA1: 889b82d50335834b97fd265dfd3515d8e788f76c
+SHA256: f22836edea220c9f2ac9b485250e9a972c76b7215c17e8723bc5ce7f7e0dd823
+SHA512: 8977801497f196ec903e4719d3883e15a01ed29560640becc697f521b054c5500555413213277f6edb8ab2113dbd9a7d55a0652ba55f0e061aed5158a3044c12
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64
+Version: 1.4.5
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1176
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64/com.zhuifeng.dateinfo_1.4.5_iphoneos-arm64_a3436a8d6be73c3cea3d2e9efaca5ebfd1e2254c1d9d73f4f90c53a20d68a536.deb
+Size: 208052
+MD5sum: 52c12ceef9e1b22753c8009b55eae45b
+SHA1: 4b4908637f5601ff4dacf90b5bb1f45de9285e69
+SHA256: a3436a8d6be73c3cea3d2e9efaca5ebfd1e2254c1d9d73f4f90c53a20d68a536
+SHA512: b90faf6bff378e6e0841a64b1f2509bb894df335633df0b64c6535d0840f0a15465501a85d49ac61d3836cfbb9cda924b5a433e3991ff9c304e0e8372a71aebf
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
 Architecture: iphoneos-arm64e
 Version: 1.3.10
 Section: Tweaks
@@ -76861,6 +77339,46 @@ MD5sum: 2782a3d6572b7b862e6db0af839387a9
 SHA1: 5516f5c58979fdddbc2bdce187a89329fcac1db1
 SHA256: 4f79ded66cff1b3d983c92546abadf6facd179f6746682b24c8bef224b093ae1
 SHA512: d05e3a06b008937b8275282299ca52da13c7b72cf748970238f15ed761b79d75b5ab5343da9423c4feae862735f6a4ea7355113e63b45b72e26edeace1bb4238
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.4.2
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1112
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.zhuifeng.dateinfo_1.4.2_iphoneos-arm64e_db2b4da0b13119e463564b57244d1472e01a79c4901adff29b69ef1bba3b63b8.deb
+Size: 200788
+MD5sum: 9900fc0728de4e7dd012934379ed3d29
+SHA1: 3b13a13c7525ffd8302e2246e2816f8ac7073d00
+SHA256: db2b4da0b13119e463564b57244d1472e01a79c4901adff29b69ef1bba3b63b8
+SHA512: 902c305782f43061d6acf844223888c6725bd4fb93d00958cb26bc0ea5ec39bd60a3be2efb9ac6f905cdd83c312961b2baa0f8c9e55030e0b0fa8be2bb3bf563
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.4.5
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1176
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.zhuifeng.dateinfo_1.4.5_iphoneos-arm64e_1abcd05af0c076bdc3082a88c1a9a1646b98a9f06b92cfa92f652dca2fe068b2.deb
+Size: 208636
+MD5sum: 7e7d5ccd8cc1ca4657a0ac170cc9508c
+SHA1: 3d14096cf49b1557c8d35e727f666ba7b3f2c9a1
+SHA256: 1abcd05af0c076bdc3082a88c1a9a1646b98a9f06b92cfa92f652dca2fe068b2
+SHA512: cdde724611f75a0aafce8fc289f030a774f9398d3d84743fb362637f930b2a2d3da26fc564949d07886c0bdbe95ce21ba432f254a5949af7b638e5d2b66675ee
 Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
 Name: 快捷时间胶囊
 Author: zhuifeng
@@ -80421,6 +80939,26 @@ Author: Junhong
 icon: https://huayuarc.github.io/icon/fakeperm.png
 
 Package: im.mjh.fakeperm
+Architecture: iphoneos-arm
+Version: 9.0.2
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 7564
+Depends: firmware (>= 14.0), preferenceloader
+Filename: debs/iphoneos-arm/im.mjh.fakeperm_9.0.2_iphoneos-arm_8238cd52c6142aff7c54d7f3cde29b6914233a67beec2b2d41326f3848dac43c.deb
+Size: 3391932
+MD5sum: 7d38d72c231c35bf473b213fd6b33843
+SHA1: 9995dcf06cd99344bacddadc13b97e4e02a366ab
+SHA256: 8238cd52c6142aff7c54d7f3cde29b6914233a67beec2b2d41326f3848dac43c
+SHA512: c1764e4898a1f9241c6b2cdbbfc73b3d929d433268a1adbb6a6af0ca2d598a05b84b61cdae19fe5d5cc24830cbd63d1fc4f27eb691f5b76a5819081b4d46d101
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Name: 虚拟权限 · Fake Permission
+Author: Junhong
+icon: https://huayuarc.github.io/icon/fakeperm.png
+
+Package: im.mjh.fakeperm
 Architecture: iphoneos-arm64
 Version: 8.9.3
 Section: Tweaks
@@ -80474,6 +81012,26 @@ SHA512: db4cb19791065acf0c088508efafd65cd757489b28372fc96c7f9db3c51f874e4136b96f
 Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
  支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
  Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Name: 虚拟权限 · Fake Permission
+Author: Junhong
+icon: https://huayuarc.github.io/icon/fakeperm.png
+
+Package: im.mjh.fakeperm
+Architecture: iphoneos-arm64
+Version: 9.0.2
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 7628
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/im.mjh.fakeperm_9.0.2_iphoneos-arm64_eb1f73d5f4b8db2ece9ce6fa81c6a0e430abec5d67ca786896c134258f76e652.deb
+Size: 3416884
+MD5sum: 6f65e820f5a6b05e94329ea899baa130
+SHA1: 44b6878a524f4dd14c3c09e138a9db2dc58c8205
+SHA256: eb1f73d5f4b8db2ece9ce6fa81c6a0e430abec5d67ca786896c134258f76e652
+SHA512: c0454b18eec514130b6181c64df44549008a0bb912d4d8580fd936fd3eedad8f0881b2995633b9303dc5af600191727e86ef3fa73665fa6409ad8f3d8de789ce
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
 Name: 虚拟权限 · Fake Permission
 Author: Junhong
 icon: https://huayuarc.github.io/icon/fakeperm.png
@@ -80533,6 +81091,26 @@ Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置�
  支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
  Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
 Name: 虚拟权限 · Fake Permission (Roothide)
+Author: Junhong
+icon: https://huayuarc.github.io/icon/fakeperm.png
+
+Package: im.mjh.fakeperm
+Architecture: iphoneos-arm64e
+Version: 9.0.2
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 7516
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/im.mjh.fakeperm_9.0.2_iphoneos-arm64e_805a2a236e28cf1b50b34f94bdca6031f809e29eec54ebc9ba56da78a745184b.deb
+Size: 3374568
+MD5sum: e2a13c166ef34e042d14446e4a5780b3
+SHA1: 8fc867fdcc654356cee1be9101db41798891264d
+SHA256: 805a2a236e28cf1b50b34f94bdca6031f809e29eec54ebc9ba56da78a745184b
+SHA512: c0248d63c016ba30931372c110cdeb3c435f9402723ffe106b998fb2b8aae29ab7f254304bc976857f30bc6a5991e473378e9fb8f4568e8f68d6bd05c56f6c97
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Name: 虚拟权限 · Fake Permission
 Author: Junhong
 icon: https://huayuarc.github.io/icon/fakeperm.png
 
@@ -80787,6 +81365,38 @@ Description: 把默认控制菜单里的展开全部窗口和显示桌面替换�
 Name: UU远控切屏
 Author: junhong
 icon: https://huayuarc.github.io/icon/uuscreenswitch.jpg
+
+Package: im.mjh.uuvipunlock
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 236
+Filename: debs/iphoneos-arm64/im.mjh.uuvipunlock_1.0.0_iphoneos-arm64_a95de8952c6d1ede510ed2efc929d4a3f44a5034d32e28ecbf09a80bc66ba1b2.deb
+Size: 51144
+MD5sum: 79c497d5ac6206520c3cd26bb469e3e7
+SHA1: 3b72f053f324c687c2045bf77b63351241cf87f6
+SHA256: a95de8952c6d1ede510ed2efc929d4a3f44a5034d32e28ecbf09a80bc66ba1b2
+SHA512: b8bb6e466baed2c0ece032b2096f66d9c6c0c3ea30eba7cbd6cf292df95bcdc6a0b5151437639ba98c84b0b9885b4d1dc9c6e084541dd6d7963435b47a6ea62d
+Description: 放行 UU 远程客户端控制面板的画质/帧率等档位检查，切换时不再弹开通会员页。仅作用于客户端，不改变服务端下发的实际码率与通道配额。
+Name: UU远程会员放行
+Author: Junhong
+
+Package: im.mjh.uuvipunlock
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 236
+Filename: debs/iphoneos-arm64e/im.mjh.uuvipunlock_1.0.0_iphoneos-arm64e_5aa5f4abb1c5ac9bc3811fb0742be4ac03f292eba879aab99e0c8d320fda8d2f.deb
+Size: 53640
+MD5sum: 081bda5075dc265210d4edb290a1ae89
+SHA1: 9e3803c9c7b247c94c85a874d00afabba44fea48
+SHA256: 5aa5f4abb1c5ac9bc3811fb0742be4ac03f292eba879aab99e0c8d320fda8d2f
+SHA512: e8196adee5b9b2b2843be44c52dd404561271a344bc5af4283a3a4aa911dbf6731f63ba23fcb1fe95c5a070c43cfe110dd264850cb81aac20627010ba038899d
+Description: 放行 UU 远程客户端控制面板的画质/帧率等档位检查，切换时不再弹开通会员页。仅作用于客户端，不改变服务端下发的实际码率与通道配额。
+Name: UU远程会员放行
+Author: Junhong
 
 Package: im.mjh.wclocate
 Architecture: iphoneos-arm64
@@ -84144,6 +84754,25 @@ Author: Banana
 icon: https://huayuarc.github.io/icon/liquidglass27.png
 
 Package: iya.banana.liquidglass27
+Architecture: iphoneos-arm64
+Version: 1.0.9-2
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1163
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Filename: debs/iphoneos-arm64/iya.banana.liquidglass27_1.0.9-2_iphoneos-arm64_1640daa978faebcc8713366bc28e24adc463e0ed1060596bdbf1f0805a3492c9.deb
+Size: 194256
+MD5sum: 428de955b9b1a8190db50facc915875b
+SHA1: 0ead78a782743fb8c2b74770db1ae59e1a504907
+SHA256: 1640daa978faebcc8713366bc28e24adc463e0ed1060596bdbf1f0805a3492c9
+SHA512: 35ec12dec2b0bcc0659984f5bea551a3b894cbfa1be92d873ca31fd7b6e5a74acc3d621c23f11b347e05759c7a5e62d9069e77f50c988f1da93cf803432e1ac4
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Name: LiquidGlass27
+Author: Banana
+icon: https://huayuarc.github.io/icon/liquidglass27.png
+
+Package: iya.banana.liquidglass27
 Architecture: iphoneos-arm64e
 Version: 1.0.6
 Section: Tweaks
@@ -84196,6 +84825,25 @@ SHA1: b49a654664bea05b5190e1ba5809cb1e2f28ee26
 SHA256: 15c8fffba2c1c3b580eb19e5b63d0aec080fd27a54ed7bf0d149546f22392681
 SHA512: 378380498cbf666592885b8778926da112973dbcfd223ca4097491ff26012317f4fb9259d28a4677e6cd3f6d7b5778d8a8479ce1cd8bd28eab189c27b5b21aca
 Description: 为 ioS 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Name: LiquidGlass27
+Author: Banana
+icon: https://huayuarc.github.io/icon/liquidglass27.png
+
+Package: iya.banana.liquidglass27
+Architecture: iphoneos-arm64e
+Version: 1.0.9-2
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1163
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Filename: debs/iphoneos-arm64e/iya.banana.liquidglass27_1.0.9-2_iphoneos-arm64e_31bdbd793743567914f01248c49d2deb9caf11bc3aaf1c101e9b50d07fe932f2.deb
+Size: 195144
+MD5sum: 6b126d1df93d58ff65575c59653ce66a
+SHA1: 2f9edd2c08a6e940839eb3dabeeaa2dc2f61467f
+SHA256: 31bdbd793743567914f01248c49d2deb9caf11bc3aaf1c101e9b50d07fe932f2
+SHA512: 476219f4a7152cee23d33fc5a72d1c4c07974907e0926ba7e3410e2c9821e3d2e3b9662fbd6eb917fcffafe53d2fd806782ef9d5e8c92c1ce4bec152d3200789
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
 Name: LiquidGlass27
 Author: Banana
 icon: https://huayuarc.github.io/icon/liquidglass27.png
@@ -89387,6 +90035,23 @@ icon: https://huayuarc.github.io/icon/uuhelper.jpg
 
 Package: uuhelper
 Architecture: iphoneos-arm64
+Version: 1.0.5
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 460
+Filename: debs/iphoneos-arm64/uuhelper_1.0.5_iphoneos-arm64_f60eb5f6235ec863c540e1fcf27b34eb5095b05d426369cc63ea489de648a7f4.deb
+Size: 82468
+MD5sum: 05cf404cf00dcdaa1304768f1fdd8bca
+SHA1: 05ae1ab140d862be0a3b3bc516499cfe883b2684
+SHA256: f60eb5f6235ec863c540e1fcf27b34eb5095b05d426369cc63ea489de648a7f4
+SHA512: f64b910bf710607a9df2dde25d47421c4ae959b17898fad80308a1f03559b1237a62ab37fde12786b9edd7cc56bd492722396acc683a9d9fbd21e51cf8d31b1b
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
+Name: uu 远控增强
+Author: junhong
+icon: https://huayuarc.github.io/icon/uuhelper.jpg
+
+Package: uuhelper
+Architecture: iphoneos-arm64
 Version: 1.1.0
 Section: Tweaks
 Maintainer: junhong
@@ -89455,6 +90120,23 @@ MD5sum: 50bb37af2ebea621cfbb7f373df5f6c6
 SHA1: 59526b21bfef64d0e4fbc43a8b8338a34edd4f1c
 SHA256: 4eebf1f2cf37e707efd75cec43a0c97dbfe9129859d92beb6237f8e53d1a0cd3
 SHA512: d9f48b291a464958a4c7cd0b4e472d0c55840cbf1e8752478550bdb80bb7e2e254f1382e1e68092bab8e08257c8b0c789f4d1104db4252f31cd784b35eaf2a14
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
+Name: uu 远控增强
+Author: junhong
+icon: https://huayuarc.github.io/icon/uuhelper.jpg
+
+Package: uuhelper
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 460
+Filename: debs/iphoneos-arm64e/uuhelper_1.0.5_iphoneos-arm64e_7192cd6d26a2c7056570472bfb361228e90502750da83bf96b6d8815c23d7d79.deb
+Size: 82184
+MD5sum: 58a83eb89ef534460d72869ec8889d5c
+SHA1: 1d94b2e31bdc7ed0ac226cded873764bd6b87a0d
+SHA256: 7192cd6d26a2c7056570472bfb361228e90502750da83bf96b6d8815c23d7d79
+SHA512: b32c379ab819dab10d52eb1176b689c5209811f0ee3355fb0cf7a26eb5093452c26faaa8b51d10cac1209439b19ea4516e77f9c86d1b53abbf22ef17f75688ee
 Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
 Name: uu 远控增强
 Author: junhong
