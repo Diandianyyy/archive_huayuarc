@@ -36728,6 +36728,41 @@ Name: 耗电发热排行榜
 Author: jumping8
 icon: https://huayuarc.github.io/icon/thermaldetect.png
 
+Package: com.jumping.wxcallmute
+Architecture: iphoneos-arm64
+Version: 1.0.47
+Section: Tweaks
+Maintainer: jumping
+Depends: firmware (>= 14.0)
+Filename: debs/iphoneos-arm64/com.jumping.wxcallmute_1.0.47_iphoneos-arm64_ccc19e8eb2e5184ddd2f83ac3c2e10cd4f32a4e57eb90734c94374743828d162.deb
+Size: 66288
+MD5sum: 3552e94320fd376ff85a4c94d0c16405
+SHA1: ceccd822724bb910334de5c03fbc94e599910a80
+SHA256: ccc19e8eb2e5184ddd2f83ac3c2e10cd4f32a4e57eb90734c94374743828d162
+SHA512: d71e8b8c452613c18ca821802dbcb446f30027274a4f402a7c1514d31bbbe579d3a9ea76db56f8110a203803ffa7fcdbadd3845e8dd05dec095a5393da1da61e
+Description: 拨打时和接通后都静音麦克风，避免小孩误触通话，或者不知何时接通，这边讲话被对方误听到的尴尬场景！仅自用学习研究！24小时内请卸载
+Name: 微信通话助手
+Author: jumping
+icon: https://huayuarc.github.io/icon/WeChat.jpg
+
+Package: com.jumping.wxcallmute
+Architecture: iphoneos-arm64e
+Version: 1.0.47
+Section: Tweaks
+Maintainer: jumping
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0)
+Filename: debs/iphoneos-arm64e/com.jumping.wxcallmute_1.0.47_iphoneos-arm64e_cc425118bd327e15756e85833a70304d748a2cc5ad1282ab5f7cacc352b4cfac.deb
+Size: 66380
+MD5sum: 76205518cd02e39264890d20086f598a
+SHA1: 199b57f94623f6fd9dee08e717d41b04a79b4c99
+SHA256: cc425118bd327e15756e85833a70304d748a2cc5ad1282ab5f7cacc352b4cfac
+SHA512: ac71c2cfe87051474f4f835d8fc9d50663241ac293abf9ebb2cc4f49d698eb8f41c0e42e5c40208c67552308bad63360318056c4dbfe999d83ea3ac487b3c197
+Description: 拨打时和接通后都静音麦克风，避免小孩误触通话，或者不知何时接通，这边讲话被对方误听到的尴尬场景！仅自用学习研究！24小时内请卸载
+Name: 微信通话助手
+Author: jumping
+icon: https://huayuarc.github.io/icon/WeChat.jpg
+
 Package: com.jzksnsjswkw.feemcrack
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -38731,6 +38766,38 @@ SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
 Author: M哥
 
 Package: com.mg.pavo
+Architecture: iphoneos-arm64
+Version: 1.0.6
+Section: Tweaks
+Maintainer: M哥
+Installed-Size: 4285
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.mg.pavo_1.0.6_iphoneos-arm64_1df7af4fb9423aed3f37239a9cdbff844c1b5da04b4803bfaa319bac664cd147.deb
+Size: 1673616
+MD5sum: 8a95c2270477957e68bba8fbf34e1e06
+SHA1: 282446ea48c9f840cfc35cd4936c18bf160878c4
+SHA256: 1df7af4fb9423aed3f37239a9cdbff844c1b5da04b4803bfaa319bac664cd147
+SHA512: 6f19c8f72e4c63a34e67db301f0e788ad24b344eac23e9c96e01c5efc651c570f6061efaa15ce24a83c82e333d64443ca3ae7c44230695685815b6c0a6eae2d0
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+
+Package: com.mg.pavo
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -38776,6 +38843,38 @@ MD5sum: ce18808deeff7c18dc7919d24a763729
 SHA1: a0a1c553decafe2443598da04d4a004f8f352648
 SHA256: d8084306d9fa52634f5482714d9e7d5dee82279f5ed9540bcb98ab57b389fdcd
 SHA512: e42c61ce90fcd1bafe4e770598ed6913886409488596d7db4e86b2f1b60d8b3e659cb7f9dd4777a75ee2bc17ccee86ee693a8e6a38cdf65076c1dfdab6f8f909
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+
+Package: com.mg.pavo
+Architecture: iphoneos-arm64e
+Version: 1.0.6
+Section: Tweaks
+Maintainer: M哥
+Installed-Size: 4301
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.mg.pavo_1.0.6_iphoneos-arm64e_2c5714047e2a23c2f818197e36abd4674f1a6670d80873f2a62ef1d64a023495.deb
+Size: 1672876
+MD5sum: 6d528dd6266539570d8413db8e60b8e1
+SHA1: 67efce46e3d7068617211173dc6cab698c7c7359
+SHA256: 2c5714047e2a23c2f818197e36abd4674f1a6670d80873f2a62ef1d64a023495
+SHA512: 6a308e7067f1f70a2cc09c03db8b91ff63be1ba30ea3b855d869917e10c0a001e9d287d6cbaae632247371fe45a0e990e5f5f16ab53ea095a06d6d1c4164de0d
 Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
  Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
  .
@@ -39006,6 +39105,24 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoa
 Author: Ntonia
 
 Package: com.minis.cclighttime
+Architecture: iphoneos-arm64
+Version: 0.1.27
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 252
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.minis.cclighttime_0.1.27_iphoneos-arm64_064de561bf17108d71bbae29827743965298b37c45e110862f2e5343e58a294d.deb
+Size: 48504
+MD5sum: d272b91625686589303cfb6143499521
+SHA1: d214338a1b4f3c441fb987faf657d5f868bd61e8
+SHA256: 064de561bf17108d71bbae29827743965298b37c45e110862f2e5343e58a294d
+SHA512: a03c132f85fd43053b420dff1b57e8d23126467a48093d05553ae93d0ce1607757055c772f20a7f80d67fc1759cb1fa1c3f6a80fae44d2a35c312f63e322ab20
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Name: 自动锁定cc模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Author: Ntonia
+
+Package: com.minis.cclighttime
 Architecture: iphoneos-arm64e
 Version: 0.1.18
 Section: Control Center (Modules)
@@ -39039,6 +39156,24 @@ SHA512: bef3bd850f094faa769468d8a06281bedaa3e93564d37f46606b736664fdc8adb124e8a4
 Description: 自定义多少时间锁屏控制中心模块
 Name: 自动锁定cc模块
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Author: Ntonia
+
+Package: com.minis.cclighttime
+Architecture: iphoneos-arm64e
+Version: 0.1.27+roothide.1
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 252
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.minis.cclighttime_0.1.27+roothide.1_iphoneos-arm64e_c4976a02c8f69329f9ed4d8929eada954c6c883761a1e1b0e80dde11ec2d3b10.deb
+Size: 41152
+MD5sum: 7c4beb379e8679e62f44c1f881b35e23
+SHA1: 55758813f9e116d9331336ecb85647da04c3812d
+SHA256: c4976a02c8f69329f9ed4d8929eada954c6c883761a1e1b0e80dde11ec2d3b10
+SHA512: f56790ba1e117a9810aea93e403b4a6211dcf92ea7b98e4a580a2df1f2221854ecba9ef6d7846dfb29fffbedaff1f1a23ac9676d272c31175036861e795b693c
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Name: 自动锁定cc模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
 Author: Ntonia
 
 Package: com.minis.dafeiyupet
@@ -47630,6 +47765,30 @@ Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
 
 Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64
+Version: 2.1-2
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 604
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.netskao.batterycycletime_2.1-2_iphoneos-arm64_759ed613ab35ed8f6a7cb198e90ec20ce410426f5ec3e991af796dabcdddc8e7.deb
+Size: 100120
+MD5sum: d14d8d06e680e1c084ff0f3de814ccfb
+SHA1: b248fea950a6a371324abc2fd9f627e24ab89a24
+SHA256: 759ed613ab35ed8f6a7cb198e90ec20ce410426f5ec3e991af796dabcdddc8e7
+SHA512: c2bb8a0c4571df71f411a5e302bfd286d1f25dc7d2b8b979572fc34c820e97e611f2d3132e5d10f3b2ca4724e15083cc4fb40e13b02167314dd595374c93cf5c
+Description: 它只干一件事：记下你拔掉充电器以后，手机亮屏多久、息屏多久，哪个应用跑了多久、耗了多少电。
+ 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
+ 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
+ 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
+ 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
+ 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
+Name: 电池周期
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
 Architecture: iphoneos-arm64e
 Version: 0.2.2-4
 Section: Tweaks
@@ -47668,6 +47827,30 @@ Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，�
  设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
  插电即冻结本轮数值，拔线后重新开始统计。
 Name: 电池周期-屏幕使用情况统计
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64e
+Version: 2.1-2+roothide
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 604
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.netskao.batterycycletime_2.1-2+roothide_iphoneos-arm64e_9f818c5403d99e5405c49d5cd7b743632cc73cd0dcd4dfb978f14a9e1c50c926.deb
+Size: 100020
+MD5sum: 111bfca2a4c480e1ef42870a7b9884cf
+SHA1: 6757a1fa00d09e93396c0e5c06700a0ca4841a17
+SHA256: 9f818c5403d99e5405c49d5cd7b743632cc73cd0dcd4dfb978f14a9e1c50c926
+SHA512: c6ef99c3b68b5ea5379b607c3ecf5d92f6e8914984b62dc392591f0c6561647768a24fc3ea85af8656f252f3c9e847ee967208aa8e76713716cbb3d0a7184d3b
+Description: 它只干一件事：记下你拔掉充电器以后，手机亮屏多久、息屏多久，哪个应用跑了多久、耗了多少电。
+ 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
+ 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
+ 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
+ 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
+ 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
+Name: 电池周期
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
 
@@ -48446,6 +48629,25 @@ SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-Gam
 icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
 
 Package: com.netskao.perfectgrabber
+Architecture: iphoneos-arm64
+Version: 3.0
+Section: Tweaks
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.netskao.perfectgrabber_3.0_iphoneos-arm64_9446153964ce6671a110580c27bd3372fba02671b72d568ca0081ff8931316b7.deb
+Size: 228500
+MD5sum: 8ee6c1229543a25f002542a0cf728fdc
+SHA1: d5c70f850863ce3650518bface86eca3d6997520
+SHA256: 9446153964ce6671a110580c27bd3372fba02671b72d568ca0081ff8931316b7
+SHA512: dce8e7efe5697749ccd42bd298754ecbf4de1bba5b3a82f79514005f75ef95b2b6cf4880bf6595d0bc7b2a35b1e65eb25fb1cce6b39f63402a286f81a14a8953
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Name: 游戏便捷卡片
+Author: Ntonia
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+
+Package: com.netskao.perfectgrabber
 Architecture: iphoneos-arm64e
 Version: 1.1-15
 Section: Tweaks
@@ -48514,6 +48716,25 @@ SHA256: 73ead7e33c11167c552482e39ed98a8bfcb117bce73a360bf591756bbaa79075
 SHA512: 2e3ed8dd298d5b3ae505c14b0036d6b8bf514711678ca7cc01981384c675aeb056341b2f14f4c31d92c5fa49d40a7d4e2cfd1551db9e6fe3de423997927eaca2
 Description: 在游戏横屏状态下即可呼出
 Name: Ntonia-游戏便捷信息卡片
+Author: Ntonia
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+
+Package: com.netskao.perfectgrabber
+Architecture: iphoneos-arm64e
+Version: 3.0+roothide
+Section: Tweaks
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.netskao.perfectgrabber_3.0+roothide_iphoneos-arm64e_f03c3a1fd4dd39308dc076341313a6837dc53bc49692b289f5006220aea5b279.deb
+Size: 228544
+MD5sum: 1211371bbefeb8c0a799ad0fc11ae349
+SHA1: 34a709fa53cec3e1052cef597628d20268969f64
+SHA256: f03c3a1fd4dd39308dc076341313a6837dc53bc49692b289f5006220aea5b279
+SHA512: e0fd2c88cd50d141a6e0fc5b7d7f226f7643f59f0807cb6e6b77f19040962b1e41c78d64e96b13fa4f43defa7dbc566c38fc8408aa92b73ff3513d9b176eb382
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Name: 游戏便捷卡片
 Author: Ntonia
 SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
 icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
@@ -72736,6 +72957,25 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 0.9.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3260
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.tsangbaby.galaxy_0.9.6_iphoneos-arm64_a191fbb630a27fac9fa0ebc4df8d0e12ce5bb5e46877f0ec72a57a883556d28f.deb
+Size: 721000
+MD5sum: 95636ceda2dbc68842700ed59426ffb9
+SHA1: 23eec205262e2a427b5cfbbfb9cbb3229fceb516
+SHA256: a191fbb630a27fac9fa0ebc4df8d0e12ce5bb5e46877f0ec72a57a883556d28f
+SHA512: 7fbbad48854dabd6d837420346f401dee245bc527925e5ea787104a00b9e36313e8f27eb93c707b54a429771a7acc1120d386e6fada1e3666cb1a49390ff7aba
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.2.3
 Section: Tweaks
@@ -72862,6 +73102,25 @@ MD5sum: d4121116a2a7e1fee9f65e25bb050250
 SHA1: 3f9b17fcd98b7d6d6451e0b8c6851d9fe26ea6e4
 SHA256: 6bb9fa270b675b93f407cbba784c06102500058d45388fc54cfaac9b41f96011
 SHA512: 8396f85066f40265d7e7300a37189359123cd00ba92f997eadf1fdb8970e385c07603677ae18be352ff9aaee3b9d77967c27ab4ec20553d63184de87361ea36b
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 0.9.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3260
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.tsangbaby.galaxy_0.9.6_iphoneos-arm64e_a29acbc3811f51c992cd19d8bd17182898b9f0eb9a2e1277f1c194fba8b6f1cd.deb
+Size: 720300
+MD5sum: 944942aa2dc674d273ab4a9d485dd003
+SHA1: d825af59008b431a87003f87a4a83c7f552bf316
+SHA256: a29acbc3811f51c992cd19d8bd17182898b9f0eb9a2e1277f1c194fba8b6f1cd
+SHA512: 7c00f06b5a2e8cb5bf2ec665dcc7e7ddbd401abeede560e8b075eceae2cd0dc0e3c5b60bebd8cb64757d59c0ea89e0018ed9f05d9a2eeb3ff76efa9722a9c114
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
@@ -79027,6 +79286,26 @@ icon: https://huayuarc.github.io/icon/swipedeck.png
 
 Package: com.zooah.swipedeck
 Architecture: iphoneos-arm64
+Version: 0.6.8-10
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 8400
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.zooah.swipedeck_0.6.8-10_iphoneos-arm64_5a02d7b6427a5b75f65a82859bb948d512edfbb63afd007e14f010ea38f06fe0.deb
+Size: 2683480
+MD5sum: ec10690d06c12bf4addc5a8bba792a9f
+SHA1: 35cee012bd8f8c0eeffbd33fca591d9c8ba027b3
+SHA256: 5a02d7b6427a5b75f65a82859bb948d512edfbb63afd007e14f010ea38f06fe0
+SHA512: f1c8598ada35168d96114a4ceb8a762a0e386d7c53f3fa54bd7bf743ce14082388a4b3bb349e98acab02c1a997ada692e239085c600e5e9ac70de867bc626fab
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64
 Version: 0.6.8-3
 Section: Tweaks
 Maintainer: zooah212
@@ -79382,6 +79661,27 @@ MD5sum: 69fb52dcf2f93cce50dcabf2c9e2a594
 SHA1: 5e8e3359794696570409ca46812048b0ac8a2980
 SHA256: dd55d2f76b2e0978dcb802285b68f7e6b1e01b12d511bb1006c60ab683452d15
 SHA512: 180d8f3897956f72f0d1234186a9cd19c01373daa278e63680f6413204f663708f59b6f4696cf11fc245f72ea8d057c44d9b62ca5b8fd1e686e6537dde5add89
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64e
+Version: 0.6.8-10
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 8400
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.zooah.swipedeck_0.6.8-10_iphoneos-arm64e_17b8fbe052b96423847c3b3c5ec345ca0fc97cb8c3563ba7fb6d7b3a3b0ced10.deb
+Size: 2648564
+MD5sum: 7b0e120c94ecc67d2143b047d05fe6a2
+SHA1: 6865fcd32690663c5a978d1436e606afe12c9fd6
+SHA256: 17b8fbe052b96423847c3b3c5ec345ca0fc97cb8c3563ba7fb6d7b3a3b0ced10
+SHA512: c9ca4d3bfe9dc39c0d1618b6f4034b0d2d20daea0f24d5fed812da3d5c30d84f19b5080ff865de408a9086038f99e6bfc2097c336a41cd982b5c9fe5499d5e7f
 Description: Quick action panel accessible by swiping up from the bottom-right corner.
              Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
 Name: SwipeDeck - 快捷助手
@@ -88274,6 +88574,64 @@ Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
 
 Package: local.jibo.batteryicon
+Architecture: iphoneos-arm64
+Version: 1.0.13
+Section: Tweaks
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/local.jibo.batteryicon_1.0.13_iphoneos-arm64_6107ff0a9993b5f977aae944297cb376318a20db2fbe17a113cdc0d05efb4503.deb
+Size: 160648
+MD5sum: 25a277406dcde13aac9b1e9a74c60d0f
+SHA1: e00178fd3868083f45e9305ff1aace2f0d78606a
+SHA256: 6107ff0a9993b5f977aae944297cb376318a20db2fbe17a113cdc0d05efb4503
+SHA512: 5ce5b605e121f2cf0ce4d316fe9c021b97edd37b358080c78d06e0da27204ba8e854fb787a55d9a69ca26fb79fae1da235948b5aed4d911c60baeeb7b619c002
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Name: 季伯电池图标
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+
+Package: local.jibo.batteryicon
+Architecture: iphoneos-arm64
+Version: 1.0.14
+Section: Tweaks
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/local.jibo.batteryicon_1.0.14_iphoneos-arm64_a1a368adf03dd4cf1065c050701633b312b2b43efec3e3160f83814e02dc3717.deb
+Size: 161092
+MD5sum: 62063153b130ed2797bc0e9f1bdd4f5b
+SHA1: 03617d76f925e8ef69412bf188c73895c8099b54
+SHA256: a1a368adf03dd4cf1065c050701633b312b2b43efec3e3160f83814e02dc3717
+SHA512: 70cda3dc86591c98f1c18eda8158866b8140fb05af5b088fca4f0792bea996f4fbf513be1c577e2c8ebd4c306704212a765a4a24f4a3ad6ab3672f8372886803
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置、开关充电动画并调节速度，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Name: 季伯电池图标
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+
+Package: local.jibo.batteryicon
 Architecture: iphoneos-arm64e
 Version: 0.4.5
 Section: Tweaks
@@ -88313,6 +88671,64 @@ Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量
  · 不充电时只显示放大一号的百分比，整颗图形完全静止
  · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
  · 设置页可开关注入、开关诊断横幅，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Name: 季伯电池图标
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+
+Package: local.jibo.batteryicon
+Architecture: iphoneos-arm64e
+Version: 1.0.13
+Section: Tweaks
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/local.jibo.batteryicon_1.0.13_iphoneos-arm64e_43910a0c1272dedcaf99954fecab054b209b19b57e5863b91d8b10d2bca5cdad.deb
+Size: 160624
+MD5sum: 344030cb3a8f2de49ea0cadcd02a624f
+SHA1: 4b86ea2186ae5fdfd3812f8448366c0a6f808f9b
+SHA256: 43910a0c1272dedcaf99954fecab054b209b19b57e5863b91d8b10d2bca5cdad
+SHA512: 7e4cbb07543696ab8f90e1fd2b595f19d0a1f15a3a86a1870b70f961993e0fc271a2e0fb9c0878f4a40795b5603d7b5d5107b6afbd3f4b6e67563c72b317b832
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Name: 季伯电池图标
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+
+Package: local.jibo.batteryicon
+Architecture: iphoneos-arm64e
+Version: 1.0.14
+Section: Tweaks
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/local.jibo.batteryicon_1.0.14_iphoneos-arm64e_fd5cfaab0b06276fc1ed3dcf16d0a53eae20b82ec3cd78ad08db011df7413026.deb
+Size: 161172
+MD5sum: ae00592436effbc130fcb7ccbcca664b
+SHA1: 2728cc52189f3ef2e862b269d296ad6017f96ceb
+SHA256: fd5cfaab0b06276fc1ed3dcf16d0a53eae20b82ec3cd78ad08db011df7413026
+SHA512: 201982876a8e648e0df3b8363eef793c089cd35b68f53fe59162348e4b323f38b388d074a9846c95221a64679841a13ab5c17668ef03711507256fb212b9f8ef
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置、开关充电动画并调节速度，并提供微信赞助码与 QQ 交流群入口
  .
  说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
 Name: 季伯电池图标
