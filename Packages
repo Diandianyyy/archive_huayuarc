@@ -3495,6 +3495,45 @@ Name: Unseen 屏蔽截图录制检测
 Author: 82flex
 Icon: https://huayuarc.github.io/icon/Unseen.jpg
 
+Package: com.Axs.keyboardcat
+Architecture: iphoneos-arm64
+Version: 5.2.0-2
+Section: Tweaks
+Maintainer: A
+Installed-Size: 898
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.Axs.keyboardcat_5.2.0-2_iphoneos-arm64_1957333d000ec09656053a5c34a62a7fdf71242043714500a20efc1ab826b439.deb
+Size: 169748
+MD5sum: 4f286991316e24bc7953eee558ba1a02
+SHA1: 70283ebffa9c5805ac55a5fbc342a22a8b029ad6
+SHA256: 1957333d000ec09656053a5c34a62a7fdf71242043714500a20efc1ab826b439
+SHA512: ce7b5f6235e8f6c91bbddeac1870804a226a62a812a2720fa62bac8328544c0da29b28ca6e6b9153e39fa1127cf50b414961cfb9008c25e0b24be4692f39fffc
+Description: cool
+Name: KeyboardCat
+Author: A
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+
+Package: com.Axs.keyboardcat
+Architecture: iphoneos-arm64e
+Version: 5.2.0-2
+Section: Tweaks
+Maintainer: A
+Installed-Size: 898
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.Axs.keyboardcat_5.2.0-2_iphoneos-arm64e_16879410d222a92cdb690a7534d20dd39d9d18a4dda091c4b2b795af9fb7882d.deb
+Size: 169828
+MD5sum: 3a421369208e3f6374cc033297a2b8a7
+SHA1: f8a44b68b2273b87edb246031d273d565cea34b1
+SHA256: 16879410d222a92cdb690a7534d20dd39d9d18a4dda091c4b2b795af9fb7882d
+SHA512: 59a62da7d3db6cb384fe367ec54fd3dc8da774561d1c254c2215d29e60d62f94088030d51e6157902297859a8a3a185aa23556b697c171400655cc8fef7f2118
+Description: cool
+Name: KeyboardCat
+Author: A
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+
 Package: com.Doki.wxkeyboarduihook
 Architecture: iphoneos-arm64
 Version: 1.8
@@ -19346,6 +19385,24 @@ Name: MemTrim
 Author: crctdd
 
 Package: com.crctdd.memtrim
+Architecture: iphoneos-arm64
+Version: 0.1.2
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1204
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.crctdd.memtrim_0.1.2_iphoneos-arm64_081cf03b36797cb51fca3485d96927e209a9c70855b10fac2cb66ea21c97f333.deb
+Size: 90692
+MD5sum: 4f01ffe237c0c5dc884a58089001ee3a
+SHA1: b4eb17a697ed999a5b1f5be74149dd1c514d665d
+SHA256: 081cf03b36797cb51fca3485d96927e209a9c70855b10fac2cb66ea21c97f333
+SHA512: 2a04c5f0acb9f20619c772255d826d9f18762f8eb39f5daf64bb29000b1c044349f1cc9e85f372cfe169800dcc9a032ae5e9dbfec90fac83a1a47419e9598894
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Name: MemTrim
+Author: crctdd
+
+Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64e
 Version: 0.0.1
 Section: Tweaks
@@ -19415,6 +19472,24 @@ MD5sum: db53452c1f67f80d02990cf66ab14317
 SHA1: 2894e71cd9fb3c7065bc4aae5df3200b81aae296
 SHA256: 5111119c8d7c6cd6ff8b059d263568284ada13d8242091b8725c0bbdcd0d648f
 SHA512: c5e568ed0c99ae99577e6ea23cfcb45aff687cbe2f05ad72d2f398784a14927872aee169541f820eadefba70c52bd672333a2f8ff055d92a18e182c28ed06883
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Name: MemTrim
+Author: crctdd
+
+Package: com.crctdd.memtrim
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1188
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.crctdd.memtrim_0.1.2_iphoneos-arm64e_a875771cb85a44d1fbfbed501493e356d647de8d08ffc190c2570fa4d3fb2f51.deb
+Size: 88532
+MD5sum: 31f488e501599fc18acf90973eb073ba
+SHA1: 6bd17dd53a15c08ba4a989c8b4d1c2f656fd8834
+SHA256: a875771cb85a44d1fbfbed501493e356d647de8d08ffc190c2570fa4d3fb2f51
+SHA512: ae1d39fdb7cc477bc20f749d4b7ddd2e93d0e7e1ef716833f97a5ccf536ca8b7843f78e66b90053ce7e14700d26be110f426433a5dead0db8eb4a4194738a27b
 Homepage: https://crctdd.github.io/repo/
 Description: 优化并释放部分运行内存。(支持iOS 15-17)
 Name: MemTrim
@@ -38980,6 +39055,39 @@ SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
 Author: M哥
 
 Package: com.mg.pavo
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
+Maintainer: M哥
+Installed-Size: 4336
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.mg.pavo_1.1.0_iphoneos-arm64_1200b7e1e6c0f5d8f09f3f5b0de68776846c34cd5afccd4871b5c82271d70eda.deb
+Size: 1682408
+MD5sum: 95c4fa405ad86a7a40b99f478c7155c4
+SHA1: 0e80b7ceb9bd11e4a0719f9bd42dfb7d6a2eccc6
+SHA256: 1200b7e1e6c0f5d8f09f3f5b0de68776846c34cd5afccd4871b5c82271d70eda
+SHA512: f37acf5d81b000279a79762744af010cfc2d2aad211a86ed6c450b37de38e17aa8a73bca889de9ba4edfcd0032084b6c956c995a86909378f97ecd973fef544c
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+
+Package: com.mg.pavo
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -39100,6 +39208,39 @@ Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、�
  - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
  - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
  - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+
+Package: com.mg.pavo
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: M哥
+Installed-Size: 4335
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.mg.pavo_1.1.0_iphoneos-arm64e_4a73a4e47d12bcd30a4b8ff21b7976acf13076eccbd64de885add2349a2e9c5f.deb
+Size: 1684536
+MD5sum: 7b08e0a92bf450fc7db53fa6ef65e72b
+SHA1: 40a29fa85280b5c6d6264269a6b02974acc38922
+SHA256: 4a73a4e47d12bcd30a4b8ff21b7976acf13076eccbd64de885add2349a2e9c5f
+SHA512: 860b6b5070666a64ec432f83a2f2e931d10497a215d7ed5afa1737335a7907d5c733342054164ceccec827b1046863d9bf27c6a04df90417e66738458c476ae7
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
  .
  兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
 Name: Pavo
@@ -44884,6 +45025,24 @@ Name: 快捷时间 · 节日版
 Author: mowang
 
 Package: com.mowang.quicktimefestival
+Architecture: iphoneos-arm64
+Version: 0.3.12
+Section: Tweaks
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/iphoneos-arm64/com.mowang.quicktimefestival_0.3.12_iphoneos-arm64_263cc516f211ecce48761c05d1d3965b50cf96e24843f6785aad08bd7ebab19e.deb
+Size: 141704
+MD5sum: 9e0ec6d7f69cbda4dd98a3471fd37771
+SHA1: d3b364a4f93cd6afdb3e07732028852caadcebc5
+SHA256: 263cc516f211ecce48761c05d1d3965b50cf96e24843f6785aad08bd7ebab19e
+SHA512: 91fcbc5ef2880766d2e69c379f588d58e989a22718a8325327ec54a73dbb528cf1e23afdcf1cf0b5d10a449dc10a1030f3b84d0e8f38a297b8678547ae5caf31
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Name: 快捷时间 · 节日版
+Author: mowang
+icon: https://huayuarc.github.io/icon/quicktimefestival.png
+
+Package: com.mowang.quicktimefestival
 Architecture: iphoneos-arm64e
 Version: 0.2.1
 Section: Tweaks
@@ -44916,6 +45075,24 @@ SHA512: 80d212a3399bfc29531d6c523af9aa2475e2400d7871a61e8389931e4d821c1d81479163
 Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
 Name: 快捷时间 · 节日版
 Author: mowang
+
+Package: com.mowang.quicktimefestival
+Architecture: iphoneos-arm64e
+Version: 0.3.12
+Section: Tweaks
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/iphoneos-arm64e/com.mowang.quicktimefestival_0.3.12_iphoneos-arm64e_3c3bba455f3a45feed1543a06f59867fc9fd902171687c31ea78da3c78f2f58a.deb
+Size: 98584
+MD5sum: 7b5e82b945c55ae79185b4cc17675d76
+SHA1: e00f0ca9fcb818a437da119370152b6db8132d62
+SHA256: 3c3bba455f3a45feed1543a06f59867fc9fd902171687c31ea78da3c78f2f58a
+SHA512: a627b9231f9b7b23d467ae64a605c82a9bb7d5787a5121b952eb1956494ffab05f20d03adeeefad5dac150583965eb835359d9bcf29796d579967319411cf029
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Name: 快捷时间 · 节日版
+Author: mowang
+icon: https://huayuarc.github.io/icon/quicktimefestival.png
 
 Package: com.mowang.rainbowkeyboard
 Architecture: iphoneos-arm64
@@ -48003,6 +48180,32 @@ Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
 
 Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64
+Version: 3.3
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.netskao.batterycycletime_3.3_iphoneos-arm64_0f12d495f9a01b778874a671190d92dc9bf2d483a73cdbf5f6bf7995f57b0d8a.deb
+Size: 189164
+MD5sum: 8498e8444b43c2b9443a4998dd00b573
+SHA1: cd3ace8401405932094a9fb19f89b58232fc2a13
+SHA256: 0f12d495f9a01b778874a671190d92dc9bf2d483a73cdbf5f6bf7995f57b0d8a
+SHA512: 6364a47cc316921de2f63e4e22996d6d1c9068b35869b96d9d892c9374d1ef01548f16ba9125da8ddc034e7eb75dcd9e9f558c36731bffd9e8a1b5c33f563656
+Description: 记下你拔掉充电器以后亮屏多久、息屏多久、哪个应用跑了多久耗了多少电；插上充电器时按每秒一个点记录电量与温度曲线。
+ 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
+ 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
+ 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
+ 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
+ 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 充电记录：插电自动开始，每秒采一次电量 / 温度 / 功率，拔线保存成一条记录，最多 100 条；曲线可切换电量 / 功率 / 温度，页面上的数字每秒刷新。
+ 充电功率：从 HID 电源传感器读充电器口上的电压电流（VQ0u×IQ0u）和进电芯的功率（VQ0l/VP0u×IQ0B），相减就是线材与充电 IC 的损耗，同时显示充电器型号与协商档位。温度取全机 0xff00 温度页，按区域分成电池 / 充电 IC / SoC，名字是 Unknown 的占位传感器与 ≤1°C 的读数一律丢弃。读不到这些传感器的机型会自动隐藏对应卡片。
+ 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
+Name: 电池周期
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
 Architecture: iphoneos-arm64e
 Version: 0.2.2-4
 Section: Tweaks
@@ -48063,6 +48266,32 @@ Description: 它只干一件事：记下你拔掉充电器以后，手机亮屏�
  应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
  耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
  每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
+Name: 电池周期
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64e
+Version: 3.3
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.netskao.batterycycletime_3.3_iphoneos-arm64e_2e241fcb73fd4e7c82ae5682f8c031ae142a7db3b23b40023c2486b491413cf0.deb
+Size: 189296
+MD5sum: bc9d1937ede7a90a9b58d8a668dbea79
+SHA1: c6076ad7688f4b7080cf0c5acd41cb0ae75c0221
+SHA256: 2e241fcb73fd4e7c82ae5682f8c031ae142a7db3b23b40023c2486b491413cf0
+SHA512: 58e1ab725f9bcbe3f2967277fed4c710831fb9bf01a116725afd3c9a0670aa89fdfd24cd0ade50166a66f27fb86bbb46faa087f6ffb837ef346ec3e1277a3de7
+Description: 记下你拔掉充电器以后亮屏多久、息屏多久、哪个应用跑了多久耗了多少电；插上充电器时按每秒一个点记录电量与温度曲线。
+ 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
+ 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
+ 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
+ 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
+ 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 充电记录：插电自动开始，每秒采一次电量 / 温度 / 功率，拔线保存成一条记录，最多 100 条；曲线可切换电量 / 功率 / 温度，页面上的数字每秒刷新。
+ 充电功率：从 HID 电源传感器读充电器口上的电压电流（VQ0u×IQ0u）和进电芯的功率（VQ0l/VP0u×IQ0B），相减就是线材与充电 IC 的损耗，同时显示充电器型号与协商档位。温度取全机 0xff00 温度页，按区域分成电池 / 充电 IC / SoC，名字是 Unknown 的占位传感器与 ≤1°C 的读数一律丢弃。读不到这些传感器的机型会自动隐藏对应卡片。
  怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
 Name: 电池周期
 Author: Ntonia
@@ -50235,6 +50464,33 @@ Description: Solo with labeled shortcuts, shared backgrounds, sidebar visibility
 Name: Solo Enhanced
 Author: OaksTheAwesome
 icon: https://huayuarc.github.io/icon/solo.png
+
+Package: com.ojbkclub.petdfy
+Architecture: iphoneos-arm64e
+Version: 0.3.75
+Section: Tweaks
+Maintainer: 屿哥精选
+Depends: mobilesubstrate, firmware (>= 16.0)
+Conflicts: com.ojbkclub.petdfy.inputskin
+Filename: debs/iphoneos-arm64e/com.ojbkclub.petdfy_0.3.75_iphoneos-arm64e_18263e01088fd5cadc328beac7f1ceb0e5b549bf9da7b54035be6078b60beaeb.deb
+Size: 9632364
+MD5sum: ad383be75453ac5eee4c99102b4327a5
+SHA1: 83ecbeb96623c998364072e849f7c127a72e0711
+SHA256: 18263e01088fd5cadc328beac7f1ceb0e5b549bf9da7b54035be6078b60beaeb
+SHA512: bf457e220383e00f2c7745353153fe742b1121a51a2e9ae1fb6404c6277d21ea412526a731e58805fd16d1be15baeca01a90252741529d994385fdfa1773e4ea
+Description: 大肥鱼〇V〇 · 桌面宠物、主题换装、触摸互动与 AI 对话。
+ 常驻桌面与 App 内显示，锁屏自动隐藏并暂停。
+ 服装支持：女仆装、冬装、店员装、jk水手服；素材通过 ZIP 导入或下载获取。
+ 首次使用请在「主题与服装 → 下载 → 从文件导入 ZIP…」选择素材包。
+ 素材以 repo.susubaby.cn 官方包为准（可在设置内直接下载）。
+ 本版附加 PDFYSecurity：数据目录 0700、密钥文件 0600。
+ 本版附加 PDFYEnhance：透明度、活动范围（仅主屏幕）、单击气泡。
+ 内置配置备份与单文件记忆备份，支持恢复旧版记忆目录；完整候选包含重建的双架构 Enhance，兼容性待真机验证。
+ 桌宠快捷菜单使用统一的深色浮层与外缘流光。
+Name: 大肥鱼〇V〇
+icon: https://huayuarc.github.io/icon/petdfy.png
+Author: 屿哥精选
+QQ: 1768873372
 
 Package: com.opa334.ccsupport
 Architecture: iphoneos-arm64e
@@ -74105,6 +74361,29 @@ SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/d
 Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
 
 Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64
+Version: 2.5.8
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: debs/iphoneos-arm64/com.tsangbaby.pulloverx_2.5.8_iphoneos-arm64_b83fca81b3ec746b1fee5a7fe1c1eba7e011e5a49b11ecd96757a64f4126316c.deb
+Size: 745688
+MD5sum: ec45ec8901c7374edc0a5a509e305a32
+SHA1: 4c951c62586af7d85964f952196bf3b20b64e3df
+SHA256: b83fca81b3ec746b1fee5a7fe1c1eba7e011e5a49b11ecd96757a64f4126316c
+SHA512: e1b3d937277f100890a726379f9081f1cad9634814781e68a916f3f53afa954b5faf2565e58dcdf1b173542a2c5773aef9ec7c8499b0519ad63ac711c05d62b7
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
 Architecture: iphoneos-arm64e
 Version: 1.4.6
 Priority: optional
@@ -74731,6 +75010,29 @@ MD5sum: 2af5dda11189d37c89af4e1fad8c293b
 SHA1: 5d3cba331764884dcc1b7e1d10a374e07881514f
 SHA256: 991e38a2ae1f37b627eb6177486568f9daa903bb5cbfb79cae6b71a292e2d843
 SHA512: 9a26cc3f4ebfbceeee6c732cc2937e1960d9cfcf7fd9e62edb07bff913e6e3673d00c76cef5b84c612a4b4f5dd59b496a1d3ee110c254d75ca3e22d5e1581600
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.5.8
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: debs/iphoneos-arm64e/com.tsangbaby.pulloverx_2.5.8_iphoneos-arm64e_f444063ffb41d5c8a8d9a5014bbba8a1a6d57a2b1e0d5db9f44a89f1b25419a1.deb
+Size: 744176
+MD5sum: f2a4dc03963c3dab8bd8a0f14557cc7f
+SHA1: d9ef204cee226e052b579ed6fd9001bf947e3530
+SHA256: f444063ffb41d5c8a8d9a5014bbba8a1a6d57a2b1e0d5db9f44a89f1b25419a1
+SHA512: 6ad185b97d67a46811a28761a2173935224051d1da78724a28620fe4f11eab405b7c3eca611f53e8248411e7af9d68109d6f7e6547590caf12b9180d6b954647
 Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
 Name: PullOver X
 Author: Tsangbaby
@@ -76411,6 +76713,39 @@ Name: Flex
 Author: Joshua Wheeler & wkk
 icon: https://huayuarc.github.io/icon/flex.jpg
 
+Package: com.wkk.glasssuitex
+Architecture: iphoneos-arm64
+Version: 1.1-0
+Section: Tweaks
+Maintainer: wkk
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/iphoneos-arm64/com.wkk.glasssuitex_1.1-0_iphoneos-arm64_6b9611f938a6652501f618f70b11e0386519d4e029584afad4b2171ef5f9d1ed.deb
+Size: 396544
+MD5sum: 096a1c3392447eac1fd6440a28f15a5b
+SHA1: ebd1292c4793453fdfdec6edf5a23b0c25169aa2
+SHA256: 6b9611f938a6652501f618f70b11e0386519d4e029584afad4b2171ef5f9d1ed
+SHA512: 52e91991934bf3ae46f1ced6f36b1acb07d9317b84d3b829103bcec62d7e1346419fba9b3f65ccd88898c9bbc8ff34af62e2e135ecd91f705dfd904382044297
+Description: GlassSuiteX
+Name: GlassSuiteX
+Author: wkk
+
+Package: com.wkk.glasssuitex
+Architecture: iphoneos-arm64e
+Version: 1.1-0
+Section: Tweaks
+Maintainer: wkk
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/iphoneos-arm64e/com.wkk.glasssuitex_1.1-0_iphoneos-arm64e_1c00bebbd0e42b645bb26d88b7b9c5d232076117b11f50af911f1814d489eb0f.deb
+Size: 396016
+MD5sum: b01869989183267657eddc71958b7575
+SHA1: 7ba640e9c14ce1255acb1054434732d620ecd499
+SHA256: 1c00bebbd0e42b645bb26d88b7b9c5d232076117b11f50af911f1814d489eb0f
+SHA512: 559b3435bbd51ac57fade43e0e40bd3bc7aba1fea691393ca11f957a5fceab8fb85da1347cfb7f6f5dc0c9f52628399482bf435794c05c352164c45cae2ec6ed
+Description: GlassSuiteX
+Name: GlassSuiteX
+Author: wkk
+
 Package: com.wkk.screenfarewell
 Architecture: iphoneos-arm64
 Version: 1.0-3
@@ -77897,6 +78232,29 @@ Depiction: https://repo.zege.top/depictions/liquidglaze
 Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
 
 Package: com.zege.liquidglaze
+Architecture: iphoneos-arm64
+Version: 2.0.0-334+rootless
+Section: Tweaks
+Maintainer: 泽哥有道理
+Installed-Size: 14916
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Filename: debs/iphoneos-arm64/com.zege.liquidglaze_2.0.0-334+rootless_iphoneos-arm64_69de3d725306d972ea675d600c3f418ef99128aa7383eb18f7037546437bdc86.deb
+Size: 5466332
+MD5sum: ca111254c001752dee2a8d3f3c6020ca
+SHA1: 6a57c443a8ecdcc8b53aed81def852c93b1bf84d
+SHA256: 69de3d725306d972ea675d600c3f418ef99128aa7383eb18f7037546437bdc86
+SHA512: e572ecebd9b57bea430ae0425a36721c048edaea4fd8ad30cdb18c9f4b2164c18ac77402bc3920f78f5da9431b26dcb630e6a584d4661e235a738553b7568ef2
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
+Name: 液态琉璃 Liquid Glaze
+Author: 泽哥有道理
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+
+Package: com.zege.liquidglaze
 Architecture: iphoneos-arm64e
 Version: 2.0.0-150
 Section: Tweaks
@@ -78001,6 +78359,28 @@ Description: 液态琉璃 · 让整个 iOS 界面变成液态玻璃（自编版�
  已验证：iOS 17.0（roothide / Relaxin 越狱）
  支持系统：iOS 16.0–17.3.1
  本插件包名 com.zege.liquidglaze 与历史包为两个独立插件：装了旧包不会自动收到本线更新，需重新安装本包（安装时会提示替换旧包）。
+Name: 液态琉璃 Liquid Glaze
+Author: 泽哥有道理
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+
+Package: com.zege.liquidglaze
+Architecture: iphoneos-arm64e
+Version: 2.0.0-334
+Section: Tweaks
+Maintainer: 泽哥有道理
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Filename: debs/iphoneos-arm64e/com.zege.liquidglaze_2.0.0-334_iphoneos-arm64e_12d858049bb3ea09e7df24d08c8e686d482d6665a907d3e9ca64ad1b08411521.deb
+Size: 5455256
+MD5sum: 02da0a1fa6da90ccc4e5b284f4a5026b
+SHA1: 033231aa1e231ee84d3e12945852bf6c5777df83
+SHA256: 12d858049bb3ea09e7df24d08c8e686d482d6665a907d3e9ca64ad1b08411521
+SHA512: 0c611bea88b1ff7db02559f2a063117f0b88bd20c47f98b8c54a314310d07cdecbff9253dcd8803d96ff2be24aee2904ad2248ab1f1a8dfe2ff0829d81eecd73
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
 Name: 液态琉璃 Liquid Glaze
 Author: 泽哥有道理
 Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
