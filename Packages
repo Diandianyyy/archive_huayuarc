@@ -18798,6 +18798,42 @@ Name: Crane Drop Down
 Author: crctdd
 icon: https://huayuarc.github.io/icon/cranedd.jpg
 
+Package: com.crctdd.dasx
+Architecture: iphoneos-arm64
+Version: 0.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: debs/iphoneos-arm64/com.crctdd.dasx_0.0.3_iphoneos-arm64_2156b733e9ca5f22d7d55164f617ae974c32306a35b136a114e62a49475931b9.deb
+Size: 6816
+MD5sum: 0d0041f054395408dfa767564e77f87d
+SHA1: a415699aa65616011dee23a87ba7b2097a9ac78a
+SHA256: 2156b733e9ca5f22d7d55164f617ae974c32306a35b136a114e62a49475931b9
+SHA512: 68c62045ad4cef4a8a0195db654c94aff0908340163f240c45cba24880fe655a82b75000193e8822e551955ca86d021c7360a0043e4e177301548250b0cdeb8e
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Name: DasX
+Author: crctdd
+
+Package: com.crctdd.dasx
+Architecture: iphoneos-arm64e
+Version: 0.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 88
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: debs/iphoneos-arm64e/com.crctdd.dasx_0.0.3_iphoneos-arm64e_56dd063da58c73acd73b1b45a2e0b0cf4e5b6fce19f77a0b0dbd83ffa1af9247.deb
+Size: 5512
+MD5sum: 11716e527875b40acf931ad5364a39ed
+SHA1: c58a2f218af007e563d7aa0788f21fb013288133
+SHA256: 56dd063da58c73acd73b1b45a2e0b0cf4e5b6fce19f77a0b0dbd83ffa1af9247
+SHA512: afbf879a1435dc55c90d16ab01464336d19411c8868f62d91e7cad01fb884ed034b934ec4f2050f1c1d32c3213c3b0e5c0d6ca673bb055f40aa6b2a933da2937
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Name: DasX
+Author: crctdd
+
 Package: com.crctdd.disablecallpop
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -19292,6 +19328,24 @@ Author: crctdd
 icon: https://huayuarc.github.io/icon/memtrim.png
 
 Package: com.crctdd.memtrim
+Architecture: iphoneos-arm64
+Version: 0.0.8
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1204
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.crctdd.memtrim_0.0.8_iphoneos-arm64_4cd2b8ac9a38d7145fb10bfdac79aa214fa0473f0221aaa5fec64f1e5bbfeb79.deb
+Size: 89036
+MD5sum: 369e886617276ecc3baa61dde2bfae3f
+SHA1: 1248101d55417532b9dd4db108a5f1f776e17c53
+SHA256: 4cd2b8ac9a38d7145fb10bfdac79aa214fa0473f0221aaa5fec64f1e5bbfeb79
+SHA512: 8d7b98ff3eab011d0c61053603089680f184629bb91aa079aa86213b662dbfa4b78ae71a0683c0fc801a755803b33fa1038bf93009030841e1cc59c22e86e822
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Name: MemTrim
+Author: crctdd
+
+Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64e
 Version: 0.0.1
 Section: Tweaks
@@ -19347,6 +19401,24 @@ Description: 优化并释放部分运行内存。(支持iOS 15-17)
 Name: MemTrim
 Author: crctdd
 icon: https://huayuarc.github.io/icon/memtrim.png
+
+Package: com.crctdd.memtrim
+Architecture: iphoneos-arm64e
+Version: 0.0.8
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1184
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.crctdd.memtrim_0.0.8_iphoneos-arm64e_5111119c8d7c6cd6ff8b059d263568284ada13d8242091b8725c0bbdcd0d648f.deb
+Size: 86796
+MD5sum: db53452c1f67f80d02990cf66ab14317
+SHA1: 2894e71cd9fb3c7065bc4aae5df3200b81aae296
+SHA256: 5111119c8d7c6cd6ff8b059d263568284ada13d8242091b8725c0bbdcd0d648f
+SHA512: c5e568ed0c99ae99577e6ea23cfcb45aff687cbe2f05ad72d2f398784a14927872aee169541f820eadefba70c52bd672333a2f8ff055d92a18e182c28ed06883
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Name: MemTrim
+Author: crctdd
 
 Package: com.crctdd.mobileslideshowhook
 Architecture: iphoneos-arm64
@@ -24267,6 +24339,28 @@ MD5sum: 1dd8a0d87c55f079f2f6cbfa0ce3bc45
 SHA1: d68c024446e59e6b04dc1e8996a13aac6606eeaf
 SHA256: 9cc8cda3fd1934a6585e4c6452e15cec5848472f8b2cfc637c6783a267dc41f8
 SHA512: f6ca805e9c079629fc7be68282b23ac9509b37ec8d110438085e22c3c463efa5aa6a60e70681415d48b02c2d7b645577f84862845a72b5b3147efa0cc3660bcf
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 170924
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64e/com.fluoxetine.luros_1.0.7_iphoneos-arm64e_26f4ce5f5dd2b3be764c3553916700deb033285a463eed96d62ae5c505a7a0b4.deb
+Size: 31820192
+MD5sum: 618f4397662805b60fe2b504dfd37635
+SHA1: c3a5b9cde5ea0b2893b925c8a4267ad3a3a31f00
+SHA256: 26f4ce5f5dd2b3be764c3553916700deb033285a463eed96d62ae5c505a7a0b4
+SHA512: d5d7593616b0857c552f46b05f7023ce9ab7c302977cc357fe4bd6922ee5dd5cf6a555c9fe1b2021375465d589c33144e6b712cf0b1a781b2d22de1ed35af49f
 Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
  Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
 Name: Luros
@@ -35650,6 +35744,34 @@ SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.js
 Author: 季伯腾
 
 Package: com.jiboteng.weatherclock
+Architecture: iphoneos-arm64
+Version: 2.3.6
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1432
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jiboteng.weatherclock_2.3.6_iphoneos-arm64_2bb577b6d3a3b1ec953f66c4168a78b2f31967eea7830183d9bd9c898d6771d4.deb
+Size: 283032
+MD5sum: 9d953a6f962acf0478cb9f56a59a8880
+SHA1: 6a6b4455a306766e5e9aff29d22add7563389a98
+SHA256: 2bb577b6d3a3b1ec953f66c4168a78b2f31967eea7830183d9bd9c898d6771d4
+SHA512: 49d33be7fceb09f66b2f1f23e8a2be2f9a29ae882fe8472fa48f787179b9610fe72fef7f275990b0ca3b8a0775b477533ead085caa11bdf8fc20a73e4c4aeada
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Name: 时间卡片
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Author: 季伯腾
+
+Package: com.jiboteng.weatherclock
 Architecture: iphoneos-arm64e
 Version: 2.3.3
 Section: Tweaks
@@ -35717,6 +35839,34 @@ MD5sum: 0a31bf5f3a1feaf0c0f3bdc28434f416
 SHA1: cdb4d3fe0cc69d2930ac9d4db31833f85a440f52
 SHA256: a2ab386d02d8226223b2558818c11f9d5ed6436028b05f93de11645a9bd349e8
 SHA512: caaeaea04bc25a2595c89622dbb7f02a618e57b5e7a414af63ba0ab3553019b080631ee5339abf438b1719c7ba3818343a54afab24d8007593d76960f89bba58
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Name: 时间卡片
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Author: 季伯腾
+
+Package: com.jiboteng.weatherclock
+Architecture: iphoneos-arm64e
+Version: 2.3.6
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1432
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jiboteng.weatherclock_2.3.6_iphoneos-arm64e_ff18ace3a7f60628f967ae46675d1feca4a87aeefa9cb6f7894d5c03e3a492bf.deb
+Size: 282980
+MD5sum: ec4a7dbb752eecd68963af39095311bd
+SHA1: e7e58fdd710af13eb7d7e59cfdb51a178a84b4de
+SHA256: ff18ace3a7f60628f967ae46675d1feca4a87aeefa9cb6f7894d5c03e3a492bf
+SHA512: bb5ecedb14a065b00ae6f3c17e5e9bd58bd5014d3e404854c2d2557daefce55658229fe9dc57c76f0072a684f9cdad0661f3a4ad95adb176496a2a82db872382
 Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
   卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
   系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
@@ -38798,6 +38948,38 @@ SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
 Author: M哥
 
 Package: com.mg.pavo
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Section: Tweaks
+Maintainer: M哥
+Installed-Size: 4303
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.mg.pavo_1.0.7_iphoneos-arm64_98bfc34d22ca11ff50c527ff8ba3c3b89f655f19d7f0b0f5c0e7c499435a85b0.deb
+Size: 1672820
+MD5sum: 934ea4170dc12f89ee47b4bfedabba2e
+SHA1: 95c0e5e4a7337c0505a7c63bed22a097096dcef5
+SHA256: 98bfc34d22ca11ff50c527ff8ba3c3b89f655f19d7f0b0f5c0e7c499435a85b0
+SHA512: bf6a0b48bfff92c091071c2f20eb9434f9cbd8ea6a7367ccd7ec4b7e2abb65ee923e8864f8e91a293fa2e696157bd467722514bc03e74d68b499248ac0a1b003
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+
+Package: com.mg.pavo
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -38875,6 +39057,38 @@ MD5sum: 6d528dd6266539570d8413db8e60b8e1
 SHA1: 67efce46e3d7068617211173dc6cab698c7c7359
 SHA256: 2c5714047e2a23c2f818197e36abd4674f1a6670d80873f2a62ef1d64a023495
 SHA512: 6a308e7067f1f70a2cc09c03db8b91ff63be1ba30ea3b855d869917e10c0a001e9d287d6cbaae632247371fe45a0e990e5f5f16ab53ea095a06d6d1c4164de0d
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+
+Package: com.mg.pavo
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Section: Tweaks
+Maintainer: M哥
+Installed-Size: 4302
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.mg.pavo_1.0.7_iphoneos-arm64e_8e77a42401ff2ea1b53209576fa8262ec6e341a07582285bd27ce848fc27a29c.deb
+Size: 1676368
+MD5sum: d1870f3d2a455e7f73d612b7f519b057
+SHA1: c84fdb7d336d1bc35e69cdc4c7212228d476e03e
+SHA256: 8e77a42401ff2ea1b53209576fa8262ec6e341a07582285bd27ce848fc27a29c
+SHA512: 82eecc5abb9f1364d0bdcdb0dc425632481e67b68167d3cf85a55e055587885542610629a5b2039451358d60efe080e111cf4bf4b9a9f5767d49ca282933412a
 Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
  Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
  .
@@ -62664,6 +62878,25 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
 
 Package: com.sini921.kayokolite
 Architecture: iphoneos-arm64
+Version: 4.3.3-15
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 3128
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/iphoneos-arm64/com.sini921.kayokolite_4.3.3-15_iphoneos-arm64_87fdc1fff368fd67683f9d2436cca050406618a50b789aa783fabf4ef75b9142.deb
+Size: 803264
+MD5sum: bbde8b849a77200fc10758546bb4d9ab
+SHA1: 6605a33463554744148ae9bd860d2549f7fb5055
+SHA256: 87fdc1fff368fd67683f9d2436cca050406618a50b789aa783fabf4ef75b9142
+SHA512: a47eeea229c6f2df0ec0afe2348f7cd562f837ec3b370c42c2518c53b904f985458b2d78996f8604f9a32ee2a7cb318eb6637e38384b0235b9dc8f87ffb819ab
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Name: KayokoLite
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+
+Package: com.sini921.kayokolite
+Architecture: iphoneos-arm64
 Version: 4.3.3-2
 Section: Tweaks
 Maintainer: SINI
@@ -62751,6 +62984,25 @@ MD5sum: 300d5f2d6e09b14c38fa0502658641a1
 SHA1: 572d3b4e5f304b6b18e72740c72b03fa35ba03b2
 SHA256: 12d7fc728a1f717088b7de27aef30ae69c14ce78759abd218ab39964be45ae66
 SHA512: a3aca69fd046b6b082037479d2fed55bf4dd9eefe9ab3a7fc9f0cc31521842148781a8ecb8eaf503a03ddf13c50a3397d82b3ea17bdc6b6b94e13c0581a581df
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Name: KayokoLite
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+
+Package: com.sini921.kayokolite
+Architecture: iphoneos-arm64e
+Version: 4.3.3-15
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 3112
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/iphoneos-arm64e/com.sini921.kayokolite_4.3.3-15_iphoneos-arm64e_cf06191214b515496d305cdce814057752124989ca110c839019bed1bca546ce.deb
+Size: 806664
+MD5sum: 164015790ce59ace99cdb1d4819b2e6d
+SHA1: 2d2514a73e78e2dd7fc661105c6d5d4a1cc0b30c
+SHA256: cf06191214b515496d305cdce814057752124989ca110c839019bed1bca546ce
+SHA512: 3a61993f794b3444f8c0530462bbe031bd9f51256641d33590bf89cc6491d685b23bde72abfe6f17dab1bd12981dc4f4c234bc0b2ec8f793fed715a0bea304b2
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Name: KayokoLite
 Author: SINI
@@ -88632,6 +88884,36 @@ Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
 
 Package: local.jibo.batteryicon
+Architecture: iphoneos-arm64
+Version: 1.0.28
+Section: Tweaks
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/local.jibo.batteryicon_1.0.28_iphoneos-arm64_6de5d7b6e451d8e31eeefa631d3e1e9c07e76334f1d69b9b7cb8ba1e9099cfc4.deb
+Size: 162052
+MD5sum: 24ff141e59f98d6457ce9c11af094e30
+SHA1: 776a5a2421d1a05d22545f8dd1bd47bb2f1a137a
+SHA256: 6de5d7b6e451d8e31eeefa631d3e1e9c07e76334f1d69b9b7cb8ba1e9099cfc4
+SHA512: dc0a82345c832fc28968c1298cdcfd5c0f979f35053e52094a0ffab1ecb38504ae0c1bf9b4b708f89b0f7879719b064215eeae5ea03a87516bef43f343171c21
+Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方/心形/糖果/火麒麟 AK47/雷神 M4A1/幻神 M200/手枪·沙鹰/军铲），图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方/心形/糖果，外加穿越火线五款装备：火麒麟 AK47 红、雷神 M4A1 蓝、幻神 M200 金、手枪·沙鹰 钢、军铲 铜）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
+ · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 满电 100% 时图标闪一次高光
+ · 设置页可开关图形内百分比、切换系统默认字体、加数字细描边、步进+输入微调百分比位置、调节字号上限、开关充电动画与呼吸光并调速度、一键恢复默认，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Name: 季伯电池图标
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+
+Package: local.jibo.batteryicon
 Architecture: iphoneos-arm64e
 Version: 0.4.5
 Section: Tweaks
@@ -88729,6 +89011,36 @@ Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量
  · 不充电时只显示放大一号的百分比，整颗图形完全静止
  · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
  · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置、开关充电动画并调节速度，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Name: 季伯电池图标
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+
+Package: local.jibo.batteryicon
+Architecture: iphoneos-arm64e
+Version: 1.0.28
+Section: Tweaks
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/local.jibo.batteryicon_1.0.28_iphoneos-arm64e_f63a09a519e2e1135cdfb4f12d33393f6677739bbba639413a2f78b3135fa024.deb
+Size: 161984
+MD5sum: 94def7b83df4bed3d937d0a0ee058d0d
+SHA1: 48cf0d4cfde3830f8183fb572ffb853225f06152
+SHA256: f63a09a519e2e1135cdfb4f12d33393f6677739bbba639413a2f78b3135fa024
+SHA512: 68f01f43cde9f09e75b5339b019612c63b168d7cf85db7de1daca2d5694a66eacffa6c6b11814dcbb732a790cd069fbf479dc653087c499924606dc9842a4e0f
+Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方/心形/糖果/火麒麟 AK47/雷神 M4A1/幻神 M200/手枪·沙鹰/军铲），图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方/心形/糖果，外加穿越火线五款装备：火麒麟 AK47 红、雷神 M4A1 蓝、幻神 M200 金、手枪·沙鹰 钢、军铲 铜）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
+ · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 满电 100% 时图标闪一次高光
+ · 设置页可开关图形内百分比、切换系统默认字体、加数字细描边、步进+输入微调百分比位置、调节字号上限、开关充电动画与呼吸光并调速度、一键恢复默认，并提供微信赞助码与 QQ 交流群入口
  .
  说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
 Name: 季伯电池图标
