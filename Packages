@@ -21219,6 +21219,30 @@ Name: HomeBackRing
 Author: 大飞鱼
 
 Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64
+Version: 4.5
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1448
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.dafeiyu.homebackring_4.5_iphoneos-arm64_1f1bc75f8698d7b65a79ef71f2e84a8a08c5f4046a782739c346286fc5a9d69e.deb
+Size: 462180
+MD5sum: 7a22d09123b4532788dfa8d600d1d43d
+SHA1: d8e16c9a8503c238dbfa518a1c4e11e678c940a1
+SHA256: 1f1bc75f8698d7b65a79ef71f2e84a8a08c5f4046a782739c346286fc5a9d69e
+SHA512: dfa8d9f1b1ac4958a14ee8aa948fd559440f95c4a6a88fddb66789588198e6906f0713880cdaf8583e664f9470d5e5d302c5894aad754d0ed147be97f40e54e4
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Name: HomeBackRing Home 键
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64e
 Version: 3.19
 Section: Tweaks
@@ -21242,6 +21266,72 @@ Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
  架构：dylib 双架构 arm64 + arm64e。
  日志：/var/mobile/Library/Preferences/com.dafeiyu.homebackring.log（可随时删除）
 Name: HomeBackRing
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64e
+Version: 4.5
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1448
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.dafeiyu.homebackring_4.5_iphoneos-arm64e_e77131d0da2e5b4d45a629637b46d6a50e0fee32980a7d123bbc29a1d5061235.deb
+Size: 461948
+MD5sum: 450b4592882b86d1cee404552a26f5eb
+SHA1: 2fce03dd14f47fbf0ec473b6981babab80c3b128
+SHA256: e77131d0da2e5b4d45a629637b46d6a50e0fee32980a7d123bbc29a1d5061235
+SHA512: 9aa23188bb61c22754fd1f866b082ceffc940950935196fb7e66505ac5f201f247963bbd4352d24a8483fd140cb84cb3b40c7eb0daa4e9dd9d08f6cc7f837505
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Name: HomeBackRing Home 键
+Author: 大飞鱼
+
+Package: com.dafeiyu.keybar
+Architecture: iphoneos-arm64
+Version: 2.0.24
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 776
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.dafeiyu.keybar_2.0.24_iphoneos-arm64_7c71abba1c7905ac079b00d4aed43e3552ab4c8fa3f78df19dbae1e5cbf53165.deb
+Size: 113360
+MD5sum: ef2ea2b62eb18ab1d5ec8c2b73e6a2e4
+SHA1: 173d65d50608c98d65c9902b9a6fe54518cf4ebc
+SHA256: 7c71abba1c7905ac079b00d4aed43e3552ab4c8fa3f78df19dbae1e5cbf53165
+SHA512: c38d6288263c3fb7407664ab7e59f49752c1ec903eb335d7d0e96c437967d23ae497667adcf46a1715e1a5d110ac94c0768c1f25e3f0cc7b33e5f1177d41fb70
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Name: KeyBar 键盘栏
+Author: 大飞鱼
+
+Package: com.dafeiyu.keybar
+Architecture: iphoneos-arm64e
+Version: 2.0.24
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 776
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.dafeiyu.keybar_2.0.24_iphoneos-arm64e_731cd7795470584ab922c4639df6e54276306f13c4b02355da40cfdbe2e77e07.deb
+Size: 113588
+MD5sum: fce66192e18abda5bedc4f656cd6ea37
+SHA1: ca871a3a9db01fbfeead8928add5642b5d46dc65
+SHA256: 731cd7795470584ab922c4639df6e54276306f13c4b02355da40cfdbe2e77e07
+SHA512: 5a251f4246b8869c56391b60eba1ddc943547449c5c3398f848a25425773034b6ac410592b7c0c7ca6b15a57b9928211695d974bc9b4ccbbfa2f87838464372f
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Name: KeyBar 键盘栏
 Author: 大飞鱼
 
 Package: com.dangkhoa.hotspotpro
@@ -28435,6 +28525,42 @@ Description: 仅供学习交流，请在 24 小时内自觉删除。
 Name: DYYY
 Author: huami
 Icon: https://Mieing.Github.io/repo/file/TikTok.png
+
+Package: com.huami.tiebanative
+Architecture: iphoneos-arm64
+Version: 0.1.1
+Section: Tweaks
+Maintainer: huami
+Installed-Size: 304
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.huami.tiebanative_0.1.1_iphoneos-arm64_ecf6ea9d2186d174bbd780c3807c4a6c69f1d0424d8e62816b6ad50c68255fe6.deb
+Size: 42744
+MD5sum: d4da76387ab1b1fec5f837993e01e97b
+SHA1: 7916ee1d364cf1e57775e4077ed6121a2661731e
+SHA256: ecf6ea9d2186d174bbd780c3807c4a6c69f1d0424d8e62816b6ad50c68255fe6
+SHA512: c98d29855b1942634c8653566bbb823a314298096a7f2f29332bd862c553e5336db7a5b98d71534223c2b90aa1bcdb980664e868ffd9fdf825edc77d3d744bf0
+Homepage: https://github.com/huami1314/TiebaNative
+Description: 百度贴吧插件。iOS 26 及以上用系统的液态玻璃，各系统去除开屏和各处广告。
+Name: 百度贴吧插件
+Author: huami
+
+Package: com.huami.tiebanative
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Section: Tweaks
+Maintainer: huami
+Installed-Size: 304
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.huami.tiebanative_0.1.1_iphoneos-arm64e_0bbe8cd872e6d749851867507f211bd4966eaf9e3945b1a2e9e4261993405b32.deb
+Size: 42784
+MD5sum: b91a7d0599cc9e81d19fb4e141b264e8
+SHA1: 717688e1e067e8cfe6c4eec074d92f7fe5ed6221
+SHA256: 0bbe8cd872e6d749851867507f211bd4966eaf9e3945b1a2e9e4261993405b32
+SHA512: 3a794df62365d197490d2021cd723a23bd119ec5f29b7ac2f94a8376d08050e2aeb8f937cd5c051026e2883329dca8ff48cccc30261a35930b7650207fad7218
+Homepage: https://github.com/huami1314/TiebaNative
+Description: 百度贴吧插件。iOS 26 及以上用系统的液态玻璃，各系统去除开屏和各处广告。
+Name: 百度贴吧插件
+Author: huami
 
 Package: com.huami.wcpulse
 Architecture: iphoneos-arm64
@@ -48544,6 +48670,42 @@ Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
 
 Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64
+Version: 4.22
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1088
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.netskao.batterycycletime_4.22_iphoneos-arm64_ceaf8ff468ab6c1f445ad091058fbb0498da3ceec22949882deccec6469237f9.deb
+Size: 206384
+MD5sum: 4bad552c37463401acced2d1ae285d21
+SHA1: 9c2238420691ae7f056dcb106f519e9293bdfabe
+SHA256: ceaf8ff468ab6c1f445ad091058fbb0498da3ceec22949882deccec6469237f9
+SHA512: b992433c13f1e3ed8135d38b24c715054865c217ee5ec01cf952ce7a01ce852f2ff9387df1c7f29cdd1ea3315e9d70a8a2e49a0661d94791062a1801c267ea8e
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Name: 电池周期
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64
+Version: 4.23
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1088
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.netskao.batterycycletime_4.23_iphoneos-arm64_58e5312be4dccc3e7bd34fb33cf040ef0fecba583a9daaaa030f68de9ec744a8.deb
+Size: 207512
+MD5sum: f335db18d0fd21ee13268971e2e2d965
+SHA1: 137c48c45267509e186b292c1da3bd0be81fb9a5
+SHA256: 58e5312be4dccc3e7bd34fb33cf040ef0fecba583a9daaaa030f68de9ec744a8
+SHA512: ea0dc4b89963341672637ef1d4ee0dfbd45cb1c245cc256694ced5344221fe14c92a04597f8f654a0d2be577462a7ae8dfb2e750f6b7c28bc5001a8af57d8095
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Name: 电池周期
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
 Architecture: iphoneos-arm64e
 Version: 0.2.2-4
 Section: Tweaks
@@ -48634,6 +48796,42 @@ Description: 记下你拔掉充电器以后亮屏多久、息屏多久、哪个�
 Name: 电池周期
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64e
+Version: 4.22+roothide
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1088
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.netskao.batterycycletime_4.22+roothide_iphoneos-arm64e_910d9ecc1742c9433679014391e1e087594fff2fe369131037842b299f071ec7.deb
+Size: 207036
+MD5sum: 4b37e8ba145762300a75c452ea3df8cc
+SHA1: d78289b5178d28595ac2d0657d9e7f6d9218c683
+SHA256: 910d9ecc1742c9433679014391e1e087594fff2fe369131037842b299f071ec7
+SHA512: 04449942112e01fd635d6e20be51eea0cbc0a7799fd983b686c1d41f192dcda1545fe9a5d9e5908d581be7e456ef1c394876a7108b13d1f121cadb8ac4e9a345
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Name: 电池周期
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64e
+Version: 4.23+roothide
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1088
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.netskao.batterycycletime_4.23+roothide_iphoneos-arm64e_2afddf5c69880e2daf9c92ae1422eb15b232d6d8752b7ff72617eabdf493c7bd.deb
+Size: 207572
+MD5sum: 4a0946452326b6815822379d5995ab95
+SHA1: 6e4d7bbd38de7eb100c6b62e43ec898d9c389d8d
+SHA256: 2afddf5c69880e2daf9c92ae1422eb15b232d6d8752b7ff72617eabdf493c7bd
+SHA512: 1e0c5c5481d16100941b2eac786392a0d36c36f0eae783d2cd863c5cf5d9d2668eddccdd997a86506e294361ba632cee8d372ba66ae769b832d5e43f18d5accf
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Name: 电池周期
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
 
 Package: com.netskao.ccbadgeclear
 Architecture: iphoneos-arm64
@@ -83783,6 +83981,38 @@ Description: Download and keep local DEB packages in Sileo.
 Name: Doleo
 Author: Junhong
 icon: https://huayuarc.github.io/icon/doleo.png
+
+Package: im.mjh.duolingofocus
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 212
+Filename: debs/iphoneos-arm64/im.mjh.duolingofocus_1.0.0_iphoneos-arm64_ba4ffccf89e67a3c7e60a47e0fb8f97706cd605ea8bd7ae9c5ede33d608b138d.deb
+Size: 18532
+MD5sum: 090824402ac9d246ad5e6dd5af1e938f
+SHA1: e7a9537bf819fafdcf80fa218dc9e2650be7315a
+SHA256: ba4ffccf89e67a3c7e60a47e0fb8f97706cd605ea8bd7ae9c5ede33d608b138d
+SHA512: bc4be940fa0653c99362c9ae9ce6571a515e3c357d11a5247755e49e5adeffcae05714540f9c10961eab62550317050281ff8cdaa709ebf45b5bb19dcdfb9cfb
+Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
+Name: 多邻国专注
+Author: Junhong
+
+Package: im.mjh.duolingofocus
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 212
+Filename: debs/iphoneos-arm64e/im.mjh.duolingofocus_1.0.0_iphoneos-arm64e_811fa508f31cbbe554ed95712fdc410e3dfd14a3106a613f19e0ead7f75a21c6.deb
+Size: 18492
+MD5sum: 1863bab76153f1f4c74267e813e345b3
+SHA1: 724eb668452f9926a391b6b5f266159ba560ac7c
+SHA256: 811fa508f31cbbe554ed95712fdc410e3dfd14a3106a613f19e0ead7f75a21c6
+SHA512: 8d607604fe8b40d313f6687788f527a9bc6f21f9940641c5d547183c431cb164c62351282b51744199421fe884485e83a059b8c7b59c957959c6d597afc4a663
+Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
+Name: 多邻国专注
+Author: Junhong
 
 Package: im.mjh.fakenotify
 Architecture: iphoneos-arm64
