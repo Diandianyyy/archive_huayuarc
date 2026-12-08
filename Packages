@@ -6531,6 +6531,23 @@ Author: Banana
 icon: https://huayuarc.github.io/icon/ipadkeyboard.png
 
 Package: com.banana.ipadkeyboard
+Architecture: iphoneos-arm64
+Version: 0.1.4
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 716
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.banana.ipadkeyboard_0.1.4_iphoneos-arm64_3543d9e047733e94944e0f49057382228bd82ac8b5880f4c55677d888f96bcfa.deb
+Size: 106296
+MD5sum: 08d8564bcf01ae8cc2297bde5cbc31a9
+SHA1: c0d1dd8168647e154d34da770267b7b8da8aa8d1
+SHA256: 3543d9e047733e94944e0f49057382228bd82ac8b5880f4c55677d888f96bcfa
+SHA512: b866b8766c7b8848293ac57632bf419165fa0451875fc67d7e14f2094bb133aa1fa1043752eee164f939e37ab8855d120389ffd1169914d96fbe66d7c7fe02b2
+Description: 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools, menu or horizontal scrolling, compatible third-party bottom toolbars, and number/symbol flicks on supported Apple layouts (iOS 15-17).
+Name: FlickBar
+Author: Banana
+
+Package: com.banana.ipadkeyboard
 Architecture: iphoneos-arm64e
 Version: 0.1.2
 Section: Tweaks
@@ -6547,6 +6564,23 @@ Description: 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输
 Name: FlickBar
 Author: Banana
 icon: https://huayuarc.github.io/icon/ipadkeyboard.png
+
+Package: com.banana.ipadkeyboard
+Architecture: iphoneos-arm64e
+Version: 0.1.4
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 716
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.banana.ipadkeyboard_0.1.4_iphoneos-arm64e_e014ce6cb1ca56a3ead61e47a9051c7af122a61fc9af365598f50f7908f63a01.deb
+Size: 106300
+MD5sum: d0557ed45caf7768693401be45f9b2e5
+SHA1: bd44b330d84ac85bb108e992e09ef636d9ac4cde
+SHA256: e014ce6cb1ca56a3ead61e47a9051c7af122a61fc9af365598f50f7908f63a01
+SHA512: d0fbfd182741044a4412ca80a9bc1d1064fbd13ee31f84acae4eeaa18d538a7f30a017c8a33d77a7fa00c62a16ee48e2daead45d07293239c8778292b5130b05
+Description: 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools, menu or horizontal scrolling, compatible third-party bottom toolbars, and number/symbol flicks on supported Apple layouts (iOS 15-17).
+Name: FlickBar
+Author: Banana
 
 Package: com.banana.trollpadex
 Architecture: iphoneos-arm64
@@ -22603,6 +22637,26 @@ Name: insulation
 Author: be-huge & doimty
 
 Package: com.doimty.insulation
+Architecture: iphoneos-arm64
+Version: 0.1.43.5
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 920
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/iphoneos-arm64/com.doimty.insulation_0.1.43.5_iphoneos-arm64_e5f9657da1de2fc97dc1895eebf93594ab51a62bb5d6edac1ea58e5ef601b780.deb
+Size: 107024
+MD5sum: 399d7bfa3e8b92d2be9ff0f0078ea7ce
+SHA1: 70ef157a2079a33e31c9755042248778faa9ac06
+SHA256: e5f9657da1de2fc97dc1895eebf93594ab51a62bb5d6edac1ea58e5ef601b780
+SHA512: 59ac493a3be5ed834ca28fc2bedc6aec8bf0c6ed854bf545da0192f3ae45300c26042b1e3e40f53c41b07d173baff927f17453c8f74f90744febe13ab60673fc
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
+Package: com.doimty.insulation
 Architecture: iphoneos-arm64e
 Version: 0.1.43.3
 Section: Tweaks
@@ -22618,6 +22672,26 @@ MD5sum: 9113a3a797246f96e8c5e823f273d5df
 SHA1: fef9b277efac8f23112278165b2f4f2d3d1f7c95
 SHA256: 5586731e1a4a7dc85a278897867243415449a41f8a000415e4001abb9d6be033
 SHA512: 27bcfe3bdd0758c2389b45c1817e642c3a47c34d6a9e412334c7bbeaedc24ac62622b242145361e7df08f15dc9c20216d50b0f528dc55d5d876a6ded0dd8567b
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 0.1.43.5
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 916
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/iphoneos-arm64e/com.doimty.insulation_0.1.43.5_iphoneos-arm64e_9ea72bf4b86ae3e994b75f2a136c4731c7ff07045fa68b4e67c0bd4d5f553179.deb
+Size: 104048
+MD5sum: cc5063cedf0442b16eaf6ff084a2f47c
+SHA1: b81160ae5eab30b60fd7eecb78c740f35ac9e763
+SHA256: 9ea72bf4b86ae3e994b75f2a136c4731c7ff07045fa68b4e67c0bd4d5f553179
+SHA512: e72d0695efa9cd1930861398ff7102b1e55bf8b6902bf6341e21caf5194e8bbe75b4016db9999947a37d36dbc09389fbd1cf50f0b9505a8855cf5d89bf9fa057
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Name: insulation
 Author: be-huge & doimty
@@ -22640,6 +22714,23 @@ Name: NR Manager
 Author: doimty
 
 Package: com.doimty.nrmanager
+Architecture: iphoneos-arm64
+Version: 2.0.9
+Section: Control Center (Modules)
+Maintainer: doimty
+Installed-Size: 1548
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.doimty.nrmanager_2.0.9_iphoneos-arm64_14e4cebaf485c6aa2f84b1fae13af0ee794fa141558e80f0cefe585ff53976ca.deb
+Size: 229212
+MD5sum: 3554b955b73af090cdaf825c4d00a932
+SHA1: 90cbe3356b8fb3b2cd849c3de00b553d7a455d97
+SHA256: 14e4cebaf485c6aa2f84b1fae13af0ee794fa141558e80f0cefe585ff53976ca
+SHA512: 1b13b412635e6aa779638d81b2b59ea2d7304aed22b1cf3d3edc709a790a78ead6c796e58fbfd27e3114315caec5a53ebbb50b6f03f88f354908883c387297c7
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Name: NR Manager
+Author: doimty
+
+Package: com.doimty.nrmanager
 Architecture: iphoneos-arm64e
 Version: 2.0.6
 Section: Control Center (Modules)
@@ -22652,6 +22743,23 @@ MD5sum: 00336016706d2179f98e2f21f8294b2a
 SHA1: 5b007bb47de98f96c355eb81b2f1f163dce96bfc
 SHA256: 40071a481c6e89037690637e8d36f2cc2860905a00b0a83ffad976803854c9d3
 SHA512: c28c4ea7497483d77ebb49515fe396516a3559020f14a507a0130b53b08c6b2fe6cd0d54feaa28c8d2671ddb3e8707ccea228084f93e1f9c0e223af8a0522841
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Name: NR Manager
+Author: doimty
+
+Package: com.doimty.nrmanager
+Architecture: iphoneos-arm64e
+Version: 2.0.9
+Section: Control Center (Modules)
+Maintainer: doimty
+Installed-Size: 1548
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.doimty.nrmanager_2.0.9_iphoneos-arm64e_b02f49f4420e7a8df401a2521bd4dd896b1ca7afa543e7b715c5f38cbc5b61bb.deb
+Size: 236768
+MD5sum: 9c18b88638e8491d6950713b84ca0f5c
+SHA1: c49b88b0a9ef63b71339e7e7b7dd795ea9b424d4
+SHA256: b02f49f4420e7a8df401a2521bd4dd896b1ca7afa543e7b715c5f38cbc5b61bb
+SHA512: 60f265503bd613e94ed9f447aa7399ffb2eb7548bf1caff9e8d011483df3c2abefdc0ac614312d5c44be77c32f74d0e10c9e797d37ab351520e6eed11d210600
 Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
 Name: NR Manager
 Author: doimty
@@ -36776,6 +36884,24 @@ Author: JKClub
 Icon: https://repo.susubaby.cn/icons/ojbkclub.png
 
 Package: com.jkclub.app
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Section: Utilities
+Maintainer: JKClub
+Installed-Size: 2420
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jkclub.app_1.0.8_iphoneos-arm64_7291838e31ff8ed670460f3ed6a793a12243263df806157bb31cd660ce8aa58e.deb
+Size: 1191792
+MD5sum: 93758456c5b94e4e91f413b66c6408df
+SHA1: 6e34161eeefd77ff6708f1a6af86c199e380df08
+SHA256: 7291838e31ff8ed670460f3ed6a793a12243263df806157bb31cd660ce8aa58e
+SHA512: b3842fb4fcdf48120fa125d683ac7ce7ad0f93e229b0fcb2eaca4f37ce6ca112ded1ef4df02c333b0097db2bd54f76d94a6bcbb74af3b0696bb68b85074424cb
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+
+Package: com.jkclub.app
 Architecture: iphoneos-arm64e
 Version: 1.0.5
 Section: Tweaks
@@ -36824,6 +36950,24 @@ MD5sum: f1f0bcfa3aa60d46d3511bc49b0f2e78
 SHA1: b5c8158dee25a6838dde97fcf16467e6cd6190e3
 SHA256: 56122e123ed557e071a7a3a30c1066b5e71e81bfda5bd92f8cea1240c6875148
 SHA512: 4e9a7316065cdbfb3daff4d093f6b78ff18f72cdc911700f69a59bd52f38c1f4ededc111b9805db5a0da9410633d2d42ad05e5654574560bcc6c85a33d0795da
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+
+Package: com.jkclub.app
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: Utilities
+Maintainer: JKClub
+Installed-Size: 2420
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jkclub.app_1.0.8_iphoneos-arm64e_6c7ed825eb5f0308da7f3c6f9476d4d0fb7da2d8a6632d8364893e73c9e5009a.deb
+Size: 1190412
+MD5sum: e53bee6c4cf4e22a773724523fa388a9
+SHA1: 7132f4ca8eb69a37dab0a4e0ac507bc91d8e8574
+SHA256: 6c7ed825eb5f0308da7f3c6f9476d4d0fb7da2d8a6632d8364893e73c9e5009a
+SHA512: 99e69f726cf6a7f0fb43cd7fcfe1b74c1f81027fe95b2ff5cc3c7f63dc2842472e3aea8ce7e3d5086b95bc8629f9c0c82ff56d041030a322c4595aaa829c3ede
 Description: Private device-bound package library for iOS 15 and later.
 Name: JKClub
 Author: JKClub
@@ -49071,6 +49215,24 @@ Author: Ntonia
 Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
 
 Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64
+Version: 5.01
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.netskao.batterycycletime_5.01_iphoneos-arm64_d83d30322f25d7ead6b78ba8d9fe1579da347cf740656f39f01aef72f04f6179.deb
+Size: 303932
+MD5sum: e71ccbf53cbedf554ed4a3595ba03014
+SHA1: feffac7ad6edcfa0d58f51d33fbd2c7304d10cf6
+SHA256: d83d30322f25d7ead6b78ba8d9fe1579da347cf740656f39f01aef72f04f6179
+SHA512: 6e7cd2febdd53b297afe50578f32a5ea3a17a605d4f023fe438aae22243c515cb1a5c5f9a7ac0e2893a490d0fed8b54dca9d21f067293c37af36a715d8ea9e71
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Name: 电池周期
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
 Architecture: iphoneos-arm64e
 Version: 0.2.2-4
 Section: Tweaks
@@ -49193,6 +49355,24 @@ MD5sum: 4a0946452326b6815822379d5995ab95
 SHA1: 6e4d7bbd38de7eb100c6b62e43ec898d9c389d8d
 SHA256: 2afddf5c69880e2daf9c92ae1422eb15b232d6d8752b7ff72617eabdf493c7bd
 SHA512: 1e0c5c5481d16100941b2eac786392a0d36c36f0eae783d2cd863c5cf5d9d2668eddccdd997a86506e294361ba632cee8d372ba66ae769b832d5e43f18d5accf
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Name: 电池周期
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.netskao.batterycycletime
+Architecture: iphoneos-arm64e
+Version: 5.01+roothide
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.netskao.batterycycletime_5.01+roothide_iphoneos-arm64e_34dd4580aaff05cd06c9a2258a3c1a92ad3d2aa789f8ea9b875c54e66f53610f.deb
+Size: 303124
+MD5sum: 97c24f76f85ceabcd92bd817a1c8451f
+SHA1: 9325b06359854115a085a81c52ea13228803df48
+SHA256: 34dd4580aaff05cd06c9a2258a3c1a92ad3d2aa789f8ea9b875c54e66f53610f
+SHA512: 793117b03155a38313659b2132bf7365ba4197f9f64c5e70f874caa521816a18a83bcc13535a058a9a3f2aaf11f61cda2602512c1b98dc48f43d7bbc993bbf1b
 Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
 Name: 电池周期
 Author: Ntonia
@@ -87320,6 +87500,23 @@ Name: Flashlight18
 Author: Banana
 
 Package: iya.banana.flashlight18
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 816
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/iya.banana.flashlight18_1.0.1_iphoneos-arm64_f18c56852084c84cf6e639203ffa49b5fb6d59ceb6557018ee4be0dc7c6da568.deb
+Size: 99512
+MD5sum: 0abe0ff786f08a886b57d60cc7cd5f63
+SHA1: fd1a1278f58b807f10450d82e15ca42fcd76ab0c
+SHA256: f18c56852084c84cf6e639203ffa49b5fb6d59ceb6557018ee4be0dc7c6da568
+SHA512: aab5b232025df52e20aeeed6792a938d0b64d14ad05bd58588043e9b23a82f37a8b240c1da74c6a9d5ee964417282448825d7668c32b6eed58c67d43f522b2b9
+Description: ios18 风格手电筒控制，带来顺滑调光与已适配机型的光束宽度调节。iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Name: Flashlight18
+Author: Banana
+
+Package: iya.banana.flashlight18
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -87333,6 +87530,23 @@ SHA1: 9ea9371339823cb7451f8abe991530955313e185
 SHA256: 52049bdaae57a792672c87c9a75efdd70a8d76d981b91d72cbee738efdfa4a24
 SHA512: 3f137e556f0658fdd18e14a58f4c8fd30bb138dc1ac8808428f5c6b2957b35dc3c230d3ae94cb30f7444ff75ca88ef55716384138916c5062b47fe95656e70cc
 Description: iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Name: Flashlight18
+Author: Banana
+
+Package: iya.banana.flashlight18
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 816
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/iya.banana.flashlight18_1.0.1_iphoneos-arm64e_22fab7f764ebbad70473d1f6c57f8524413b1ee448b879e504688a8de5378456.deb
+Size: 99280
+MD5sum: 72d87c59d81bd13253e30410d278e9dd
+SHA1: 3a71d72da4fbcbe3c7a96bda905bd949e87bb968
+SHA256: 22fab7f764ebbad70473d1f6c57f8524413b1ee448b879e504688a8de5378456
+SHA512: 04516cb619c3547f12152ac24facedef4c296d514ac09d28649f797dc3595de0c5423c65661963663e7ab151d1ce0f73b75404dd2258d7fc25e0acff36dffb0c
+Description: ios18 风格手电筒控制，带来顺滑调光与已适配机型的光束宽度调节。iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
 Name: Flashlight18
 Author: Banana
 
