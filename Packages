@@ -21745,6 +21745,52 @@ Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘�
 Name: KeyBar 键盘栏
 Author: 大飞鱼
 
+Package: com.dafeiyu.tapbackm
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1500
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.dafeiyu.tapbackm_1.0_iphoneos-arm64_cce4d45bf46b18e8813775e65f2fb0e1108c97f4fd85ec78b496c6c2c578cc5c.deb
+Size: 447832
+MD5sum: a4be9cb71af60eb814f878cc3a9287e0
+SHA1: c8b0191c844b0d6a4a13e3d10496c32ebb883389
+SHA256: cce4d45bf46b18e8813775e65f2fb0e1108c97f4fd85ec78b496c6c2c578cc5c
+SHA512: 3bef94eb9fbc3f8372d732b13ad31be2eca3af0c3ba46a3bc728f2ccb6d5e245357c3385324c6a7d8c926b39125a5eaa7e773e8f559a1e02a6e004226d5d6863
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 按压、固态 Home 轻触（实验）、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Name: Tapback-M
+Author: 大飞鱼
+
+Package: com.dafeiyu.tapbackm
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1500
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.dafeiyu.tapbackm_1.0_iphoneos-arm64e_492d27f87f73c87de7e0e91609fee3183a2ff7f09dcaab375af73b465b26ff76.deb
+Size: 447708
+MD5sum: 4ab0ff93485c25cfc243b015323f63e8
+SHA1: d6aba9f4ee72f2ddb485e92867448a6bfb1a00a1
+SHA256: 492d27f87f73c87de7e0e91609fee3183a2ff7f09dcaab375af73b465b26ff76
+SHA512: 5a5103d8e1fc322ae4ae8d754b9e2327a721a2bdef2b21dee40aae89296f65e71e54ac05b4f4bd4e74d2c2a689e30c64502c9191c5845df7065d83cdd6caa04f
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 按压、固态 Home 轻触（实验）、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Name: Tapback-M
+Author: 大飞鱼
+
 Package: com.dangkhoa.hotspotpro
 Architecture: iphoneos-arm64
 Version: 0.6.9
@@ -35570,6 +35616,25 @@ Name: SwapMem
 Author: gavin & Banana
 
 Package: com.iyaway.swapmem
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1080
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Filename: debs/iphoneos-arm64/com.iyaway.swapmem_1.1.1_iphoneos-arm64_aa6ce5c26aa11fe70415dc555c94ce24a682fe12e38c4db68de985265529d988.deb
+Size: 172508
+MD5sum: 20f847ee9ab955dcd3ee3497c09fc067
+SHA1: 1b8a2056cc0b393cf23ee2eb58791f832e143cfb
+SHA256: aa6ce5c26aa11fe70415dc555c94ce24a682fe12e38c4db68de985265529d988
+SHA512: 096bd3fc16c0c05104d0b417ed658486013effea8cf70654fc11c0c03ba5b22cd9b93360442b0bf9a01f2341d2099cf5a6b37102a8a0ffab634d93e845eca995
+Description: Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Name: SwapMem
+Author: gavin & Banana
+
+Package: com.iyaway.swapmem
 Architecture: iphoneos-arm64e
 Version: 1.1.0
 Section: Tweaks
@@ -35585,6 +35650,25 @@ SHA1: f10fe0cef294a84daba2cf99435e61641b3be2af
 SHA256: 2022bb9e1414d58064e33f870b8c340ec0cc3b593fc650fe72bfbbf2d5c0418a
 SHA512: 71d6f1837d6d4e90fd5e83353760738ffe41e30e56c4c023be13a8d635de807489be5dfbe52b0f0e307410b3ecc6d1b99982960413241817ee55910602f673b9
 Description: 自动或手动调整 swap 与冻结策略，并恢复App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Name: SwapMem
+Author: gavin & Banana
+
+Package: com.iyaway.swapmem
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1080
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Filename: debs/iphoneos-arm64e/com.iyaway.swapmem_1.1.1_iphoneos-arm64e_72048a44a91978669a561198b8bfa8fd0ef1d45fc1485cf504d4b73ec500a6a1.deb
+Size: 171908
+MD5sum: ed6255b10186dbfa1637ba25525de38f
+SHA1: ca52f8888adb71abeee47d028fbe3224bce7272c
+SHA256: 72048a44a91978669a561198b8bfa8fd0ef1d45fc1485cf504d4b73ec500a6a1
+SHA512: a1eb67b7411ec3aa698de7130f18d1e5a41d7f49c86becca9e0e41876384a6f672aff4886fae551a3fcb8de1cde286976be7a1d949ab30dd8de1c507ab338865
+Description: Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
 Name: SwapMem
 Author: gavin & Banana
 
@@ -54212,6 +54296,27 @@ Author: qq391160
 Icon: https://qq391160.github.io/repo/icons/thermal.png
 
 Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64
+Version: 2.1.2
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Installed-Size: 4444
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Filename: debs/iphoneos-arm64/com.qq391160.cpucore_2.1.2_iphoneos-arm64_00deccc3412c659fe8012b01e6328664bff908e3d31546c46c30178beca43f11.deb
+Size: 684184
+MD5sum: 37928ccad8461722645ca767cf289e1e
+SHA1: 5d046dea6f117d6c2e91f78ce5590eaa9aab7280
+SHA256: 00deccc3412c659fe8012b01e6328664bff908e3d31546c46c30178beca43f11
+SHA512: 17116a710fdf2a47912685539a03db66bef7af949c4ac842bc0866a513c7c07737b8a95726da8ea0b8c1339e7ff580be00d7f8d1afd290a7c9c4c06f9f402754
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
 Architecture: iphoneos-arm64e
 Version: 1.4.81
 Priority: optional
@@ -54781,6 +54886,27 @@ MD5sum: 1672d0a7fb2c987cf29a7acdc0c4fb93
 SHA1: c48da18f3f5861b9466095f00ceebd58c63ec4fd
 SHA256: 640389d59265706f592f7526efaa87b2f9a438604ab757e67f1e5a5c28ff007b
 SHA512: 8efaedce5c886bf85689a35dfa24edb6904e194f71055bbff2db460c382e0b9f51bc161181b46d329351726be8b473d65266677b1314078e50b67ce02b47a0e4
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64e
+Version: 2.1.2
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Installed-Size: 4716
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Filename: debs/iphoneos-arm64e/com.qq391160.cpucore_2.1.2_iphoneos-arm64e_93115412eac8a57c2be17b5a5ea3155b0dafcfbb8bdf07d6397ab289a6f5dbe1.deb
+Size: 749524
+MD5sum: 02b9f56502f27f0ed194907fe3c00989
+SHA1: fa023a6618929b91add787837e91f50ba1685e9e
+SHA256: 93115412eac8a57c2be17b5a5ea3155b0dafcfbb8bdf07d6397ab289a6f5dbe1
+SHA512: 655d060cbdf48de0afa521435fbfbe661bae779a125acb232877084b614e979836f1ebc48ae09925549b482c4d45c3311f4761bbf87adf80269cc69172f7e2dc
 Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
 Name: CPU智能温控(iOS16/17)
 Author: qq391160
@@ -75250,6 +75376,25 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3192
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.tsangbaby.galaxy_1.1.0_iphoneos-arm64_b22b9d6213d0917ad01080364e559839737a595c84868df1a67c0bfd8fffa772.deb
+Size: 772184
+MD5sum: 8f8c58fd29bdad83bd2dc631f03b2db9
+SHA1: 37e07e553a53b8ad9e879d3ed0ef6988871dc8f9
+SHA256: b22b9d6213d0917ad01080364e559839737a595c84868df1a67c0bfd8fffa772
+SHA512: ceaf87831310823c7a8360d6cd6cf11002d6d1f9a294a09774eb39deba74a5fa4dce404aa1ccf3eb6c2ca43e62158ab71895849ba7d0d0b2d24ce24877be3dd9
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.2.3
 Section: Tweaks
@@ -75433,6 +75578,25 @@ MD5sum: 944942aa2dc674d273ab4a9d485dd003
 SHA1: d825af59008b431a87003f87a4a83c7f552bf316
 SHA256: a29acbc3811f51c992cd19d8bd17182898b9f0eb9a2e1277f1c194fba8b6f1cd
 SHA512: 7c00f06b5a2e8cb5bf2ec665dcc7e7ddbd401abeede560e8b075eceae2cd0dc0e3c5b60bebd8cb64757d59c0ea89e0018ed9f05d9a2eeb3ff76efa9722a9c114
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3192
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.tsangbaby.galaxy_1.1.0_iphoneos-arm64e_89a3f7bbccb4fac6e521669608573ac017431e02556558deeff616ab2a23888e.deb
+Size: 772260
+MD5sum: 6524bda85ffdd01cd3f15489dd0c581f
+SHA1: 2cc5f4b929df7408fcfb805be926275ecffeea73
+SHA256: 89a3f7bbccb4fac6e521669608573ac017431e02556558deeff616ab2a23888e
+SHA512: 1bb54680e0aa0481497451bc20d28b1c6842539ecf18fb9cd133af433afc3942a988439c92107bc087230dafea6377b4a869c181bb3a9f5c375529404e48fbd0
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
@@ -77020,6 +77184,41 @@ Description: 神奇的交互动画
 Name: SpringAnimation
 Author: Tsangbaby
 icon: https://huayuarc.github.io/icon/springanimation.jpg
+
+Package: com.tsangbaby.springdance
+Architecture: iphoneos-arm64
+Version: 2.3.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 301
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.tsangbaby.springdance_2.3.0_iphoneos-arm64_7a1ba31a0b679e807290963dfae93af09e9401f35eef91c0ea6cd1a22937dc27.deb
+Size: 110128
+MD5sum: 4e03c4513b4c020022ed56428ef923a2
+SHA1: 63f17955ed728c96b0e026ee6cb0ac01cbd260ed
+SHA256: 7a1ba31a0b679e807290963dfae93af09e9401f35eef91c0ea6cd1a22937dc27
+SHA512: 137e7211f1ca01bffb81e34fba019f024181cd4adfd9fbfa4dce7099f23b920927906ef28bb927d4633f5ddb806c75bff9a1862ac0b5e0bfa390165266852fad
+Description: 主屏蹦迪：让主屏图标站起来跳舞、打篮球。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Author: Tsangbaby
+Name: SpringDance
+
+Package: com.tsangbaby.springdance
+Architecture: iphoneos-arm64e
+Version: 2.3.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.tsangbaby.springdance_2.3.0_iphoneos-arm64e_441241408ba2424b68f595cd99826cb63dc33e0c00c16ebd2c0f283f7712f41d.deb
+Size: 110240
+MD5sum: 6adb028504a1fab47c70078c93656010
+SHA1: 6a911dcbb7877592712899e7b20a820365f3bd5e
+SHA256: 441241408ba2424b68f595cd99826cb63dc33e0c00c16ebd2c0f283f7712f41d
+SHA512: 62bbef9a3660db77b69104d2c015b15f6aa208f5d4ce240158631ea09b5af5057158e10a91ca881fa03328810fe2f7241053770e908af2506d685bc0ebe849b5
+Description: 主屏蹦迪：让主屏图标站起来跳舞、打篮球。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Name: SpringDance
+Author: Tsangbaby
 
 Package: com.tsangbaby.stayput
 Architecture: iphoneos-arm64
@@ -79556,6 +79755,23 @@ Author: xx
 Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
 
 Package: com.xx.supervolume
+Architecture: iphoneos-arm64
+Version: 0.1.15
+Section: Tweaks
+Maintainer: xx
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.xx.supervolume_0.1.15_iphoneos-arm64_191b052e4fd69f2419565a85c05741150a54882e8ebad400498826a353f2ba1f.deb
+Size: 108816
+MD5sum: 922fdd3d2e175a0cc101db27898bde1f
+SHA1: 7d5898f9bf57b88894954a83e6c488cba29e3992
+SHA256: 191b052e4fd69f2419565a85c05741150a54882e8ebad400498826a353f2ba1f
+SHA512: 8e73ee48f05aaf588a30f58bda7975c0655ddc5afd542bd5088a94139564bcd8b0b626cee8bd528424c95d560e9b8e2091f6a4eae942bd034d83e9c21297cfe9
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Name: 多路音频控制
+Author: xx
+Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+
+Package: com.xx.supervolume
 Architecture: iphoneos-arm64e
 Version: 0.1.12
 Section: Tweaks
@@ -79567,6 +79783,23 @@ MD5sum: 895e6cc9b49b079316dea65c9ee2b521
 SHA1: 2ddb99d94a1cbdbcd09e0f0c3e6dbab66fd1ba98
 SHA256: 65df2e9857e32c548fca901b9ae55abe384f912751cb1b2c50840242e53646f8
 SHA512: a7e834f3d2f09218b76046b704fd7c540dbeecc5f68e96a88102c38047a55272d1e50403f9594751c879e7ce421d2f0463cce0d2665facf96fa2eb1e629f0ba1
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Name: 多路音频控制
+Author: xx
+Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+
+Package: com.xx.supervolume
+Architecture: iphoneos-arm64e
+Version: 0.1.15
+Section: Tweaks
+Maintainer: xx
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.xx.supervolume_0.1.15_iphoneos-arm64e_60219b97944af620d627f9de26a30b2edd411ad927802650d4486f544890ff23.deb
+Size: 109324
+MD5sum: 284bf6c997861d71a85575323c39d730
+SHA1: 595b4739f6554ffa6a1e34d25ec1140cc2008c16
+SHA256: 60219b97944af620d627f9de26a30b2edd411ad927802650d4486f544890ff23
+SHA512: 05ae54783b383856268047841b901c27dc03bbba70420f70eb9bfb2ca1f4f0a1f927c50023bd50484dc6a749e27fe5aa1a027e0c28a517eee04bcfe5b9ea2de2
 Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
 Name: 多路音频控制
 Author: xx
@@ -81727,6 +81960,26 @@ SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 
 Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64
+Version: 1.5.7
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1888
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64/com.zhuifeng.dateinfo_1.5.7_iphoneos-arm64_67f847dcf73da80e7856626557dc44d686b37084ad8edb7c9f907954b6032242.deb
+Size: 301848
+MD5sum: 9f980132226c604c32221d4c1b93581b
+SHA1: 576340baf35d9fc94f46d4d5fb4a8e37655d2504
+SHA256: 67f847dcf73da80e7856626557dc44d686b37084ad8edb7c9f907954b6032242
+SHA512: cda953fc76bc9fcdc82a1e9441f12aad24ad48577eaa24a2bb94d6e995914d1136f6650515f6f8c5b81f5689f90a5f9259907c62153538651d2e1a200db81af2
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
 Architecture: iphoneos-arm64e
 Version: 1.3.10
 Section: Tweaks
@@ -81955,6 +82208,26 @@ MD5sum: 95ffcbe2ffdacedee5a3d050e7867297
 SHA1: 406d337ef9d6cb2bf2df24a29646e6f83c184b81
 SHA256: b1daa2969de34b61e1837d93c92b2c248de917b81cd6b4a7ef2eecb8aecb0b0c
 SHA512: 7dc658b3fe781292c4b0caac72cccbf19c7bad65cba9a10b6d3d38a1b33be912b9141d2dcb2378f9198bbeb0420bc57ee4acf45946a6b3bd3d69b9571359dae0
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.5.7
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1888
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.zhuifeng.dateinfo_1.5.7_iphoneos-arm64e_cedbd17ff377ec7bd8a52b5c90139aa9459c2d32acf4c5a60646d6aafd17bd8b.deb
+Size: 301476
+MD5sum: 07f0d9c09106c259c3b1d4cbd9d27acc
+SHA1: af50f4242b4c1ebf763facb21d0baf620761f771
+SHA256: cedbd17ff377ec7bd8a52b5c90139aa9459c2d32acf4c5a60646d6aafd17bd8b
+SHA512: 082d963f4c72a37ab02586cfb61a0dbb94177221a6c2a82ee58d1de2bbcf6c5271c31da04027e1176111b53de0ca29a481c33ffe68114a39b3fad0f7dda82298
 Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
 Name: 快捷时间胶囊
 Author: zhuifeng
