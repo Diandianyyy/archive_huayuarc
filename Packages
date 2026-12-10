@@ -7892,6 +7892,42 @@ SileoDepiction: https://brkr1.github.io/repo/depictions/com.brkr1.tweaks.betterc
 icon: https://huayuarc.github.io/icon/betterccvpn.png
 
 Package: com.brkr1.tweaks.betterccvpn
+Architecture: iphoneos-arm64
+Version: 3.0
+Section: Tweaks
+Maintainer: Ntonia
+Installed-Size: 556
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.brkr1.tweaks.betterccvpn_3.0_iphoneos-arm64_cbabc538a6a128c1c4d06696567a97cb724431f5464e361a203bab29a87e774f.deb
+Size: 212316
+MD5sum: bc5e314b917631a44f66aa2fac882a5f
+SHA1: c6493608be480b512684b8cf8f704d39ec21ef5f
+SHA256: cbabc538a6a128c1c4d06696567a97cb724431f5464e361a203bab29a87e774f
+SHA512: a4aa2e96ed1b6000ff88fd5dca9c37bbef2fb5ca9551456403899133ddc3e2067f00681e5fb3a72585d02e47e2567ef70e081d0218d4ad1ceba7a5f29509e300
+Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
+Name: VPN切换
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+
+Package: com.brkr1.tweaks.betterccvpn
+Architecture: iphoneos-arm64
+Version: 3.6
+Section: Tweaks
+Maintainer: Ntonia
+Installed-Size: 696
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.brkr1.tweaks.betterccvpn_3.6_iphoneos-arm64_bfa2b922bfd383cc7fadff0a7c1cc5bd31a9097bd6e73fb71a2be239ca911fb0.deb
+Size: 214308
+MD5sum: 607e9c1a002b29b904b4bacc2459c320
+SHA1: d8f70ab8493da829f2d102b21c0825791ae25a07
+SHA256: bfa2b922bfd383cc7fadff0a7c1cc5bd31a9097bd6e73fb71a2be239ca911fb0
+SHA512: ad21522290959e4bb3527254391724c7f25bc02b026047e707365dcfa85676a6b8f1e39fa244c7138211e4dd26df249462e67b01b51b0c3b1b7725f84f734c65
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Name: VPN切换
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+
+Package: com.brkr1.tweaks.betterccvpn
 Architecture: iphoneos-arm64e
 Version: 0.1
 Section: Tweaks
@@ -7909,6 +7945,42 @@ Author: brkr1
 Depiction: https://brkr1.github.io/repo/depictions/com.brkr1.tweaks.betterccvpn/depiction.json
 SileoDepiction: https://brkr1.github.io/repo/depictions/com.brkr1.tweaks.betterccvpn/depiction.json
 icon: https://huayuarc.github.io/icon/betterccvpn.png
+
+Package: com.brkr1.tweaks.betterccvpn
+Architecture: iphoneos-arm64e
+Version: 3.0
+Section: Tweaks
+Maintainer: Ntonia
+Installed-Size: 556
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.brkr1.tweaks.betterccvpn_3.0_iphoneos-arm64e_ce210d1adc290789fe26f1ac276fe7933eb939afb3d39d8c42245bcef0eeb9f6.deb
+Size: 212304
+MD5sum: 2868595c0da158e0d885f9c44e8281c8
+SHA1: 91bca1fa7c8bde72b7ef2a9327d85503b035a67b
+SHA256: ce210d1adc290789fe26f1ac276fe7933eb939afb3d39d8c42245bcef0eeb9f6
+SHA512: d4f8709ba6a8088cf94c577436b126c45c63922d0151e21ba89b00dfd8de0d622adc23cbb90c51c545b6620f4cc0a4703579b294e1d93cfc5a7dba213938b313
+Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
+Name: VPN切换
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+
+Package: com.brkr1.tweaks.betterccvpn
+Architecture: iphoneos-arm64e
+Version: 3.6
+Section: Tweaks
+Maintainer: Ntonia
+Installed-Size: 696
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.brkr1.tweaks.betterccvpn_3.6_iphoneos-arm64e_f1eabc3b52d88ef4b3438386cdf4566c36217adf037542f02d36734c5a686504.deb
+Size: 214084
+MD5sum: 6fee1df6811cee952a66aa37f270c653
+SHA1: fb03fbb5bb47281471a509c59bbfaf9adf4e05d6
+SHA256: f1eabc3b52d88ef4b3438386cdf4566c36217adf037542f02d36734c5a686504
+SHA512: bb3ce6ef20a21428e0996a9051a32f92cb73c63a2fd2e00cabca0823cea19c0c1d8ce3b0817db216c89abf3bc3de35e93ac09e421ee01cce7252f9e3df910efb
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Name: VPN切换
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
 
 Package: com.bsnh.touch3ddeblur
 Architecture: iphoneos-arm64
@@ -18885,6 +18957,25 @@ icon: https://huayuarc.github.io/icon/ChoicyIcon@3x.png
 
 Package: com.crctdd.choicy-whitelist
 Architecture: iphoneos-arm64e
+Version: 1.5.4-13
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1388
+Depends: mobilesubstrate, com.opa334.altlist (>= 1.0.4), preferenceloader
+Conflicts: com.opa334.choicy, com.crctdd.choicy-patch
+Replaces: com.opa334.choicy, com.crctdd.choicy-patch
+Filename: debs/iphoneos-arm64e/com.crctdd.choicy-whitelist_1.5.4-13_iphoneos-arm64e_ee8aa5248a10fb8845eee91cba2185e8fd1008088578b3c5a27805ce1a49c105.deb
+Size: 221776
+MD5sum: 24a2f792ed574e4d5834c5ae4a361ab8
+SHA1: 34e91cac88abe4fc322f33407f8b8aadbdab8d72
+SHA256: ee8aa5248a10fb8845eee91cba2185e8fd1008088578b3c5a27805ce1a49c105
+SHA512: ef03eaef47595ead7ee040c21de0712e39bf24b58ab4c98b3207d6558ed955a9400232babeef7d166eecc5d113b01b5d22f8eabc6048d9b39ed1b551a4ae8d45
+Description: Choicy白名单 (支持iOS 15-17 roothide)
+Name: Choicy-Whitelist
+Author: crctdd
+
+Package: com.crctdd.choicy-whitelist
+Architecture: iphoneos-arm64e
 Version: 1.5.4-4
 Section: Tweaks
 Maintainer: crctdd
@@ -20991,6 +21082,40 @@ Name: SurgeCTL
 Author: RrrankkK
 Icon: https://huayuarc.github.io/icon/surgectl.png
 
+Package: com.crctdd.tailscale-zh
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 300
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.crctdd.tailscale-zh_0.0.1_iphoneos-arm64_27be7dbe9b6b7170b16bd5b99e034ec049ef4a6f32924c3cfe07fef95b18565c.deb
+Size: 34504
+MD5sum: b6de5762f59c687701738955c01f359f
+SHA1: d9236b8362a18f804018cbde4ef0b906ba3d5a92
+SHA256: 27be7dbe9b6b7170b16bd5b99e034ec049ef4a6f32924c3cfe07fef95b18565c
+SHA512: 1d8a8df57ae0a5df3440bd9fcf156ad711fe1eaffba8945c4e56bad6aeaa642d9a0ea07b26126a68bca787f763b54a3395dd693e8c56a1822557c2b9082e6003
+Description: Tailscale简体中文补丁
+Name: Tailscale-zh
+Author: crctdd
+
+Package: com.crctdd.tailscale-zh
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 300
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.crctdd.tailscale-zh_0.0.1_iphoneos-arm64e_f86e63cc2b331d8427d50eebd8c8f5d68386f9df00e77639a54929fc103bca45.deb
+Size: 34520
+MD5sum: 9e134202f45bd92969805979f3099bc9
+SHA1: c032825811f57fac2d2e385759c3b640a36ee831
+SHA256: f86e63cc2b331d8427d50eebd8c8f5d68386f9df00e77639a54929fc103bca45
+SHA512: 559c390e85e4d7721fd3694d6ad98f3bdcc2f721073a72ef2a26708bdba342da7981b342ebff863e234b23bd0668354db66f25877d3f927f2a98f5882dc1d060
+Description: Tailscale简体中文补丁
+Name: Tailscale-zh
+Author: crctdd
+
 Package: com.crctdd.taplink
 Architecture: iphoneos-arm64
 Version: 0.0.6
@@ -22649,6 +22774,23 @@ Author: doimty
 icon: https://huayuarc.github.io/icon/fiona.png
 
 Package: com.doimty.fiona
+Architecture: iphoneos-arm64
+Version: 0.4-4
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.doimty.fiona_0.4-4_iphoneos-arm64_4323ed900695c07cf0782269a082399929ce3481e7eb6f5306541eab24344cf2.deb
+Size: 5268
+MD5sum: 0c5e8cb11145c5f3f52185cd435bc884
+SHA1: 6357e67e8b23a43c573fde67c72ae7f5e1930fb8
+SHA256: 4323ed900695c07cf0782269a082399929ce3481e7eb6f5306541eab24344cf2
+SHA512: e298a34cac6322225340717ba885cbdc6a00a32698c45689f4389e54851340f0deb5fc90d748b287b0ecb1d7bf9fca6a7e7d24f1c818ccb72de007717ba4da2a
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Name: Fiona
+Author: doimty
+
+Package: com.doimty.fiona
 Architecture: iphoneos-arm64e
 Version: 0.2
 Section: Tweaks
@@ -22683,6 +22825,23 @@ Description: 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭�
 Name: Fiona
 Author: doimty
 icon: https://huayuarc.github.io/icon/fiona.png
+
+Package: com.doimty.fiona
+Architecture: iphoneos-arm64e
+Version: 0.4-4
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.doimty.fiona_0.4-4_iphoneos-arm64e_688283ca27ed13b4975f37f2f7f16bf72d7a17e28886370ba65432ccb85b63d3.deb
+Size: 5208
+MD5sum: 507105c66287c10769dbe2f979e99e46
+SHA1: 0bf20259b945a3afb9f0a59f93980fdc443d49a0
+SHA256: 688283ca27ed13b4975f37f2f7f16bf72d7a17e28886370ba65432ccb85b63d3
+SHA512: d17dd882e8dd8c60ec25355001a7fd5af664ea87371fd3688c7f9b95912e50fa9a2114e02db5454a52d0a89fede676b08206880b7b59e0c18694bbbb3a6bda8f
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Name: Fiona
+Author: doimty
 
 Package: com.doimty.insulation
 Architecture: iphoneos-arm64
@@ -22725,6 +22884,26 @@ Name: insulation
 Author: be-huge & doimty
 
 Package: com.doimty.insulation
+Architecture: iphoneos-arm64
+Version: 0.1.43.6
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 936
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/iphoneos-arm64/com.doimty.insulation_0.1.43.6_iphoneos-arm64_e10c75c446319373f6529853ebabc8048367126f30144541828ec0dfae608b13.deb
+Size: 107232
+MD5sum: 71973511cabceaa334ffc26255f9f185
+SHA1: 79e39de15540773fa588edfa76c7cbe0cc6b5db8
+SHA256: e10c75c446319373f6529853ebabc8048367126f30144541828ec0dfae608b13
+SHA512: f736b34917b8e42fb6d95e369557e21ec90900105a8e2933098df32f64ae323f4ac96fb72ab07da3d3b123a350a2c01b363aa3fe386949fd15317f33b07d715e
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
+Package: com.doimty.insulation
 Architecture: iphoneos-arm64e
 Version: 0.1.43.3
 Section: Tweaks
@@ -22760,6 +22939,26 @@ MD5sum: cc5063cedf0442b16eaf6ff084a2f47c
 SHA1: b81160ae5eab30b60fd7eecb78c740f35ac9e763
 SHA256: 9ea72bf4b86ae3e994b75f2a136c4731c7ff07045fa68b4e67c0bd4d5f553179
 SHA512: e72d0695efa9cd1930861398ff7102b1e55bf8b6902bf6341e21caf5194e8bbe75b4016db9999947a37d36dbc09389fbd1cf50f0b9505a8855cf5d89bf9fa057
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 0.1.43.6
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 916
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/iphoneos-arm64e/com.doimty.insulation_0.1.43.6_iphoneos-arm64e_2059c521e179b0a9732d9f1cd553b52f2bec5b155f11534060c9b96b2a91bad2.deb
+Size: 104744
+MD5sum: 5da7f2b903f58b46e96a55ced61b6daa
+SHA1: 2cf084b60ea18ce9b74a8b486058867a9af2989b
+SHA256: 2059c521e179b0a9732d9f1cd553b52f2bec5b155f11534060c9b96b2a91bad2
+SHA512: 4d2707e913aed6488ce1cceeff1b815b7390a42ec42c22d0c651afd8ff736761ecfdc95dfa4af491d3e8bf0b5d57c4218c7ae8b934689f1999b7e63bab7ad3ca
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Name: insulation
 Author: be-huge & doimty
@@ -29157,6 +29356,38 @@ Name: 屏蔽王者荣耀ACE安全检测
 Author: Huayuarc
 Icon: https://huayuarc.github.io/icon/wzry.jpg
 
+Package: com.huayuarc.airplanelowpower
+Architecture: iphoneos-arm64
+Version: 0.1.1
+Section: Tweaks
+Maintainer: Huayuarc
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.huayuarc.airplanelowpower_0.1.1_iphoneos-arm64_67609431b1b8573b186f8336c25cf49947ac2ef4f11e8845cc14859b1afe07e6.deb
+Size: 10744
+MD5sum: acda0a598833aa4efd35a2c54aa3db6d
+SHA1: 65eb73b85fcfc57503bb17a829cdd0aec4107e44
+SHA256: 67609431b1b8573b186f8336c25cf49947ac2ef4f11e8845cc14859b1afe07e6
+SHA512: 8b7a7633ad5570978e008138f05aa86451e6928f7b7d9dbde323725bbb4ed274d1ffcee480fb8e9b30fe6c1d6d3b1f9bdff1ebeab70b70ba91289f880de6cc9d
+Description: 开启飞行模式时自动打开低电量模式。
+Name: 飞行模式低电量
+Author: Huayuarc
+
+Package: com.huayuarc.airplanelowpower
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Section: Tweaks
+Maintainer: Huayuarc
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.huayuarc.airplanelowpower_0.1.1_iphoneos-arm64e_35988687ee68343f5703f58255393543e0cf4dea42745e673a3b257dd9ae1587.deb
+Size: 8352
+MD5sum: 770dae18d6fb43e81961cbb42a037d87
+SHA1: 7ed34052e8975226cf092203e252a1d2c0bc55f4
+SHA256: 35988687ee68343f5703f58255393543e0cf4dea42745e673a3b257dd9ae1587
+SHA512: eb50d28552ab63faaea9fe6d13eadada86024888b5c610749f77bd251cdc68a5a4f10647075dff0140278640cfbcdf2eeb1710b0131954e6e32155b967055f64
+Description: 开启飞行模式时自动打开低电量模式。
+Name: 飞行模式低电量
+Author: Huayuarc
+
 Package: com.huayuarc.bdtbnoads
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -35318,6 +35549,44 @@ Description: A filmstrip video scrubber in the Photos playback interface.启用�
 Name: FrameViewer
 Author: iyaway
 icon: https://huayuarc.github.io/icon/FrameViewer.png
+
+Package: com.iyaway.swapmem
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1048
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Filename: debs/iphoneos-arm64/com.iyaway.swapmem_1.1.0_iphoneos-arm64_9809fb1760038b2e45c1b728160bee7c2e086a72c2cba4dd0d4b4fa1b5550b2f.deb
+Size: 163072
+MD5sum: e047ba8cd03fab37ed6de094de8f2fe6
+SHA1: e74089d025cfb8de4b9662268731d7e10b265ded
+SHA256: 9809fb1760038b2e45c1b728160bee7c2e086a72c2cba4dd0d4b4fa1b5550b2f
+SHA512: 33c8a2dc25dc6547ce5f6ac3945c047191cfc51c1896cd0ab81040f2f78f08b28e32076437c61e519db21b6b263d622290634cb94a5ae23c450b7b6ea0004639
+Description: 自动或手动调整 swap 与冻结策略，并恢复App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Name: SwapMem
+Author: gavin & Banana
+
+Package: com.iyaway.swapmem
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1048
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Filename: debs/iphoneos-arm64e/com.iyaway.swapmem_1.1.0_iphoneos-arm64e_2022bb9e1414d58064e33f870b8c340ec0cc3b593fc650fe72bfbbf2d5c0418a.deb
+Size: 163192
+MD5sum: dcb6068f9b5e392e6a47496594714b98
+SHA1: f10fe0cef294a84daba2cf99435e61641b3be2af
+SHA256: 2022bb9e1414d58064e33f870b8c340ec0cc3b593fc650fe72bfbbf2d5c0418a
+SHA512: 71d6f1837d6d4e90fd5e83353760738ffe41e30e56c4c023be13a8d635de807489be5dfbe52b0f0e307410b3ecc6d1b99982960413241817ee55910602f673b9
+Description: 自动或手动调整 swap 与冻结策略，并恢复App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Name: SwapMem
+Author: gavin & Banana
 
 Package: com.jaysuen.artmotion
 Architecture: iphoneos-arm64
@@ -80667,6 +80936,24 @@ Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.sp
 Author: ZengNiu
 
 Package: com.zengniu.splitview
+Architecture: iphoneos-arm64
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 6766
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.zengniu.splitview_5.4.8_iphoneos-arm64_a5bc4d1eab69984438534a561c0e62f807e3cba778c6c0f7ba8f8ee999e44d1f.deb
+Size: 1506092
+MD5sum: 9f9cabd2f0d6f36af6888bfb0c6c6e5e
+SHA1: dfbd4c3d7bd9e3234966d649e9d82a084171099d
+SHA256: a5bc4d1eab69984438534a561c0e62f807e3cba778c6c0f7ba8f8ee999e44d1f
+SHA512: 1fce9071846877da10ab50418f6746f196f8503f7a065b8516aa09c3c9868221ccdbb85a41f07db514fce5c06d3bdad9c4b5a428ed7f607bf2e2508a62f7371c
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+
+Package: com.zengniu.splitview
 Architecture: iphoneos-arm64e
 Version: 0.7.130
 Section: Tweaks
@@ -80854,6 +81141,24 @@ Section: Tweaks
 Maintainer: ZengNiu
 Installed-Size: 3437
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.zengniu.splitview_5.4.8_iphoneos-arm64e_7f1981b2f3565b3c628662f212349b214af3a7bd1fe91fdc3bd657b057dd6f96.deb
+Size: 964820
+MD5sum: e4dec092db4113257ac4191be0968ada
+SHA1: 75f9c3d08704a6d115ceecba21f7d31aabec79c2
+SHA256: 7f1981b2f3565b3c628662f212349b214af3a7bd1fe91fdc3bd657b057dd6f96
+SHA512: 13c81e79f0350e492601f9f529dd2c7f6ffddc4cd7ffd88575ba27aa1ad0ca093f5fc1ae8332cfb74d7e43cbb0b6f82b051d13e2b8efea893184bb8e8471be26
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+
+Package: com.zengniu.splitview
+Architecture: iphoneos-arm64e
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 3437
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
 Filename: debs/iphoneos-arm64e/com.zengniu.splitview_5.4.8_iphoneos-arm64e_8509ee15b45f44f8a1fcf1aa746ff2a76993506c12d5915c3e957852decdcb45.deb
 Size: 965024
 MD5sum: 203a14533bc13d3524ff63df4e180544
@@ -80958,6 +81263,26 @@ MD5sum: 3e193b67528826eba5fa4462723ab6eb
 SHA1: 790219349f4e2ca218cf8c74c04e14c0b0744cca
 SHA256: 1eab930066e87ff4edb3bf0beeaee51cead2f642be23f79293f84a15a18a54cc
 SHA512: 40c55d0ab71b113b6b26aedfbaff4f7399bfd434dc753bd6948cf5130b52df7fb2ade27073c54153314b4e81680b1d2e103abf888f7cbf7793c2a684c28b9bbd
+Description: Experimental live app windows with Home Screen icon gestures and basic docking.
+Name: 曾牛分屏 iOS 15 专用版
+Author: ZengNiu
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Depiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/index.html
+SileoDepiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/depiction.json
+
+Package: com.zengniu.splitview.compat
+Architecture: iphoneos-arm64
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Conflicts: com.zengniu.splitview
+Filename: debs/iphoneos-arm64/com.zengniu.splitview.compat_5.4.8_iphoneos-arm64_7df50dc829b06621a3128c3a17e0ef1b95085bba49cc1f5b0d5bd025b52f340d.deb
+Size: 1782980
+MD5sum: 23f3d14fa19a77e0a0e7d567b319f180
+SHA1: 68ff08e9b6dc586c96984b33907dd3891edd511b
+SHA256: 7df50dc829b06621a3128c3a17e0ef1b95085bba49cc1f5b0d5bd025b52f340d
+SHA512: f8c20fa3f14a63a20cd14f5638d76fa46e944288370ea2a52f1e4d5c618a50b4b06a796dd808baa84d78feb144d76338dadc90368e58b104d9e4b70913fdc1ca
 Description: Experimental live app windows with Home Screen icon gestures and basic docking.
 Name: 曾牛分屏 iOS 15 专用版
 Author: ZengNiu
@@ -81078,6 +81403,26 @@ MD5sum: 201736cc62e38216ddf87b413376e0df
 SHA1: 39e2f8000addada5db57982a76365a88c211b0e1
 SHA256: 0e7f2f699b4f1c731fee1246fea189eaef6a7dc64fe96d13669c7436fb5e598c
 SHA512: 816c48a45ceccfbd9654c74bda34e0daf9bce0a2b00b472a014d5d4f8a95f7c5e8f655502c7cb5eef5df354112f42e2d095d6db47b0f9d0c5f52c2ba7fc6d685
+Description: Experimental live app windows with Home Screen icon gestures and basic docking.
+Name: 曾牛分屏 iOS 15 专用版
+Author: ZengNiu
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Depiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/index.html
+SileoDepiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/depiction.json
+
+Package: com.zengniu.splitview.compat
+Architecture: iphoneos-arm64e
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Conflicts: com.zengniu.splitview
+Filename: debs/iphoneos-arm64e/com.zengniu.splitview.compat_5.4.8_iphoneos-arm64e_3327790192a61e78edd7768e82090be3c86ee85b9c3bf0c7fc4fe4456ae46c2b.deb
+Size: 1788532
+MD5sum: 0ccd197c789253fc8da7b09106ba798d
+SHA1: f05457ac489bfea362c6a1d53f9329d9d4d0c781
+SHA256: 3327790192a61e78edd7768e82090be3c86ee85b9c3bf0c7fc4fe4456ae46c2b
+SHA512: 5db6eac8322e93bf0b95a15ec84f1da8127d4606c5dd2d53843570e3ce27fddaa8c38f537b7d7eaa8197964f8e39a745bc270b4207960bac2e7c7c7e265f7e9e
 Description: Experimental live app windows with Home Screen icon gestures and basic docking.
 Name: 曾牛分屏 iOS 15 专用版
 Author: ZengNiu
@@ -81362,6 +81707,26 @@ SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 
 Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64
+Version: 1.5.6
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1688
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64/com.zhuifeng.dateinfo_1.5.6_iphoneos-arm64_6c713fcab7e2a7963b70f285cca161ba9dfb9cefae7d349a4a29d64aa7fdd8a7.deb
+Size: 284684
+MD5sum: 981ded926c7f4624432c1156e3866b27
+SHA1: fa996f4d59b5745c8c4d4889effe8cb9b11dd4a0
+SHA256: 6c713fcab7e2a7963b70f285cca161ba9dfb9cefae7d349a4a29d64aa7fdd8a7
+SHA512: 9109db0030df3eada96942e33d90058b7fc808757a32d0ac7e367eabf4b63c82a255a0ac0a498791ce0308e27726d5f969b1ac0c2ab10f72126357a8fdd32faf
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
 Architecture: iphoneos-arm64e
 Version: 1.3.10
 Section: Tweaks
@@ -81570,6 +81935,26 @@ MD5sum: ce1b14cb99f066c25661c6b790418292
 SHA1: 171593e56e0cbd1f747209193100e06295e17225
 SHA256: 67eed02eb8c0b46c8ece93ab08a23618203a54fdddf2ec8a4c282f235a7befb1
 SHA512: 77b6c1f888e3d1aed9d15287fc027b3fba34e0d65321e672befb2d48f043ac783a89f93044322fc42b801b37ebf0ec197d25f27b00b25c92c197c9aba2d39488
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.5.6
+Section: Tweaks
+Maintainer: zhuifeng
+Installed-Size: 1688
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.zhuifeng.dateinfo_1.5.6_iphoneos-arm64e_b1daa2969de34b61e1837d93c92b2c248de917b81cd6b4a7ef2eecb8aecb0b0c.deb
+Size: 284564
+MD5sum: 95ffcbe2ffdacedee5a3d050e7867297
+SHA1: 406d337ef9d6cb2bf2df24a29646e6f83c184b81
+SHA256: b1daa2969de34b61e1837d93c92b2c248de917b81cd6b4a7ef2eecb8aecb0b0c
+SHA512: 7dc658b3fe781292c4b0caac72cccbf19c7bad65cba9a10b6d3d38a1b33be912b9141d2dcb2378f9198bbeb0420bc57ee4acf45946a6b3bd3d69b9571359dae0
 Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
 Name: 快捷时间胶囊
 Author: zhuifeng
@@ -91406,6 +91791,24 @@ Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
 Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
 
 Package: local.amap.twotabs
+Architecture: iphoneos-arm64
+Version: 1.3.2
+Section: Tweaks
+Maintainer: 祁厅长
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/local.amap.twotabs_1.3.2_iphoneos-arm64_656420503f0d12bf1a4a42d0a6e948871fca9deaab48635912852d41efff4da4.deb
+Size: 1092220
+MD5sum: 1698d59bbabbcbe4d68eaf54a75169b6
+SHA1: 2c993e5b65c3ebe7d67c5fcb34be776a76e04036
+SHA256: 656420503f0d12bf1a4a42d0a6e948871fca9deaab48635912852d41efff4da4
+SHA512: cb4ae5eeb2515f77aae84cf529bf6d9fb11ee4fa97d5328cf83c486b9a8c60122e2f8196619c16d3644afddc7444f9c4a20ab117f79827d47590a86de9959787
+Description: 人民的高德，不忘初心砥砺前行
+Name: 人民的高德
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+
+Package: local.amap.twotabs
 Architecture: iphoneos-arm64e
 Version: 1.1
 Section: Tweaks
@@ -91495,6 +91898,25 @@ MD5sum: 679a1c7ce74e6b845be7dc81bcceda42
 SHA1: 45a4934f9776d570be63f4c581d15dfcbc45ba4a
 SHA256: 57070aab5f4628108f06712bcf9b54904bcb9d42c0f7496c1490dd728635fc8d
 SHA512: 4ef1e7c405aabd347cdd575b9885de5527219afa51f44c6019cd586dc889988b5b7022703596d37e8cc8f645068f1076601cac9a923b4fc985005b7b90f1a125
+Description: 人民的高德，不忘初心砥砺前行
+Name: 人民的高德
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+
+Package: local.amap.twotabs
+Architecture: iphoneos-arm64e
+Version: 1.3.2
+Section: Tweaks
+Maintainer: 祁厅长
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/local.amap.twotabs_1.3.2_iphoneos-arm64e_f90c0657325c9e92fa73e1d0c021cbeaacaa5ab03eece7195ab89489af50c97b.deb
+Size: 1092392
+MD5sum: dd721bae6b47e2c1bc803c70fee79b76
+SHA1: cb75e1d0952d8bc8ffde6f53ce56c827e5646786
+SHA256: f90c0657325c9e92fa73e1d0c021cbeaacaa5ab03eece7195ab89489af50c97b
+SHA512: 58ce03d5a0eb16f7eb5bef11062f68ed2722c4cbace1c7cec2c4e75cdd7e0d714be753c0aa2394f0e853edb34cb737b557eaeeeb005d64f55dd5d98c9dd08292
 Description: 人民的高德，不忘初心砥砺前行
 Name: 人民的高德
 Author: 祁厅长
@@ -91703,6 +92125,28 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/batteryicon/js.jso
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
 
 Package: local.jibo.batteryicon
+Architecture: iphoneos-arm64
+Version: 1.0.33
+Section: Tweaks
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/local.jibo.batteryicon_1.0.33_iphoneos-arm64_34e16e25518b96a951bb5dc7ae9fd5913a71bed8ee32f1049300f2d1f724a92b.deb
+Size: 453728
+MD5sum: 28be631f7efcd122a66cab406b6efd9b
+SHA1: 41a7734df568029cc1578c5b6805a100fec124e9
+SHA256: 34e16e25518b96a951bb5dc7ae9fd5913a71bed8ee32f1049300f2d1f724a92b
+SHA512: f5b4327a909d22241b1bb85c2b99ab92e817e7b241b37576fb21dadeef5130aff2450da6444b322f8446aa6291ef8bfd2a2a9a3c9db1ad0d0b5760d99092d2b4
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（25 款主题、单卡 / 双卡手动单选并直接控制状态栏、信号大小 0.80–1.30 缩放）。
+ WiFi 图标与蜂窝图标将在后续版本开放。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Name: 季伯状态栏
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+
+Package: local.jibo.batteryicon
 Architecture: iphoneos-arm64e
 Version: 0.4.5
 Section: Tweaks
@@ -91867,6 +92311,28 @@ Author: 季伯腾
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/batteryicon/js.json
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
 
+Package: local.jibo.batteryicon
+Architecture: iphoneos-arm64e
+Version: 1.0.33
+Section: Tweaks
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/local.jibo.batteryicon_1.0.33_iphoneos-arm64e_54a5c684083cc13da88720319d348489a01381cd75b3f9d245272d774a7bca59.deb
+Size: 453628
+MD5sum: 46ace1dc490168924bb0d267b0c62358
+SHA1: 4141a7070c051e74b627aa0789c86d39b180e5c2
+SHA256: 54a5c684083cc13da88720319d348489a01381cd75b3f9d245272d774a7bca59
+SHA512: 89f72a5546d692e9039381b8db196246838aaa6b807a871d27b568bfef9798fd004d9bc88a26ebe97119e16b083e6374991f69a05891f01e242173ac67396a79
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（25 款主题、单卡 / 双卡手动单选并直接控制状态栏、信号大小 0.80–1.30 缩放）。
+ WiFi 图标与蜂窝图标将在后续版本开放。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Name: 季伯状态栏
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+
 Package: local.minis.ios27flashlight
 Architecture: iphoneos-arm64
 Version: 1.2.0
@@ -91900,6 +92366,39 @@ SHA512: 4efb230b4551ddbb4347faad6b097adcf9394f2aedbb6196041617292aa94801fca9c7da
 Description: Native flashlight settings refresh for roothide; iOS 16-17. Beam hardware requires iPhone 14/15 Pro series. This updated package has not been device-tested.
 Name: iOS 27 手电筒
 Author: wkk (original implementation); local compatibility work
+
+Package: local.tweakmanager
+Architecture: iphoneos-arm64
+Version: 1.0.48
+Section: Tweaks
+Maintainer: local
+Installed-Size: 288
+Depends: firmware (>= 16.0), preferenceloader, mobilesubstrate, com.opa334.altlist (>= 1.0.4), iya.banana.hide2less.compat (>= 0.1.0)
+Filename: debs/iphoneos-arm64/local.tweakmanager_1.0.48_iphoneos-arm64_74eada05206cc67fc8b3df2689f17a2b5038aaba4b31660a86f5b00209ee0957.deb
+Size: 51828
+MD5sum: c28274ffb258db4a4c7ff84bb01937b1
+SHA1: a6bd0c6778fa391611f35c473ad495371f83f5a1
+SHA256: 74eada05206cc67fc8b3df2689f17a2b5038aaba4b31660a86f5b00209ee0957
+SHA512: 44b42230cfad6ad4f0cecb35c477b9d54ed8aaae4ddef4edb6d5717de3d94980a002a5d28e13855f61e5d1d1a10cf737d5ace728722167763a997287e627d781
+Description: 一键启用或禁用注入插件，可保存禁用偏好并一键恢复全部插件；长按应用图标可本次无插件启动；支持按应用配置插件注入（直写 Choicy 配置，路径对齐 roothide jbroot）。应用列表外链系统 AltList.framework 原生渲染，已生效配置的应用自动置顶，取消配置后自动回到普通排序；首页与偏好禁用清单搜索框与应用程序列表同式（导航栏胶囊搜索栏）；重置设置可清空按应用配置并恢复全部插件启用。
+Author: local
+Name: 插件管理
+
+Package: local.tweakmanager
+Architecture: iphoneos-arm64e
+Version: 1.0.48
+Section: Tweaks
+Maintainer: local
+Depends: firmware (>= 16.0), preferenceloader, mobilesubstrate, com.opa334.altlist (>= 1.0.4)
+Filename: debs/iphoneos-arm64e/local.tweakmanager_1.0.48_iphoneos-arm64e_7eba232df4819559ec228111c74f8659a3cac6217fecfb9e5c951534fa44bff0.deb
+Size: 51188
+MD5sum: 8676a3afc8bb463c4030961ef9d5af38
+SHA1: a04956b589167158300ec19961c7fcbdd203687c
+SHA256: 7eba232df4819559ec228111c74f8659a3cac6217fecfb9e5c951534fa44bff0
+SHA512: 64f8dba1f9f08e39c1f8ef89133362710c3fd9b630500cc21949b1dc98db2f1974f1e34604f66bb72997d5f1d905a07062863c762976e7717857f5a5d42759a8
+Description: 一键启用或禁用注入插件，可保存禁用偏好并一键恢复全部插件；长按应用图标可本次无插件启动；支持按应用配置插件注入（直写 Choicy 配置，路径对齐 roothide jbroot）。应用列表外链系统 AltList.framework 原生渲染，已生效配置的应用自动置顶，取消配置后自动回到普通排序；首页与偏好禁用清单搜索框与应用程序列表同式（导航栏胶囊搜索栏）；重置设置可清空按应用配置并恢复全部插件启用。
+Name: 插件管理
+Author: local
 
 Package: me.ikghd.pmp
 Architecture: iphoneos-arm64
@@ -94319,6 +94818,29 @@ Author: CoolStar (libhooker), Doimty (roothide port)
 Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
 Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
 
+Package: org.coolstar.libhooker
+Architecture: iphoneos-arm64e
+Version: 1.6.9-36
+Priority: optional
+Section: Tweak Injection
+Maintainer: Doimty
+Installed-Size: 648
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Filename: debs/iphoneos-arm64e/org.coolstar.libhooker_1.6.9-36_iphoneos-arm64e_12ea0ccb9f6f7ef5c35b6ae3a83341d99680e9c98134d1712bb88cad275c7138.deb
+Size: 54920
+MD5sum: ffdf8a7fe3cabc236bcbb3487f97e4b9
+SHA1: e05d407b71bcb6c0153599e1c7d1d45d65b0d414
+SHA256: 12ea0ccb9f6f7ef5c35b6ae3a83341d99680e9c98134d1712bb88cad275c7138
+SHA512: a6492c371d91e3a93c25582157bd3b3723b8ce55e27cf7a6d80e492e780cd966bdb51ffa2a4ffdc17ee5ce4fe60b54c4adc25fa5759b291823a9afe6bc5d25d1
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Name: libhooker
+Author: CoolStar (libhooker), Doimty (roothide port)
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+
 Package: org.coolstar.libhooker-configurator
 Architecture: iphoneos-arm64e
 Version: 1.5.1
@@ -94351,6 +94873,44 @@ MD5sum: 6d501afe4ba80866a62ffffb9ae47f50
 SHA1: f3376f679c55367984204004d0778df0d0003954
 SHA256: f853210f71c307f35c0dfb0985df589b90156b17c85205f079bebad338f8436b
 SHA512: c20ab142b993c273a3e80bdaa7b4c962fdd26a6b08f9ebbcac0de9f7a36dae3c66c896d5b4d87aac063f4ad3d26385a088a3d7174f0721e071fa4e2b476d172b
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.5.9.3
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Filename: debs/iphoneos-arm64e/org.coolstar.libhooker-configurator_1.5.9.3_iphoneos-arm64e_794e6bdb26433e888e43a20b75b203acb1a41704d751ff8f9e1b22e745a104c4.deb
+Size: 435872
+MD5sum: 1ff4303c964680d2898e07ec33bae5da
+SHA1: e9dd90c611ac2ca5f6b569a3bf811f1f99c2455a
+SHA256: 794e6bdb26433e888e43a20b75b203acb1a41704d751ff8f9e1b22e745a104c4
+SHA512: d0fb3465b23db72ebbdcc05480e09600a3f0759c587bf3bb76b8288934aeede445e6bff1740a7aa9f2c216a5101ffe6e88c8d045df46ce1326412c8075f17e1c
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.6.0
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
+Filename: debs/iphoneos-arm64e/org.coolstar.libhooker-configurator_1.6.0_iphoneos-arm64e_6c29ed29e8798f92c2721530bf589a053874bb55c48cfe95793a03c4ed1f414e.deb
+Size: 548712
+MD5sum: 02e2ab8d7500873b6c09000d68a6d0c6
+SHA1: 29b26fbe46505621a685ce7aaaac8b2314e80942
+SHA256: 6c29ed29e8798f92c2721530bf589a053874bb55c48cfe95793a03c4ed1f414e
+SHA512: e8ff8e073dc5a919d3808abac9e72bea267c5f4244405560820ce605b9d48d78af54ff2403592795dbf686192ed6cb1562655cef31c0000e245a4bce671f8491
 Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
  This product includes software developed by CoolStar.
  Licensed for the Procursus bootstrap only.
@@ -98444,6 +99004,31 @@ Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 
 Package: wiki.qaq.ighostvt
 Architecture: iphoneos-arm64
+Version: 1.6.43-459
+Priority: optional
+Section: Utilities
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 17464
+Depends: firmware (>= 15.0), uikittools, launchctl, shell-cmds
+Filename: debs/iphoneos-arm64/wiki.qaq.ighostvt_1.6.43-459_iphoneos-arm64_e6f47e9635e4566995f034da6a1f5d8585317002f76a059bf42337f2ee28b58d.deb
+Size: 5170956
+MD5sum: d7db5165ec86cdd936903bf09ea5f59d
+SHA1: 61180c95161ebae5c82537d92910951afa7c9888
+SHA256: e6f47e9635e4566995f034da6a1f5d8585317002f76a059bf42337f2ee28b58d
+SHA512: b0783b2b0994228ba740eb507f24accd0f8232b17d3d76375ae4d7a1550ecd37be6cf0b93f50bdb00b9b00b34654833e10991768de08062469f6dbe9db383415
+Description: Ghostty-powered terminal for iOS
+ A real terminal on your device, drawn by the same engine as Ghostty on the
+ desktop. Your shell keeps running in the background, so a build you started
+ is still going when you switch apps and still there when you come back.
+ Runs on iPhone and iPad.
+Name: iGhostVT
+Icon: https://owngoal-dev.github.io/iGhostVT/icon.png
+Depiction: https://owngoal-dev.github.io/iGhostVT/
+SileoDepiction: https://owngoal-dev.github.io/iGhostVT/depiction.json
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: wiki.qaq.ighostvt
+Architecture: iphoneos-arm64
 Version: 1.6.5
 Priority: optional
 Section: Terminal Support
@@ -98831,6 +99416,31 @@ MD5sum: 20deb39ceac6a6a4b4e19fa3e1e0a6df
 SHA1: 48a64a509d2f1f2e25e9d58f8c056c33d0bd7e04
 SHA256: 975c56e310731af18d2175f1a464447e0ed1457db4586dd1a6e2f86a638503ee
 SHA512: 06d9c18ab4f36c6edcd48504781c5898e7a72559025e9ef3e1558785c16dd6aacc2f92d5d7d7acd69c53f3021de3012a8a97233c874cfbed4bbda6fca7088b12
+Description: Ghostty-powered terminal for iOS
+ A real terminal on your device, drawn by the same engine as Ghostty on the
+ desktop. Your shell keeps running in the background, so a build you started
+ is still going when you switch apps and still there when you come back.
+ Runs on iPhone and iPad.
+Name: iGhostVT
+Icon: https://owngoal-dev.github.io/iGhostVT/icon.png
+Depiction: https://owngoal-dev.github.io/iGhostVT/
+SileoDepiction: https://owngoal-dev.github.io/iGhostVT/depiction.json
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: wiki.qaq.ighostvt
+Architecture: iphoneos-arm64e
+Version: 1.6.43-459
+Priority: optional
+Section: Utilities
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 17464
+Depends: firmware (>= 15.0), uikittools, launchctl, shell-cmds
+Filename: debs/iphoneos-arm64e/wiki.qaq.ighostvt_1.6.43-459_iphoneos-arm64e_137f2a81dc54ee5f2b4024c12636b0f1cc9703c36217ac724e06e81f7bd53a61.deb
+Size: 5171200
+MD5sum: 595c148e5ab91acce4884e31cb69d94d
+SHA1: 8905c4cfb9e12e02026f955d40d13d4c86dbef22
+SHA256: 137f2a81dc54ee5f2b4024c12636b0f1cc9703c36217ac724e06e81f7bd53a61
+SHA512: 9457e9ce74d15b42e4905d70247689b6435b259c1c6ee356535d1c2d679232fe1e296adbdfdd6d7f1d00a2fada76b28286b03ca20a31d9544fcc016fd32b7f21
 Description: Ghostty-powered terminal for iOS
  A real terminal on your device, drawn by the same engine as Ghostty on the
  desktop. Your shell keeps running in the background, so a build you started
