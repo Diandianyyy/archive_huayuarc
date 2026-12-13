@@ -23115,6 +23115,27 @@ Name: insulation
 Author: be-huge & doimty
 
 Package: com.doimty.insulation
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 968
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/iphoneos-arm64/com.doimty.insulation_1.0.0_iphoneos-arm64_38d1c0a58561ae50d74eabcc91329ac478fea38f0210dfbd3429546fbc22a812.deb
+Size: 119520
+MD5sum: 037468e9b8389cf1053b01eaf854e31d
+SHA1: d0fe7f73c0ee03bb4328f3c2ecfb0ee17eea5bfc
+SHA256: 38d1c0a58561ae50d74eabcc91329ac478fea38f0210dfbd3429546fbc22a812
+SHA512: 6c44f9217620fb6370501b263d83c4633da11dd509b1e3e1d2b0c79cfe708a52df09b50f748149785d2e3065f2204d6a9f0a8d59f234c6f8b496af8b81ff4aa1
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
+Package: com.doimty.insulation
 Architecture: iphoneos-arm64e
 Version: 0.1.43.3
 Section: Tweaks
@@ -23190,6 +23211,27 @@ MD5sum: 28d2b77f522097818e10a8bffbad7c7a
 SHA1: 00468fcd4563721b634da47fd0ff36f5948cf914
 SHA256: 545761e3778d1df9178e68af5d9d31a69636cb3dad36ff884fea37e4202f4c2d
 SHA512: c0aa6d7bccbea575018d819f103ee798f177027472c334e79ad905b4ab48fe1d9c00b322991a1429213bf93b77fbb23bd4b963af6e65d5f406a9396c36c02ab7
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 968
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/iphoneos-arm64e/com.doimty.insulation_1.0.0_iphoneos-arm64e_be396e1a72cb6f37fb1bd3c0c7e7fb759da7950b31b468838ed7ffe67185ca0d.deb
+Size: 116624
+MD5sum: 37f8b8d7e66a17f48e12f30aa71124c5
+SHA1: a4217ca513974bf6094b13506f1a4f8adf4ae279
+SHA256: be396e1a72cb6f37fb1bd3c0c7e7fb759da7950b31b468838ed7ffe67185ca0d
+SHA512: f45d9a5581da8fb4ef515d22cefd9ea928e4a79688dcb5871694e8429b7ba2b7d105f799140b08f8ef6603c689868fd0fd004647415be794b227ec718fb8c774
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Name: insulation
 Author: be-huge & doimty
@@ -25562,6 +25604,28 @@ SileoDepiction: https://1103945342.github.io/Luros/depiction.json
 Author: Fluoxetine <1103945342@users.noreply.github.com>
 
 Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 185624
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64/com.fluoxetine.luros_1.1.1_iphoneos-arm64_247582046943934013fc31ddd8c3f67479b17416e7ae7d1e568939aebe3aa2dc.deb
+Size: 35222788
+MD5sum: fdcb9030561a4e3151a5b882eee684a0
+SHA1: 1f757d7c56b8b5b15356f6b837456b0d90a29e8a
+SHA256: 247582046943934013fc31ddd8c3f67479b17416e7ae7d1e568939aebe3aa2dc
+SHA512: fd22b50b8d0c62feec77f92d65650dee3096b51047773e3dc0d91224d27d29066c546de8c41d71d224f2fa5bf35c37908ce43af67647021910d722af24b7a62a
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Priority: optional
@@ -25685,6 +25749,28 @@ MD5sum: 8a4ae0b19542e6d0c14a163f8c10133c
 SHA1: bc7610cbd755fea1227bbfdff8c9eec418e5e479
 SHA256: b48069009e59fdfd949a7c40cabd99761a16675767a8978acb7c4a6a8c4b0d8a
 SHA512: c918e8cdf07ab90569dd95a2cf5fa76cd4723af5116870f13d671ec08c5530e144addd116138c0863469c4561176f7e04ce91486c5865b21d1bef0dca2527b06
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Luros
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+
+Package: com.fluoxetine.luros
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Priority: optional
+Section: Utilities
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Installed-Size: 185624
+Depends: firmware (>= 16.0), launchctl
+Filename: debs/iphoneos-arm64e/com.fluoxetine.luros_1.1.1_iphoneos-arm64e_6fd1956135ee261535edd6ec6bf37d093dc9ad2d6846709b484f266f5b83b562.deb
+Size: 35217656
+MD5sum: db42013ccd4e376d2d28b868429d4f1a
+SHA1: c59da1e28685d737648823847980c7dbaa425704
+SHA256: 6fd1956135ee261535edd6ec6bf37d093dc9ad2d6846709b484f266f5b83b562
+SHA512: 8c886284adf15d9b9706eba1b7725ddb1129e37f7f46340e27f6c0002468fd5d5cb1a85c11c947c90494258b36021e6396197f803dca1076569c75e1df93ec30
 Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
  Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
 Name: Luros
@@ -35937,6 +36023,25 @@ Name: SwapMem
 Author: gavin & Banana
 
 Package: com.iyaway.swapmem
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1144
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Filename: debs/iphoneos-arm64/com.iyaway.swapmem_1.2.0_iphoneos-arm64_6ba51c7f92baed0a9660614274884105aea677bee71b706478fb2e62256c3fa7.deb
+Size: 184268
+MD5sum: 28e9b5d8fdcd77eed354d4335242822c
+SHA1: 9dac6ce17becb2c02243011e67b646c380c05f76
+SHA256: 6ba51c7f92baed0a9660614274884105aea677bee71b706478fb2e62256c3fa7
+SHA512: faaddf98bbaa6a180f73f514c2b2ece4afa7b7b3e218330314fdd1087fccf5fccbcc1dcbdbc303cfaf199816b140aa2bd0c7fbaff7d7b3a4ed4a7efd14459e53
+Description: 可选SWAP 回收策路，查看实际用量，并维护 App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Name: SwapMem
+Author: gavin & Banana
+
+Package: com.iyaway.swapmem
 Architecture: iphoneos-arm64e
 Version: 1.1.0
 Section: Tweaks
@@ -35971,6 +36076,25 @@ SHA1: ca52f8888adb71abeee47d028fbe3224bce7272c
 SHA256: 72048a44a91978669a561198b8bfa8fd0ef1d45fc1485cf504d4b73ec500a6a1
 SHA512: a1eb67b7411ec3aa698de7130f18d1e5a41d7f49c86becca9e0e41876384a6f672aff4886fae551a3fcb8de1cde286976be7a1d949ab30dd8de1c507ab338865
 Description: Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Name: SwapMem
+Author: gavin & Banana
+
+Package: com.iyaway.swapmem
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1144
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Filename: debs/iphoneos-arm64e/com.iyaway.swapmem_1.2.0_iphoneos-arm64e_bebde95479e01aedfc38ae4c4772507ec6211522971ed86f52f7232040b7259e.deb
+Size: 184020
+MD5sum: 17e95744cda945d18e2169150e0879fc
+SHA1: 778df6cadad6f1f9a9d63cf4f44c0ab2320850bc
+SHA256: bebde95479e01aedfc38ae4c4772507ec6211522971ed86f52f7232040b7259e
+SHA512: 2e84236dfe10dda2512f1bad848d82bbb72df493ebbd22acd61e435648efa7e8b5829f32cede51b75b71b7f38943f0bd32da069ff7a0f0ca46266ef9b3493702
+Description: 可选SWAP 回收策路，查看实际用量，并维护 App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
 Name: SwapMem
 Author: gavin & Banana
 
@@ -66245,6 +66369,25 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
 
 Package: com.sini921.randommagic
+Architecture: iphoneos-arm64
+Version: 0.0.1-3
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 532
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.sini921.randommagic_0.0.1-3_iphoneos-arm64_5c68068ae172b585522441609725c282e5bf7cb7662e572f06985c2b16f9cf6a.deb
+Size: 84096
+MD5sum: 0c5316f1f8b609782de38d3fb685113d
+SHA1: 225467125f5490290754921f3b92c59fbf97f7ce
+SHA256: 5c68068ae172b585522441609725c282e5bf7cb7662e572f06985c2b16f9cf6a
+SHA512: 7d49ac13b204520f91b96b284f2a08ff88fe3b8abd425de95ea7c1234f17eb183902727a49c35e0f9019dfc7ada0914d9d27b5a754faf687f41cd62fdfd0c536
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Name: RandomMagic
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+
+Package: com.sini921.randommagic
 Architecture: iphoneos-arm64e
 Version: 0.0.1-1
 Section: Tweaks
@@ -66257,6 +66400,25 @@ MD5sum: f2c3475a3e1f248ec1c79b6661994978
 SHA1: decadcc74ba0d7dd42db10d1d28802a89f32b9c5
 SHA256: 34025b9be2e66b9ea15f187a71475a626bc8d2637f06c4ac306234e51c17eb13
 SHA512: 33de86781e2f284358d14605b02e6210083e6b75e52824ac14d7b04a919db062506f7ea58d1effa102ddd0f4a22c76ae8588e9410e1aa777729991eea6fb3edb
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Name: RandomMagic
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+
+Package: com.sini921.randommagic
+Architecture: iphoneos-arm64e
+Version: 0.0.1-3
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 532
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.sini921.randommagic_0.0.1-3_iphoneos-arm64e_66fd54001e836a852804c7a55e125cffbcdb27cf131f31b7466a34cb1acddeed.deb
+Size: 83192
+MD5sum: 1b0519a702d14fb8883d0131b04e7580
+SHA1: 96eee33e8a984de407eebdcb74e99394a1d4223d
+SHA256: 66fd54001e836a852804c7a55e125cffbcdb27cf131f31b7466a34cb1acddeed
+SHA512: 7dec5bcf7d39d34fd98c0e8ac1e26f9894b6d58bc8d65d3423e8c8dcf02b44e1ac5e4259204452fb8fa26f1098621ef6445a1a1b5a7d936a13ff6eb5a2f3f83a
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Name: RandomMagic
 Author: SINI
@@ -66678,6 +66840,67 @@ Name: ZoomAnimation
 Icon: https://sini921.github.io/repo/sileodepiction/icon/zoomanimation.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
 Author: SINI
+
+Package: com.siwenjiajia.loginrepair.standalone
+Architecture: iphoneos-arm
+Version: 1.0.1
+Priority: optional
+Section: Tweaks
+Maintainer: siwenjiajia
+Installed-Size: 300
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/iphoneos-arm/com.siwenjiajia.loginrepair.standalone_1.0.1_iphoneos-arm_d1b288fa73cdfe270b104653cd080c0bf7e9bda3607e9881a1d72a547f1d3b7e.deb
+Size: 56108
+MD5sum: 762cd4e644aca6c945a362217306f309
+SHA1: 7ccd5d224a3d023d2285b2e0862b977733d5ac64
+SHA256: d1b288fa73cdfe270b104653cd080c0bf7e9bda3607e9881a1d72a547f1d3b7e
+SHA512: b925f09a1bdb10c7c8b03b1ac0912f352a73435e7451af34e0ce913f049f61915815c8d2cac5a45a2d98c03bade02272f98f22d358e1a35e83167382fed2caa3
+Description: Douyin password login repair and optional update blocking.
+ Native settings switches default on, with password-only help and fixed follow targets.
+Name: 抖音登录修复独立版
+Author: siwenjiajia
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.siwenjiajia.loginrepair.standalone
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Priority: optional
+Section: Tweaks
+Maintainer: siwenjiajia
+Installed-Size: 300
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/iphoneos-arm64/com.siwenjiajia.loginrepair.standalone_1.0.1_iphoneos-arm64_2ab5f53b622e989bd29713e47c25b5db9a7e2443e2c54bcdc12485a61f174509.deb
+Size: 56104
+MD5sum: 8b1d783ebcd4d833bac0769be1f7bc6f
+SHA1: 18aad751b7de79b94c2782aef9ecc604dba89914
+SHA256: 2ab5f53b622e989bd29713e47c25b5db9a7e2443e2c54bcdc12485a61f174509
+SHA512: 7a0ffc56e433d98cb2fdf2cc7b81dc4109213cd4b5a37d7eed9c07af7b27643d4e8e56162305b1dd066170d0ef428a999b66b902b5c3c9e3e794837fc98eaab6
+Description: Douyin password login repair and optional update blocking.
+ Native settings switches default on, with password-only help and fixed follow targets.
+Name: 抖音登录修复独立版
+Author: siwenjiajia
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.siwenjiajia.loginrepair.standalone
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Priority: optional
+Section: Tweaks
+Maintainer: siwenjiajia
+Installed-Size: 300
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/iphoneos-arm64e/com.siwenjiajia.loginrepair.standalone_1.0.1_iphoneos-arm64e_153bcee8852d0a58aa9f944e6437ee9464b7dabc582c3ca7339751a6bc5f2b76.deb
+Size: 56144
+MD5sum: 21982c16b42a86759c708f6dcbb06ddf
+SHA1: e114de08add78d6d83898bca2778ebe53bd1510b
+SHA256: 153bcee8852d0a58aa9f944e6437ee9464b7dabc582c3ca7339751a6bc5f2b76
+SHA512: 49b81028e06f6265cca9e0af24b93b8894958eb4a02e677dcf83ce243ecc2237d5cf1efb9a58d9a839611d7f092bd10c1f45d9e10e23628e29653ad7f456a590
+Description: Douyin password login repair and optional update blocking.
+ Native settings switches default on, with password-only help and fixed follow targets.
+Name: 抖音登录修复独立版
+Author: siwenjiajia
+icon: https://huayuarc.github.io/icon/douyin.jpg
 
 Package: com.siwenjiajia.tweak
 Architecture: iphoneos-arm64
@@ -77000,6 +77223,29 @@ SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/d
 Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
 
 Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64
+Version: 2.5.9
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: debs/iphoneos-arm64/com.tsangbaby.pulloverx_2.5.9_iphoneos-arm64_71507dbec4ae5844f3e103c89a0ec4b8a5a26d1adc3769c597476984ca5a6eb2.deb
+Size: 745504
+MD5sum: 67364eae56ecf83c9649061449347f4f
+SHA1: 403096a40e5a27a5e32b76fd4a14de86a1b27cc9
+SHA256: 71507dbec4ae5844f3e103c89a0ec4b8a5a26d1adc3769c597476984ca5a6eb2
+SHA512: 57826f1dd1b05766967a2244d3aec9b479ebe4c1d16b0990a94e6dd3bc7bf33eaeeb594c0699b89e204a53e1904c0aba0816d1e80528dc9cbd905f8f60221bec
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
 Architecture: iphoneos-arm64e
 Version: 1.4.6
 Priority: optional
@@ -77649,6 +77895,29 @@ MD5sum: f2a4dc03963c3dab8bd8a0f14557cc7f
 SHA1: d9ef204cee226e052b579ed6fd9001bf947e3530
 SHA256: f444063ffb41d5c8a8d9a5014bbba8a1a6d57a2b1e0d5db9f44a89f1b25419a1
 SHA512: 6ad185b97d67a46811a28761a2173935224051d1da78724a28620fe4f11eab405b7c3eca611f53e8248411e7af9d68109d6f7e6547590caf12b9180d6b954647
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.5.9
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: debs/iphoneos-arm64e/com.tsangbaby.pulloverx_2.5.9_iphoneos-arm64e_4aa0b8cacf01543d68ea4cbbf1a5f0957ed2ce57dc23956e4cd831844e0edaae.deb
+Size: 744148
+MD5sum: 7e2860d84c440823fbc3db8aca9e5a2a
+SHA1: eaca3530b4dcdb20d8b77623f96c6b0ae5100de2
+SHA256: 4aa0b8cacf01543d68ea4cbbf1a5f0957ed2ce57dc23956e4cd831844e0edaae
+SHA512: b5dfdf3b312e1d81c508b3cd6da3c50b1b2741d87fdd4a3bbf609654238fd4172c26a8d6ab758ed447ce9a6383cd6b97a7ceead211636e0b7395ad5538bb2fea
 Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
 Name: PullOver X
 Author: Tsangbaby
@@ -83365,6 +83634,26 @@ SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.js
 icon: https://huayuarc.github.io/icon/swipedeck.png
 
 Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64
+Version: 0.6.9-6
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 8480
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.zooah.swipedeck_0.6.9-6_iphoneos-arm64_690db63a2a4ab07d1b9fa2e7cce9bac2e14e0dc032c13b39e0e9811e90a11983.deb
+Size: 2708524
+MD5sum: 061c195539bea58b2cab104a8bcc3b5d
+SHA1: ba27a8fbe7d4b162696bc2a5a06532137c3b95a0
+SHA256: 690db63a2a4ab07d1b9fa2e7cce9bac2e14e0dc032c13b39e0e9811e90a11983
+SHA512: 9de2a0e3fa4fa9f51329376a8ce503fd4ab1381c227894a660fcbe31d31c821aebfb1ef4bcb4f3cf9203df8f306c936e5929078611e9f80ed8d4388f755a948f
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
 Architecture: iphoneos-arm64e
 Version: 0.5.2-16
 Section: Tweaks
@@ -83744,6 +84033,27 @@ MD5sum: d3670b25bd8f1fd1c0883e639aae4f3c
 SHA1: 5ee9b336d6f55e5a6317fbc0d381e420ddbe7c10
 SHA256: 56d342f0ac0628619eb36b9684819a00c1191b0783f247ee162d0ce6ab4476b0
 SHA512: f6c7d98608d6f34a7e91acc5e83cacebe4bbda9aadbff06566fc4a08b4ac29b4a50adfbaca1c17c66f4cbca71d7ad69d2bfd871845cd556c6a0062eda3431d64
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64e
+Version: 0.6.9-6
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 8480
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.zooah.swipedeck_0.6.9-6_iphoneos-arm64e_3f2851a36e4fc60c800958cf1b42d7f179bd96eb6293e87e3357931ba6e651a3.deb
+Size: 2674584
+MD5sum: 9ae6a6f8a7d104cd2f303c436815327c
+SHA1: 00bd90c49a3f3166c18d0c7b3fef0d1f881fbe2b
+SHA256: 3f2851a36e4fc60c800958cf1b42d7f179bd96eb6293e87e3357931ba6e651a3
+SHA512: 2d2f678d782c55643407cb47e67c7a35766e4625ec074a185c660c16081aad2a35e7127dafed94984e0c11d3eaad26afb2604cce34acf96480d3a22844e78438
 Description: Quick action panel accessible by swiping up from the bottom-right corner.
              Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
 Name: SwipeDeck - 快捷助手
@@ -86686,6 +86996,26 @@ Author: Junhong
 icon: https://huayuarc.github.io/icon/fakeperm.png
 
 Package: im.mjh.fakeperm
+Architecture: iphoneos-arm
+Version: 9.0.4
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 1812
+Depends: firmware (>= 14.0), preferenceloader
+Filename: debs/iphoneos-arm/im.mjh.fakeperm_9.0.4_iphoneos-arm_30fd40934b0218d9f083b795c5ca07d17f766b83475f40e391da489f4da62760.deb
+Size: 355100
+MD5sum: cd7870b4c69d192ed0edba481547e306
+SHA1: eada50dc483fad93a1ac579a41b06dbbb3f0dbf1
+SHA256: 30fd40934b0218d9f083b795c5ca07d17f766b83475f40e391da489f4da62760
+SHA512: 9b9b3eccb21f4f2ce63d1f33e9af4b915dde848b2e9cea3694af4fd805970e64a1edda2bee4bd634981edf2cc9a3547d98854ebe3ef1c94f1af11f2fc15d13e9
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Name: 虚拟权限 · Fake Permission
+Author: Junhong
+icon: https://huayuarc.github.io/icon/fakeperm.png
+
+Package: im.mjh.fakeperm
 Architecture: iphoneos-arm64
 Version: 8.9.3
 Section: Tweaks
@@ -86784,6 +87114,26 @@ Author: Junhong
 icon: https://huayuarc.github.io/icon/fakeperm.png
 
 Package: im.mjh.fakeperm
+Architecture: iphoneos-arm64
+Version: 9.0.4
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 1812
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/im.mjh.fakeperm_9.0.4_iphoneos-arm64_cecd7e53c4e55d5fb8038b41d77f36bdc1104b9604ae38ba54f171bc36cabcd8.deb
+Size: 355020
+MD5sum: 8e5407a4aa9ac17364837a6a713e1d3c
+SHA1: 0942bf41dd450b82e456f6df6f25444fae0412fb
+SHA256: cecd7e53c4e55d5fb8038b41d77f36bdc1104b9604ae38ba54f171bc36cabcd8
+SHA512: 521fc2410f00766a4cdc03b81a40b54ac3aca820f7faad2c1f035e4799ae8d04b1bbdb6695331e1e9a199919920a850e792da0046df11d4d4afca40f10b29e30
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Name: 虚拟权限 · Fake Permission
+Author: Junhong
+icon: https://huayuarc.github.io/icon/fakeperm.png
+
+Package: im.mjh.fakeperm
 Architecture: iphoneos-arm64e
 Version: 8.9.3
 Section: Tweaks
@@ -86874,6 +87224,26 @@ MD5sum: 1a41e9cfe2b21ef4ecc01922082c8d8f
 SHA1: 5cc498d0ecd3961442a3abdb44afbcbade36fa0b
 SHA256: fdc05ec2e8dd01773d4576efa377953beb3da1b11e21d04dace13fd62ec6e18a
 SHA512: 85e2b94530d8d44df36e9e5e7c7886ac342b18e18ac98a381c65e32b4d9498001dc8222c99b38152b977f608580c82a014faacbd348b22c1e654584def59e0b9
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Name: 虚拟权限 · Fake Permission
+Author: Junhong
+icon: https://huayuarc.github.io/icon/fakeperm.png
+
+Package: im.mjh.fakeperm
+Architecture: iphoneos-arm64e
+Version: 9.0.4
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 1812
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/im.mjh.fakeperm_9.0.4_iphoneos-arm64e_0f54daac5d158eb80958b7c1b61c556cf64b8ea9f33724d989fdb4438d8a6604.deb
+Size: 354288
+MD5sum: 35da8d62fdd54df432c8731134a66213
+SHA1: 4274c2639630d204035d21ab8cfc3d4597ecf6a9
+SHA256: 0f54daac5d158eb80958b7c1b61c556cf64b8ea9f33724d989fdb4438d8a6604
+SHA512: ba4ecebacf0a583f30fd23f56b4aa5cd6e51162f43b0949df71b852987fb47476297d225bb7a554c5085e1d6613025ca9922bd89325f97fc81143791bb23bf67
 Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
  支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
  Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
@@ -87060,6 +87430,36 @@ Description: 屏蔽开屏广告与播放页封面广告。
 Name: QQ 音乐去开屏广告
 Author: Junhong
 icon: https://sini921.github.io/repo/sileodepiction/icon/qqmusic.png
+
+Package: im.mjh.tgm
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Section: Tweaks
+Maintainer: Junhong
+Filename: debs/iphoneos-arm64/im.mjh.tgm_1.3.0_iphoneos-arm64_9868c00ed1b7a75be8601466f7cec4d5b7ee02076fa41a4f9644f2a82f4d22bc.deb
+Size: 2231788
+MD5sum: 516f0863ee99a81fee38cf4a25515a57
+SHA1: 9e61c8873176efa6cb67612b989b520d966a9baf
+SHA256: 9868c00ed1b7a75be8601466f7cec4d5b7ee02076fa41a4f9644f2a82f4d22bc
+SHA512: 2e24802d4807f1f5c39e5c5621559a00947667967d3b446f15e2249dd7e3883f727329ed7d58c792118007633945246c42a45f90ed153911c5c9fea6ac065090
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Name: TGM
+Author: Junhong
+
+Package: im.mjh.tgm
+Architecture: iphoneos-arm64e
+Version: 1.3.0
+Section: Tweaks
+Maintainer: Junhong
+Filename: debs/iphoneos-arm64e/im.mjh.tgm_1.3.0_iphoneos-arm64e_99084985b63fde4656af2641a48b72e311755f53c5af2e5e098df0719da3f154.deb
+Size: 2230104
+MD5sum: abbe4b1cc45dfe0a42b06effae61a70d
+SHA1: 20a5f1e5b2e4c44653dab3d52a705467fe4ee9d3
+SHA256: 99084985b63fde4656af2641a48b72e311755f53c5af2e5e098df0719da3f154
+SHA512: 1a5e2cc2e88b523bb177c452f47688002976e4f477030d83a9549ee6ebb6ff96c3f29c081ea0a1b42ff9d1e7e30bd6e240e6651d1c1d6083bcc86a78de41f549
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Name: TGM
+Author: Junhong
 
 Package: im.mjh.uuscreenswitch
 Architecture: iphoneos-arm64
@@ -90885,6 +91285,42 @@ Name: LiquidGlass27
 Author: Banana
 
 Package: iya.banana.liquidglass27
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1641
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Filename: debs/iphoneos-arm64/iya.banana.liquidglass27_1.1.1_iphoneos-arm64_56ec24359b79b504a2c4367a52a0eeaa98d7c21cf973a751dcbcdf764951f08f.deb
+Size: 257048
+MD5sum: 24daba8c2a4fd87148398fe239ba946e
+SHA1: 1fde9a9399af38bc88a491d73b8d9d9272ab1e3f
+SHA256: 56ec24359b79b504a2c4367a52a0eeaa98d7c21cf973a751dcbcdf764951f08f
+SHA512: bd7743412e5038b9f852044a4efac95a11f58dac9a4a3f32c003f40a7bd5aaf034819fd4565a178255d85379d527db399d67bfc37be32976274be83f7e485869
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Name: LiquidGlass27
+Author: Banana
+
+Package: iya.banana.liquidglass27
+Architecture: iphoneos-arm64
+Version: 1.1.1-5
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1658
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Filename: debs/iphoneos-arm64/iya.banana.liquidglass27_1.1.1-5_iphoneos-arm64_bd19a76933931517ee126e766a049128a57d37bc55028aee165e542134e5a4a6.deb
+Size: 263488
+MD5sum: 7a6fa8ca20847bd8f7779174ae60f9f7
+SHA1: 505252b79d5e02eee41f34210950f603ebfa48e5
+SHA256: bd19a76933931517ee126e766a049128a57d37bc55028aee165e542134e5a4a6
+SHA512: 2efb799d7b53bd9b13c75d1fa694c23e85452c4503fc4713cbc0b8e19e4641d1f7102eecc668ea091c3fccdd76503557f070395be93d7926bb286d00cb710aac
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Name: LiquidGlass27
+Author: Banana
+
+Package: iya.banana.liquidglass27
 Architecture: iphoneos-arm64e
 Version: 1.0.6
 Section: Tweaks
@@ -90974,6 +91410,42 @@ MD5sum: 09bbfb06869c3379effeaaf374a1183c
 SHA1: 9b3e6f3cbbc8e78d4e035f11caba32ed7645e9e2
 SHA256: 32d0b7019eb30fc1a53f0031c0f7372201abe4ed528a273f206becd12560b849
 SHA512: 7e9b4379c1a112d25141ad4ec76cdc7a9d46f3c32042fe546c97c6c98bb77afbefe0c24b029871bf40766fe7242546e0222d4ca44e0ffabb5142b276156658a4
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Name: LiquidGlass27
+Author: Banana
+
+Package: iya.banana.liquidglass27
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1642
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Filename: debs/iphoneos-arm64e/iya.banana.liquidglass27_1.1.1_iphoneos-arm64e_53b4966e3c366c296d2266ab5a944acdb89b2214b809eccf2421584b2200fc01.deb
+Size: 257432
+MD5sum: 2e2c84212b2077597fe771a13cc156fc
+SHA1: ca6badfc0cef6872f992c4fe64073a7b612de91f
+SHA256: 53b4966e3c366c296d2266ab5a944acdb89b2214b809eccf2421584b2200fc01
+SHA512: cbaecef4f0e4eb6bcb3a79f5afd50f71cc0f8d178a4f3fd81273d6cad9b9a8d137416c314c4f45e567caebef991207d2fec4c8a8ebd644049a26cd23ea89d8bb
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Name: LiquidGlass27
+Author: Banana
+
+Package: iya.banana.liquidglass27
+Architecture: iphoneos-arm64e
+Version: 1.1.1-5
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1658
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Filename: debs/iphoneos-arm64e/iya.banana.liquidglass27_1.1.1-5_iphoneos-arm64e_371a14381c48c3781e6f480d8627e5e29be14183421b17dc69ece38035e3116c.deb
+Size: 262640
+MD5sum: 5a73abad65d4068f91d3c9170b2e65cd
+SHA1: 68180594fd87dfc3096ea858d93802f08fb568de
+SHA256: 371a14381c48c3781e6f480d8627e5e29be14183421b17dc69ece38035e3116c
+SHA512: d776fa9e75719de3906e7d4e14d74cf0f4c7766cdaae9820e21b0073cef3fb909f5335b6fd98d31e7734fe8d5bd231064c944b3118ee5fe8027d6f9f236685ff
 Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
 Name: LiquidGlass27
 Author: Banana
