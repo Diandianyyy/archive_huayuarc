@@ -20332,6 +20332,26 @@ Name: PyVideo
 Author: crctdd
 
 Package: com.crctdd.pyvideo
+Architecture: iphoneos-arm64
+Version: 0.0.7
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 6532
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: debs/iphoneos-arm64/com.crctdd.pyvideo_0.0.7_iphoneos-arm64_ecfd80379adf017b6533c0b32fb8d7c0c110c43f7c117530d9b1516fd914d2bb.deb
+Size: 1667916
+MD5sum: b09f3fa43df32bd3b07a7018fa5c7323
+SHA1: e47095ef88f1c704825912cc628eeff39897b657
+SHA256: ecfd80379adf017b6533c0b32fb8d7c0c110c43f7c117530d9b1516fd914d2bb
+SHA512: 5600db988c2cb7fd6e8ded9aae631b77d09dc2147e34ab1cb67430d78a96eedd83c38dc71b0f4c3efbac3ffdced2893237b70681499a7532a57a4c0c3cb6147a
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Name: PyVideo
+Author: crctdd
+
+Package: com.crctdd.pyvideo
 Architecture: iphoneos-arm64e
 Version: 0.0.3
 Section: Tweaks
@@ -20391,6 +20411,26 @@ MD5sum: a54f731fdf57480f2970555f49303b35
 SHA1: 1b900c263e07c5627aeebbe578b0ac0f6ef63d5b
 SHA256: 8b93f722a9472b044f97154407da75e92da46b0e6bd93c414432ca3bf3881117
 SHA512: f236e149a48ab21c112e50fc0109bce08220a0b36b8247e3026a0bbe1f79c033ce33957e034ceea74e792156768999bddd05c8eaefe30e98a3650df6945ca392
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Name: PyVideo
+Author: crctdd
+
+Package: com.crctdd.pyvideo
+Architecture: iphoneos-arm64e
+Version: 0.0.7
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 6528
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: debs/iphoneos-arm64e/com.crctdd.pyvideo_0.0.7_iphoneos-arm64e_4c03b78267f16bb6945d73172ce540ef22647c89289bbf6add77e650cb0fc121.deb
+Size: 1667004
+MD5sum: 67ac74cb373a6881eb31705aafac0953
+SHA1: 546a4f06770584ef773cb922dd33b53cd454c2c6
+SHA256: 4c03b78267f16bb6945d73172ce540ef22647c89289bbf6add77e650cb0fc121
+SHA512: 733f961e855d9ae0b33e1404ef2fecc348963b7f645a41028b72e3d594760e33da24d457b54a0925d53b634ccf82a1c64eedc123904c62ee2dc29d9e5c12089a
 Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
  \
  长按浏览器右下角的标签页按钮，选择“下载视频”。
@@ -20506,6 +20546,23 @@ Author: crctdd
 icon: https://huayuarc.github.io/icon/shorbar.png
 
 Package: com.crctdd.shorbar
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 684
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.shorbar_1.0.3_iphoneos-arm64_d69072c4dd0401a92e1f99ad36b7df8abdbfd7b9c762ebd1f97874c43a299451.deb
+Size: 114336
+MD5sum: 4ad9a6d3ba3e7ce99d8ee0c8aaaf3ed9
+SHA1: cf8839445c770923d6b25775461e462ad8b53e1f
+SHA256: d69072c4dd0401a92e1f99ad36b7df8abdbfd7b9c762ebd1f97874c43a299451
+SHA512: 4192b83ce6c1713f811b6e94698d9a553eb4ac5ef9503232ab23a148bf2b14d3b93d938efb2373b30213383bb4925485a9015977562d79e30f2db97e1c1e0717
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Name: ShortBar
+Author: crctdd
+
+Package: com.crctdd.shorbar
 Architecture: iphoneos-arm64e
 Version: 0.0.7
 Section: Tweaks
@@ -20576,6 +20633,23 @@ Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Name: ShortBar
 Author: crctdd
 icon: https://huayuarc.github.io/icon/shorbar.png
+
+Package: com.crctdd.shorbar
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 684
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.shorbar_1.0.3_iphoneos-arm64e_fabb65c606d5c7b5345e7c07857232d26bf44b7643758d9a6e0ec08dba8cfd35.deb
+Size: 114572
+MD5sum: bfef8a70b8b29299728f800709db4bec
+SHA1: df71145cce26cbd2ea298ccb350f8f746e89c546
+SHA256: fabb65c606d5c7b5345e7c07857232d26bf44b7643758d9a6e0ec08dba8cfd35
+SHA512: fdb3d63c7aff27d7114b5ee75687a9d6fdf521debcf42e2de8d5f429bc3a0463c8e16759f0ff9c11f2bd13635fa9593a1b22e86be78eab727f2b58be7b414ad5
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Name: ShortBar
+Author: crctdd
 
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64
@@ -43338,6 +43412,25 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.mlgm.clippa
+Architecture: iphoneos-arm64
+Version: 1.2.1
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5368
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/iphoneos-arm64/com.mlgm.clippa_1.2.1_iphoneos-arm64_fd3d5e159317a67ce625c20f49c7fadbbc7d13a6c9d5eb639d6b4d85cc39f6f5.deb
+Size: 807012
+MD5sum: 34207dd2b8e4502821e50898dd44b9cf
+SHA1: f569e5c0b8ee05c3dc77a91bf03c10366c7174a0
+SHA256: fd3d5e159317a67ce625c20f49c7fadbbc7d13a6c9d5eb639d6b4d85cc39f6f5
+SHA512: 6e3d6e4a27678d6028931bb91816b4e7cca0baaf8357d8744f5fd25bd3c40ec79cc53f8065ee7f2f4400e5fd0714b7f745d5194e6406dda2f50b47c821ea917d
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.mlgm.clippa
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Priority: optional
@@ -43484,6 +43577,25 @@ MD5sum: a70866b716e15643167fc6e29d44c0f7
 SHA1: db6ca800c8bd371229503e0f9c15b354971495f1
 SHA256: 9a9771d2ed8930d69e9de21599c88dfe225010027b709d0baf6c1e1b3ec6b9c6
 SHA512: 2bbc03221609500f59645b6496e9f2a16821c3e7141f7cce395ce3d920ccdd278223720cc7e09303bf1e4cc2cdaa554f10116f2643999885de3318da742295f2
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5372
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/iphoneos-arm64e/com.mlgm.clippa_1.2.1_iphoneos-arm64e_785f9068e8f2c94ab810767a4c373b17486f86ef792232fd285016f3cd3c8d37.deb
+Size: 809348
+MD5sum: ee5fda241554e41ca04f1ae3464ceadd
+SHA1: 785f3849e76e8d61c07af30a2d3fd3c71e134626
+SHA256: 785f9068e8f2c94ab810767a4c373b17486f86ef792232fd285016f3cd3c8d37
+SHA512: ae534ccef1e91a089fe37e185575d5328e25b7d45e270d689b7f8695f7fdbaa9b02e8fd8a428a9288a76a16b14ecb862a22255ad087a93d3a6ebcbafa13916ca
 Description: 截图与悬浮贴图工具。
 Name: Clippa
 Author: mlgm
@@ -76324,6 +76436,25 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3212
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.tsangbaby.galaxy_1.2.0_iphoneos-arm64_d96081df1faedf7fdf73d987b8c419a505e1aae1b03aa14a5ea26cc4ff33bc60.deb
+Size: 796980
+MD5sum: bbf0aff3e6d499b257b429c66999961a
+SHA1: 61b85b589f5796ca1e1b9d1600f609d7e470a4fc
+SHA256: d96081df1faedf7fdf73d987b8c419a505e1aae1b03aa14a5ea26cc4ff33bc60
+SHA512: 3c7bb05b37488bf4c1215fededf57b726143ee791789d4288cc86ed0e9b9ae28cc8f1d4403e9921c25b3426e02a06466eab4f86d4ed58f40cbbc85b2056c1ce3
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.2.3
 Section: Tweaks
@@ -76532,6 +76663,25 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3212
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.tsangbaby.galaxy_1.2.0_iphoneos-arm64e_72368081d27e0e2328798274f22f44a0a4da4adfdd6cdbd6cc0e83a73975fa41.deb
+Size: 796992
+MD5sum: 93f4464655c863a5c5b9840448d768fd
+SHA1: 0d1f9978e469d08077bb7292f0e677fd01bec0b9
+SHA256: 72368081d27e0e2328798274f22f44a0a4da4adfdd6cdbd6cc0e83a73975fa41
+SHA512: 7021efab23678de38bc1929474117891d6ecf205a587858ed756f7d2e1b3fde3f67b104e87bbe4765d9753789115a04fd562c0d8de7b94b3fe695f6ebb763396
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
 Package: com.tsangbaby.kayoko
 Architecture: iphoneos-arm64
 Version: 5.0
@@ -76685,6 +76835,26 @@ SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depictio
 Icon: https://tsangbaby.github.io/Icon/PP.png
 
 Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/iphoneos-arm64/com.tsangbaby.pp_1.1.8_iphoneos-arm64_3bd156eee774dd6ef3512f08c22a8a43fa496489007d4c9a53eeb1f9ce03d408.deb
+Size: 107188
+MD5sum: b708d7a0545eeea75c446bdd5ff750a7
+SHA1: 7d9a214b33410d3922d93cdb904d96273743c857
+SHA256: 3bd156eee774dd6ef3512f08c22a8a43fa496489007d4c9a53eeb1f9ce03d408
+SHA512: de51ab8fe94fba70be03e77d141b8c0cac97c8a2732fa8f6318c4c003da070307877097a5a4ca4b596acfa8bf2cc4d88961a3b5b7a51de2552656843cb886d97
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
 Architecture: iphoneos-arm64e
 Version: 1.0.7
 Section: Tweaks
@@ -76738,6 +76908,26 @@ MD5sum: da9ce9cc806f2f4e2c1099ce3424dbf6
 SHA1: 24e065989176e9d9c831677a43ecbda29dc1df4b
 SHA256: c027162fad812aa896a05a518c35281811430733820df4f18312a398ce43e12a
 SHA512: 72c69f9e07a6210e47464130c1b65e49f76c0492275939ba4ab1f204713f4df7b9db5f5b2711a446504a05ffe2b874d11ff8cdc056fe7aa40236813dc0b53a55
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/iphoneos-arm64e/com.tsangbaby.pp_1.1.8_iphoneos-arm64e_9b2c572adfae0ed77b94bcd00ca86d602753cf5d4e3d8e782ec5d2e824e6401c.deb
+Size: 105476
+MD5sum: 566e55e76af4c8a6858ff582e0015205
+SHA1: 5df0e192664c2da9031cf4fea16fdd9ce9c2effb
+SHA256: 9b2c572adfae0ed77b94bcd00ca86d602753cf5d4e3d8e782ec5d2e824e6401c
+SHA512: b2fdd692c446855ab9823822773d591d4b4569ff1aff52161b960a9e66e0280a1712940631b1271248a6ac312156ab5b11bdbb365b2bfb6bc562f9be53630eac
 Description: Beautiful battery but pp.
 Name: PP Battery
 Author: Tsangbaby
@@ -87924,6 +88114,23 @@ Author: junhong
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 
 Package: im.mjh.xianyuadblock
+Architecture: iphoneos-arm
+Version: 3.3.3
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 2764
+Filename: debs/iphoneos-arm/im.mjh.xianyuadblock_3.3.3_iphoneos-arm_3372b16edd4665443ee668bccb1333e3c53fae32d66d6484c61036d916eefb70.deb
+Size: 928536
+MD5sum: ea81d9891f5200471c3f5eefd954e73e
+SHA1: 598520c65d0e1ad8526d461e3ffeb18361007983
+SHA256: 3372b16edd4665443ee668bccb1333e3c53fae32d66d6484c61036d916eefb70
+SHA512: c2b28ea26baa2688702d3ddb0fa4de2a196ace3917c031fe9127fb87ed80478647cc39fd1b2c1221383ef809436f9c66ad8d2ddbb640bf6015e912c892f98cc8
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Name: 闲鱼助手 Rootful
+Author: junhong
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+
+Package: im.mjh.xianyuadblock
 Architecture: iphoneos-arm64
 Version: 3.0.0
 Section: Tweaks
@@ -88208,6 +88415,23 @@ Author: junhong
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 
 Package: im.mjh.xianyuadblock
+Architecture: iphoneos-arm64
+Version: 3.3.3
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 2764
+Filename: debs/iphoneos-arm64/im.mjh.xianyuadblock_3.3.3_iphoneos-arm64_58ab8929dd22659d03f345d36c8cf262b998861462fc430aeb0f1a348300d1f3.deb
+Size: 925704
+MD5sum: e97767141d7e3cdc6ac0f22cfb774fe1
+SHA1: 89e0c6836cdc55c0f4791b939e298da760a02cf7
+SHA256: 58ab8929dd22659d03f345d36c8cf262b998861462fc430aeb0f1a348300d1f3
+SHA512: 33184af56d804ee701bff4e8dd96b564e07de78528b1638d02ec2d590c1a44ed8af74eaf69fd75a0af67f79d32c1840ec6e25dacbcf46b55a927e86aa8334fe7
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Name: 闲鱼助手
+Author: junhong
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+
+Package: im.mjh.xianyuadblock
 Architecture: iphoneos-arm64e
 Version: 3.0.0
 Section: Tweaks
@@ -88486,6 +88710,23 @@ MD5sum: 2555d4d335dd38eebeac84859142e4a3
 SHA1: ce5b06876386d14c45d9103e31f8bec999c8e9b8
 SHA256: cb44b6c755c623d209435e77007171e28411bda442b5956cd806fa8682d4c3f3
 SHA512: daf34224d7b77c0cd962f204f44b521b5b25de7deb3baabff2095389110b71c1fb2837824f3c37e35c240ab2f5d6f32f7ed2a5cb48b4f4ab138c3c372ada6c9a
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Name: 闲鱼助手
+Author: junhong
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+
+Package: im.mjh.xianyuadblock
+Architecture: iphoneos-arm64e
+Version: 3.3.3
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 2764
+Filename: debs/iphoneos-arm64e/im.mjh.xianyuadblock_3.3.3_iphoneos-arm64e_807b49591b1c55030f1c43af530c4cd68f0d382a47df5927f6fee7420f3239f1.deb
+Size: 927768
+MD5sum: 23479bcfd8a81266768859207e2d16de
+SHA1: b1e70c4cfc24e251a8362824c1299553338c798c
+SHA256: 807b49591b1c55030f1c43af530c4cd68f0d382a47df5927f6fee7420f3239f1
+SHA512: 7dee646ba96ac39c1e5d2142bfba3a686e670564f5ff6d4d895a749bfda2759579de283f17fa04334793a660c68ff99b35634cb40a0ec2e4db2bf96d68953d8c
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Name: 闲鱼助手
 Author: junhong
