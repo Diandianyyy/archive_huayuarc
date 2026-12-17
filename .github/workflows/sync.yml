@@ -49,7 +49,7 @@ jobs:
             batch=100
             if (( remaining > 0 && remaining < batch )); then batch=$remaining; fi
             python3 -u scripts/sync_apt_repo.py \
-              --source "https://huayuarc.github.io/" \
+              --source "https://huayuarc-repo.pages.dev/" \
               --source "https://huayuarc.yourepo.com/" \
               --max-downloads "$batch"
             git add Packages Packages.bz2 Packages.gz Packages.xz bad-packages.log debs/
