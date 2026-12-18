@@ -156,6 +156,24 @@ Section: Tweaks
 Maintainer: Mohammad Abu-Garbeyyeh, p2kdev
 Installed-Size: 168
 Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/alwaysforwardwatchosnotifications_1.2_iphoneos-arm64_9863a8df3043b1e842a16aa44782234e7d68acd7d3b2826e74ac1264fcf6f924.deb
+Size: 5124
+MD5sum: 681a471c07c83d5c2a5651cd18a8ee59
+SHA1: 17020f4c76e587ef4b9f4718364cff4350a6e4e8
+SHA256: 9863a8df3043b1e842a16aa44782234e7d68acd7d3b2826e74ac1264fcf6f924
+SHA512: b4e362f8a66e1f64edc87aba9e0dc0918d838820df2ca5294b510223906999226e8b0b78d81b344fe1e279256405ee550b86b5d0166cd91b5ba36c41677d4380
+Description: Forward WatchOS notifications even when unlocked来消息了，手表和手机同时显示！•即使iPhone解锁，也可以发送通知观看•当iPhone锁定时，将通知与手表一起发送到iPhone（WinterMode调整）
+Name: WatchOS Notifications手表消息
+Author: Mohammad Abu-Garbeyyeh, p2kdev
+Sponsor: Mohammad Abu-Garbeyyeh, p2kdev
+
+Package: alwaysforwardwatchosnotifications
+Architecture: iphoneos-arm64
+Version: 1.2
+Section: Tweaks
+Maintainer: Mohammad Abu-Garbeyyeh, p2kdev
+Installed-Size: 168
+Depends: mobilesubstrate
 Filename: debs/iphoneos-arm64/alwaysforwardwatchosnotifications_1.2_iphoneos-arm64_b90fbd0815a8a76a61f969bf3e2b02946093328db14c7103f721940451fd031a.deb
 Size: 5136
 MD5sum: 718b44501280717bc1b86e3a69f49701
@@ -2964,6 +2982,80 @@ Name: CocoaTop
 Author: Domo, SXX
 Icon: https://apt.002599.xyz/web/icon/cn.zqbb.ccatop.png
 SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.ccatop
+
+Package: cn.zqbb.hello.gitfari
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 262
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/cn.zqbb.hello.gitfari_1.1.1_iphoneos-arm64_18b1467b8da61ae2fb80bb5d63e011f5aa16ccf904bb56057a5004f14422acd6.deb
+Size: 26916
+MD5sum: 34901efb8582dd5b62ce354c4a66b216
+SHA1: 4ff257df094297f50f56969174db17ed2819d734
+SHA256: 18b1467b8da61ae2fb80bb5d63e011f5aa16ccf904bb56057a5004f14422acd6
+SHA512: e2e9504e8d59ef043be4650eefa01d619d58c4553dfa769ce767abe883773eb56cdd5ecdbcccb4029d7ec0e8f9cd1fbc6f2d683e74bc395d915b34bd42c011b7
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Author: zqbb
+Name: Hello GitFari
+icon: https://huayuarc.github.io/icon/github.jpg
+
+Package: cn.zqbb.hello.gitfari
+Architecture: iphoneos-arm64
+Version: 1.1.6
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: debs/iphoneos-arm64/cn.zqbb.hello.gitfari_1.1.6_iphoneos-arm64_0216b72a393c3a74e161ff9eb47fbafe5a6100c33b3dca4e9317a0b23c37cfe0.deb
+Size: 43812
+MD5sum: de8a1ff103c27b7bf7f7f2e1bf1c2115
+SHA1: 5d21cc10f198e3b3ada2f6bbfac045efa7c38d68
+SHA256: 0216b72a393c3a74e161ff9eb47fbafe5a6100c33b3dca4e9317a0b23c37cfe0
+SHA512: 29b26072b78208a734836bbf6ee0ec42a0b512fad141df017e51f8857f9d58c7b81c775af845af026a7a3b4de7f6a51f169dcaeacdf025eb315bf37f1a40ee4f
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Name: Hello GitFari
+Author: zqbb
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.gitfari
+icon: https://huayuarc.github.io/icon/github.jpg
+
+Package: cn.zqbb.hello.gitfari
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 268
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/cn.zqbb.hello.gitfari_1.1.1_iphoneos-arm64e_811ad9d1162239f27276f1662a731acf57200221b7154e3b19957a2d3e61a954.deb
+Size: 26756
+MD5sum: 09aa9beca1732bdbbe0f6dec7e296000
+SHA1: fe0c49ac319fdaf139bbb27a71fb7c95fb1a8eca
+SHA256: 811ad9d1162239f27276f1662a731acf57200221b7154e3b19957a2d3e61a954
+SHA512: 3c70da43a8c8bdb6142766b454dcfb07c3884f30b423ab559fbf554db33b9592af2248fceef32b347a8b62efc37a34ddc15152324825986c6525d7d9969c7b9f
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Name: Hello GitFari
+Author: zqbb
+icon: https://huayuarc.github.io/icon/github.jpg
+
+Package: cn.zqbb.hello.gitfari
+Architecture: iphoneos-arm64e
+Version: 1.1.6
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: debs/iphoneos-arm64e/cn.zqbb.hello.gitfari_1.1.6_iphoneos-arm64e_c123f483d093f24347c4a3c682cd2cbab5ca79f5fd5e8bfc18fae9557f0256ba.deb
+Size: 43744
+MD5sum: ed8e0e11023b0df1dff52fc40e7f2629
+SHA1: e5d949ec3a6787c9304ef98dcb4483786746634a
+SHA256: c123f483d093f24347c4a3c682cd2cbab5ca79f5fd5e8bfc18fae9557f0256ba
+SHA512: dae3260fb9cb6d57e561e72ee1f4ba55bdba867c4de63b0a21206baf2f130636eaecdead941d82710fbd4fbdbcd30a6501838d3d0b041ab4b55a76b4988efc4f
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Name: Hello GitFari
+Author: zqbb
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.gitfari
+icon: https://huayuarc.github.io/icon/github.jpg
 
 Package: cn.zqbb.hello.gradientsound
 Architecture: iphoneos-arm64
@@ -7103,6 +7195,164 @@ Description: 这是一款截图工具。
 Name: Snapper 4
 Author: Axs <qiaozhini000@163.com>
 icon: https://huayuarc.github.io/icon/snapper4.png
+
+Package: com.axs.yincamera
+Architecture: iphoneos-arm64
+Version: 5.2.0-16
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 552
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.axs.yincamera_5.2.0-16_iphoneos-arm64_8e8ee8d5c3ea5834430ce3260548a18fe0cd4bbf26bc126a83d7e6b665567c52.deb
+Size: 78744
+MD5sum: 4ef2a7bdd48ce31abd498a88a19e277f
+SHA1: c9ef32ad4d7ecfd635fc3a1ea4ed26874823d150
+SHA256: 8e8ee8d5c3ea5834430ce3260548a18fe0cd4bbf26bc126a83d7e6b665567c52
+SHA512: be980967e7e7a62d9e7986fc2cf5e03532f565b2dedba63fdedd503491c276a37cd6a4e6ba9f7c4320fbe0c63b4766024e60e64028127db621377caacedbd250
+Description: 摄隐 - 高端后台/锁屏静默录像插件。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ * 总开关：prefs:root=camera_toggle 
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 切摄像头：prefs:root=camera_switch
+Name: 高端摄隐
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+
+Package: com.axs.yincamera
+Architecture: iphoneos-arm64
+Version: 5.2.0-21
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 604
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.axs.yincamera_5.2.0-21_iphoneos-arm64_b1b3b9796a6f15fb219a8ecd75a3954e98d8fd8adbcd25bd2e6672cce602d16d.deb
+Size: 83004
+MD5sum: a27c75fca9cc235204551d0c4f6c136f
+SHA1: 3cc2f87f071440aa5d3233ad9847059037f3eb98
+SHA256: b1b3b9796a6f15fb219a8ecd75a3954e98d8fd8adbcd25bd2e6672cce602d16d
+SHA512: b3c983676abd3fe0cc466ba45a1be93f6399dcc7f1ba462715757ec7b11a51d12af142a44725122b5f1857a6f395665708acae1cafbb1855cf1df790fd20beb5
+Description: 摄隐 - 高端后台/锁屏静默录像插件。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ * 总开关：prefs:root=camera_toggle 
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 切摄像头：prefs:root=camera_switch
+Name: 高端摄隐
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+
+Package: com.axs.yincamera
+Architecture: iphoneos-arm64
+Version: 5.2.0-28
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.axs.yincamera_5.2.0-28_iphoneos-arm64_a2776377ef4bbfb3435d67fb5f74c4035e62a94a5ecb600c77cb2955f64f37d5.deb
+Size: 85736
+MD5sum: fc890d0cc30f645c330bc92eaa828d70
+SHA1: 426e7a6dbc8df1815f2e448d569ab06770b11327
+SHA256: a2776377ef4bbfb3435d67fb5f74c4035e62a94a5ecb600c77cb2955f64f37d5
+SHA512: 404c0e6e2d82d27748a9a759615ae2fc5c0c425a141f3d22bbfeb81d985652ffaabe2c8df6ae20f6b9f508bf7f721a616f7935e9de27ec2ebcee7630fe90d050
+Description: 摄隐 - 高端后台/锁屏静默录像插件，支持ios15.0~17.3.1系统。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 支持录像指示点自定义X和Y坐标
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ *    总开关：prefs:root=camera_toggle 
+ *    拍照：prefs:root=camera_photo
+ *    录像：prefs:root=camera_video
+ *    切摄像头：prefs:root=camera_switch
+Name: 高端摄隐
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+
+Package: com.axs.yincamera
+Architecture: iphoneos-arm64e
+Version: 5.2.0-16
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 552
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.axs.yincamera_5.2.0-16_iphoneos-arm64e_ae43f0c7dfadecc4ee5a9a8b9f6f800f436e3b777b03ff9ec74a6baa0f51ff60.deb
+Size: 76876
+MD5sum: 4ffcb093b5b32ede52d731df9bd1eb29
+SHA1: c7d74ed5d233884390e0863ec50e39ef0481ae52
+SHA256: ae43f0c7dfadecc4ee5a9a8b9f6f800f436e3b777b03ff9ec74a6baa0f51ff60
+SHA512: 9c538e50aec85b39e536544e395b29fd89e745d0b85860f99cee7489ae3bfc97bd496c4962800bc20ed2aa318ab7ff8a18a43502816f88eeff9f0ed5034b538a
+Description: 摄隐 - 高端后台/锁屏静默录像插件。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ * 总开关：prefs:root=camera_toggle 
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 切摄像头：prefs:root=camera_switch
+Name: 高端摄隐
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+
+Package: com.axs.yincamera
+Architecture: iphoneos-arm64e
+Version: 5.2.0-21
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 604
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.axs.yincamera_5.2.0-21_iphoneos-arm64e_2f8d920555ccf1678b857e445ea651091b774f0249d7e76cc71af3f5b24e95d0.deb
+Size: 80968
+MD5sum: b8105c5ba4cbc8619bd2593c2d84975d
+SHA1: c108b4d2e916c8046420b300b6a3c564a32deca9
+SHA256: 2f8d920555ccf1678b857e445ea651091b774f0249d7e76cc71af3f5b24e95d0
+SHA512: 48b4d0574969c7ef5fb82093e9a3eda67349f37552e27a42352ed6cfe8b0d58c0bcb0c14014462bf17dbc36ff146f40aa892572cff52853771e1b19b1a3b420d
+Description: 摄隐 - 高端后台/锁屏静默录像插件。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ * 总开关：prefs:root=camera_toggle 
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 切摄像头：prefs:root=camera_switch
+Name: 高端摄隐
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+
+Package: com.axs.yincamera
+Architecture: iphoneos-arm64e
+Version: 5.2.0-28
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.axs.yincamera_5.2.0-28_iphoneos-arm64e_506643631f0dc9a9063949609091820f2bd1da969956cb9363e1861337f2dd6b.deb
+Size: 83760
+MD5sum: 102786e9b447cfbc5b65172be6b979ac
+SHA1: 21cd8e90836044ba7134b7e308862fb65d2fa1f1
+SHA256: 506643631f0dc9a9063949609091820f2bd1da969956cb9363e1861337f2dd6b
+SHA512: 4db107075ab1bcf802b20425d004abad7abf59071bd482fe721a94648c3da2dbb739f42d3f7a06021ba2a46577443f2953ed103aaf6ec9f72f5cb3d3bfa200bc
+Description: 摄隐 - 高端后台/锁屏静默录像插件，支持ios15.0~17.3.1系统。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 支持录像指示点自定义X和Y坐标
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ *    总开关：prefs:root=camera_toggle 
+ *    拍照：prefs:root=camera_photo
+ *    录像：prefs:root=camera_video
+ *    切摄像头：prefs:root=camera_switch
+Name: 高端摄隐
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/yincamera.png
 
 Package: com.axs.zzfilter
 Architecture: iphoneos-arm64
@@ -38904,6 +39154,58 @@ Name: SHELLX
 Author: iosdump
 icon: https://huayuarc.github.io/icon/ScreenshotShell.png
 
+Package: com.iosdump.sst
+Architecture: iphoneos-arm64
+Version: 5.2.0-34
+Section: iosdump-Tweaks
+Maintainer: iosdump
+Installed-Size: 664
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.axs.sst
+Replaces: com.axs.sst
+Filename: debs/iphoneos-arm64/com.iosdump.sst_5.2.0-34_iphoneos-arm64_1365704af99272a63e5a6630fbeb72bdd2c4968a594ab8992ff65b00d1160a65.deb
+Size: 75468
+MD5sum: 1432b41bd4426fea3285b28c4a08ea46
+SHA1: f860efe9c67c8e6da978fe9582ef1437c1edd381
+SHA256: 1365704af99272a63e5a6630fbeb72bdd2c4968a594ab8992ff65b00d1160a65
+SHA512: 666f93c3f81a5db5c13db07110cd1cb169d354e9580761ba258e1f177563a2fb7c9c58af5794dec2901e3f25853e209ea5fa88564689bfbdfe7e79847107dc32
+Description: 系统界面精简
+ * 桌面：禁用 App 资源库与桌面下拉搜索，隐藏底部小横条，透明 Dock 背景，隐藏翻页小点，打开 App 后自动关闭文件夹
+ * 锁屏：禁用左滑相机，隐藏手电筒/相机按钮与专注模式提示，通知不亮屏，自动面容解锁，锁屏/解锁静音，零唤醒动画
+ * 截图：禁止截图预览并静音快门声
+ * 相机：录像时可在快门旁暂停/继续录制，点击帧率切换录像格式，录像中可开关闪光灯，计时显示毫秒
+ * 无线：彻底关闭 Wi-Fi 与蓝牙
+ * 设置：隐藏设置 App 列表分割线
+Name: SST
+Author: iosdump
+Icon: file:///var/jb/Library/PreferenceBundles/SSTPrefs.bundle/icon@2x.png
+
+Package: com.iosdump.sst
+Architecture: iphoneos-arm64e
+Version: 5.2.0-34
+Section: iosdump-Tweaks
+Maintainer: iosdump
+Installed-Size: 664
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.axs.sst
+Replaces: com.axs.sst
+Filename: debs/iphoneos-arm64e/com.iosdump.sst_5.2.0-34_iphoneos-arm64e_0f01be5d3675858caad4fe2c6ae46f27314771edf9cb96d96fc3db4085e02e81.deb
+Size: 75152
+MD5sum: 6d5bbce5b1dddfb47da355f764431dfc
+SHA1: 4ad201a582f95a59e218ab99d8fcac0ac88960e2
+SHA256: 0f01be5d3675858caad4fe2c6ae46f27314771edf9cb96d96fc3db4085e02e81
+SHA512: e8f0fbb67877b2fe5366500efc9a6bdcbfd71c4e10f89c75cccfb971f08c2098d9a4ff81d92c9c95a9ccd222734d010261dc95aa94e45d31f4524fe98820ccc9
+Description: 系统界面精简
+ * 桌面：禁用 App 资源库与桌面下拉搜索，隐藏底部小横条，透明 Dock 背景，隐藏翻页小点，打开 App 后自动关闭文件夹
+ * 锁屏：禁用左滑相机，隐藏手电筒/相机按钮与专注模式提示，通知不亮屏，自动面容解锁，锁屏/解锁静音，零唤醒动画
+ * 截图：禁止截图预览并静音快门声
+ * 相机：录像时可在快门旁暂停/继续录制，点击帧率切换录像格式，录像中可开关闪光灯，计时显示毫秒
+ * 无线：彻底关闭 Wi-Fi 与蓝牙
+ * 设置：隐藏设置 App 列表分割线
+Name: SST
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/SSTPrefs.bundle/icon@2x.png
+
 Package: com.iosdump.trollcmtweak
 Architecture: iphoneos-arm64
 Version: 1.1.4
@@ -41322,6 +41624,42 @@ Description: 支持双指双击截图，也可用单指、双指或三指长按�
 Name: 季伯截图
 Author: 季伯腾
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.sileotranslate
+Architecture: iphoneos-arm64
+Version: 0.1.0-beta3
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.sileotranslate_0.1.0-beta3_iphoneos-arm64_99c61b102f7d6832817415e38593b271a4b781337af726f4098bc6c9a3ddcd65.deb
+Size: 52304
+MD5sum: 910b1b5d76a1d0aa342d0f39e26417ff
+SHA1: 047e4d3bd3799a38848fc90206ca7bd2970febaf
+SHA256: 99c61b102f7d6832817415e38593b271a4b781337af726f4098bc6c9a3ddcd65
+SHA512: af5c9d52eb7f40423df9ac064080b008d0455fb11ce55f813335d36542ec61182f17ff2587cbd45fa3e1103d45b9f58b5a0b96322ca2f6a983f16e919432113e
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Name: 季伯 sileo 翻译
+Author: 季伯腾
+
+Package: com.jiboteng.sileotranslate
+Architecture: iphoneos-arm64e
+Version: 0.1.0-beta3
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.sileotranslate_0.1.0-beta3_iphoneos-arm64e_d72a406d469ad4ca1cb4f263b39473a621ef5f1c335a08a239f5922ec6f79798.deb
+Size: 52196
+MD5sum: 17527f3cf4dbf8b69d9d619cafe2a7ca
+SHA1: ca4e6d58dd0f41497d56bce7f6a0cf7fe03d0d31
+SHA256: d72a406d469ad4ca1cb4f263b39473a621ef5f1c335a08a239f5922ec6f79798
+SHA512: 9462d40acddcc39261243f574949f73739343f8520366b75215e8451b75923c5a844d9e742a3fb92c7212139428c445ec75617f92022068d26e3fedcab9e4fc6
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Name: 季伯 sileo 翻译
+Author: 季伯腾
 
 Package: com.jiboteng.weatherclock
 Architecture: iphoneos-arm64
@@ -58485,6 +58823,42 @@ Name: 隐私总开关
 Author: yzdmm2024
 icon: https://huayuarc.github.io/icon/privacymanager.png
 
+Package: com.ntonia.picsewcc
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.picsewcc_1.1.0_iphoneos-arm64_7f9f7fc83348fd2711fe506fc509081a9d15d9900503b777c48a5e4b77473c1d.deb
+Size: 50608
+MD5sum: 59cf4fb454f254a02495585204a24e36
+SHA1: 41358c8933c85f6cd3822bfc987cfa92acf15a7f
+SHA256: 7f9f7fc83348fd2711fe506fc509081a9d15d9900503b777c48a5e4b77473c1d
+SHA512: b87b42b9b195b0563f6e245694ba9ae445d98dfd01f47ad3dc7674cc2934dcb8b2e1eab4b7016d21edad2344a7409a046cdb6e9348919ffca674e343d25fe928
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+Name: Picsew-cc模块
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Author: Ntonia
+
+Package: com.ntonia.picsewcc
+Architecture: iphoneos-arm64e
+Version: 1.1.0+roothide
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.picsewcc_1.1.0+roothide_iphoneos-arm64e_0a95b4eedb368a06354f611b005ce3c3a1f3b01cf416f54ed2e0d8fb64687324.deb
+Size: 50556
+MD5sum: 5abe8777ff245dd7b64606bbcf0dfa8a
+SHA1: 15b67b80c4185c87d296c68da49583ef4fda30bb
+SHA256: 0a95b4eedb368a06354f611b005ce3c3a1f3b01cf416f54ed2e0d8fb64687324
+SHA512: 0a0b6a7d45ef9068d264d944614cc61fcf944d67e3112e49d7f1913d3c030f51c0a17361aa13c75d67429342fe3c52fa2110416d35ad32473ed8d9ceef44a34d
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+Name: Picsew-cc模块
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Author: Ntonia
+
 Package: com.oakstheawesome.solo
 Architecture: iphoneos-arm64
 Version: 1.0.1-12
@@ -74559,6 +74933,24 @@ Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
 
 Package: com.sini921.randommagic
+Architecture: iphoneos-arm64
+Version: 0.0.1-7
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 632
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.sini921.randommagic_0.0.1-7_iphoneos-arm64_01a4d25eff42d6c99df19cd979556687ffcef4b5ed2fe707ff474054d2a2b240.deb
+Size: 103704
+MD5sum: 9a81bdc87edca00d41ee29fd60ff36e3
+SHA1: d768b0a8eba9f00586031f8e7f63f8b3a7fe9730
+SHA256: 01a4d25eff42d6c99df19cd979556687ffcef4b5ed2fe707ff474054d2a2b240
+SHA512: 104e4c26453dc7375d75f2d6466f230865cb86dbf28b5b7b105433dd3140b0be749a0b44884668ef6a5b38ad4ab693976cf155e91b8e5d56c051619b4bcbc0a6
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Name: RandomMagic
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+
+Package: com.sini921.randommagic
 Architecture: iphoneos-arm64e
 Version: 0.0.1-1
 Section: Tweaks
@@ -74647,6 +75039,24 @@ MD5sum: a9db5988ffb698858070cb53a073d5c5
 SHA1: a6b4391b0a3f7d90744fe4de6f9fa67cbaab6b37
 SHA256: e3aa3ddc43c7693e55e6e1e8f34627f49c7bab485bb036cabdf3a943893b29fd
 SHA512: f616f2b31a6cbf19bc0df1acacfc4afbfebeb9532f5c30a368314a48a25523ef169306868d9bbe9775058ec8a6bf9bc21c07dccca71df8654a9d74125f21da1a
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Name: RandomMagic
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+
+Package: com.sini921.randommagic
+Architecture: iphoneos-arm64e
+Version: 0.0.1-7
+Section: Tweaks
+Maintainer: SINI
+Installed-Size: 616
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.sini921.randommagic_0.0.1-7_iphoneos-arm64e_bd7c116dfab83104ecbbdea8803519bb88fd6f44f49ba17dcaf29ca1bee483c7.deb
+Size: 101316
+MD5sum: 1b89beb9456d55f87143f3e3b6ce10bd
+SHA1: ba74e4dc163e05f7a5911dd37532a68bf30e74ee
+SHA256: bd7c116dfab83104ecbbdea8803519bb88fd6f44f49ba17dcaf29ca1bee483c7
+SHA512: 8f59cd7be829eff4fe9dda83dea5e9bda83d88e0a588a11117fc1fc5827a4cb21844a140ce76894405dd77d786b07dee06afd6438ab5b3167da8008852ef805c
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Name: RandomMagic
 Author: SINI
@@ -88011,6 +88421,42 @@ Author: udevs
 Icon: https://udevsharold.github.io/repo/depictions/com.udevs.dockx/icon/icon.png
 SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.udevs.dockx/depiction.json
 
+Package: com.udevs.perseus
+Architecture: iphoneos-arm64
+Version: 1.5.0~ios17
+Section: Tweaks
+Maintainer: udevs (iOS17 port)
+Installed-Size: 247
+Depends: firmware (>= 15.0), ellekit, preferenceloader, iya.banana.hide2less.compat (>= 0.1.0)
+Filename: debs/iphoneos-arm64/com.udevs.perseus_1.5.0~ios17_iphoneos-arm64_443ae245ac578f6d9ae9f3d0832038413606c19c7b45d9abbf6b4e1c0783987f.deb
+Size: 99228
+MD5sum: 0d07fb2015fe5acba42a844bc060d57c
+SHA1: bfea958142ceb35239a062cbbd4d1d3ffb0456e3
+SHA256: 443ae245ac578f6d9ae9f3d0832038413606c19c7b45d9abbf6b4e1c0783987f
+SHA512: d3ba3a4f6b019b34bc476cfc06f8c3521bb0e2f78144208e320dd9a4acebaf06b8d393324c97a8bd6b35b398039a2d44283e8f4fe0d80eb374212f882997144f
+Description: 解锁附近 Apple Watch 的 iPhone（iOS 17 roothide 端口，仅限锁定屏幕）Unlock iPhone with Apple Watch nearby (iOS 17 roothide port, lock screen only)
+Author: udevs
+Icon: https://udevsharold.github.io/repo/depictions/com.udevs.perseus/icon/icon.png
+Name: Perseus
+
+Package: com.udevs.perseus
+Architecture: iphoneos-arm64e
+Version: 1.5.0~ios17
+Section: Tweaks
+Maintainer: udevs (iOS17 port)
+Installed-Size: 292
+Depends: firmware (>= 15.0), ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.udevs.perseus_1.5.0~ios17_iphoneos-arm64e_7451a4ba8e2ed43ad0d1d05735cc30e4da40b7ebe64ccfa2ce36b5917316414b.deb
+Size: 98340
+MD5sum: f67d64ce017b91dd8d30d444475e9c8f
+SHA1: 1669983b971a80ba24eae4f25784876f8ae1203f
+SHA256: 7451a4ba8e2ed43ad0d1d05735cc30e4da40b7ebe64ccfa2ce36b5917316414b
+SHA512: aa2d7971b486529c285dd17dad0b55066b22932804cfd9c8717e566b29846de74650f9e0ba9013547452e39011bbcdd30cdc163de7ca9e8d9f83da20102cc9e2
+Description: 解锁附近 Apple Watch 的 iPhone（iOS 17 roothide 端口，仅限锁定屏幕）Unlock iPhone with Apple Watch nearby (iOS 17 roothide port, lock screen only)
+Name: Perseus
+Author: udevs
+Icon: https://udevsharold.github.io/repo/depictions/com.udevs.perseus/icon/icon.png
+
 Package: com.udevs.vedette
 Architecture: iphoneos-arm64e
 Version: 1.1.10
@@ -90689,6 +91135,23 @@ Author: xx
 Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
 
 Package: com.xx.translomatic2026
+Architecture: iphoneos-arm64
+Version: 1.6.6
+Section: Tweaks
+Maintainer: xx
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.xx.translomatic2026_1.6.6_iphoneos-arm64_08b9bf9ca74731264e9ea61d87d3994e9a9267e3323b782824340ae334731db9.deb
+Size: 179984
+MD5sum: c3646f2240fa3f8995df7376d868429d
+SHA1: 69400ac26b8bb2dbcac74bad443338a22195a213
+SHA256: 08b9bf9ca74731264e9ea61d87d3994e9a9267e3323b782824340ae334731db9
+SHA512: c1363e6901aef23ba3acc1e31aa406c2798b40cd9e7d7c69eef5a7a0c512eb83b92258e2842e66c49cc8517328802dba148a71485d928533a5df384348d808ed
+Description: 本插件主要用于弥补 Translomatic 对新版 APP 支持的不足，仅供个人使用。已适配 Discord、Facebook、Mastodon、Sileo、Swiftgram、Telegram、X、SHELLX 和 Snapper 3/4 截图翻译；支持 Darwin 通知与控制中心全屏 OCR 翻译入口。
+Name: xx翻译服务
+Author: xx
+icon: https://huayuarc.github.io/icon/translomatic2026.png
+
+Package: com.xx.translomatic2026
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Tweaks
@@ -90719,6 +91182,23 @@ SHA512: 79f9c40b67ac85b90ea8d5b10dea76a11d505473474ba250caba026d5b84c7523cc191fe
 Description: 本插件主要用于弥补 Translomatic 对新版 APP 支持的不足，仅供个人使用。已适配 Discord、Facebook、Mastodon、Sileo、Swiftgram、Telegram、X、SHELLX 和 Snapper 3/4 截图翻译；支持 Darwin 通知与控制中心全屏 OCR 翻译入口。
 Name: xx翻译服务
 Author: xx
+
+Package: com.xx.translomatic2026
+Architecture: iphoneos-arm64e
+Version: 1.6.6
+Section: Tweaks
+Maintainer: xx
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.xx.translomatic2026_1.6.6_iphoneos-arm64e_6b8cee46210cae61633708670f8f8fc51156d1c77dc163e718fcc01e1a9b83a2.deb
+Size: 119668
+MD5sum: 27f5579c8ff797d55710e68dd7e6cebd
+SHA1: 7c844f2dc87719b5cf54da26b34fd5461e539db7
+SHA256: 6b8cee46210cae61633708670f8f8fc51156d1c77dc163e718fcc01e1a9b83a2
+SHA512: a30978b8077ec1d7729df7433736ed9e6e45f3dc34b65edcd6388a79bc8c7de9bbc8d7196df4b6c53cda5ee05b0573fc501b13df1d34b19f98f3e099361cee36
+Description: 本插件主要用于弥补 Translomatic 对新版 APP 支持的不足，仅供个人使用。已适配 Discord、Facebook、Mastodon、Sileo、Swiftgram、Telegram、X、SHELLX 和 Snapper 3/4 截图翻译；支持 Darwin 通知与控制中心全屏 OCR 翻译入口。
+Name: xx翻译服务
+Author: xx
+icon: https://huayuarc.github.io/icon/translomatic2026.png
 
 Package: com.xybp888.callassist16.dopamine
 Architecture: iphoneos-arm64
