@@ -21898,6 +21898,40 @@ Name: Disable Dynamic Island
 Author: crctdd
 icon: https://sini921.github.io/repo/sileodepiction/icon/ldd.png
 
+Package: com.crctdd.dockdaoying
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.crctdd.dockdaoying_0.0.1_iphoneos-arm64_644a0db45de889f7e146c1b85ee95878b502a5f9da1ac53e28659797dc6edfed.deb
+Size: 7276
+MD5sum: 6e9685bcc7f1fece2a4fed74bffd70d0
+SHA1: 6137ef869177cfc067f3483a0d52953d750937ed
+SHA256: 644a0db45de889f7e146c1b85ee95878b502a5f9da1ac53e28659797dc6edfed
+SHA512: fb8f3cd6821c524aa2acdccd8baf174212f8972b0fb3fc5ff506b3a5757b3f198a87c0770b6fe6e6937ec87900687269ec72a435b91ac024e5516fda8ca221e7
+Description: 桌面底栏透明 / 图标倒影；无设置项。(支持iOS 15-17)
+Name: 桌面底栏倒影
+Author: crctdd
+
+Package: com.crctdd.dockdaoying
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.crctdd.dockdaoying_0.0.1_iphoneos-arm64e_61abc099f2b01b473ba8251bd9deb089bed093dd8fe86b181dd64ac59c67378a.deb
+Size: 7228
+MD5sum: c74c2e7085c63a226d46eb33ad54192a
+SHA1: 03b04b31e91b4f69b32b33cf2331a00e393b8eda
+SHA256: 61abc099f2b01b473ba8251bd9deb089bed093dd8fe86b181dd64ac59c67378a
+SHA512: 93d5338a87de3b768ade0988d40d44adbe4d5cd163efa681c94ff44ccaf72fd327861231a23ea614afa27016e0362dce2e812c46258f254b41a1495124d36faa
+Description: 桌面底栏透明 / 图标倒影；无设置项。(支持iOS 15-17)
+Name: 桌面底栏倒影
+Author: crctdd
+
 Package: com.crctdd.filzarename
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -22150,6 +22184,40 @@ SHA256: 8bb8b232c1895976e29c9cdacf08a2448763b11fcb5a5775f79a7caa99a356a3
 SHA512: 9359cfa6b58f3114055cdbe036f0c45eef12a8b044248869fe0e6aca5d4887d02ef1e03587511bd524842ef8ec1f12daf14a29698a359814ac4629cde447d04c
 Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.jyfypbj
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.crctdd.jyfypbj_0.0.1_iphoneos-arm64_63965e9dd7787ec3de4ae4dc95fa0201b2ff42301ca3a91f18764d3faf0df2c0.deb
+Size: 6508
+MD5sum: 6b78936b8bc06d963dfcca7478f8cae0
+SHA1: 4f2c48cfa15a58e87da1a43b67f3de294d647dfe
+SHA256: 63965e9dd7787ec3de4ae4dc95fa0201b2ff42301ca3a91f18764d3faf0df2c0
+SHA512: fd5c0119749d99138ef14779d2acbfba24b7d2567cee1c4866e518ce76f62debeff3c8c3de1623a816c5cdc9531528f4ce472f0c385e47bb4b83f472fbe203ff
+Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
+Name: 禁用负一屏编辑
+Author: crctdd
+
+Package: com.crctdd.jyfypbj
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.crctdd.jyfypbj_0.0.1_iphoneos-arm64e_8aeb685f1130c1cdb67c62834c4bf92e4e99b19968c97ebd2c1f8ede1f118944.deb
+Size: 6464
+MD5sum: c9c4a9354c316abdc3ba7e9b57063186
+SHA1: f2615c0bcde5082571246c4e3158503f9e8a7676
+SHA256: 8aeb685f1130c1cdb67c62834c4bf92e4e99b19968c97ebd2c1f8ede1f118944
+SHA512: 13f2582886a4d9166674c122a18a25f6364e5246719f2238c899d7be03b4014d5f556ade91f5d50624f9b71631cfd7932b58ce68d86f74dd19742726f82f6229
+Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
+Name: 禁用负一屏编辑
 Author: crctdd
 
 Package: com.crctdd.memtrim
@@ -47052,6 +47120,25 @@ SileoDepiction: https://jimkanuo.github.io/apt-repo/depiction/com.minis.rainbowk
 
 Package: com.minis.rainbowkeyboard
 Architecture: iphoneos-arm64
+Version: 1.0.26~lite67
+Section: Tweaks
+Maintainer: MoWang
+Installed-Size: 11432
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.minis.rainbowkeyboard_1.0.26~lite67_iphoneos-arm64_dc396ce85e6984141a4a9aec8089313a4f77eedd4bb551d0ddfd8870694e7839.deb
+Size: 5180908
+MD5sum: 08deb71d5915579cca3fc6f891547e98
+SHA1: 6042dbbf26b913289fff4f1aef4e8c511643382f
+SHA256: dc396ce85e6984141a4a9aec8089313a4f77eedd4bb551d0ddfd8870694e7839
+SHA512: a7cd482018e9b8e288033f5812d03b6f4245b9cd1ae76553e8b89bb5491052f69aaea8a50c4436b819b79707b8338c7605cb85b8f4426511a3db156d0181266b
+Description: 19 款主题，支持原生与微信输入法、半透明磨砂键帽和霓虹光效。
+ 双排工具栏支持编辑、系统与 QuickLaunch 扩展工具，轻点直接执行。
+Name: 彩虹键盘 · 轻量版
+Author: MoWang
+icon: https://huayuarc.github.io/icon/rainbowkeyboard.png
+
+Package: com.minis.rainbowkeyboard
+Architecture: iphoneos-arm64
 Version: 1.1.3
 Section: Tweaks
 Maintainer: MoWang
@@ -47259,6 +47346,25 @@ Name: 彩虹键盘 · 轻量版
 Author: kanuo
 Icon: https://jimkanuo.github.io/apt-repo/depiction/rainbowkeyboard/icon.png
 SileoDepiction: https://jimkanuo.github.io/apt-repo/depiction/com.minis.rainbowkeyboard.json
+
+Package: com.minis.rainbowkeyboard
+Architecture: iphoneos-arm64e
+Version: 1.0.26~lite67
+Section: Tweaks
+Maintainer: MoWang
+Installed-Size: 5752
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.minis.rainbowkeyboard_1.0.26~lite67_iphoneos-arm64e_9fc5d6986932c57eece5b8f396581805aeba5fad4cf14cca4d91d242a7156471.deb
+Size: 4973552
+MD5sum: 7fd3f58ccbc9ec52ddedf4ef8b3bc452
+SHA1: f167e112403e9edd5b55352524cb56cd1237d6c3
+SHA256: 9fc5d6986932c57eece5b8f396581805aeba5fad4cf14cca4d91d242a7156471
+SHA512: 49cfdcac0624b1d9d5dfd35b9ec836c854c247d81457a14e7df15911347bef00d389e0136dbeacbcb9ea8f4a3d862ea1051a279fda9219238f84b7bb5c354d18
+Description: 19 款主题，支持原生与微信输入法、半透明磨砂键帽和霓虹光效。
+ 双排工具栏支持编辑、系统与 QuickLaunch 扩展工具，轻点直接执行。
+Name: 彩虹键盘 · 轻量版
+Author: MoWang
+icon: https://huayuarc.github.io/icon/rainbowkeyboard.png
 
 Package: com.minis.rainbowkeyboard
 Architecture: iphoneos-arm64e
@@ -52317,6 +52423,24 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/taploom.png
 
 Package: com.mlgm.taploom
+Architecture: iphoneos-arm64
+Version: 1.1.9
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1088
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.mlgm.taploom_1.1.9_iphoneos-arm64_a0de78b5c8a4cdb274643eea3080c7a89568503adf104214c845157f455f5c35.deb
+Size: 185368
+MD5sum: 8e31783b64d463d6abbba415f51884f6
+SHA1: f67c9083ea26e33afeb448caf627d60d4e5e0ff3
+SHA256: a0de78b5c8a4cdb274643eea3080c7a89568503adf104214c845157f455f5c35
+SHA512: a0c8ed86f4789c3f2d3d8bbb02403d3582b154af1a609dc4ddfa8ccd6786b4975834fabd748234aa6b551e87613eed7b0c3109508e086580df94607bca088dc9
+Description: 触摸轨迹可视化
+Name: Taploom
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/taploom.png
+
+Package: com.mlgm.taploom
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Section: Tweaks
@@ -52419,6 +52543,24 @@ MD5sum: 52907e0d20d0c2974d9da0edd812656c
 SHA1: a64f0da87778b493b966def5137b2be5aef645fc
 SHA256: c208ba62778619e2d52b3765e50ba281bd7be3d05f59e09d0072991070e7161b
 SHA512: bff7e962b1e1408bec287ee83bc4de3449fca1182fcfb9241624b129c638c95f8c3a189ea41d7686dc97db9f7f892b9a7b9d491094819923970e8ba87f42f2ca
+Description: 触摸轨迹可视化
+Name: Taploom
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/taploom.png
+
+Package: com.mlgm.taploom
+Architecture: iphoneos-arm64e
+Version: 1.1.9
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1088
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.mlgm.taploom_1.1.9_iphoneos-arm64e_1350ddaa8c9b4fa869a1c170763416ad73b0840e67657159271590ac9f9db89e.deb
+Size: 187180
+MD5sum: d5216a6104724b6aea91babf81e41c46
+SHA1: a8bacd5619a19e2b700f3a520c4c0ee6dafeff6b
+SHA256: 1350ddaa8c9b4fa869a1c170763416ad73b0840e67657159271590ac9f9db89e
+SHA512: f1b0f8164e4af2b736c2c7e2c9cda98c2b322e9e79a0463560c8b9e9783e7766bd69d7f00552b08ade27502ec07c53697ac8b0bfd61670f2697ebc2f8628c962
 Description: 触摸轨迹可视化
 Name: Taploom
 Author: mlgm
@@ -58842,6 +58984,25 @@ Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af
 Author: Ntonia
 
 Package: com.ntonia.picsewcc
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.picsewcc_1.1.1_iphoneos-arm64_6a1dd184076544e5ed4b83dcb8b83708e0f65b928a9852a7369a205b7378e35d.deb
+Size: 51016
+MD5sum: 179fd34b2c9fece08612e9a00f173b5c
+SHA1: 27eb5105549272be1b2fef1a7d35fc4bcb975108
+SHA256: 6a1dd184076544e5ed4b83dcb8b83708e0f65b928a9852a7369a205b7378e35d
+SHA512: 519bb7d81c082a903279ae7e87b2aa719dab80349200cc4036a34e7d61f962eaa6046b634276306e0a31d3f99f93034ef9342964a276c9508b50c6a6a4705dab
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）。——————0.5秒后立即录制，为了避免录制到控制中心，帮你点击模块立即收回控制中心，可自行切换模块大小与素材
+ 。
+Name: Picsew-cc模块
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Author: Ntonia
+
+Package: com.ntonia.picsewcc
 Architecture: iphoneos-arm64e
 Version: 1.1.0+roothide
 Section: Control Center (Modules)
@@ -58855,6 +59016,24 @@ SHA1: 15b67b80c4185c87d296c68da49583ef4fda30bb
 SHA256: 0a95b4eedb368a06354f611b005ce3c3a1f3b01cf416f54ed2e0d8fb64687324
 SHA512: 0a0b6a7d45ef9068d264d944614cc61fcf944d67e3112e49d7f1913d3c030f51c0a17361aa13c75d67429342fe3c52fa2110416d35ad32473ed8d9ceef44a34d
 Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+Name: Picsew-cc模块
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Author: Ntonia
+
+Package: com.ntonia.picsewcc
+Architecture: iphoneos-arm64e
+Version: 1.1.1+roothide
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.picsewcc_1.1.1+roothide_iphoneos-arm64e_67723b328dcc5966e60c2a53545e9d9b90cc40d18d515adcf563d0be4c94c57a.deb
+Size: 50980
+MD5sum: 1957c999a1ac9e0bc66565cc3b326947
+SHA1: cf52cde8e88b0c46bb2737699383d2c27d39cfbb
+SHA256: 67723b328dcc5966e60c2a53545e9d9b90cc40d18d515adcf563d0be4c94c57a
+SHA512: 8b69736246e07d36c37b548aff9d5f365b1d5d05e4a544fe17f33e1cd73b81a25e0823bc401e6bbf394bb4cfa2abc9fa425a5adbc7865f64abc2887fedfb158c
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）。——————0.5秒后立即录制，为了避免录制到控制中心，帮你点击模块立即收回控制中心，可自行切换模块大小与素材
 Name: Picsew-cc模块
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 Author: Ntonia
@@ -61531,6 +61710,27 @@ Author: qq391160
 Icon: https://qq391160.github.io/repo/icons/thermal.png
 
 Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64
+Version: 2.1.8-6
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Installed-Size: 4620
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64/com.qq391160.cpucore_2.1.8-6_iphoneos-arm64_d1e3208fbf2ebe47eaa8b25c5844962e5ffcfb66dfee8abf54d80c902e436ae7.deb
+Size: 731592
+MD5sum: 68c3c7d98574aeeae2fcf4a99b7f6e86
+SHA1: d5def33f8605e87f2d2006f5a7a69f15953c630c
+SHA256: d1e3208fbf2ebe47eaa8b25c5844962e5ffcfb66dfee8abf54d80c902e436ae7
+SHA512: 7e68f8e076431cc9512c0e8705b44e2659a59849cfa9247f0e76260bdfcf7d9f1cc7939e19b12afb3a9d83b7d9a0303299a3dde3c7ed7e5935c85328d3cef23b
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
 Architecture: iphoneos-arm64e
 Version: 1.4.81
 Priority: optional
@@ -62163,6 +62363,27 @@ MD5sum: ceaeb663c446eafeccfe3de4f6e17306
 SHA1: b4a3c495b4595eccccdff72174cf55a02538b0ee
 SHA256: d9c37e456572a2cabf0e17b398f44c860a551b5bc5bbbcbf4ab6a0290241b87f
 SHA512: 59bb7b538bd065991b5819c21d5c4bd6bd3fe47eb9e244b2a02168eba6ef818539504af06f2810575188b3e3af9f286aae81523d1e59f8f70acf6616a7d4db53
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64e
+Version: 2.1.8-6
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Installed-Size: 4960
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64e/com.qq391160.cpucore_2.1.8-6_iphoneos-arm64e_1f8e7b7970dcacbae3e67dabda30fcb922aa735909bacfb764a9a024b09cad50.deb
+Size: 807216
+MD5sum: cf342bbc2f327d07e9eb58a577e1e9dc
+SHA1: c370b6502e68dfeb08e90daab28e6b421464a9d1
+SHA256: 1f8e7b7970dcacbae3e67dabda30fcb922aa735909bacfb764a9a024b09cad50
+SHA512: a7591dc98399ac9bb3dfc67d406bc8c79773e900610a3e167a0bad8c2f03e7a5c00580af190081482bcd73dce9747271ed41e0d2b76506a2d32e309c24d49980
 Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
 Name: CPU智能温控(iOS16/17)
 Author: qq391160
@@ -63920,6 +64141,26 @@ Author: Ultra Team
 Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
 
 Package: com.qy.ultraswitcher
+Architecture: iphoneos-arm
+Version: 4.9.1.9
+Section: Tweaks
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/iphoneos-arm/com.qy.ultraswitcher_4.9.1.9_iphoneos-arm_08a37a0ef70160d83e47720f2eb6d26513f52a0be89f0d03d9cae3e5990c08b1.deb
+Size: 998896
+MD5sum: 5aabddb62d3de663d3585859dfea7053
+SHA1: a80c379e14fb415868d466fbd45e1aa4f0963d64
+SHA256: 08a37a0ef70160d83e47720f2eb6d26513f52a0be89f0d03d9cae3e5990c08b1
+SHA512: 4904c867733791adc9793e3ce14c73d091fe35db93e344dde6dd9fb63855fd000a62552467763b6f23a947cf44704a8a8bbc634f4044389571882625d34beb7e
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Name: Ultra Switcher
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+
+Package: com.qy.ultraswitcher
 Architecture: iphoneos-arm64
 Version: 4.9.1.1
 Section: Tweaks
@@ -63955,6 +64196,26 @@ SHA1: 403e878f98dfffa2a363a427beff132423b8acb9
 SHA256: d00c9912fb026722becb7cd2b1675e3046b03c6b5501e49d8b5593adf96f28dd
 SHA512: ca74e6fbf05ce0abd12df282fa3c5f964f6186393ec6fe73b6d9b7b0c533274a4daf4e6ebca82f027d790ba310673de456fe870caa90f70bafb71ae321a58f1c
 Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Name: Ultra Switcher
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+
+Package: com.qy.ultraswitcher
+Architecture: iphoneos-arm64e
+Version: 4.9.1.9
+Section: Tweaks
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/iphoneos-arm64e/com.qy.ultraswitcher_4.9.1.9_iphoneos-arm64e_b6fffe14aa260dc3d3fccba8b85a04af8e64fc7ab6ab061fd9c37581741e7276.deb
+Size: 997896
+MD5sum: 9a3ad9f1282f6cc55a6c4a8d4d1f3d56
+SHA1: e5c02640865a9f6ad2acd1a911ea38116e7eb185
+SHA256: b6fffe14aa260dc3d3fccba8b85a04af8e64fc7ab6ab061fd9c37581741e7276
+SHA512: 069bb4f5347600ae7a4594ab03f19d4cded90170a5d44fb423bf46526a1515fcad5636b1bebd6f5170d1b7b2a096c01532781fadf0d4e6483d9aa67d06cb5a32
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
 Name: Ultra Switcher
 Author: Ultra Team
 Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
@@ -92427,6 +92688,29 @@ Depiction: https://repo.zege.top/depictions/liquidglaze
 Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
 
 Package: com.zege.liquidglaze
+Architecture: iphoneos-arm64
+Version: 2.0.0-340
+Section: Tweaks
+Maintainer: 泽哥有道理
+Installed-Size: 14984
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Filename: debs/iphoneos-arm64/com.zege.liquidglaze_2.0.0-340_iphoneos-arm64_b591dd065beaa8c8cb780bc16cab7a237ae0cb26a2f1dcc0b63a5ccceb72239b.deb
+Size: 5478280
+MD5sum: 9664a37ed0275e9316ca0487470fc59e
+SHA1: c2f4acc2e3c50badea9673af125ebfaf75f10bb3
+SHA256: b591dd065beaa8c8cb780bc16cab7a237ae0cb26a2f1dcc0b63a5ccceb72239b
+SHA512: 3b90d89010272ecb5dcebf38f926c4fcec969f45f53f03c257e45ea59c9e5bfa2c4685f6ace1626799426ae2eb2d0999f7e0ee7b2419dab345faf7c61a4dbe78
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
+Name: 液态琉璃 Liquid Glaze
+Author: 泽哥有道理
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+
+Package: com.zege.liquidglaze
 Architecture: iphoneos-arm64e
 Version: 2.0.0-150
 Section: Tweaks
@@ -92551,6 +92835,29 @@ MD5sum: 02da0a1fa6da90ccc4e5b284f4a5026b
 SHA1: 033231aa1e231ee84d3e12945852bf6c5777df83
 SHA256: 12d858049bb3ea09e7df24d08c8e686d482d6665a907d3e9ca64ad1b08411521
 SHA512: 0c611bea88b1ff7db02559f2a063117f0b88bd20c47f98b8c54a314310d07cdecbff9253dcd8803d96ff2be24aee2904ad2248ab1f1a8dfe2ff0829d81eecd73
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
+Name: 液态琉璃 Liquid Glaze
+Author: 泽哥有道理
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+
+Package: com.zege.liquidglaze
+Architecture: iphoneos-arm64e
+Version: 2.0.0-340
+Section: Tweaks
+Maintainer: 泽哥有道理
+Installed-Size: 14948
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Filename: debs/iphoneos-arm64e/com.zege.liquidglaze_2.0.0-340_iphoneos-arm64e_e2506fea70b49d43b8a534f30710e52e484cb1fd6d13f5c598619303fefa06af.deb
+Size: 5477464
+MD5sum: 821188f7188a52cb8a8604cdf097a238
+SHA1: 995f08baa399edfea0e829551d932c89eb7467ae
+SHA256: e2506fea70b49d43b8a534f30710e52e484cb1fd6d13f5c598619303fefa06af
+SHA512: af4d1c32d3d01453e324ea688a808e4da4f317623d7895c375f28bb5fcd95ce37e20e819a0c41f6b85b8a0cfb7a7a97bda0e65384d8ffacca894a42be9b497a5
 Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
  QQ 交流群：1104217145
 Name: 液态琉璃 Liquid Glaze
