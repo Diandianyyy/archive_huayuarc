@@ -91798,6 +91798,123 @@ Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
 Name: cc播放器
 Author: 夜辰
 
+Package: com.ygxmm.hg999
+Architecture: iphoneos-arm
+Version: 5.2.0-96
+Section: Tweaks
+Maintainer: ygxmm
+Installed-Size: 836
+Depends: mobilesubstrate
+Conflicts: com.axs.hg999
+Replaces: com.axs.hg999
+Filename: debs/iphoneos-arm/com.ygxmm.hg999_5.2.0-96_iphoneos-arm_088229c28ff4aa7fa779874db0f249273b6e7f7aa17fcab356abba34b82cd41a.deb
+Size: 184220
+MD5sum: aaba81e94ac354917ea1c2fd476d086e
+SHA1: becc526d6a22bb3a002c64eb04d4041e9e9bbd1b
+SHA256: 088229c28ff4aa7fa779874db0f249273b6e7f7aa17fcab356abba34b82cd41a
+SHA512: b76489295f4cf194734168a1e01f1db14a89eb4d5e59897de7f2b676155f91eb29a586b3d6de8de22b2b740159ebecae4a0e80bad9cb3a0ae01f16c78761775d
+Homepage: https://github.com/ygxmm/HG999
+Description: HG999 是红果短剧的 iOS 越狱插件，可调整首页视频画幅、清理推广横条和自定义导航栏。项目由 ygxmm 维护，插件代码由 AI 编写，采用 MIT 许可证。
+Name: 红果短剧插件
+Author: ygxmm
+icon: https://huayuarc.github.io/icon/hongguo.png
+
+Package: com.ygxmm.hg999
+Architecture: iphoneos-arm64
+Version: 5.2.0-96
+Section: Tweaks
+Maintainer: ygxmm
+Installed-Size: 836
+Depends: mobilesubstrate
+Conflicts: com.axs.hg999
+Replaces: com.axs.hg999
+Filename: debs/iphoneos-arm64/com.ygxmm.hg999_5.2.0-96_iphoneos-arm64_0d931474a802edd1f2f8961e3a21dc80e0fcc82a1e348e9d2714ce8a62d975f3.deb
+Size: 183936
+MD5sum: 630a9c462663229ee840c0a4564877b3
+SHA1: 8925025b83cdc42a0b714d025fe9753f65451b35
+SHA256: 0d931474a802edd1f2f8961e3a21dc80e0fcc82a1e348e9d2714ce8a62d975f3
+SHA512: 4d8963a5925db834c35e893795385e0a9e8c8852f55029d851b58b4c3fcfcc856c04af05dd6768c05964a9d2a1aca0f73f7d9578ddd79b72b2cf609dac066e16
+Homepage: https://github.com/ygxmm/HG999
+Description: HG999 是红果短剧的 iOS 越狱插件，可调整首页视频画幅、清理推广横条和自定义导航栏。项目由 ygxmm 维护，插件代码由 AI 编写，采用 MIT 许可证。
+Name: 红果短剧插件
+Author: ygxmm
+icon: https://huayuarc.github.io/icon/hongguo.png
+
+Package: com.ygxmm.hg999
+Architecture: iphoneos-arm64e
+Version: 5.2.0-96
+Section: Tweaks
+Maintainer: ygxmm
+Installed-Size: 836
+Depends: mobilesubstrate
+Conflicts: com.axs.hg999
+Replaces: com.axs.hg999
+Filename: debs/iphoneos-arm64e/com.ygxmm.hg999_5.2.0-96_iphoneos-arm64e_d64048d84da6d10c44f5aec083c13119588b8212f54ede7f71d3a684a9423726.deb
+Size: 183480
+MD5sum: 3fbe2e685fcfb84972f2d3a935b3a7b3
+SHA1: 3ae204dcee29611cdea4c7652c259c208d39ba59
+SHA256: d64048d84da6d10c44f5aec083c13119588b8212f54ede7f71d3a684a9423726
+SHA512: 9a1d3a937150f577f55d7ee4f5d31a981117aab2ae6afc1af060eb0a72a08d8803168b7d1393fe87d127cb10aed72ed6ba02e6931fdc6e748d119a7a6f287a04
+Homepage: https://github.com/ygxmm/HG999
+Description: HG999 是红果短剧的 iOS 越狱插件，可调整首页视频画幅、清理推广横条和自定义导航栏。项目由 ygxmm 维护，插件代码由 AI 编写，采用 MIT 许可证。
+Name: 红果短剧插件
+Author: ygxmm
+icon: https://huayuarc.github.io/icon/hongguo.png
+
+Package: com.ygxmm.ks999
+Architecture: iphoneos-arm
+Version: 5.2.0-53
+Section: Tweaks
+Maintainer: ygxmm
+Installed-Size: 1216
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm/com.ygxmm.ks999_5.2.0-53_iphoneos-arm_db534b939f9d940c30e372bb86553ddf9e6b53b3967e7ec104cfa3a7d1c7f12a.deb
+Size: 269756
+MD5sum: c88d80b6a2ebe9e1cadce4f3a3b6047e
+SHA1: 871c2859b16c7a0365daf724502cc8915dd24056
+SHA256: db534b939f9d940c30e372bb86553ddf9e6b53b3967e7ec104cfa3a7d1c7f12a
+SHA512: 4ef1a08b1b0526738a30e53cae0868f413095b1af650d679b2d2d1c8af93182bf778e67b3a43bd786dca14cfcff713640990f235a22e39cf985c11cabca35635
+Description: 快手增强：开屏广告过滤、精选广告过滤、视频全屏、底栏透明与动态文字、精选直播控件适配
+Name: 快手增强
+Author: ygxmm
+icon: https://huayuarc.github.io/icon/ks.jpg
+
+Package: com.ygxmm.ks999
+Architecture: iphoneos-arm64
+Version: 5.2.0-53
+Section: Tweaks
+Maintainer: ygxmm
+Installed-Size: 1216
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.ygxmm.ks999_5.2.0-53_iphoneos-arm64_06f30e16b2988e2496d7c6d3abfef4c5cf49a2704ee688776ced4b2e3969d938.deb
+Size: 270364
+MD5sum: cfee3ab26fd2f5b5991d11680c53f90a
+SHA1: c7c86b3f44534ef43a8983ebefe1e6831fb066c2
+SHA256: 06f30e16b2988e2496d7c6d3abfef4c5cf49a2704ee688776ced4b2e3969d938
+SHA512: 24d7757126bb128519c6b772f433b6c516606cb1c4772e25610466efd2f1a5a77cb03b9fbd1a08f6b8e740e1f1a9fa78164e225ba1141b585055eb4d30bc324b
+Description: 快手增强：开屏广告过滤、精选广告过滤、视频全屏、底栏透明与动态文字、精选直播控件适配
+Name: 快手增强
+Author: ygxmm
+icon: https://huayuarc.github.io/icon/ks.jpg
+
+Package: com.ygxmm.ks999
+Architecture: iphoneos-arm64e
+Version: 5.2.0-53
+Section: Tweaks
+Maintainer: ygxmm
+Installed-Size: 1216
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.ygxmm.ks999_5.2.0-53_iphoneos-arm64e_d30eddc9339d234c081a87ed6404679fbd253e30761e6f3725720fd31faebf1c.deb
+Size: 270004
+MD5sum: 98d3daae718714b9dd5d0d448e573f5c
+SHA1: b72cb11272e9df16d1bc846482b31c58b92207c5
+SHA256: d30eddc9339d234c081a87ed6404679fbd253e30761e6f3725720fd31faebf1c
+SHA512: 353cebcb8081bf6cd6e61a16ede062571e0b41f1d7ed1e488b8c18342ff585131088bec2f0ed3c15eb14b3014f979e14231bda7e4d2f5684735fb2c942e9d549
+Description: 快手增强：开屏广告过滤、精选广告过滤、视频全屏、底栏透明与动态文字、精选直播控件适配
+Name: 快手增强
+Author: ygxmm
+icon: https://huayuarc.github.io/icon/ks.jpg
+
 Package: com.ylr.wchook
 Architecture: iphoneos-arm64
 Version: 2.2-5
@@ -116032,6 +116149,42 @@ Description: 让不支持互联的软件显示在车机上！仅供群友尝鮮�
 Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
 Name: CarBridge
 Author: leftyfl1p
+
+Package: xyz.cypwn.carcast
+Architecture: iphoneos-arm64
+Version: 1.2
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, preferenceloader, firmware (>=17.0), xyz.cypwn.airaw (>=1.7.0)
+Conflicts: com.leftyfl1p.carbridge13, jp.dcsyhi.carcast
+Filename: debs/iphoneos-arm64/xyz.cypwn.carcast_1.2_iphoneos-arm64_6d8853b99d9c58a714a800b4e0021cf697b5661dbce396fad7fc0fafd38a45ea.deb
+Size: 1513984
+MD5sum: a28fb0692b9b8c1e0b1863f5e5724b8d
+SHA1: f1124b7d37056dc55b4dd58abaef5ca4ab694d42
+SHA256: 6d8853b99d9c58a714a800b4e0021cf697b5661dbce396fad7fc0fafd38a45ea
+SHA512: 462b59466a10e2ed43c11a41fb39d079f369611fd65e5f3e72460f8de338372c12e901c564e89babe5e042f6386720e2013b300d18b2e71f8f80bb81472a62e2
+Description: 将非 CarPlay 应用固定到 CarPlay 仪表板。需要Airaw。在iOS 17、iOS 18和iOS 26上进行了测试。Pin non-CarPlay apps to the CarPlay dashboard. Requires Airaw. Tested on iOS 17, iOS 18, and iOS 26.
+Icon: https://repo.cypwn.xyz/packages/CarCast-Rootless/icon.png
+Name: CarCast
+Author: Dcsyhi
+
+Package: xyz.cypwn.carcast
+Architecture: iphoneos-arm64e
+Version: 1.2
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, preferenceloader, firmware (>=17.0), xyz.cypwn.airaw (>=1.7.0)
+Conflicts: com.leftyfl1p.carbridge13, jp.dcsyhi.carcast
+Filename: debs/iphoneos-arm64e/xyz.cypwn.carcast_1.2_iphoneos-arm64e_31d03cfcc847b3a6f338b35c8a2fb970d9f7bb862dfa5a563707d2a5287414b2.deb
+Size: 1513924
+MD5sum: e4ca6aa778ed3f53d4574b64793b5281
+SHA1: 4ba91d8fd366e01a1736fd83726e770e095645d6
+SHA256: 31d03cfcc847b3a6f338b35c8a2fb970d9f7bb862dfa5a563707d2a5287414b2
+SHA512: 49a856ecb344607f20d6375fc397aa79998358cfbef49ad6928a7712ffb4e0c40fb1ecab1efa0db20db4acc13dca7455069a2ab18e652cfbcc91b74e2f5d65ca
+Description: 将非 CarPlay 应用固定到 CarPlay 仪表板。需要Airaw。在iOS 17、iOS 18和iOS 26上进行了测试。Pin non-CarPlay apps to the CarPlay dashboard. Requires Airaw. Tested on iOS 17, iOS 18, and iOS 26.
+Icon: https://repo.cypwn.xyz/packages/CarCast-Rootless/icon.png
+Name: CarCast
+Author: Dcsyhi
 
 Package: xyz.cypwn.fugap
 Architecture: iphoneos-arm64
