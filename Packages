@@ -6956,6 +6956,58 @@ Name: CPU Free
 Author: Axs<qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/cpufree.png
 
+Package: com.axs.duostatus
+Architecture: iphoneos-arm64
+Version: 5.2.0-119+stageflow2.69.22
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 3772
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.yourepo.axs.duostatus, com.oakstheawesome.solo
+Replaces: com.yourepo.axs.duostatus, com.oakstheawesome.solo
+Filename: debs/iphoneos-arm64/com.axs.duostatus_5.2.0-119+stageflow2.69.22_iphoneos-arm64_a563fbd0b84dd6a4d05a5f6fa6b5370661c7a812820394c1b10949e4f09023f5.deb
+Size: 714968
+MD5sum: 243ac3eb7b110e050fcb51cc73cb9df5
+SHA1: f1e9bc448b78df3140f1e887aa9715a0eed0b18a
+SHA256: a563fbd0b84dd6a4d05a5f6fa6b5370661c7a812820394c1b10949e4f09023f5
+SHA512: 4a96c7d016662669bac88f6595ba11cc8ee49549273705699a9610c82cda09e908e84865b5855937fac9af7c22c9ccfd2a87c40d34ece9986be56106206e9ad9
+Description: 状态栏信号/网络/电量三合一圆环图标。
+ * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
+ * 2.全部取自系统真实数据，实时刷新
+ * 3.点按图标可展开系统原生图标，保持 2 秒后自动收回
+ * 4.支持自定义元素的尺寸/位移/线宽/配色等参数，改动即时生效
+ * 5. 支持ios15.0~17.3.1系统
+ * 6. 兼容电话助手
+Name: DuoStatus
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/duostatus.png
+
+Package: com.axs.duostatus
+Architecture: iphoneos-arm64e
+Version: 5.2.0-119+stageflow2.69.22
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 3776
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.yourepo.axs.duostatus, com.oakstheawesome.solo
+Replaces: com.yourepo.axs.duostatus, com.oakstheawesome.solo
+Filename: debs/iphoneos-arm64e/com.axs.duostatus_5.2.0-119+stageflow2.69.22_iphoneos-arm64e_663cd8f4a200f389aee6d2589cf2d475b11ea1f078c2307b53eaec1446394c06.deb
+Size: 715260
+MD5sum: 6751ec896bc4d1d2bf5767f32adb1540
+SHA1: 22afc3ec61cb5d1de62e9006519f4630d64176f0
+SHA256: 663cd8f4a200f389aee6d2589cf2d475b11ea1f078c2307b53eaec1446394c06
+SHA512: daefd98e4219a02c682dcea4941a7779dfd958a912ede0b60ab86daa5fce1482a964c236e1b0f11f6fc38d70cdcc02ff3f029e43624c90e4cc2edfc041e9afb9
+Description: 状态栏信号/网络/电量三合一圆环图标。
+ * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
+ * 2.全部取自系统真实数据，实时刷新
+ * 3.点按图标可展开系统原生图标，保持 2 秒后自动收回
+ * 4.支持自定义元素的尺寸/位移/线宽/配色等参数，改动即时生效
+ * 5. 支持ios15.0~17.3.1系统
+ * 6. 兼容电话助手
+Name: DuoStatus
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/duostatus.png
+
 Package: com.axs.ipslog
 Architecture: iphoneos-arm64
 Version: 5.2.0-30
@@ -22256,6 +22308,40 @@ SHA256: 8aeb685f1130c1cdb67c62834c4bf92e4e99b19968c97ebd2c1f8ede1f118944
 SHA512: 13f2582886a4d9166674c122a18a25f6364e5246719f2238c899d7be03b4014d5f556ade91f5d50624f9b71631cfd7932b58ce68d86f74dd19742726f82f6229
 Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
 Name: 禁用负一屏编辑
+Author: crctdd
+
+Package: com.crctdd.kzzxyxmk
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.crctdd.kzzxyxmk_0.0.1_iphoneos-arm64_c03137337d3919d8da3c7f236b861ce7fba10d22c835433556addb68720e8744.deb
+Size: 13132
+MD5sum: 47ebe3f2159b02b2820f3f9462934638
+SHA1: f2c26b0a518202d4e020bfcd26e5d28c956ede0f
+SHA256: c03137337d3919d8da3c7f236b861ce7fba10d22c835433556addb68720e8744
+SHA512: 2035601d12336c69185be9e8141de567fecd8d57ec169db72bc912a3dd6bf1318a3066f2177daf33b2c387bc3c0290b1fd8e73795c610fddae10973dd0db8b0d
+Description: 控制中心圆形模块；无设置项。(支持iOS 15-17)
+Name: 控制中心圆形模块
+Author: crctdd
+
+Package: com.crctdd.kzzxyxmk
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.crctdd.kzzxyxmk_0.0.1_iphoneos-arm64e_113a017962763ce2fcb012bf1b726d0af99db9424056c84fc46017221e61da39.deb
+Size: 13068
+MD5sum: 15c14eca03072b00d6073b6917c92c75
+SHA1: f7f3d0f5e1af2816cf0e4b08333fc533ddc84fad
+SHA256: 113a017962763ce2fcb012bf1b726d0af99db9424056c84fc46017221e61da39
+SHA512: d3e9b70c10303c73b87b0f7f9bd219d6266e45b8e36534ffb9900d3861e5db8b9a27909bd5061f2604d0ff8ee38ab24b4498770d64bb3d83592b596d838159e2
+Description: 控制中心圆形模块；无设置项。(支持iOS 15-17)
+Name: 控制中心圆形模块
 Author: crctdd
 
 Package: com.crctdd.memtrim
@@ -41434,6 +41520,35 @@ Name: 季伯监控
 Author: 季伯
 
 Package: com.jibo.monitor
+Architecture: iphoneos-arm64
+Version: 1.2.3
+Section: Applications
+Maintainer: 季伯
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jibo.monitor_1.2.3_iphoneos-arm64_0a9acb3fb8b3d0979b2a210e6d6bc4e518038d2b6025d2f4992f3ab6417f4eb8.deb
+Size: 239964
+MD5sum: 83398dbe8c9da6d22d0b8f0b912282ae
+SHA1: dec1e17ef838226d1e7ea5ae55ecd940f182c5e6
+SHA256: 0a9acb3fb8b3d0979b2a210e6d6bc4e518038d2b6025d2f4992f3ab6417f4eb8
+SHA512: 9755390e45077535c1e527cc3cc71506533a6a3d4743d23ebe7470a48e7d3c613eb8dc656526a422e253a4055c2198eaae90aaa7ac32b409fcf521465bb780c9
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 1.2.3 移除越狱环境显示（概览胶囊与系统信息），只留机型与 iOS 版本；
+ 1.2.2 越狱环境改多探针识别；
+ 1.2.1 首屏秒开：进页立刻采集+上次数据预渲染；越狱类型中文化（无根/隐根）、未收录机型兜底、更多页并入系统信息；
+ 1.2.0 全界面液态玻璃：应用/插件/体检/保护/系统五页统一磨砂卡片、标题胶囊、玻璃段控；
+ 1.0.8 体检页视觉重排：等级改胶囊标签、图标按进程取色、扫描进度不再残留；
+ 1.0.7 体检页标出每个系统进程的作用与能否清理，系统常驻不再判「严重」；
+ 1.0.6 修掉概览/应用页指标卡数值与说明文字重叠；
+ 1.0.5 起全部采集与进程结束操作移出主线程，修掉界面卡死；
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Name: 季伯监控
+Author: 季伯
+
+Package: com.jibo.monitor
 Architecture: iphoneos-arm64e
 Version: 1.0.5
 Section: Applications
@@ -41446,6 +41561,35 @@ SHA1: e2b4e3ac144caadffd7a4e395b136d43abc0e9f8
 SHA256: a69d582118b903bbd5cf3098faf4c3cfb07a0da9c9057a7c0b7076c0ddad5dbc
 SHA512: a6b51263ced823231aa94fba52925326a2134bd1dc3d31be062714495852302e8a9703b3b99e07291dc8057a03bc41550a93d56a490629d434c99ffae25098a1
 Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Name: 季伯监控
+Author: 季伯
+
+Package: com.jibo.monitor
+Architecture: iphoneos-arm64e
+Version: 1.2.3
+Section: Applications
+Maintainer: 季伯
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jibo.monitor_1.2.3_iphoneos-arm64e_d720ce4c558b027a8b9b12d8f3394210b5b6437d35a026241703f1db50280e7a.deb
+Size: 239616
+MD5sum: 534239c49244ba6805bd8e287902a666
+SHA1: e892fb3d2e0e0446eb6a430819d037c99613c571
+SHA256: d720ce4c558b027a8b9b12d8f3394210b5b6437d35a026241703f1db50280e7a
+SHA512: bf5e622296412099a6600a32d46374f7071fa59e78f100a2d817211f03bbde83c8e4fd821eadebefcb4c38394da8e9c2f3174e37f812b88f6f228ee6f8fe0ca7
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 1.2.3 移除越狱环境显示（概览胶囊与系统信息），只留机型与 iOS 版本；
+ 1.2.2 越狱环境改多探针识别；
+ 1.2.1 首屏秒开：进页立刻采集+上次数据预渲染；越狱类型中文化（无根/隐根）、未收录机型兜底、更多页并入系统信息；
+ 1.2.0 全界面液态玻璃：应用/插件/体检/保护/系统五页统一磨砂卡片、标题胶囊、玻璃段控；
+ 1.0.8 体检页视觉重排：等级改胶囊标签、图标按进程取色、扫描进度不再残留；
+ 1.0.7 体检页标出每个系统进程的作用与能否清理，系统常驻不再判「严重」；
+ 1.0.6 修掉概览/应用页指标卡数值与说明文字重叠；
+ 1.0.5 起全部采集与进程结束操作移出主线程，修掉界面卡死；
  概览页给出整机内存、存储、热度、电池与实时负载；
  应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
  可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
@@ -41828,6 +41972,24 @@ Name: 季伯 sileo 翻译
 Author: 季伯腾
 
 Package: com.jiboteng.sileotranslate
+Architecture: iphoneos-arm64
+Version: 0.1.0-beta7
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.sileotranslate_0.1.0-beta7_iphoneos-arm64_84bc67d8e99f219478829c35719bed152b97889b768ce0c82365f65c25bd3bf4.deb
+Size: 55248
+MD5sum: bbf57a805bee14fa0cc7058476add994
+SHA1: 5be80c382bc10222d4412c9ddc6530cef27a2683
+SHA256: 84bc67d8e99f219478829c35719bed152b97889b768ce0c82365f65c25bd3bf4
+SHA512: 8c4b9fd62dab087f7e4f739a21243fae1395abe4316c4e40417bcfa3a69a230efbc6089f5617f36cb49e4af02365560eba2f015f0942a1f0ae02b9ff6206782f
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。全程免费：必应翻译（免密钥、国内直连）→ MyMemory 公共接口按顺序回退，不需要账号、密钥或付费。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Name: 季伯 sileo 翻译
+Author: 季伯腾
+
+Package: com.jiboteng.sileotranslate
 Architecture: iphoneos-arm64e
 Version: 0.1.0-beta3
 Section: Tweaks
@@ -41842,6 +42004,24 @@ SHA256: d72a406d469ad4ca1cb4f263b39473a621ef5f1c335a08a239f5922ec6f79798
 SHA512: 9462d40acddcc39261243f574949f73739343f8520366b75215e8451b75923c5a844d9e742a3fb92c7212139428c445ec75617f92022068d26e3fedcab9e4fc6
 Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
 Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Name: 季伯 sileo 翻译
+Author: 季伯腾
+
+Package: com.jiboteng.sileotranslate
+Architecture: iphoneos-arm64e
+Version: 0.1.0-beta7
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.sileotranslate_0.1.0-beta7_iphoneos-arm64e_a18ac3abd425ee4ea26e08d9e4385427ce55277a134795d362988eeeb3106096.deb
+Size: 55312
+MD5sum: ca86fe0f0623d2f57eaef5313e0106b8
+SHA1: 574220a7606416f086561de567eb5c334d77dc98
+SHA256: a18ac3abd425ee4ea26e08d9e4385427ce55277a134795d362988eeeb3106096
+SHA512: 25340278d99663288ed01b11ea1f8bb50f4af2a0422bd13fdc77a4763476221498010933431694240b6e49b01539dd6ca8a53cee2c94152a06b8bfb31de18384
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。全程免费：必应翻译（免密钥、国内直连）→ MyMemory 公共接口按顺序回退，不需要账号、密钥或付费。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
 Name: 季伯 sileo 翻译
 Author: 季伯腾
 
@@ -68465,6 +68645,24 @@ icon: https://huayuarc.github.io/icon/sileowallpaper.jpg
 
 Package: com.simon.ccglow
 Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.simon.ccglow_1.0.0_iphoneos-arm64_a9e7ee0ef9c7ac195d7f5f15bed82d040c0a42172d1d116979db5b2b46dd7f8e.deb
+Size: 22904
+MD5sum: dfb36f4644e06d90b409acf89308b0b1
+SHA1: a295d028b34d902ec4ad201b195066b6fa1cda8c
+SHA256: a9e7ee0ef9c7ac195d7f5f15bed82d040c0a42172d1d116979db5b2b46dd7f8e
+SHA512: bbfcd4c4f74705e5397fc4580bf7ad465a2c14b2ec7a848c71785a43fc3def4fbf49b8c8caf9382eb9cf89dfb36cb1ac3b02c9b21d299fabc5e83fbb7d7526a6
+Description: 新版控制中心发光。
+Name: 控制中心发光
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/togglow.png
+
+Package: com.simon.ccglow
+Architecture: iphoneos-arm64
 Version: 2.0.2
 Section: Tweaks
 Maintainer: Simon
@@ -68500,6 +68698,42 @@ Author: Simon
 icon: https://huayuarc.github.io/icon/ccglow.jpg
 
 Package: com.simon.ccglow
+Architecture: iphoneos-arm64
+Version: 2.0.3
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 384
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.simon.ccglow_2.0.3_iphoneos-arm64_73b909a05ab6960676f4bd9be61059322e9037089e31e175607fb2872e0db2bb.deb
+Size: 24216
+MD5sum: ae3eb7dfe2b6353c4caa168078bf3ad0
+SHA1: 439133a44f8aff722bd16d9be5be76fda7ec9425
+SHA256: 73b909a05ab6960676f4bd9be61059322e9037089e31e175607fb2872e0db2bb
+SHA512: 54cc32e701066f86fb5a69bbb43733b54b42d47c41758c46e558f62506508f4493c49b5b4f1b9f586d8f77236b8cfa2f12abe0291e1cf824d3dfbeaf2696d1b1
+Description: 控制中心发光
+Name: 控制中心发光
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/togglow.png
+
+Package: com.simon.ccglow
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.simon.ccglow_1.0.0_iphoneos-arm64e_5e03292a1bdb8bec432bcfb01baa3ed1e686c320619d5bff3788cf5dcbeb69e3.deb
+Size: 22244
+MD5sum: 7379a183011859a7c11ba7858393dc27
+SHA1: 66a3cee0e02c637e9f36ea912110db4e516e0f97
+SHA256: 5e03292a1bdb8bec432bcfb01baa3ed1e686c320619d5bff3788cf5dcbeb69e3
+SHA512: b1bc77ae7b96ffc0fb4a16008a35f9abf7a8e5e0c234b2cebc7ae0970a719f5aaba362ec470b5acd669164e5b444f3a501aba496555059575055acf70e87918d
+Description: 新版控制中心发光。
+Name: 控制中心发光
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/togglow.png
+
+Package: com.simon.ccglow
 Architecture: iphoneos-arm64e
 Version: 2.0.2
 Section: Tweaks
@@ -68517,6 +68751,24 @@ Description: 自定义控制中心发光。
 Name: 控制中心发光
 Author: Simon
 icon: https://huayuarc.github.io/icon/ccglow.jpg
+
+Package: com.simon.ccglow
+Architecture: iphoneos-arm64e
+Version: 2.0.3
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 384
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.simon.ccglow_2.0.3_iphoneos-arm64e_90e70adbb3fd7e7be49ec5e26a6c1b73b91ecd991590547aa978b02e3787dbbe.deb
+Size: 23348
+MD5sum: ddd43901913a2f3d81dc7ef0d54b32ec
+SHA1: 7e7d7b468a809945a5834e7f85bf068ae16dcac8
+SHA256: 90e70adbb3fd7e7be49ec5e26a6c1b73b91ecd991590547aa978b02e3787dbbe
+SHA512: 5c78ffb999d662e2d2acac479667463ed22541e708b5e02f8e75981acbb22e82961fe6c4822302cd7197e2254e31dbdff59859caf736c11e739e97e52cdccf44
+Description: 控制中心发光
+Name: 控制中心发光
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/togglow.png
 
 Package: com.simon.ccglow
 Architecture: iphoneos-arm64e
@@ -68633,6 +68885,24 @@ Package: com.simon.ccweathermodule
 Architecture: iphoneos-arm64
 Version: 1.0.4
 Section: Tweaks
+Maintainer: Simon
+Installed-Size: 356
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/iphoneos-arm64/com.simon.ccweathermodule_1.0.4_iphoneos-arm64_55e7a17a1a3a09096dc954fafe48df4171f3c6043729bdfa9b1cd664bc52f5c1.deb
+Size: 92672
+MD5sum: 0590a12dcbb4d30b161e8528fb68a63b
+SHA1: d4009dbdc0b0a778ecc6676ef543be0cf9953804
+SHA256: 55e7a17a1a3a09096dc954fafe48df4171f3c6043729bdfa9b1cd664bc52f5c1
+SHA512: 2768ed7df389ac227f0e280460aa169b59ca9b73ad9832825db76e3f1b63d51a62309aea2c145eda44674e97943519ef7b1d728b79c3eeee437ed14de73c8034
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报。
+Name: 控制中心天气
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/ccweathermodule.png
+
+Package: com.simon.ccweathermodule
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Section: Tweaks
 Maintainer: simon
 Installed-Size: 356
 Depends: mobilesubstrate, firmware (>= 14.0)
@@ -68670,6 +68940,24 @@ Package: com.simon.ccweathermodule
 Architecture: iphoneos-arm64e
 Version: 1.0.4
 Section: Tweaks
+Maintainer: Simon
+Installed-Size: 356
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/iphoneos-arm64e/com.simon.ccweathermodule_1.0.4_iphoneos-arm64e_6eeaba577626a79fc925de94c94865bc11e14d979428d7d911ec203cef78be72.deb
+Size: 92020
+MD5sum: d65adf2c05aa096233edc096a3a8cae9
+SHA1: f64dda24438707ed1879c815925a620ce88efa1d
+SHA256: 6eeaba577626a79fc925de94c94865bc11e14d979428d7d911ec203cef78be72
+SHA512: 0ae51969fe986301f67afd364513d7da43c302313e3a8e71c1c6e24a1eff4daa611e767d610016ca304b2288a6918893ee760eea9a9e4a9ddb5a7e57486b2bb8
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报。
+Name: 控制中心天气
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/ccweathermodule.png
+
+Package: com.simon.ccweathermodule
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Section: Tweaks
 Maintainer: simon
 Installed-Size: 356
 Pre-Depends: rootless-compat(>= 0.9)
@@ -68692,6 +68980,24 @@ Section: Tweaks
 Maintainer: Simon
 Installed-Size: 620
 Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.simon.controlcenterlayout_2.1_iphoneos-arm64_3f6c387d3eb45836ced1801fd918ab49a27b1d4bae595962dcf6aa2a2163562e.deb
+Size: 90656
+MD5sum: fcd6f18829ad4149016de91896a510c8
+SHA1: cce9394460b8ad76b76f16d80ae02f18271c8f36
+SHA256: 3f6c387d3eb45836ced1801fd918ab49a27b1d4bae595962dcf6aa2a2163562e
+SHA512: ec20fe5296401ad0f2bb6a778dfabe16e54cf47c3c6f8ebc82c8f43e022fcc917952e5ccd4485417c58c91ee3608f291c1f0b1ce76f88eb5b3c926349be048c2
+Description: 用于部分自用控制中心模块2x1布局以及素材替换，半越狱不再卑微。
+Name: 控制中心模块
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/controlcenterlayout.png
+
+Package: com.simon.controlcenterlayout
+Architecture: iphoneos-arm64
+Version: 2.1
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 620
+Depends: mobilesubstrate
 Filename: debs/iphoneos-arm64/com.simon.controlcenterlayout_2.1_iphoneos-arm64_c0416a4a98fa5eedfcbf7f688187470d29d4008fb9097c54e452c21635b39504.deb
 Size: 90612
 MD5sum: ce46d815c9300a29bc5a91158a78813c
@@ -68702,6 +69008,24 @@ Description: 用于部分自用控制中心模块2x1布局以及素材替换，�
 Name: 控制中心模块
 Author: Simon
 Icon: https://huayuarc.github.io/icon/controlcenterlayout.jpg
+
+Package: com.simon.controlcenterlayout
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 620
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.simon.controlcenterlayout_2.1_iphoneos-arm64e_bfbe96bdf5cfb9ad1c302e07292a863ed946390a569d0c026b8e12d313e2fbd7.deb
+Size: 88836
+MD5sum: 396190122007f7e03a91a961405ad1a6
+SHA1: 09f0f93035201b18ec9195c92dabb7ba7227c9fd
+SHA256: bfbe96bdf5cfb9ad1c302e07292a863ed946390a569d0c026b8e12d313e2fbd7
+SHA512: 8188a8a8dd1a298c04e12416cd05974e5596f1d12fcb6c531cf335f38a9c2408fcec174a02a4788acfc5f536f35fb06fb690ad7d266be4a41072f4ca058d319e
+Description: 用于部分自用控制中心模块2x1布局以及素材替换，半越狱不再卑微。
+Name: 控制中心模块
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/controlcenterlayout.png
 
 Package: com.simon.controlcenterlayout
 Architecture: iphoneos-arm64e
@@ -91920,6 +92244,23 @@ Author: xx
 Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
 
 Package: com.xx.supervolume
+Architecture: iphoneos-arm64
+Version: 0.1.70
+Section: Tweaks
+Maintainer: xx
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.xx.supervolume_0.1.70_iphoneos-arm64_794846d2c95d091db9ede06b8431367249fc0e1660041cc34452397e8db695ec.deb
+Size: 137524
+MD5sum: a43606d9dc4b9164cc0e9afae8b252e4
+SHA1: 096c69e341cdfaff781eecc696be81c9ad17fe2c
+SHA256: 794846d2c95d091db9ede06b8431367249fc0e1660041cc34452397e8db695ec
+SHA512: 6849b712222c7248dfcdf5c25b52d76a8f876e8cb8a0d1e54a7e5847c99468fdb73e78771123f1571fe492906efa88ae8e769acb9474063d29d4592ba455da77
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Name: 多路音频控制
+Author: xx
+Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+
+Package: com.xx.supervolume
 Architecture: iphoneos-arm64e
 Version: 0.1.12
 Section: Tweaks
@@ -91952,6 +92293,23 @@ Description: Independent AVPlayer and AVAudioPlayer volume with optional playbac
 Name: 多路音频控制
 Author: xx
 Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+
+Package: com.xx.supervolume
+Architecture: iphoneos-arm64e
+Version: 0.1.70
+Section: Tweaks
+Maintainer: xx
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.xx.supervolume_0.1.70_iphoneos-arm64e_133c575b08e977d8d80f6364c610b0f27af26b55b6ea1305f73ab8bb6b6f06ea.deb
+Size: 136288
+MD5sum: b00f4a0b17a4c2ebee4933046f63d160
+SHA1: 954c9a05664819cbd21ea1924546e0b59766abe1
+SHA256: 133c575b08e977d8d80f6364c610b0f27af26b55b6ea1305f73ab8bb6b6f06ea
+SHA512: 9b662a052f3190a448e3664861b13d9ce328a226103f19510cdc0228b39880760b544cdc195bf7921012067b0f22583899c1dd5a099cfaddcef5d98406707940
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Name: 多路音频控制
+Author: xx
+Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
 
 Package: com.xx.translomatic2026
 Architecture: iphoneos-arm64
@@ -93105,6 +93463,40 @@ SHA512: ee363de497c25bfe0ad1b0182ea87760360a34635b99bf8d2a052cdb7c68d27a6f752985
 Description: 在 iOS 状态栏时间后面显示秒数，可在设置面板中开关。
 Name: 状态栏秒数 (SBToggle)
 Author: yzdmm <yzdmm@localhost>
+
+Package: com.zaka.jibocleaner
+Architecture: iphoneos-arm64
+Version: 1.2.2
+Section: Utilities
+Maintainer: 季伯腾
+Installed-Size: 1516
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.zaka.jibocleaner_1.2.2_iphoneos-arm64_e47b272412921b4673d222cad610696d35ef22c8aee0c79e50774acb507feb19.deb
+Size: 944760
+MD5sum: a27a004ac83f1818244cedd1cd5737d3
+SHA1: bbf6d14264cb477cec745af371531eaed27ac542
+SHA256: e47b272412921b4673d222cad610696d35ef22c8aee0c79e50774acb507feb19
+SHA512: dd07a84f24707dc5befa7f540c8aec867c623ed112c0a46611ca9752e0cae3dab2f6e1869d7cedf1eb1aefa7f321961cbb2b0c224e29e2ad08cd37cc5416062d
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
+Name: 季伯清道夫
+Author: 季伯腾
+
+Package: com.zaka.jibocleaner
+Architecture: iphoneos-arm64e
+Version: 1.2.2
+Section: Utilities
+Maintainer: 季伯腾
+Installed-Size: 1516
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.zaka.jibocleaner_1.2.2_iphoneos-arm64e_46c8fc2e70fccb0661ce4a66da2f0595a9ac173428592157297fad98b1f3ef7a.deb
+Size: 944972
+MD5sum: c21ab905377f99ca2acf656e70a1bb2a
+SHA1: 13ff423764c20ae1088d12aff8673de2c858666f
+SHA256: 46c8fc2e70fccb0661ce4a66da2f0595a9ac173428592157297fad98b1f3ef7a
+SHA512: 5f7de35f1493d9ecfdb493bd8503126e90767d38217c9c6b06bceead69f7caea152427babe57a1ef5e88eb7823b498da9789d9fc3b608bdf95d7c8ad126f7b84
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
+Name: 季伯清道夫
+Author: 季伯腾
 
 Package: com.zege.liquidglaze
 Architecture: iphoneos-arm64
