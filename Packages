@@ -561,6 +561,26 @@ Version: 1.0.0
 Section: Tweaks
 Maintainer: Taj C (forcequit)
 Installed-Size: 200
+Depends: preferenceloader, com.opa334.libsandy, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/cc.forcequit.lightshield_1.0.0_iphoneos-arm64e_ba2070f3dc8216498a3ee0f592c1adf44ca891f933b8be035083fea17f074f8a.deb
+Size: 21220
+MD5sum: f9cf760582a4e48768f83232e2fa08b1
+SHA1: 029c73547b9545272d78cb3f172542a1be97ad68
+SHA256: ba2070f3dc8216498a3ee0f592c1adf44ca891f933b8be035083fea17f074f8a
+SHA512: 28f97d7d27e220ae2b8e79bf096f86a04e44e1b4d08d64ae6d40a4f5865648562723b186710a6f87bcdc342de3c406758a45a3b1d530954196a014722bf26d34
+Description: 用来缓解 Coruna and DarkSword 攻击的插件
+ * 这是一个面向越狱 iOS（15及以上）的轻量级安全工具，用来替代系统的 Lockdown Mode。它通过关闭 WebKit 的 JavaScript JIT 编译来降低被漏洞（如 Coruna、DarkSword）利用的风险，从而提升浏览器及应用的整体安全性
+ * Lightweight Lockdown Mode alternative for WebKit.
+Name: Lightshield
+Author: Taj C (forcequit)
+Icon: https://TrollStoreX.Github.io/sileodepiction/Lockdown/icon.png
+
+Package: cc.forcequit.lightshield
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Taj C (forcequit)
+Installed-Size: 200
 Pre-Depends: rootless-compat (>= 2.0.1)
 Depends: preferenceloader, com.opa334.libsandy, firmware (>= 15.0)
 Filename: debs/iphoneos-arm64e/cc.forcequit.lightshield_1.0.0_iphoneos-arm64e_c7a081924db13b9a82f54f8e1f11f43e2e98ba90385e1e0e01c4f3681b244e45.deb
@@ -6197,6 +6217,23 @@ Architecture: iphoneos-arm64e
 Version: 1.3.3
 Section: Tweaks
 Maintainer: AnthoPak <anthopakdev@gmail.com>
+Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), firmware (>= 11.0)
+Filename: debs/iphoneos-arm64e/com.anthopak.quickprefs-rootless_1.3.3_iphoneos-arm64e_7388efdd48d032063cff7fcb765b3e42c18f6b808cd71d46415941875aff29fd.deb
+Size: 516280
+MD5sum: fb23dae24701e8e32da3d3f5fadc2d70
+SHA1: 890ab10879f0c5067eeb40f3d5bdb2aa0df4d65e
+SHA256: 7388efdd48d032063cff7fcb765b3e42c18f6b808cd71d46415941875aff29fd
+SHA512: bcd6a900aead8c36039c5fb7c0449c8f69b323a744132a0cdf27f0d45c4fe1de6a148355e9463c1263ff21452da887f99cea8a9ec4005a1122e9a6b43297dd24
+Description: Quickly access settings prefs from 3D Touch Menu
+Name: QuickPrefs
+Icon: https://repo.anthopak.dev/assets/com.anthopak.quickprefs-rootless/icon.png
+Author: AnthoPak <anthopakdev@gmail.com>
+
+Package: com.anthopak.quickprefs-rootless
+Architecture: iphoneos-arm64e
+Version: 1.3.3
+Section: Tweaks
+Maintainer: AnthoPak <anthopakdev@gmail.com>
 Pre-Depends: rootless-compat (>= 2.0.1)
 Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), firmware (>= 11.0)
 Filename: debs/iphoneos-arm64e/com.anthopak.quickprefs-rootless_1.3.3_iphoneos-arm64e_bfb32858f5552fa443873a98006831bc83e1a0bf5436bb5c68648d9ea77a9eb4.deb
@@ -6205,6 +6242,23 @@ MD5sum: e25d413441bb029c723972b53801845f
 SHA1: cec691b54371d019d7dabead23dcba8efa0891c1
 SHA256: bfb32858f5552fa443873a98006831bc83e1a0bf5436bb5c68648d9ea77a9eb4
 SHA512: b53ef1698d5255e9a88efeab758e70986a0da6caf99a256a7319fe9a2a0d480d1d1a17bbdd9f428a99fb2464f1d8144dc27d048c9579929fb5aeb431b5dc1190
+Description: Quickly access settings prefs from 3D Touch Menu
+Name: QuickPrefs
+Icon: https://repo.anthopak.dev/assets/com.anthopak.quickprefs-rootless/icon.png
+Author: AnthoPak <anthopakdev@gmail.com>
+
+Package: com.anthopak.quickprefs-rootless
+Architecture: iphoneos-arm64e
+Version: 1.3.5
+Section: Tweaks
+Maintainer: AnthoPak <anthopakdev@gmail.com>
+Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), firmware (>= 11.0)
+Filename: debs/iphoneos-arm64e/com.anthopak.quickprefs-rootless_1.3.5_iphoneos-arm64e_76dec1f63b4b6f29deff24ecf5ec0bb726a7d565f3f75e6ae718fee1f4d88343.deb
+Size: 476044
+MD5sum: 0038e8e656f8b63775b735ef47bc990f
+SHA1: bab473e2ef2ddc86ce8dabe15cf1452331c5dcaa
+SHA256: 76dec1f63b4b6f29deff24ecf5ec0bb726a7d565f3f75e6ae718fee1f4d88343
+SHA512: cd33229a7e67757689aebed264ec668848fb3f27be76f12c247141e80880da4b2d80014857eb938812896bb57800e1d45f323f02b2d797d6cf332020aa806de0
 Description: Quickly access settings prefs from 3D Touch Menu
 Name: QuickPrefs
 Icon: https://repo.anthopak.dev/assets/com.anthopak.quickprefs-rootless/icon.png
@@ -47652,6 +47706,25 @@ Author: mikifp
 icon: https://TrollStoreX.Github.io/sileodepiction/Griddy/icon.png
 
 Package: com.milkway.apppro
+Architecture: iphoneos-arm64
+Version: 1.1
+Section: Tweaks
+Maintainer: Milkway
+Installed-Size: 571
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.fouadraheb.appdata
+Filename: debs/iphoneos-arm64/com.milkway.apppro_1.1_iphoneos-arm64_38359e5d928aa8130ee8836eba1e0f1cba6414a7db4b62d6e4689a2bb4677f7d.deb
+Size: 168056
+MD5sum: 02c21b64480ba4d896c5f0fab6b6f1ea
+SHA1: 674898f62c039418d7cdf0c5c8f9df13b3f4633c
+SHA256: 38359e5d928aa8130ee8836eba1e0f1cba6414a7db4b62d6e4689a2bb4677f7d
+SHA512: c44164c91646725776b89e7385761ca4b4f27a6a63382d097cd7600a44ca3180d48b5d94af1c71f9dd9b1279203962cb23664f3d4d8ef3632235779d6f91c7c5
+Description: 在主屏幕直接查看与管理 App 数据（仅支持 iOS 15–16 越狱，RootHide 环境专用）
+Author: Milkway
+Name: App Pro
+icon: https://huayuarc.github.io/icon/apppro.png
+
+Package: com.milkway.apppro
 Architecture: iphoneos-arm64e
 Version: 0.0.38
 Section: Tweaks
@@ -47669,6 +47742,25 @@ Description: View & Manage Applications Data from your Home Screen (iOS 15-16 Ro
 Name: App Pro
 Author: Milkway
 icon: https://huayuarc.github.io/icon/appro.png
+
+Package: com.milkway.apppro
+Architecture: iphoneos-arm64e
+Version: 1.1
+Section: Tweaks
+Maintainer: Milkway
+Installed-Size: 652
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.fouadraheb.appdata
+Filename: debs/iphoneos-arm64e/com.milkway.apppro_1.1_iphoneos-arm64e_5217835b5312e6f7d7357e298a6efbe5b7322dd766926cc843787e69aab9279d.deb
+Size: 169440
+MD5sum: 1caad481367bbfa244a649f6baaa5429
+SHA1: f314e0efceb75c94df19bac0485d8187d267053f
+SHA256: 5217835b5312e6f7d7357e298a6efbe5b7322dd766926cc843787e69aab9279d
+SHA512: 1e59eb28c82f6fa66125df74b7e38a3b6f29d2727bf4801abef6ef2c4f1d7a5c39021c44be6f53022d3ff672bc06f3c5e15f89a3f59859ee36c12179b3bc3fa3
+Description: 在主屏幕直接查看与管理 App 数据（仅支持 iOS 15–16 越狱，RootHide 环境专用）
+Name: App Pro
+Author: Milkway
+icon: https://huayuarc.github.io/icon/apppro.png
 
 Package: com.minis.cclighttime
 Architecture: iphoneos-arm64
@@ -62368,6 +62460,26 @@ Version: 1.6.2
 Section: Tweaks
 Maintainer: MiRO <tweaks_support@miro92.com>
 Installed-Size: 614
+Depends: firmware (>=14.0), mobilesubstrate, org.thebigboss.libcolorpicker
+Filename: debs/iphoneos-arm64e/com.qiop1379.swipeextenderx_1.6.2_iphoneos-arm64e_f68fcab59b637f6cf0dc3346361bbdac413a43393859b991602cf6b756fab58f.deb
+Size: 96360
+MD5sum: f4da58e4a6ad8f90f67424a6549eaf2d
+SHA1: 31b122de1bcd2d602f50c4081cfe4114356c07d0
+SHA256: f68fcab59b637f6cf0dc3346361bbdac413a43393859b991602cf6b756fab58f
+SHA512: 12bfd080ffab4d2933f33b26770f30f43340abefadf19a8eaf8958e89c9cbf7725f72e047597bbbf182670432cd9c8146a6aaad0d0dd45597cebf23c7bd339eb
+Description: Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
+Tag: compatible_min::ios14.0
+Author: MiRO <tweaks_support@miro92.com>
+Name: SwipeExtenderX
+Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
+Depiction: https://chariz.com/get/swipeextenderx
+
+Package: com.qiop1379.swipeextenderx
+Architecture: iphoneos-arm64e
+Version: 1.6.2
+Section: Tweaks
+Maintainer: MiRO <tweaks_support@miro92.com>
+Installed-Size: 614
 Pre-Depends: rootless-compat (>= 2.0.1)
 Depends: firmware (>=14.0), mobilesubstrate, org.thebigboss.libcolorpicker
 Filename: debs/iphoneos-arm64e/com.qiop1379.swipeextenderx_1.6.2_iphoneos-arm64e_785c9362a939aa57b92992e2e16d04f4e55d67540f74c4c69868b9f5f3fc181c.deb
@@ -72263,6 +72375,26 @@ Version: 2.2
 Section: Tweaks
 Maintainer: sini921
 Installed-Size: 1084
+Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000), com.mrgcgamer.libgcuniversal, preferenceloader
+Conflicts: com.shepgoba.settingswidgets, com.creaturecoding.shuffle
+Filename: debs/iphoneos-arm64e/com.sini.onesettings_2.2_iphoneos-arm64e_2e354048ef90e9e71322e0a90c0a12eb8da68b8859f351085bdce69f584047b5.deb
+Size: 222436
+MD5sum: 43d24eea2607cc8cbe40ce8a52bb3e66
+SHA1: 0eecfe4be04e06f77fbcadf927ff970b4ed19fae
+SHA256: 2e354048ef90e9e71322e0a90c0a12eb8da68b8859f351085bdce69f584047b5
+SHA512: 272366492a98c3d546a138dedb0064a0386872c298af059449680f1778d6cab4a372ff43b45a300b7ee3171e33859fcd089703f965120a32ce955373446b2f39
+Description: 设置美化，插件归类
+Author: Nightwind
+Name: OneSettings
+Sponsor: sini921
+icon: https://sini921.github.io/repo/sileodepiction/icon/onesett.png
+
+Package: com.sini.onesettings
+Architecture: iphoneos-arm64e
+Version: 2.2
+Section: Tweaks
+Maintainer: sini921
+Installed-Size: 1084
 Pre-Depends: rootless-compat (>= 2.0.1)
 Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000), com.mrgcgamer.libgcuniversal, preferenceloader
 Conflicts: com.shepgoba.settingswidgets, com.creaturecoding.shuffle
@@ -77578,6 +77710,23 @@ Name: AirDrop16
 Author: Snail
 Icon: https://media.havoc.app/650a624d48133b152a213cb3
 
+Package: com.snail.airdrop16
+Architecture: iphoneos-arm64e
+Version: 1.0.3k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, xyz.cypwn.snail
+Filename: debs/iphoneos-arm64e/com.snail.airdrop16_1.0.3k_iphoneos-arm64e_fbf90bd7de6a723a4d3a4bb7d6dcdbd434461c2d93a0022039a70188f62d3c73.deb
+Size: 202520
+MD5sum: 1d953d71879cb986e772c3638f95b32b
+SHA1: 9673ad16ca2afb7e7c24aafb47d15c84a176c3fb
+SHA256: fbf90bd7de6a723a4d3a4bb7d6dcdbd434461c2d93a0022039a70188f62d3c73
+SHA512: 164e61f219c2320f3e6e3e12af7dca75c6042c7d2f9f23b34a5933b8ab40387b9182e6481d36cf171f35d458ddeeaa8fb80247e5ad0248a8d99276daee0d5972
+Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible. Cracked by CBZ!
+Name: AirDrop16
+Author: Snail
+Icon: https://media.havoc.app/650a624d48133b152a213cb3
+
 Package: com.snail.allowlocationonce.roothide
 Architecture: iphoneos-arm64e
 Version: 1.0.2
@@ -79352,6 +79501,24 @@ MD5sum: bca50fe2e13e4f8b83f887d59bf2dc29
 SHA1: c9d105247bf73fa6b293cf99d36cc72826617376
 SHA256: c81a5ce3947b89ad9da5463792be1f4472c4537553defcc85c1598e73de84cc4
 SHA512: 535d8a0f9f9087d30d176c21d77147a39d30413ef8d5e3041760d9bec27f0bce96503f64a07758cf99211f20f33521424b5343ca80ed636420ccc94b1b26eec0
+Description: 控制中心音频窗口背景插件
+Name: CCUIPlayer 控制中心音频背景
+Author: SuSu
+Icon: https://axs66.github.io/pro/icon/ccuiplayer.png
+
+Package: com.susu.ccuiplayer
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Section: Tweaks
+Maintainer: SuSu
+Installed-Size: 436
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.susu.ccuiplayer_1.0.7_iphoneos-arm64e_31928ad106eb03d384ce827202af9a61d5d9770b8d6d1a0a174b34c4ee4f5b55.deb
+Size: 55016
+MD5sum: 550969d7e929a3bb6616ccc2669f1a3b
+SHA1: 3d6620689588810a05efef64b050d195783a29fe
+SHA256: 31928ad106eb03d384ce827202af9a61d5d9770b8d6d1a0a174b34c4ee4f5b55
+SHA512: 3273c918af33afa1b4bbaf425a047a0de66395ad26ffbd1984da03b2dbfe66d4dbb222220a1bf2adb4c84a1bfd5dff5fa3f141557ebb4f11b38cc4df856628c3
 Description: 控制中心音频窗口背景插件
 Name: CCUIPlayer 控制中心音频背景
 Author: SuSu
@@ -118054,6 +118221,24 @@ Architecture: iphoneos-arm64e
 Version: 1.2.0k
 Section: Tweaks
 Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000),preferenceloader,com.opa334.altlist
+Conflicts: com.snail.always120.global
+Filename: debs/iphoneos-arm64e/xyz.cypwn.always120_1.2.0k_iphoneos-arm64e_988179474a5f02973e3981f610b26e172214a3e7a8876bb3776d48ea65787455.deb
+Size: 248668
+MD5sum: 17de57de84e49fc99db946bf9923d5f3
+SHA1: 99b612985bacd506b15c5c14b58fbea8aeab5a2f
+SHA256: 988179474a5f02973e3981f610b26e172214a3e7a8876bb3776d48ea65787455
+SHA512: 3dd97ea1d981198077f36d8ba0a423f311362ff92a0ce80ea7a412c6591a27cb970edd6e7bb73e2ccbb51e9bcae2be114ef636f9fc9ec80c0102deabee780039
+Description: iOS 15/16 / 120HZ Make iOS 15/16 ProMotion Devices auto-adpat/reach to 120Hz.
+Icon: https://repo.cypwn.xyz/packages/Always120-Rootless/icon.png
+Name: Always120
+Author: Snail
+
+Package: xyz.cypwn.always120
+Architecture: iphoneos-arm64e
+Version: 1.2.0k
+Section: Tweaks
+Maintainer: CyPwn
 Pre-Depends: rootless-compat (>= 2.0.1)
 Depends: mobilesubstrate (>= 0.9.5000),preferenceloader,com.opa334.altlist
 Conflicts: com.snail.always120.global
@@ -118177,6 +118362,24 @@ MD5sum: dcf3f9bfc3b6e2046d7ec3d6d9625030
 SHA1: 2ac92057eb2ca042ec1427ce9ecfd4be8a54e37d
 SHA256: 22bbca7d42408df0abb909c2803dd701a15c852eaffa2a603682dc4cbfa6efe3
 SHA512: 0ad082f3c7c3dbd5af435d202ed0d9d56a0acddfc8d873db3894002fc22d7fd2f78969a9f5fcad75fad1d3c8f99a0905870da79c088755f5f669d820b881f735
+Description: Automatically enable or disable the vpn according to the situation, and enjoy smooth browsing experience in the app.
+Icon: https://repo.cypwn.xyz/packages/AutoVPN-Rootless/icon.png
+Name: AutoVPN
+Author: Snail
+
+Package: xyz.cypwn.autovpn
+Architecture: iphoneos-arm64e
+Version: 1.0.8k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
+Conflicts: com.snail.autovpn.global
+Filename: debs/iphoneos-arm64e/xyz.cypwn.autovpn_1.0.8k_iphoneos-arm64e_2d975e9e7df84d6d9eded5600fe363956fb896918b0aab92633f3e0b1e3c0def.deb
+Size: 268192
+MD5sum: 9f14d1fe04d91c5aa5da24289fa7a9a4
+SHA1: b1d7f9284d8a1d3448628a5f3165bfad8fd1ce73
+SHA256: 2d975e9e7df84d6d9eded5600fe363956fb896918b0aab92633f3e0b1e3c0def
+SHA512: e3d2b60c017a87ad72e3b8ba8b72561bf099b0e469896c7bd7ec70a267e54b561feeb7c276f6806be7e1c2d393d8c6a826002566be12ed998c53f1005395132b
 Description: Automatically enable or disable the vpn according to the situation, and enjoy smooth browsing experience in the app.
 Icon: https://repo.cypwn.xyz/packages/AutoVPN-Rootless/icon.png
 Name: AutoVPN
@@ -118484,6 +118687,24 @@ Architecture: iphoneos-arm64e
 Version: 1.0.5k
 Section: Tweaks
 Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.snail.callsilent.global
+Filename: debs/iphoneos-arm64e/xyz.cypwn.callsilent_1.0.5k_iphoneos-arm64e_f97f9efbe2a7fb34c487d2d6bb379690cb29cb52d4d2dbfa6d1fc4b61ed53a72.deb
+Size: 196072
+MD5sum: 61e2cd7b71bbd373b3a6030a0d479990
+SHA1: ae3da23965686804ae49d936e93fd3d1a63584fd
+SHA256: f97f9efbe2a7fb34c487d2d6bb379690cb29cb52d4d2dbfa6d1fc4b61ed53a72
+SHA512: 19d7703acae4eecdd72c75ee484c3d47df88432e79ba1c1df19010f76c83d1f012ccf7184c5b173d20d85f0980b5aadde8e9e66892510f481a8a1d775a133688
+Description: 使用翻转/轻拍设备静音和拒绝通话。Mute & Decline Call with Flip/Tap Device.
+Icon: https://repo.cypwn.xyz/packages/CallSilent-Rootless/icon.png
+Name: CallSilent
+Author: Snail
+
+Package: xyz.cypwn.callsilent
+Architecture: iphoneos-arm64e
+Version: 1.0.5k
+Section: Tweaks
+Maintainer: CyPwn
 Pre-Depends: rootless-compat (>= 2.0.1)
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.snail.callsilent.global
@@ -118551,6 +118772,46 @@ Description: 将非 CarPlay 应用固定到 CarPlay 仪表板。需要Airaw。�
 Icon: https://repo.cypwn.xyz/packages/CarCast-Rootless/icon.png
 Name: CarCast
 Author: Dcsyhi
+
+Package: xyz.cypwn.duodash
+Architecture: iphoneos-arm64
+Version: 1.1.7.2k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, firmware (>= 14.0), preferenceloader
+Conflicts: com.carnav.hud, com.carnav.core, com.carnav.bridge, com.carnav.hook, com.carnav.hud.prefs, com.carnav.prefs.refresh, com.carnav.hud.carplaydashboard, com.carnav.hud.appbridge, com.sensetechlab.carsleeper, com.sensetechlab.carplaytweak, com.sensetechlab.core, com.sensetechlab.bridge, com.sensetechlab.prefs.refresh, com.sensetechlab.duodash.prefs, com.sensetechlab.duodash.appbridge, com.sensetechlab.truedash, com.sensetechlab.truedash.rescuer, com.sensetechlab.duodash
+Replaces: com.carnav.hud, com.carnav.core, com.carnav.bridge, com.carnav.hook, com.carnav.hud.prefs, com.carnav.prefs.refresh, com.carnav.hud.carplaydashboard, com.carnav.hud.appbridge, com.sensetechlab.carsleeper, com.sensetechlab.carplaytweak, com.sensetechlab.core, com.sensetechlab.bridge, com.sensetechlab.prefs.refresh, com.sensetechlab.duodash.prefs, com.sensetechlab.duodash.appbridge, com.sensetechlab.truedash, com.sensetechlab.truedash.rescuer
+Filename: debs/iphoneos-arm64/xyz.cypwn.duodash_1.1.7.2k_iphoneos-arm64_f9ed2ffe64f9be88960fd51ecc1bd7a82fd6f7eeaa709fb3a37fee33c53582d3.deb
+Size: 2272292
+MD5sum: 8fafa3fbb6710ff296656974eae850e3
+SHA1: 812898a4fa23c44667d8959f1a20d44d029dfaed
+SHA256: f9ed2ffe64f9be88960fd51ecc1bd7a82fd6f7eeaa709fb3a37fee33c53582d3
+SHA512: 59ae63f4e66c4c7d13b9bce06ddd2b408160d2d431884046a9045c39234fd99beb647ddc52605bb4383347ab9aaa15c810e4469024a87a9f5d16a780c1b8dab3
+Description: Two apps side by side on the CarPlay screen. Runs apps that have no CarPlay support of their own on the car screen as live, interactive scenes - two at once, side by side, at a split you drag to any ratio. Configure it in Settings > DuoDash.
+ Report bugs or crashes with this crack.
+Icon: https://repo.cypwn.xyz/packages/DuoDash-Rootless/icon.png
+Name: DuoDash
+Author: SenseTechLab
+
+Package: xyz.cypwn.duodash
+Architecture: iphoneos-arm64e
+Version: 1.1.7.2k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, firmware (>= 14.0), preferenceloader
+Conflicts: com.carnav.hud, com.carnav.core, com.carnav.bridge, com.carnav.hook, com.carnav.hud.prefs, com.carnav.prefs.refresh, com.carnav.hud.carplaydashboard, com.carnav.hud.appbridge, com.sensetechlab.carsleeper, com.sensetechlab.carplaytweak, com.sensetechlab.core, com.sensetechlab.bridge, com.sensetechlab.prefs.refresh, com.sensetechlab.duodash.prefs, com.sensetechlab.duodash.appbridge, com.sensetechlab.truedash, com.sensetechlab.truedash.rescuer, com.sensetechlab.duodash
+Replaces: com.carnav.hud, com.carnav.core, com.carnav.bridge, com.carnav.hook, com.carnav.hud.prefs, com.carnav.prefs.refresh, com.carnav.hud.carplaydashboard, com.carnav.hud.appbridge, com.sensetechlab.carsleeper, com.sensetechlab.carplaytweak, com.sensetechlab.core, com.sensetechlab.bridge, com.sensetechlab.prefs.refresh, com.sensetechlab.duodash.prefs, com.sensetechlab.duodash.appbridge, com.sensetechlab.truedash, com.sensetechlab.truedash.rescuer
+Filename: debs/iphoneos-arm64e/xyz.cypwn.duodash_1.1.7.2k_iphoneos-arm64e_3345b39d8d298f519908d31b41bd69cddc2eb138319cc803c4b8f1da96ae790c.deb
+Size: 2268576
+MD5sum: 644e8275416207d5c3f5df6b12ca2fef
+SHA1: 143f68e66026a968f4d4fd9199a042fd9d505d39
+SHA256: 3345b39d8d298f519908d31b41bd69cddc2eb138319cc803c4b8f1da96ae790c
+SHA512: 62b9acbff03bd9e3be17f07d67337d582468502c1ce7118d8bb3dba8369241a59c89de1f727fcf9d711ab595e6c0da8054fe1d84c8854e77e4fd283f53308e5b
+Description: Two apps side by side on the CarPlay screen. Runs apps that have no CarPlay support of their own on the car screen as live, interactive scenes - two at once, side by side, at a split you drag to any ratio. Configure it in Settings > DuoDash.
+ Report bugs or crashes with this crack.
+Icon: https://repo.cypwn.xyz/packages/DuoDash-Rootless/icon.png
+Name: DuoDash
+Author: SenseTechLab
 
 Package: xyz.cypwn.fugap
 Architecture: iphoneos-arm64
@@ -118637,6 +118898,24 @@ Section: Tweaks
 Maintainer: CyPwn
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
 Conflicts: com.m4fn3.k2gecamen
+Filename: debs/iphoneos-arm64e/xyz.cypwn.k2gecamen_1.1.3k_iphoneos-arm64e_224466e42f40ee0e1e97c62254f3a99a576df0ff256a279defcb6ce524a6bd1a.deb
+Size: 3773476
+MD5sum: 0c13cbfda54807b882982a5336767029
+SHA1: 0bb3911309fea771af54ce13e6b9e93cd56ee850
+SHA256: 224466e42f40ee0e1e97c62254f3a99a576df0ff256a279defcb6ce524a6bd1a
+SHA512: 1721fa522adacb69c751ab1307c8419dbe9e15fee26088aa732d3f2aceeb0e8a4e79766231643f44983f12bd77ba1a86461dfdacaf9d9471f0aaae5ec733b1c5
+Description: 隐私相机，轻松捕捉照片、视频和音频的时刻。Capture moments with photos, videos, and audio in the background with ease.
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Name: K2gecamen
+Author: mafu
+
+Package: xyz.cypwn.k2gecamen
+Architecture: iphoneos-arm64e
+Version: 1.1.3k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
 Filename: debs/iphoneos-arm64e/xyz.cypwn.k2gecamen_1.1.3k_iphoneos-arm64e_9daa886928cd79d82b0f10587cfbb2a96aa4ca3cf81110df02fcdd01a74a2797.deb
 Size: 3773516
 MD5sum: 8d8eba90a3b0c7e08410706ca851078d
@@ -118680,6 +118959,26 @@ MD5sum: 61cfef4eeeea67c4f3e74297672c4caf
 SHA1: ef15cfad70568a121e53aee9302e6f593f1d6cc4
 SHA256: af38d492992a8258c553eef030f6587ff4938afbf782f211915d9d5e6325f485
 SHA512: 931df537e4d1965ae4178c59c1d0b5aeb025a69fd4dde0b7d8d487c3dc279adc4e4b8db5323901d953937a0bfab9eddf5a5525c30619a3c9ce21b68acf9ce252
+Description: 灵动岛美化：彩色、透明、通知显示，刘海屏 iPhone 也能开启灵动岛。
+  #Dynamiclsland #notch #灵动岛 #动态岛
+  #刘海屏 ＃動態島 ＃靈動島＃夕Terrible dynamic island tweak. Not worth a cent. Only works with dynamic island native devices.
+Icon: https://repo.cypwn.xyz/packages/K2geIsland-Rootless/icon.png
+Name: K2geIsland
+Author: mafu
+
+Package: xyz.cypwn.k2geisland
+Architecture: iphoneos-arm64e
+Version: 1.2.0k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.k2geisland
+Filename: debs/iphoneos-arm64e/xyz.cypwn.k2geisland_1.2.0k_iphoneos-arm64e_29ccae64e7c2bb4049973e3ba6b4abe8634fff176246f136a14f8b916668cf44.deb
+Size: 3781772
+MD5sum: 5602f8f884f20eae3a7e5fab274f52af
+SHA1: 289be2557ec73d8e8ea39b8dcf027561ffbac344
+SHA256: 29ccae64e7c2bb4049973e3ba6b4abe8634fff176246f136a14f8b916668cf44
+SHA512: 69fde70aadb05338f0c2a2d4ffe1b6fc8d214b734b60051ee684382cee77f233efc63f99e3b79f3e6d52b8627448daeeb3343799ad2a5c2de12527bc879591bb
 Description: 灵动岛美化：彩色、透明、通知显示，刘海屏 iPhone 也能开启灵动岛。
   #Dynamiclsland #notch #灵动岛 #动态岛
   #刘海屏 ＃動態島 ＃靈動島＃夕Terrible dynamic island tweak. Not worth a cent. Only works with dynamic island native devices.
@@ -118786,6 +119085,26 @@ Architecture: iphoneos-arm64e
 Version: 2.0.4k
 Section: Tweaks
 Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000),preferenceloader,com.opa334.altlist
+Conflicts: com.snail.killyourapps.global
+Filename: debs/iphoneos-arm64e/xyz.cypwn.killyourapps_2.0.4k_iphoneos-arm64e_2d2e730e947c8d19e5d866cb4dd38c3525623a576f605b7547b16cb1f6bfbd79.deb
+Size: 258908
+MD5sum: 4495c18ca9c6cb37bbe5edd83f431f09
+SHA1: c2d6c5c8cdf7d84403d670ffa2723e879afa54c8
+SHA256: 2d2e730e947c8d19e5d866cb4dd38c3525623a576f605b7547b16cb1f6bfbd79
+SHA512: d5d21ec00e0dfccd32772cd07799e6ef85c1f1ce0ffc77f21681f4ca9828ed40b0920910f34ff3eb3c712d0281bc075997203705043793ff2ee97dddd077c521
+Description: Kill Your Apps as you wish, keep your app switcher always clean with scheduled kills, immediate kills, and screen lock kills.
+Depiction: https://repo.cypwn.xyz/depiction/3763
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3763
+Icon: https://repo.cypwn.xyz/packages/KillYourApps-Rootless/icon.png
+Name: KillYourApps
+Author: Snail
+
+Package: xyz.cypwn.killyourapps
+Architecture: iphoneos-arm64e
+Version: 2.0.4k
+Section: Tweaks
+Maintainer: CyPwn
 Pre-Depends: rootless-compat (>= 2.0.1)
 Depends: mobilesubstrate (>= 0.9.5000),preferenceloader,com.opa334.altlist
 Conflicts: com.snail.killyourapps.global
@@ -118815,6 +119134,26 @@ MD5sum: de6a60fb886553fc299954fd3c380f62
 SHA1: 63903d259360769c12aaae56917ac58c28959356
 SHA256: 5e0875fbb37b9fe950cf50221f16cc3dc22b84ea0853d93f621a80e0aec95017
 SHA512: 33a4beffc7ec87c190c66e24a0e3da42ef63ecb8a6e16abf68614f80e1ae2232373e365c646c16651b944340e44fbe82028b992a8b8a66eef61856dcb60f4b6d
+Description: Mikkyy中的所有内容，加上应用程序图标以外的UI最大和全套图标调整——角落半径、图标比例、标签和叠加选项。Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
+Icon: https://repo.cypwn.xyz/packages/MikkyyPro-Rootless/icon.png
+Name: Mikkyy Pro
+Author: m4fn3
+
+Package: xyz.cypwn.mikkyypro
+Architecture: iphoneos-arm64e
+Version: 1.0.9k
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.m4fn3.mikkyy
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy, com.m4fn3.mikkyy.pro
+Replaces: com.m4fn3.mikkyy
+Filename: debs/iphoneos-arm64e/xyz.cypwn.mikkyypro_1.0.9k_iphoneos-arm64e_4561a036bf3fef2f64bf66f8975a26973a0b774ff4d5c20ab8fa1f897ddda562.deb
+Size: 7395524
+MD5sum: c50f0865031f37f38f5d1a4906e89011
+SHA1: 734b40d6eea6d32cb8820e84659abc2e46bc5d90
+SHA256: 4561a036bf3fef2f64bf66f8975a26973a0b774ff4d5c20ab8fa1f897ddda562
+SHA512: 794d664def8d97e74d6aa7180c1c947f5ec53b1988a55cf0c0eca86e5abdfb93a67a2822b73fa2b01138cc07b67218e67b54fe4ff0e6a6d830d4925898a59ba0
 Description: Mikkyy中的所有内容，加上应用程序图标以外的UI最大和全套图标调整——角落半径、图标比例、标签和叠加选项。Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
 Icon: https://repo.cypwn.xyz/packages/MikkyyPro-Rootless/icon.png
 Name: Mikkyy Pro
@@ -118952,6 +119291,24 @@ SHA512: aee3e06e2c9f72e6e65d7c3a643ab8f198a739d205031484db92177fa91f6e5778fc13da
 Description: Ultimate control over your device through multitasking.
 Depiction: https://repo.cypwn.xyz/depiction/3694
 SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3694
+Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
+Name: Myrtle
+Author: mafu
+
+Package: xyz.cypwn.myrtle
+Architecture: iphoneos-arm64e
+Version: 1.5.2k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Filename: debs/iphoneos-arm64e/xyz.cypwn.myrtle_1.5.2k_iphoneos-arm64e_aa6c200246688450e716d7a843f4a87fa377a2a21f45c61bc4921e6fb3e3d7ce.deb
+Size: 6312164
+MD5sum: 6ea5b6225709ec3a0d303c8be0c8283c
+SHA1: 0a75655a53241353c44c130b9f08c9a44a28ebd7
+SHA256: aa6c200246688450e716d7a843f4a87fa377a2a21f45c61bc4921e6fb3e3d7ce
+SHA512: 781a3081f1df2c0e39001063bcb38b9806184d66c783f9f773228bb5899719c718e5666c313e8bab8cd4e0b5b9013e80f39a3ab198b7082807d9c4c79e0c0bf8
+Description: 简单手势轻松多任务：小窗、分屏、快速切换应用。Ultimate control over your device through multitasking.
 Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
 Name: Myrtle
 Author: mafu
