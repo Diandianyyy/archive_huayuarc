@@ -29502,6 +29502,28 @@ Name: wifi 锁屏不断连
 Author: colorblack
 icon: https://huayuarc.github.io/icon/wifileasekeeper.png
 
+Package: com.exile90.icleanerpro
+Architecture: iphoneos-arm64e
+Version: 7.10.0
+Section: Utilities
+Maintainer: Ivano Bilenchi <support@ib-soft.net>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Conflicts: org.altervista.exilecom.icleaner
+Replaces: org.altervista.exilecom.icleaner
+Filename: debs/iphoneos-arm64e/com.exile90.icleanerpro_7.10.0_iphoneos-arm64e_988bbafe5edf5c721126ccdb0ca47803933ac187a2b1c5f874cdef50eb6e1c1c.deb
+Size: 968964
+MD5sum: d6500a6f04459d9eb6a12429bf702ceb
+SHA1: e2f445716788c37cd62fe456cd89c39d120fe69d
+SHA256: 988bbafe5edf5c721126ccdb0ca47803933ac187a2b1c5f874cdef50eb6e1c1c
+SHA512: 31fcd0aa6d46350173e0dc87eb076955e99935d7525e7806dc436d6e817a35828f60f8b4f59313c2c3446a87db6403a282ea1bd3e01e1ee5575370b246d15e74
+Homepage: http://ib-soft.net/icleaner
+Description: The first real iOS system cleanup and management utility
+Name: iCleaner Pro
+Author: Ivano Bilenchi <support@ib-soft.net>
+Depiction: http://ib-soft.net/depictions/?pkgId=com.exile90.icleanerpro
+Icon: https://raw.githubusercontent.com/BarabaVip/Baraba/refs/heads/main/iCleaner.png
+
 Package: com.fiore.calculatorhistory
 Architecture: iphoneos-arm64
 Version: 1.1.3
@@ -60075,6 +60097,27 @@ Icon: https://ningios.github.io/debs/icons/qqencryption.png
 Name: qqEncryption
 
 Package: com.ning.qqencryption
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Priority: optional
+Section: Tweaks
+Maintainer: Ning
+Installed-Size: 214
+Depends: firmware (>= 15.0)
+Conflicts: com.ning.qqphotobase64
+Replaces: com.ning.qqphotobase64
+Filename: debs/iphoneos-arm64/com.ning.qqencryption_1.0.2_iphoneos-arm64_584ad5485c00b6b236e9fa8e13340408578230b0cca7fe88df2d9c8fae1e0838.deb
+Size: 46988
+MD5sum: 9dd0a22056b7ae42c054c3f23ac4836a
+SHA1: 622494cae55c84737aacd7738650c7c8b7f6bbed
+SHA256: 584ad5485c00b6b236e9fa8e13340408578230b0cca7fe88df2d9c8fae1e0838
+SHA512: 990773ae768b9b908079c53cc00cf35b86bc48c487a6df88820def6fa7ebe21b6197ee6a99eed30e2495e00e50b012df021c27d91964bb2f3be08ff0675d2ab6
+Description: QQ static-photo Base64 containers with a circular toggle, decode preview, and save/export to Photos or Files. Base64 provides no secrecy.
+Author: Ning
+Icon: https://ningios.github.io/debs/icons/qqencryption.png
+Name: qqEncryption
+
+Package: com.ning.qqencryption
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Priority: optional
@@ -60110,6 +60153,26 @@ SHA1: fc9fe795d95a9bf2dde5457790971a806d0270d8
 SHA256: 92b89fd7deeabcbc7f686f7b536e063ed230c81747dcc4e4af99f8349c246ca2
 SHA512: 1486772fa213215b4f26c5d936cd1b641da7e8f3846edb4574a547e35ef08c4aa8eb26f4f15b2bb66917c1e0bffbcfff14cc117bb21b49e50a04f127b84e7d2e
 Description: QQ static-photo Base64 containers with a circular toggle and file decode preview. Base64 provides no secrecy.
+Name: qqEncryption
+Author: Ning
+Icon: https://ningios.github.io/debs/icons/qqencryption.png
+
+Package: com.ning.qqencryption
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Priority: optional
+Section: Tweaks
+Maintainer: Ning
+Depends: firmware (>= 15.0)
+Conflicts: com.ning.qqphotobase64
+Replaces: com.ning.qqphotobase64
+Filename: debs/iphoneos-arm64e/com.ning.qqencryption_1.0.2_iphoneos-arm64e_832406c335bea7346848427b494a036d38813cf3e9db6a8f4904974865a6aef5.deb
+Size: 46800
+MD5sum: dce4e74bb473f9c4280ab8fcab2a2d96
+SHA1: 5a72d7258d0f348ed64b23d939a5c68136326d73
+SHA256: 832406c335bea7346848427b494a036d38813cf3e9db6a8f4904974865a6aef5
+SHA512: 2d5c4588ef287c73790615afab243456dfbe7628667298a8f6105417b375278b4cb28fa6b776c5962dec5f8d941e43dfa8b70357a099d575dc1cdf1d4b744493
+Description: QQ static-photo Base64 containers with a circular toggle, decode preview, and save/export to Photos or Files. Base64 provides no secrecy.
 Name: qqEncryption
 Author: Ning
 Icon: https://ningios.github.io/debs/icons/qqencryption.png
@@ -89067,6 +89130,41 @@ Tag: compatible_min::ios15.0
 Name: Ntfy
 Author: Tsangbaby
 
+Package: com.tsangbaby.pancake-rootless
+Architecture: iphoneos-arm64
+Version: 2.3
+Section: Tweaks
+Maintainer: AnthoPak <anthopakdev@gmail.com>
+Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), com.opa334.altlist, firmware (>= 11.0)
+Filename: debs/iphoneos-arm64/com.tsangbaby.pancake-rootless_2.3_iphoneos-arm64_097d07ca3f14d0ea8fcc1ff1810f0ac21cd3b20e01c5b7bb871b65e0eae0b172.deb
+Size: 111808
+MD5sum: 3eec166a6eca5dd3bfced36ab9e32fd6
+SHA1: 9401750d0f0c2c3352d69088c372ae4b72eedd47
+SHA256: 097d07ca3f14d0ea8fcc1ff1810f0ac21cd3b20e01c5b7bb871b65e0eae0b172
+SHA512: 7064c5b68e0831f7e34526b027a099d978f66ef5d2ec43a1f1775378ac7bf8dc29878b9324b6ac5ca624163d818eb7cd28c08b672d66df0c11b3283aefa6ac85
+Description: 在所有应用程序中，整个屏幕上的交互式关闭手势，并能够恢复上一页Interactive dismiss gesture on the whole screen in all apps and ability to restore previous page
+Name: PanCake
+Icon: https://repo.anthopak.dev/assets/com.anthopak.pancake-rootless/icon.png
+Author: AnthoPak <anthopakdev@gmail.com>
+
+Package: com.tsangbaby.pancake-rootless
+Architecture: iphoneos-arm64e
+Version: 2.3
+Section: Tweaks
+Maintainer: AnthoPak <anthopakdev@gmail.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), com.opa334.altlist, firmware (>= 11.0)
+Filename: debs/iphoneos-arm64e/com.tsangbaby.pancake-rootless_2.3_iphoneos-arm64e_535997b83c289be59315caf2c3cc9916bb061009b4bfaf47afa8e200801d7449.deb
+Size: 110916
+MD5sum: d5dc9e4603d14d303398c522ea9583e3
+SHA1: f6add3c20887ef6c72accc8dc13c742e11023515
+SHA256: 535997b83c289be59315caf2c3cc9916bb061009b4bfaf47afa8e200801d7449
+SHA512: 63a68163e7db52d5fe8a2623809f7f28ad6125e57127900664b0d053166466caf1c245196f0a9ea9c9f8b430930c3b808ec0741a273b7731a34f6ab8a711febd
+Description: 在所有应用程序中，整个屏幕上的交互式关闭手势，并能够恢复上一页Interactive dismiss gesture on the whole screen in all apps and ability to restore previous page
+Name: PanCake
+Icon: https://repo.anthopak.dev/assets/com.anthopak.pancake-rootless/icon.png
+Author: AnthoPak <anthopakdev@gmail.com>
+
 Package: com.tsangbaby.pp
 Architecture: iphoneos-arm64
 Version: 1.1.1
@@ -96653,6 +96751,26 @@ Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweij
 SileoDepiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/depiction.json
 
 Package: com.zhaoweijian.camerafullscreen
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: 赵伟建 <119295327@qq.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64/com.zhaoweijian.camerafullscreen_1.0.1_iphoneos-arm64_fb4671f1e273638c04e922d0894e9a71482eff0ab97f60bb8af779c201b086bb.deb
+Size: 431252
+MD5sum: ead95e2c207d31e414ed9db8a3e442f9
+SHA1: fdee6800625f6cbf827437479d474d13fce9be5f
+SHA256: fb4671f1e273638c04e922d0894e9a71482eff0ab97f60bb8af779c201b086bb
+SHA512: cd1bee63b7b47158c73d0562ee909a7436bbb8eb5dfb2f1df515ee0efc64a1847aeee5ce5dd545b16873b26f03a3009e57e496edfa97a576fcd15cef5467eba9
+Homepage: https://github.com/zhaoweijian0403/zhaoweijian
+Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
+Name: 全屏相机优化
+Author: 赵伟建 <119295327@qq.com>
+Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
+Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/
+SileoDepiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/depiction.json
+
+Package: com.zhaoweijian.camerafullscreen
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -96664,6 +96782,26 @@ MD5sum: a113a9a861cd8a12027ce715f2f4a023
 SHA1: fa6d95b2c7c8b5c51a844ee6da3222356e67cfbb
 SHA256: 381bd889895544585bf03cf355754a567ca759e4c544c769521dfb9c8b23e4aa
 SHA512: d393e51f1b39a3f5ba69a77f6fe80c370de514ac7f54114fb508f038814344c99577be975b2366dc982ec186b1c609d93bb4208911e892b1024c15e5593e5acb
+Homepage: https://github.com/zhaoweijian0403/zhaoweijian
+Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
+Name: 全屏相机优化
+Author: 赵伟建 <119295327@qq.com>
+Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
+Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/
+SileoDepiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/depiction.json
+
+Package: com.zhaoweijian.camerafullscreen
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: 赵伟建 <119295327@qq.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64e/com.zhaoweijian.camerafullscreen_1.0.1_iphoneos-arm64e_b8940bc015c7b4c1580ce74955da01be0d84fd8c83f967d9ce4beed39f71e919.deb
+Size: 416580
+MD5sum: ced8a052bd7cda67f035ffaac95330ef
+SHA1: f6ac4695423b74530ec3afadd3db10853f0eee1b
+SHA256: b8940bc015c7b4c1580ce74955da01be0d84fd8c83f967d9ce4beed39f71e919
+SHA512: 9f01fd3bc00e4c316c82f39e5a7af4f73bafd64005f3a32ccdb1fe90253b2092422ba0f01938d996c0d2ba4a47aa68b9b3154217f2cc6fbd9129ed20d06f6106
 Homepage: https://github.com/zhaoweijian0403/zhaoweijian
 Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
 Name: 全屏相机优化
@@ -110751,6 +110889,24 @@ Name: NetworkManagerReborn Roothide
 Author: NoisyFlake, Nixuge, 灰灰
 
 Package: me.ray.jev-chat
+Architecture: iphoneos-arm
+Version: 3.7.1-20261122.2350
+Section: Tweaks
+Maintainer: ray
+Installed-Size: 6392
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/iphoneos-arm/me.ray.jev-chat_3.7.1-20261122.2350_iphoneos-arm_3956adc5720414bf0a21a894c94eb42f1e04b301eccee6a4038a9d201b22222f.deb
+Size: 1585200
+MD5sum: f99bdc4cc7aa147e92fc9d4c607596cf
+SHA1: 0daf9315cc0e366dd27e3330b1ed4c48250d63b2
+SHA256: 3956adc5720414bf0a21a894c94eb42f1e04b301eccee6a4038a9d201b22222f
+SHA512: f623d82a765ed327bf2c6296fd849c05e533ef9595b49c5f4adca596b10258123ba781b0d121309024d365bc6d2d9646bc663e00110abea7266cc5149c5645e1
+Description: 微信意图识别 + 人性化建议回复（判断层 SystemOne / 生成层 OpenAI 兼容；回复方式可多选）
+Name: Jev-Chat
+Author: ray
+icon: https://huayuarc.github.io/icon/WeChat.jpg
+
+Package: me.ray.jev-chat
 Architecture: iphoneos-arm64
 Version: 1.1.1-2+debug
 Section: Tweaks
@@ -110852,6 +111008,24 @@ Description: 微信意图识别 + 人性化建议回复（判断层 SystemOne / 
 Name: Jev-Chat
 Author: ray
 Icon: https://huayuarc.github.io/icon/WeChat.jpg
+
+Package: me.ray.jev-chat
+Architecture: iphoneos-arm64
+Version: 3.7.4-20261217.1943
+Section: Tweaks
+Maintainer: ray
+Installed-Size: 6392
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/iphoneos-arm64/me.ray.jev-chat_3.7.4-20261217.1943_iphoneos-arm64_c0e3ef8d44965e70844311158eec0a566f92ab12e54463934c4f5348b6f1c2a0.deb
+Size: 1586716
+MD5sum: a5d3ba44217298533f22e7c24b807346
+SHA1: 6b2212632fd53d994d63c056316ca6d058cf11b2
+SHA256: c0e3ef8d44965e70844311158eec0a566f92ab12e54463934c4f5348b6f1c2a0
+SHA512: f17978030e27f5c797d5af3ee6dc96dad6330a7e836ada9ee000450ff55563d97c0d92a7b6dfdcdf436520b780a40f71ff551fa5c1397ae5ebe6214d5be45b81
+Description: 微信意图识别 + 人性化建议回复（判断层 SystemOne / 生成层 OpenAI 兼容；回复方式可多选）
+Name: Jev-Chat
+Author: ray
+icon: https://huayuarc.github.io/icon/WeChat.jpg
 
 Package: me.ray.jev-chat
 Architecture: iphoneos-arm64e
@@ -110960,6 +111134,24 @@ Description: 微信意图识别 + 人性化建议回复（判断层 SystemOne / 
 Name: Jev-Chat
 Author: ray
 Icon: https://huayuarc.github.io/icon/WeChat.jpg
+
+Package: me.ray.jev-chat
+Architecture: iphoneos-arm64e
+Version: 3.7.1-20261122.2352
+Section: Tweaks
+Maintainer: ray
+Installed-Size: 6392
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/iphoneos-arm64e/me.ray.jev-chat_3.7.1-20261122.2352_iphoneos-arm64e_8f2a2d17656a2c5a4a814d94579378a5ed92daeaf490eee4f9870e591b8a2aa7.deb
+Size: 1582400
+MD5sum: 84714ba126bb490cc655d5086848dfd5
+SHA1: 28469ca0439a518cd32ee57e6169d1f0832482c9
+SHA256: 8f2a2d17656a2c5a4a814d94579378a5ed92daeaf490eee4f9870e591b8a2aa7
+SHA512: dacc581002890408d6c8398ef8ac0bc72b1779057bba3d264b20c4aba56dabd96457ec6bb59ceeecb46c64c71213848a5e3c9288dc894b20c2b67445c81a566b
+Description: 微信意图识别 + 人性化建议回复（判断层 SystemOne / 生成层 OpenAI 兼容；回复方式可多选）
+Name: Jev-Chat
+Author: ray
+icon: https://huayuarc.github.io/icon/WeChat.jpg
 
 Package: moe.waru.jikan
 Architecture: iphoneos-arm64
@@ -119288,6 +119480,39 @@ Name: Anouk
 Author: yan
 Icon: https://media.havoc.app/643d10b0f614b42e4259cf83
 
+Package: xyz.cypwn.anthocrack2
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/xyz.cypwn.anthocrack2_1.0.0_iphoneos-arm64_ff79661d5a99f6ddf9f754783b812821b2f72545cf0278ad4c676e52471974f9.deb
+Size: 2840
+MD5sum: 7958d894a969c1f8dd8c64700380addd
+SHA1: c67bc7119cba02d3072ac2ccc5dd33ef36380fd0
+SHA256: ff79661d5a99f6ddf9f754783b812821b2f72545cf0278ad4c676e52471974f9
+SHA512: 504e549c680c6e9d9e9d07e44cd0565309a26042d21c7dbeb4c61521cefa0e4125fd4f448cbd6c9427d65b92168ae89eb293741b297dce339cf4bfe35b63f91e
+Description: Disable alerts for AnthoPak tweaks. This one's for the 95% who pirate!
+Name: AnthoCrack2
+Author: CBZ
+
+Package: xyz.cypwn.anthocrack2
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/xyz.cypwn.anthocrack2_1.0.0_iphoneos-arm64e_ad3aba51e536fa2fabfeb4473352d724ab84ae53f09fb12f826e2b373f717aa4.deb
+Size: 3028
+MD5sum: b6a0114e61b615a7b2f58a730c9727d6
+SHA1: 477d03387d5bff5eedc79920c1756bbc6facaaa2
+SHA256: ad3aba51e536fa2fabfeb4473352d724ab84ae53f09fb12f826e2b373f717aa4
+SHA512: 8477aef73dd095c0766856eea3bf2ba0f9e991091d0b113c0fdbf7134ad81ca54f55852352e9ca0d70c01454302942943fdeb958dcd377cb3b2dcc9da45036e9
+Description: Disable alerts for AnthoPak tweaks. This one's for the 95% who pirate!
+Name: AnthoCrack2
+Author: CBZ
+
 Package: xyz.cypwn.appaegis
 Architecture: iphoneos-arm64
 Version: 1.0.0k
@@ -119324,6 +119549,41 @@ Description: Lock selected Home Screen app launches with Face ID, Touch ID, or t
 Name: AppAegis 应用面容 ID
 Author: emp0ry
 icon: https://huayuarc.github.io/icon/appaegis.png
+
+Package: xyz.cypwn.appaze3
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common, xyz.cypwn.anthocrack2
+Filename: debs/iphoneos-arm64/xyz.cypwn.appaze3_1.0.1_iphoneos-arm64_02cf13ecec6cba17147057cd070e85a9178f20502af59f8212eaa6b2cc4b61ae.deb
+Size: 871928
+MD5sum: e8bcdf65bc312019b2603a3cd27eb88b
+SHA1: 6221a967735f66e5ed42c65289d3a54c34372f3f
+SHA256: 02cf13ecec6cba17147057cd070e85a9178f20502af59f8212eaa6b2cc4b61ae
+SHA512: 9bd6d23d5252c95fff65eec36d6986c17cf5640965d560db607fb7e51c02ce63d25188874069a05b8a9a3adcb85cfadc43340abe4d92585ecd0e13a4d8c33f9d
+Description: 为每个应用程序定制多达30个设置，在干净友好的用户界面中，易于访问！Customize up to 30 settings for each app, in a clean and friendly UI, easily accessible!
+Icon: https://repo.cypwn.xyz/packages/Appaze3-Rootless/icon.png
+Author: AnthoPak
+Name: Appaze 3
+
+Package: xyz.cypwn.appaze3
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common, xyz.cypwn.anthocrack2
+Filename: debs/iphoneos-arm64e/xyz.cypwn.appaze3_1.0.1_iphoneos-arm64e_78d1457042554951ae591a452599489974f851f877eab3f8ae339987bc58cf86.deb
+Size: 867488
+MD5sum: a5a96fe3838f1f89ec80ce4871e98d27
+SHA1: 0512929e753d40d1fa96be27f0cc6e9acce4e099
+SHA256: 78d1457042554951ae591a452599489974f851f877eab3f8ae339987bc58cf86
+SHA512: 1538cea335c36faecdad5041a86d4b1b561a5c9145802ba9c51b966bef10059803eb83dcf2df86919336be55a281934c8e0cebf0d83035810c54be296abb0488
+Description: 为每个应用程序定制多达30个设置，在干净友好的用户界面中，易于访问！Customize up to 30 settings for each app, in a clean and friendly UI, easily accessible!
+Icon: https://repo.cypwn.xyz/packages/Appaze3-Rootless/icon.png
+Author: AnthoPak
+Name: Appaze 3
 
 Package: xyz.cypwn.arthurbrowserpro
 Architecture: iphoneos-arm64e
@@ -119590,6 +119850,43 @@ Description: BigSurCenter replaces the default iOS control center with a new lig
 Icon: https://huayuarc.github.io/icon/SurCenter.png
 Name: BigSurCenter
 Author: nicho1asdev
+
+Package: xyz.cypwn.bluefinder
+Architecture: iphoneos-arm64
+Version: 1.1.3
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.11), firmware (>= 11.0)
+Filename: debs/iphoneos-arm64/xyz.cypwn.bluefinder_1.1.3_iphoneos-arm64_75c60168f84fe7d6fe158e783a27abc3591906defc741a16061bec21336b6a00.deb
+Size: 223832
+MD5sum: f400611dba420752cee9afe69814c1d8
+SHA1: 2b8be2d2de1f48d150fda84461fa4ed74ee192dc
+SHA256: 75c60168f84fe7d6fe158e783a27abc3591906defc741a16061bec21336b6a00
+SHA512: 67ce95e070826a0558309d0745dcb9435df730dba836e577927ecd13370b4df353903f0e9f98fd23935513f62014816f88e85840633f650e00817540ddeed30e
+Description: 使用蓝牙设备找到您的iPhone！Find your iPhone using your Bluetooth devices!
+Depiction: https://repo.cypwn.xyz/depiction/2142
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2142
+Author: AnthoPak
+Name: BlueFinder
+Icon: https://img.chariz.cloud/icon/bluefinder/icon@3x.png
+
+Package: xyz.cypwn.bluefinder
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.11), firmware (>= 11.0)
+Filename: debs/iphoneos-arm64e/xyz.cypwn.bluefinder_1.1.3_iphoneos-arm64e_561b6ef2d1ee83a4278cafdb8c63b14a813e22b1ff9e7a06ed310fb4d4f7e58c.deb
+Size: 222592
+MD5sum: df359daddb05426ab3f64e6048bef641
+SHA1: 7b4854d8c776d08e4f358b0c3b75f611b0c55c8c
+SHA256: 561b6ef2d1ee83a4278cafdb8c63b14a813e22b1ff9e7a06ed310fb4d4f7e58c
+SHA512: 1b7abcdee831b3337603877c09c7dfd0afc8a25a0496130f4fd90b7a96acb490eb077ae986cb588397ae2b3c849e4a72e64823b49d569aa4681d089848db77da
+Description: 使用蓝牙设备找到您的iPhone！Find your iPhone using your Bluetooth devices!
+Author: AnthoPak
+Name: BlueFinder
+Icon: https://img.chariz.cloud/icon/bluefinder/icon@3x.png
 
 Package: xyz.cypwn.cahighfpsuzra
 Architecture: iphoneos-arm64
@@ -120273,6 +120570,41 @@ SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3763
 Icon: https://repo.cypwn.xyz/packages/KillYourApps-Rootless/icon.png
 Name: KillYourApps
 Author: Snail
+
+Package: xyz.cypwn.lastlook
+Architecture: iphoneos-arm64
+Version: 4.2.2k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common, xyz.cypwn.anthocrack2
+Filename: debs/iphoneos-arm64/xyz.cypwn.lastlook_4.2.2k_iphoneos-arm64_4b1a5707ef8aa89778166d99c137afc57aae4855055a91e1d4724cece6ebae0f.deb
+Size: 454144
+MD5sum: ddda526a03475dc52ed23713af1017c8
+SHA1: 381b4c2d27ae0146d47e8f5f4ca189f14a842efd
+SHA256: 4b1a5707ef8aa89778166d99c137afc57aae4855055a91e1d4724cece6ebae0f
+SHA512: 036281c399effb7cab0f595e9fc0f38b70532c59f83a6eaab1b001d1e70030fe465e1735b135f10045fb024bb90169ba9b41c9ad317945df26d826f3db6ef75d
+Description: LastLook 是一款熄屏显示插件。An AOD tweak that feels stock, with endless possibilities!
+Icon: https://repo.cypwn.xyz/packages/LastLook-Rootless/icon.png
+Author: AnthoPak
+Name: LastLook
+
+Package: xyz.cypwn.lastlook
+Architecture: iphoneos-arm64e
+Version: 4.2.2k
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common, xyz.cypwn.anthocrack2
+Filename: debs/iphoneos-arm64e/xyz.cypwn.lastlook_4.2.2k_iphoneos-arm64e_6882cfeff9dc22efbf4bc34cec16b80b40d22c22c3ab2175917aa399a206cb18.deb
+Size: 445864
+MD5sum: de945786e777cbee4031a4028f430731
+SHA1: d356c15fb252ae3a39c7a454d59ebedbdf39fb9c
+SHA256: 6882cfeff9dc22efbf4bc34cec16b80b40d22c22c3ab2175917aa399a206cb18
+SHA512: 2603b280b91dfd8547536b3bf8dd6017a14e0475b22b77eb7e4fc2c1116275242a043fa0f89984f8114e32d4aee1964cf59b758b3e8a02ee92a23e47f775dcb4
+Description: LastLook 是一款熄屏显示插件。An AOD tweak that feels stock, with endless possibilities!
+Icon: https://repo.cypwn.xyz/packages/LastLook-Rootless/icon.png
+Author: AnthoPak
+Name: LastLook
 
 Package: xyz.cypwn.mikkyypro
 Architecture: iphoneos-arm64
