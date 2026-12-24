@@ -3188,6 +3188,27 @@ Name: WxRelay
 Author: 777qwq
 icon: https://huayuarc.github.io/icon/wxrelay.png
 
+Package: cn.therm120
+Architecture: iphoneos-arm64e
+Version: 6.6.6-9
+Section: Tweaks
+Maintainer: haoge
+Installed-Size: 376
+Provides: cn.zqbb.fix120hz
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Replaces: cn.zqbb.fix120hz
+Filename: debs/iphoneos-arm64e/cn.therm120_6.6.6-9_iphoneos-arm64e_1132c8255e2258879fa4b81dbde484168b73ed36aca16c04d469ac88c030d3dc.deb
+Size: 88696
+MD5sum: 345c4b7f830379267a4e6dbdda12810f
+SHA1: ce9686d00476b4fd32fce9abb02bc0a9d6fd96d5
+SHA256: 1132c8255e2258879fa4b81dbde484168b73ed36aca16c04d469ac88c030d3dc
+SHA512: 39b6422151d82bbc732d87f4f9031f39f26cb8dd7ede0d5e8c761490d336a15ffd9083d0478c37dc14d9dab539c464aa21c8caae4fb5dff2ce2922330c7674cc
+Description: Unlock dynamic refresh rate from 80Hz to 120Hz.
+Name: 稳帧温控120
+Author: haoge
+Icon: file:///Library/PreferenceBundles/therm120hz.bundle/icon@3x.png
+
 Package: cn.tinyapps.antitracker
 Architecture: iphoneos-arm64
 Version: 2.2
@@ -6899,12 +6920,57 @@ Section: Tweaks
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 712
 Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/iphoneos-arm64/com.axs.ahsfilter_5.2.0-3_iphoneos-arm64_646895a6eacc9284fe5e3de0182574d16c1a61811b83c0d6dc13eff5ff83f56e.deb
+Size: 127788
+MD5sum: e9e155480595eb8be4b67e2a048f5706
+SHA1: 6188c302ffd282530616f5ff003a522d0c5a09f6
+SHA256: 646895a6eacc9284fe5e3de0182574d16c1a61811b83c0d6dc13eff5ff83f56e
+SHA512: 046a220656bcc5d23bb4d431ee10f8bd2fafe5791f7c16a81b1dfe27a018dfc638c998b06a52f59a8ac6efa98774d3b28e19da4ddfecaa9033ec06a528344ccb
+Description: 爱回收助手：点击悬浮球只开面板、长按悬浮球或点「开始爬取」才按关键词直连严选接口翻页抓全（不依赖 App 是否加载过列表）。
+ * 1.自动补全系统版本/电池效率/充电次数等机况，列表带序号
+ * 2.按机型/内存/成色/电池/价格/系统版本区间筛选
+ * 3.复制单条或全部详情链接，并可在 App 内直接打开对应商品详情页
+ * 4.数据仅保存在本机沙盒，不上传任何内容
+Name: AhsFilter
+Author: Axs <qiaozhani000@163.com>
+icon: https://huayuarc.github.io/icon/ahsfilter.jpg
+
+Package: com.axs.ahsfilter
+Architecture: iphoneos-arm64
+Version: 5.2.0-3
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 712
+Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/iphoneos-arm64/com.axs.ahsfilter_5.2.0-3_iphoneos-arm64_ae788d6e99b5526543c0651d419e3ae21dba64b450e188cb6198f572f8a7756c.deb
 Size: 128004
 MD5sum: 601b14b40f50a3d35b46bf1bb4c63f1d
 SHA1: b0096d8b2aa70b60634b86adbd5200df02f3edb9
 SHA256: ae788d6e99b5526543c0651d419e3ae21dba64b450e188cb6198f572f8a7756c
 SHA512: 121a776eab013168dac356446532443c9afdbb613b9745f0c46ea52c85501e45c9ed550a4ac1005a139deb10c7dbbb8bbcb6b5d4fb564236264891095325b035
+Description: 爱回收助手：点击悬浮球只开面板、长按悬浮球或点「开始爬取」才按关键词直连严选接口翻页抓全（不依赖 App 是否加载过列表）。
+ * 1.自动补全系统版本/电池效率/充电次数等机况，列表带序号
+ * 2.按机型/内存/成色/电池/价格/系统版本区间筛选
+ * 3.复制单条或全部详情链接，并可在 App 内直接打开对应商品详情页
+ * 4.数据仅保存在本机沙盒，不上传任何内容
+Name: AhsFilter
+Author: Axs <qiaozhani000@163.com>
+icon: https://huayuarc.github.io/icon/ahsfilter.jpg
+
+Package: com.axs.ahsfilter
+Architecture: iphoneos-arm64e
+Version: 5.2.0-3
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 712
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/iphoneos-arm64e/com.axs.ahsfilter_5.2.0-3_iphoneos-arm64e_00098999bf8be16649ef7b827c3b49a28c055ba11b1c6a772dc1880586f8e5cd.deb
+Size: 124964
+MD5sum: ddba5226962d6447cc56107ac1e87b63
+SHA1: d7bdf62a62c462b81180d25f0f7c0b1224ea8430
+SHA256: 00098999bf8be16649ef7b827c3b49a28c055ba11b1c6a772dc1880586f8e5cd
+SHA512: d6f07579d1bb59188a1b75aaf3dfea0ce6ebd9afa6a54a1010711cf82caf0998d2415d7259ed5d1999ab260d2d81a63c059d6c6479f0c8609cda6aa5c1c58dbf
 Description: 爱回收助手：点击悬浮球只开面板、长按悬浮球或点「开始爬取」才按关键词直连严选接口翻页抓全（不依赖 App 是否加载过列表）。
  * 1.自动补全系统版本/电池效率/充电次数等机况，列表带序号
  * 2.按机型/内存/成色/电池/价格/系统版本区间筛选
@@ -6936,6 +7002,136 @@ Description: 爱回收助手：点击悬浮球只开面板、长按悬浮球或�
 Name: AhsFilter
 Author: Axs <qiaozhani000@163.com>
 icon: https://huayuarc.github.io/icon/ahsfilter.jpg
+
+Package: com.axs.appicondance
+Architecture: iphoneos-arm64
+Version: 5.2.0-5
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 616
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.axs.appicondance_5.2.0-5_iphoneos-arm64_ab4a59825209327d2ab7bd3c49622e166c75f12ad31aaf0bc2341823c4fee957.deb
+Size: 114864
+MD5sum: a10139e0ee12a2ac3044aa6b257a4915
+SHA1: 722e6fad9deb1e69efa75d5072e10903c73cab78
+SHA256: ab4a59825209327d2ab7bd3c49622e166c75f12ad31aaf0bc2341823c4fee957
+SHA512: af172ae2fed171540f20f5d58068220f5e177c41fd990ac7fb5b33ab2eb23ccc623bd11647e39a8ed8371d975765b493af1283d9894b7d6b47eff780a3bde258
+Description: SpringBoard 主屏特效合集：摇晃手机打篮球，以及主屏圣诞树
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Name: AppiconDance
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+
+Package: com.axs.appicondance
+Architecture: iphoneos-arm64
+Version: 5.2.0-6
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 648
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.axs.appicondance_5.2.0-6_iphoneos-arm64_3706fbcff8e8fe5019043241ccc04dcfe37caba5d3287486f3498d9bfe1bec55.deb
+Size: 117780
+MD5sum: 997ba7b74e75b4c32c96b3779d8e4acf
+SHA1: d61121be26834a850fa4f1dcaf4b1696faccd1e6
+SHA256: 3706fbcff8e8fe5019043241ccc04dcfe37caba5d3287486f3498d9bfe1bec55
+SHA512: e60e2e5b3517f8a1533804b59008460f8f161b4d274b405b83362907c25f5758a1c040e4e7d9d86d4a1920f6bea53919523e0b540ce8433dd1dbab6f61a1202d
+Description: SpringBoard 主屏特效合集：摇晃手机打篮球，以及主屏圣诞树
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Name: AppiconDance
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+
+Package: com.axs.appicondance
+Architecture: iphoneos-arm64e
+Version: 5.2.0-5
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 616
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.axs.appicondance_5.2.0-5_iphoneos-arm64e_61aa1ae56f509e9e44c4c0b59a066fddea0f66ae72559355745484b7c4dedb89.deb
+Size: 117944
+MD5sum: 02d48681aa9ff8e3e70757139cf75c31
+SHA1: 00f79577cb205d2db68214ceb58d9d74a9843492
+SHA256: 61aa1ae56f509e9e44c4c0b59a066fddea0f66ae72559355745484b7c4dedb89
+SHA512: 5c01d3ea1d291c0d040e6818bfe841f9c7ef2bf5b14e7307481f0dc85c9504a05decc4d220954ba6864c075645e9cbca9f3cb8d0f875eb48ac3367f79d792323
+Description: SpringBoard 主屏特效合集：摇晃手机打篮球，以及主屏圣诞树
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Name: AppiconDance
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+
+Package: com.axs.appicondance
+Architecture: iphoneos-arm64e
+Version: 5.2.0-6
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 648
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.axs.appicondance_5.2.0-6_iphoneos-arm64e_f8426c73fd99407e428a9c96ce9c915872ba4c742322751ac524bf7872a12dcc.deb
+Size: 117012
+MD5sum: 466d3409311474080647f83e82bbcdb4
+SHA1: 853b7a606b9813bb18c5915d57993494104d2abd
+SHA256: f8426c73fd99407e428a9c96ce9c915872ba4c742322751ac524bf7872a12dcc
+SHA512: 8cd67e7be8fc57ad7ca18b299d190207be3a5749420fea72fe82f6264d40ee0844436c286b134697913e1ea051a09ef3e2742e9914f3782a7a4a3ed873740946
+Description: SpringBoard 主屏特效合集：摇晃手机打篮球，以及主屏圣诞树
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Name: AppiconDance
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+
+Package: com.axs.bigtime
+Architecture: iphoneos-arm
+Version: 5.2.0-81
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.axs.screenlocktime
+Filename: debs/iphoneos-arm/com.axs.bigtime_5.2.0-81_iphoneos-arm_aa90a720e10751a7a30e30b21d64c0a090481d47f1ba221ebf25e536c749b3ce.deb
+Size: 173904
+MD5sum: 601e7ea09e8b5f33759d9148f33fd675
+SHA1: 9ebc580e375f258e755992fe4f0384a8a2e01572
+SHA256: aa90a720e10751a7a30e30b21d64c0a090481d47f1ba221ebf25e536c749b3ce
+SHA512: dc36473d115660dbc6cfa0d640bca2c4c555ea2cd76aa02e6820dc5858f0bcbfd21c7e74c5893f41992f5fd2bd83d2fca807af9d99cd5d33d2e08d2525953f42
+Description: 一个简单的锁屏时钟插件，支持在设置面板导入或选择 OTF、TTF 字体，素材目录为 /var/mobile/Axs/字体素材。
+ * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
+ * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
+ * 3.支持玻璃边缘、模糊、厚度和折射调节;
+ * 4.支持浅色/深色染色强度与深浅模式覆盖;
+ * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
+Name: BigTime
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/bigtime.png
+
+Package: com.axs.bigtime
+Architecture: iphoneos-arm64
+Version: 5.2.0-81
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.axs.screenlocktime
+Filename: debs/iphoneos-arm64/com.axs.bigtime_5.2.0-81_iphoneos-arm64_65629131c01ce4679159841d20118cd2fe95d97734f9de0c0f138cea039c5065.deb
+Size: 173908
+MD5sum: 5bf0611c7573ae66b91e74bf30089f88
+SHA1: 028b7809e9c0af178d26d21c63e9f762292bd2f8
+SHA256: 65629131c01ce4679159841d20118cd2fe95d97734f9de0c0f138cea039c5065
+SHA512: 644a5aea828c7127a18a2dcdaed78054254c095e6c92122049a918e3e3de2b6cc3fa298e85c694c47ff1bec7ffdbee1dd98214379e33c4cfc5ef5ab6afc6bcab
+Description: 一个简单的锁屏时钟插件，支持在设置面板导入或选择 OTF、TTF 字体，素材目录为 /var/mobile/Axs/字体素材。
+ * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
+ * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
+ * 3.支持玻璃边缘、模糊、厚度和折射调节;
+ * 4.支持浅色/深色染色强度与深浅模式覆盖;
+ * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
+Name: BigTime
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/bigtime.png
 
 Package: com.axs.bigtime
 Architecture: iphoneos-arm64
@@ -6993,6 +7189,30 @@ Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 1032
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.axs.screenlocktime
+Filename: debs/iphoneos-arm64e/com.axs.bigtime_5.2.0-81_iphoneos-arm64e_a619bfebf383b9e219e6eaab2272a9c1ff06424f563f7b6645b1dff531f451e7.deb
+Size: 173328
+MD5sum: 1e278e184f4209a1b1ea864cc03da119
+SHA1: 04df423bfcb51933b501ce464680070abaca5050
+SHA256: a619bfebf383b9e219e6eaab2272a9c1ff06424f563f7b6645b1dff531f451e7
+SHA512: 533198e808e8846935fd7b919858f11b8f993faa7b3155d2ef061b073811d82b9e8125de1840d52d94db1c47a738c2a35f9b8ec580139f3c4d912eab423dab02
+Description: 一个简单的锁屏时钟插件，支持在设置面板导入或选择 OTF、TTF 字体，素材目录为 /var/mobile/Axs/字体素材。
+ * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
+ * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
+ * 3.支持玻璃边缘、模糊、厚度和折射调节;
+ * 4.支持浅色/深色染色强度与深浅模式覆盖;
+ * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
+Name: BigTime
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/bigtime.png
+
+Package: com.axs.bigtime
+Architecture: iphoneos-arm64e
+Version: 5.2.0-81
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.axs.screenlocktime
 Filename: debs/iphoneos-arm64e/com.axs.bigtime_5.2.0-81_iphoneos-arm64e_b6fe85200a03266725ea216c7b9ec30687e8a36670c4c59992e69c311c3b93e5.deb
 Size: 171628
 MD5sum: c0f34c2c89b9371c13b1b00c3a9aa0e6
@@ -7032,6 +7252,61 @@ Description: 一个简单的锁屏时钟插件，支持在设置面板导入或�
 Name: BigTime
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/bigtime.png
+
+Package: com.axs.clipboard
+Architecture: iphoneos-arm64
+Version: 5.2.0-182
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1156
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.axs.clipboard_5.2.0-182_iphoneos-arm64_e23d971611380e492eebeb07b9775b62a9c8cc1bdb29d73dfea40b53ab28b673.deb
+Size: 175584
+MD5sum: e9b0aa39843b3cf6845b3c4facc9fe6f
+SHA1: 2ff14da69bcc02ffb260bfb8c2f03fe4345322c9
+SHA256: e23d971611380e492eebeb07b9775b62a9c8cc1bdb29d73dfea40b53ab28b673
+SHA512: 8b813413a09137851e185172b18b3bb4bad83a5c320ae69958bdf294f8f7b66fb265379b3d3412a33ab338606b36ea8d4ea46ab01dae2642463df06c145a9f9c
+Description: 剪贴板管理器，支持自动保存文本和图片记录。
+ 1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
+ 2. 支持长按文字条目分词选取，独立复制选中词块；
+ 3. 支持复制/粘贴音效反馈与触感反馈（可分别控制开关）；
+ 4. 支持历史条数与内容预览行数设置；
+ 5. 支持 4 种激活方式：听写键、编辑菜单、长按地球键、系统键盘上滑；
+ 6. 支持内容过滤（全部/文本/链接/图片）、收藏夹拖拽排序、面板内容快捷搜索；
+ 7. 支持显示保存时间和来源 App 图标，图片条目展示缩略图；
+ 8. 支持深色/浅色模式自适应、全屏/抽屉切换、横屏全屏适配；
+ 9. 支持屏蔽 iOS 16+ 粘贴横幅提示。
+Name: Clipboard
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/clipboard.png
+
+Package: com.axs.clipboard
+Architecture: iphoneos-arm64e
+Version: 5.2.0-182
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1156
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.axs.clipboard_5.2.0-182_iphoneos-arm64e_d268ab0a23bc9d63cf0763968f09b44b26b95848f04cbffca84e43436253d00c.deb
+Size: 171444
+MD5sum: af289513811b6c616ee0b45b1ef9b2ae
+SHA1: 84ac1fd0d41daf615a886d5f368cc261a76442b9
+SHA256: d268ab0a23bc9d63cf0763968f09b44b26b95848f04cbffca84e43436253d00c
+SHA512: 6d9b20110d99b871b63fa5656c702e15085cd548c9b9770e9d5421768636a3bc48d0584caacaafba3995024ad3a79b0f7a05e1150711f79932bcf747c5edf9e4
+Description: 剪贴板管理器，支持自动保存文本和图片记录。
+ 1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
+ 2. 支持长按文字条目分词选取，独立复制选中词块；
+ 3. 支持复制/粘贴音效反馈与触感反馈（可分别控制开关）；
+ 4. 支持历史条数与内容预览行数设置；
+ 5. 支持 4 种激活方式：听写键、编辑菜单、长按地球键、系统键盘上滑；
+ 6. 支持内容过滤（全部/文本/链接/图片）、收藏夹拖拽排序、面板内容快捷搜索；
+ 7. 支持显示保存时间和来源 App 图标，图片条目展示缩略图；
+ 8. 支持深色/浅色模式自适应、全屏/抽屉切换、横屏全屏适配；
+ 9. 支持屏蔽 iOS 16+ 粘贴横幅提示。
+Name: Clipboard
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/clipboard.png
 
 Package: com.axs.cpufree
 Architecture: iphoneos-arm64
@@ -7846,6 +8121,55 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
+Package: com.axs.keyboardtools
+Architecture: iphoneos-arm64
+Version: 5.2.0-206
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1448
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.axs.colorfulkeyboard
+Filename: debs/iphoneos-arm64/com.axs.keyboardtools_5.2.0-206_iphoneos-arm64_128e35f7a3595b09c1b8d8d01a99e413fda91ba6a73f2bbf021308f09964bed6.deb
+Size: 293416
+MD5sum: d0ec402a248eb19a6f7bd5aca7b9a602
+SHA1: d4cd8de7d818509a656b1fff14d1e6c89e8194ec
+SHA256: 128e35f7a3595b09c1b8d8d01a99e413fda91ba6a73f2bbf021308f09964bed6
+SHA512: 48b6255a26088ee36383e3ca597f13dcbde82995ee6a089721aca1876da1c5ce134812bdba6143d0763bb6c4e6da78a9b6306e575a49e8ffccc5d208f38b8da2
+Description: 键盘文本编辑工具栏（可置于键盘上方或键盘下方，复制/粘贴/剪切/撤销/全选等快捷操作）+ 炫彩键盘（点击光效、键盘背景配色、候选词变色）。
+ * 1. 工具栏动作：全选、复制、粘贴、剪贴板、剪切、撤销、清空、光标左移、光标右移、换行、收起键盘
+ * 2. 工具栏位置：键盘上方或键盘下方
+ * 3. 每个按钮的点击与四个滑动方向可各自绑定动作，动作显示名可自定义，改动立即生效、无需注销
+ * 4. 键盘外观：点击光效、候选词变色；键盘背景色分浅色/深色设置，点行用系统取色器选色（可调透明度）
+ * 5. 剪贴板需要安装 Clipboard 插件，才能调出面板
+Name: KeyboardTools
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/keyboardtools.png
+
+Package: com.axs.keyboardtools
+Architecture: iphoneos-arm64e
+Version: 5.2.0-206
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1448
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.axs.colorfulkeyboard
+Filename: debs/iphoneos-arm64e/com.axs.keyboardtools_5.2.0-206_iphoneos-arm64e_8b72b70da828b1327a8c3a91316bb46761d43cfdd33aea6872705d48e663ad86.deb
+Size: 285724
+MD5sum: 70ef189c39377a4f5eab700e5bec6a2c
+SHA1: fc2035cd5fc383ca33d2a88d09919be05ac05ebe
+SHA256: 8b72b70da828b1327a8c3a91316bb46761d43cfdd33aea6872705d48e663ad86
+SHA512: 6606f67b52ce41ea476ebdca5a24327b984eb2eb2fb61872e643e614489b6593cb09a5c6c28db96c318bd2f6715a1415897b8bb895a28732a8bb8d02dcca5bb8
+Description: 键盘文本编辑工具栏（可置于键盘上方或键盘下方，复制/粘贴/剪切/撤销/全选等快捷操作）+ 炫彩键盘（点击光效、键盘背景配色、候选词变色）。
+ * 1. 工具栏动作：全选、复制、粘贴、剪贴板、剪切、撤销、清空、光标左移、光标右移、换行、收起键盘
+ * 2. 工具栏位置：键盘上方或键盘下方
+ * 3. 每个按钮的点击与四个滑动方向可各自绑定动作，动作显示名可自定义，改动立即生效、无需注销
+ * 4. 键盘外观：点击光效、候选词变色；键盘背景色分浅色/深色设置，点行用系统取色器选色（可调透明度）
+ * 5. 剪贴板需要安装 Clipboard 插件，才能调出面板
+Name: KeyboardTools
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/keyboardtools.png
+
 Package: com.axs.screenlocktime
 Architecture: iphoneos-arm64
 Version: 5.2.0-8
@@ -7890,6 +8214,123 @@ Description: 为原生锁屏时间添加五色渐变，沿用系统字体。
 Name: ScreenLock Time
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/screenlocktime.png
+
+Package: com.axs.snapper3tag
+Architecture: iphoneos-arm64
+Version: 5.2.0-326
+Section: Tweaks
+Maintainer: Axs <qiaozhini000@163.com>
+Installed-Size: 1052
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.axs.snapper3tag_5.2.0-326_iphoneos-arm64_97d8abf05399909d231bfdebe5a786dbaa9ba5af20be422c0721aba4f4ec3878.deb
+Size: 194196
+MD5sum: 688578ce0e5edc38d9c67b0fe71b26c7
+SHA1: 25e4acd8028bfaef4b87e4e9e7523de7b78a117a
+SHA256: 97d8abf05399909d231bfdebe5a786dbaa9ba5af20be422c0721aba4f4ec3878
+SHA512: 81a76691794e4fdb634bed727f2e3043ef87b98b3d9668fabbad87f28b703fb2004a931bc28908c497142455b314f3571425eb796db4c89a4050af27566b74a3
+Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + OCR识别 + 翻译 + AI互译 + AI问答 + Sileo长按翻译，修复了原snapper3主体插件第7个图标遮挡一半的bug；将菜单工具栏最后一个“关闭”图标进行固定，增加滑动视觉效果。
+ * 一、【自定义图标】
+ * 创建 "/var/mobile/Axs/Snapper3图标/自定义文件夹" ，放入以下对应素材，即可替换默认图标：
+ *   标记    ：tag.png   / tag_menu.png
+ *   长截图  ：long.png  / long_menu.png
+ *   ocr识别 ：ocr.png   / ocr_menu.png
+ *   翻译    ：trans.png / trans_menu.png 
+ *   Ai互译  ：huyi.png  / huyi_menu.png
+ *   Ai回答  ：wenda.png / wenda_menu.png
+ * 二、【截图标记】
+ * 颜色选择：红/黄/蓝/绿/白/黑等6种颜色；
+ * 箭头标记：手指拖拽绘制方向箭头；
+ * 自由画线：手指跟随绘制任意曲线；
+ * 文字标注：点击图片任意位置弹出输入框与键盘，输入文字落点标注，支持字号滑条实时调节；
+ * 矩形图标：点击1次是矩形框选+点击2次是矩形填充；
+ * 圆形图标：点击1次是圆形框选+点击2次是圆形填充；
+ * 高亮图标：点击1次是高亮框选+点击2次是半透明填充；
+ * 马赛克图标：网格分块打码，颗粒固定细腻；
+ * 撤回操作：一键撤销上一步标注；
+ * 删除操作：一键删除所有标注；
+ * 保存相册：渲染并写入系统相册；
+ * 复制剪贴板：一键复制标注后截图；
+ * 三、【长截图 Pro】
+ * 两种模式可选：滚动拼接/ 一键到底；
+ * 智能帧匹配，自动拼接；
+ * 支持保存到相册、复制到剪贴板；
+ * 四、【OCR识别】
+ * 使用 PaddleOCR模型识别截图文字；
+ * 半屏浮层展示，支持涂抹选择、一键复制；
+ * 需自备API Token。
+ * 五、【翻译】
+ * 百度翻译 API，自动检测语言双向翻译；
+ * 支持图片翻译和文本翻译两种通道；
+ * 半屏浮层展示，支持涂抹选择、一键复制；
+ * 需自备百度开发者信息中的 AppID 和 密钥。
+ * 六、【Ai互译+问答】
+ * 支持中英文互译和中文问答；
+ * 半屏浮层展示，支持涂抹选择、一键复制；
+ * 需自备阿里云 API Key。
+ * 七、【长按音量-冻结】
+ * 开启后，长按音量减键约0.2秒即可调出Snapper3冻结模式，适合无手势（不开启悬浮球/手势）的用户，用物理按键直接使用本插件全部标注功能。
+Name: Snapper3 Expand
+Author: Axs <qiaozhini000@163.com>
+Icon: https://axs66.github.io/pro/icon/snapper.png
+
+Package: com.axs.snapper3tag
+Architecture: iphoneos-arm64e
+Version: 5.2.0-326
+Section: Tweaks
+Maintainer: Axs <qiaozhini000@163.com>
+Installed-Size: 1052
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.axs.snapper3tag_5.2.0-326_iphoneos-arm64e_5de3fafe507d723d801d958cdc30d1b6bf3d515ca7569c197d18753c693c39b5.deb
+Size: 190104
+MD5sum: cee51261e776f255defd469e4dc815ad
+SHA1: ebea643dd300e2d29f5576ebe9307c462d484e86
+SHA256: 5de3fafe507d723d801d958cdc30d1b6bf3d515ca7569c197d18753c693c39b5
+SHA512: fb1d5f24cb7289e8ca6b0acf1167ba7fb9248b22b30d428e3baa55170cc76e391ceb5cfa68db44b1c77fba25c6cdc38c87a2c83f4c3ab528ea386d5c93ba9e12
+Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + OCR识别 + 翻译 + AI互译 + AI问答 + Sileo长按翻译，修复了原snapper3主体插件第7个图标遮挡一半的bug；将菜单工具栏最后一个“关闭”图标进行固定，增加滑动视觉效果。
+ * 一、【自定义图标】
+ * 创建 "/var/mobile/Axs/Snapper3图标/自定义文件夹" ，放入以下对应素材，即可替换默认图标：
+ *   标记    ：tag.png   / tag_menu.png
+ *   长截图  ：long.png  / long_menu.png
+ *   ocr识别 ：ocr.png   / ocr_menu.png
+ *   翻译    ：trans.png / trans_menu.png 
+ *   Ai互译  ：huyi.png  / huyi_menu.png
+ *   Ai回答  ：wenda.png / wenda_menu.png
+ * 二、【截图标记】
+ * 颜色选择：红/黄/蓝/绿/白/黑等6种颜色；
+ * 箭头标记：手指拖拽绘制方向箭头；
+ * 自由画线：手指跟随绘制任意曲线；
+ * 文字标注：点击图片任意位置弹出输入框与键盘，输入文字落点标注，支持字号滑条实时调节；
+ * 矩形图标：点击1次是矩形框选+点击2次是矩形填充；
+ * 圆形图标：点击1次是圆形框选+点击2次是圆形填充；
+ * 高亮图标：点击1次是高亮框选+点击2次是半透明填充；
+ * 马赛克图标：网格分块打码，颗粒固定细腻；
+ * 撤回操作：一键撤销上一步标注；
+ * 删除操作：一键删除所有标注；
+ * 保存相册：渲染并写入系统相册；
+ * 复制剪贴板：一键复制标注后截图；
+ * 三、【长截图 Pro】
+ * 两种模式可选：滚动拼接/ 一键到底；
+ * 智能帧匹配，自动拼接；
+ * 支持保存到相册、复制到剪贴板；
+ * 四、【OCR识别】
+ * 使用 PaddleOCR模型识别截图文字；
+ * 半屏浮层展示，支持涂抹选择、一键复制；
+ * 需自备API Token。
+ * 五、【翻译】
+ * 百度翻译 API，自动检测语言双向翻译；
+ * 支持图片翻译和文本翻译两种通道；
+ * 半屏浮层展示，支持涂抹选择、一键复制；
+ * 需自备百度开发者信息中的 AppID 和 密钥。
+ * 六、【Ai互译+问答】
+ * 支持中英文互译和中文问答；
+ * 半屏浮层展示，支持涂抹选择、一键复制；
+ * 需自备阿里云 API Key。
+ * 七、【长按音量-冻结】
+ * 开启后，长按音量减键约0.2秒即可调出Snapper3冻结模式，适合无手势（不开启悬浮球/手势）的用户，用物理按键直接使用本插件全部标注功能。
+Name: Snapper3 Expand
+Author: Axs <qiaozhini000@163.com>
+Icon: https://axs66.github.io/pro/icon/snapper.png
 
 Package: com.axs.snapper4
 Architecture: iphoneos-arm64
@@ -7962,6 +8403,61 @@ Description: 这是一款截图工具。
 Name: Snapper 4
 Author: Axs <qiaozhini000@163.com>
 icon: https://huayuarc.github.io/icon/snapper4.png
+
+Package: com.axs.tweakshub
+Architecture: iphoneos-arm64
+Version: 5.2.0-92
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 728
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
+Filename: debs/iphoneos-arm64/com.axs.tweakshub_5.2.0-92_iphoneos-arm64_0b15bd1b08148d7d8784f694c8e06989f41a2ba2dcd4111d8a5162ed9fdbf91b.deb
+Size: 99948
+MD5sum: 20cdf042283d0779b1dd6a078ca8b061
+SHA1: 09143e10afae250666ddc604237d6f4c22567118
+SHA256: 0b15bd1b08148d7d8784f694c8e06989f41a2ba2dcd4111d8a5162ed9fdbf91b
+SHA512: 64d5e73db6d9c4026897a6dff96cd24b49bac441030fbc75ea73c67c8ee4ed95b59b95777ecd1ddbca4699fad0f3aa4e6eb1b99005d13c6480bf42cf1e4cc888
+Description: 集中收纳统一管理越狱插件与第三方 App 设置，支持插件自定义名称和图标。
+ * 设置首页同组并排两个入口：越狱插件 + 应用软件
+ * 自动隐藏其他插件的首页独立入口，整组收纳系统第三方 App 设置
+ * 越狱插件面板递归聚合所有已装插件设置
+ * 应用软件面板收录第三方 App 设置入口（点击仍进原生设置页）
+ * 支持 Prefs:root=TWEAKS_CELL / TWEAKS_APPS_CELL 深链直达
+ * 「附加功能」新增屏蔽部件与维修记录（隐藏非原装电池、维修记录相关提示行）
+ * 「附加功能」新增屏蔽系统更新提示（隐藏设置首页「现有 iOS xx 可用」行）
+ * 「附加功能」新增自定义插件名称与图标，图标放进 /var/mobile/Axs/TweaksHub/ 即可用
+Name: TweaksHub
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/tweakshub.png
+
+Package: com.axs.tweakshub
+Architecture: iphoneos-arm64e
+Version: 5.2.0-92
+Section: Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 728
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
+Filename: debs/iphoneos-arm64e/com.axs.tweakshub_5.2.0-92_iphoneos-arm64e_256dee2d32f433558083d201f2fd9e3b440ec69a233a446724fa0c1f5af8a6e1.deb
+Size: 98272
+MD5sum: 17a2cd4f786e034f2d827ef3875c6e71
+SHA1: 8bbe0b6b325e30334eecaf6a441a2fc1b9d7880b
+SHA256: 256dee2d32f433558083d201f2fd9e3b440ec69a233a446724fa0c1f5af8a6e1
+SHA512: 0fa3984d3f794dc74ffa242321ebce1eca2c4e78ce620f7f87fe69fa469beeb3db5e99a7a2a119aa8088bca3c1bfe588fc0f5e12ccad4dcc9c248d59348b0da1
+Description: 集中收纳统一管理越狱插件与第三方 App 设置，支持插件自定义名称和图标。
+ * 设置首页同组并排两个入口：越狱插件 + 应用软件
+ * 自动隐藏其他插件的首页独立入口，整组收纳系统第三方 App 设置
+ * 越狱插件面板递归聚合所有已装插件设置
+ * 应用软件面板收录第三方 App 设置入口（点击仍进原生设置页）
+ * 支持 Prefs:root=TWEAKS_CELL / TWEAKS_APPS_CELL 深链直达
+ * 「附加功能」新增屏蔽部件与维修记录（隐藏非原装电池、维修记录相关提示行）
+ * 「附加功能」新增屏蔽系统更新提示（隐藏设置首页「现有 iOS xx 可用」行）
+ * 「附加功能」新增自定义插件名称与图标，图标放进 /var/mobile/Axs/TweaksHub/ 即可用
+Name: TweaksHub
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/tweakshub.png
 
 Package: com.axs.yincamera
 Architecture: iphoneos-arm64
@@ -9893,6 +10389,43 @@ Description: 控制中心免挂载纯净无授权版
 Name: CCPrimeX
 Author: binglan
 icon: https://huayuarc.github.io/icon/binglanKongzhi.png
+
+Package: com.binglan.qjsy
+Architecture: iphoneos-arm64
+Version: 4.1.6
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 2496
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.binglan.qjsy_4.1.6_iphoneos-arm64_0bc38fd23a571ef7cd44ea0d998633f730f9779082216ef653f112c77df0043a.deb
+Size: 337072
+MD5sum: fed358cc0ebf9e9d773b2ca40b100d58
+SHA1: 1ffcbe703b2f5153da429bdd9163008bc68b52f8
+SHA256: 0bc38fd23a571ef7cd44ea0d998633f730f9779082216ef653f112c77df0043a
+SHA512: 6eb63074af653e709d036928c7638fe19d20fba6d0cf31b09237ca74fe224dc4eec4bd74541a7ca78c97639b67ce3c2cd5cf19b4b9c092c4298e4121f0a13834
+Description: 让简单截图，拥有更多可能。
+Name: 全局水印Pro
+Author: 冰蓝
+Icon: https://axs66.github.io/pro/icon/screenshellpro.png
+
+Package: com.binglan.qjsy
+Architecture: iphoneos-arm64e
+Version: 4.1.6
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 2496
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.binglan.qjsy_4.1.6_iphoneos-arm64e_5ef606ce1aa3430ac25d2dbc5aec8587159264313a980f8984ea420ce278ee37.deb
+Size: 332120
+MD5sum: 3440783cd076bafbb1517022f35f398d
+SHA1: ce0a18e93da1f25a0355dd030a900395614d6617
+SHA256: 5ef606ce1aa3430ac25d2dbc5aec8587159264313a980f8984ea420ce278ee37
+SHA512: dd60f3efef0a35b8acbeb9e977ff45f331251d14f3fa429619df4837ac5b58cc55f58df691aadfbb9d05984c64ba1e27bfe97a7f73d26e18b3f30e67bbb7604a
+Description: 让简单截图，拥有更多可能。
+Name: 全局水印Pro
+Author: 冰蓝
+Icon: https://axs66.github.io/pro/icon/screenshellpro.png
 
 Package: com.binglan.snapframe
 Architecture: iphoneos-arm64
@@ -45880,6 +46413,26 @@ Sponsor: Joshua Seltzer
 icon: https://huayuarc.github.io/icon/sleeperx.jpg
 
 Package: com.joshuaseltzer.sleeperx
+Architecture: iphoneos-arm64
+Version: 4.0.0
+Section: Tweaks
+Maintainer: Joshua Seltzer
+Installed-Size: 1768
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>=15.0), firmware (<<26.0)
+Conflicts: org.thebigboss.sleeper, com.joshuaseltzer.sleeper
+Filename: debs/iphoneos-arm64/com.joshuaseltzer.sleeperx_4.0.0_iphoneos-arm64_290d0516b5186c4d8eac97a1ff43690c91efc4e40cb725b9d81740a38a5e976b.deb
+Size: 156056
+MD5sum: a85c3129f3f2e5f23756765421b76134
+SHA1: 17d540f0ebe0ff745143af1d9f6ebc79ea6166b8
+SHA256: 290d0516b5186c4d8eac97a1ff43690c91efc4e40cb725b9d81740a38a5e976b
+SHA512: f22684db6157698ed06d893a1a46249a8249abde8c27735f9634e81d630ae4c889153980f9fec31fc7fa389a8629cf3e3781944b6ce7c69c96b7b41df09656b2
+Description: Set custom snooze times, skip alarms, and more with SleeperX.闹钟优化调整，原价0.99刀，现免费使用！
+Name: SleeperX
+Author: Joshua Seltzer
+Sponsor: Joshua Seltzer
+icon: https://huayuarc.github.io/icon/sleeperx.jpg
+
+Package: com.joshuaseltzer.sleeperx
 Architecture: iphoneos-arm64e
 Version: 4.0.0
 Section: Tweaks
@@ -45899,6 +46452,66 @@ Name: SleeperX
 Author: Joshua Seltzer
 Sponsor: Joshua Seltzer
 icon: https://huayuarc.github.io/icon/sleeperx.jpg
+
+Package: com.joshuaseltzer.sleeperx
+Architecture: iphoneos-arm64e
+Version: 4.0.0
+Section: Tweaks
+Maintainer: Joshua Seltzer
+Installed-Size: 1768
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>=15.0), firmware (<<26.0)
+Conflicts: org.thebigboss.sleeper, com.joshuaseltzer.sleeper
+Filename: debs/iphoneos-arm64e/com.joshuaseltzer.sleeperx_4.0.0_iphoneos-arm64e_5409df4fa905807249d8a3c761918ecaf6b0a6f488b91b8230f4ff7cd412af35.deb
+Size: 137492
+MD5sum: c450d0016e32e965c5ad855900c248f8
+SHA1: e1074c875b70942811ef5a354c8a80b61f612d98
+SHA256: 5409df4fa905807249d8a3c761918ecaf6b0a6f488b91b8230f4ff7cd412af35
+SHA512: 609e1676623294b70176cca5238ac4693c280cbb58e821c721253975c16666b4e8130565921bbadbffb8903828747ca91026a98c471a1f74a243d7a3dca50087
+Description: Set custom snooze times, skip alarms, and more with SleeperX.闹钟优化调整，原价0.99刀，现免费使用！
+Name: SleeperX
+Author: Joshua Seltzer
+Sponsor: Joshua Seltzer
+icon: https://huayuarc.github.io/icon/sleeperx.jpg
+
+Package: com.jtis.jade
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Section: Tweaks
+Maintainer: JTISVN Repo
+Installed-Size: 1502
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.ccsupport, com.mrgcgamer.libgcuniversal, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jtis.jade_1.0.5_iphoneos-arm64_dce4f9621b771eb4e238c1bdccdbfac5c2fb4385a5505a8b929f26cc834c4971.deb
+Size: 312956
+MD5sum: 9203b47538b2f8041ff0093c22af0591
+SHA1: a565c957217cef2ac0b1d2f98d03636f964ed222
+SHA256: dce4f9621b771eb4e238c1bdccdbfac5c2fb4385a5505a8b929f26cc834c4971
+SHA512: 3d9d02838f5fdfc9beaa1a91d03a2bf304f8dc490871949aa105bbb95c5b523664457fd53f6636f2fbe8b5595b148b1fb0045442601d754aaf561473902c1cd9
+Homepage: https://jtisvn.github.io
+Description: Your control center, brought anew.
+Name: Jade
+Author: Nightwind and thetimeloop <nightwinddev@gmail.com>
+Icon: https://jtisvn.github.io/sectionIcons/Jade.png
+
+Package: com.jtis.jade
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Section: Tweaks
+Maintainer: JTISVN Repo
+Installed-Size: 1502
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.ccsupport, com.mrgcgamer.libgcuniversal, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jtis.jade_1.0.5_iphoneos-arm64e_ce749e14697e93d838495dea5067b2ea1dff1797878a8321a22bc9594a99dc37.deb
+Size: 311584
+MD5sum: 7295e49b254c1d2af4354fcc11f145d7
+SHA1: 9011703d1223497aa6ccb8633779d5c514a805fa
+SHA256: ce749e14697e93d838495dea5067b2ea1dff1797878a8321a22bc9594a99dc37
+SHA512: b812893d7474a04fd8a76205b32094eca96da67abe127c105aa4182c7c87e091666f574f5147bf88f4f4e1d3d7f050973ab18486538e9adb081a101b7b17f3d1
+Homepage: https://jtisvn.github.io
+Description: Your control center, brought anew.
+Name: Jade
+Author: Nightwind and thetimeloop <nightwinddev@gmail.com>
+Icon: https://jtisvn.github.io/sectionIcons/Jade.png
 
 Package: com.jumping.applock
 Architecture: iphoneos-arm64
@@ -49506,6 +50119,24 @@ Author: Ntonia
 
 Package: com.minis.cclighttime
 Architecture: iphoneos-arm64
+Version: 0.1.19
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 244
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.minis.cclighttime_0.1.19_iphoneos-arm64_5bbcfd53b14fccefa8cd26dd4c3442dfd9013fc0c3fa198518499679f142a406.deb
+Size: 33252
+MD5sum: 266181edf13b8e9bad5cb0019f7a6ba8
+SHA1: 35165e4fb8222863244f3495a608169aedf2fa76
+SHA256: 5bbcfd53b14fccefa8cd26dd4c3442dfd9013fc0c3fa198518499679f142a406
+SHA512: 3f70dd64cbdcbee1d8aa7323e83ec8613b9249cf8834c768d44a1b91e773e73762460728e88fbbcc243ce316a593c5eb22e3cc2262728101ca23d6bf26a43c2a
+Description: 自定义多少时间锁屏控制中心模块
+Name: 自动锁定cc模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Author: Ntonia
+
+Package: com.minis.cclighttime
+Architecture: iphoneos-arm64
 Version: 0.1.27
 Section: Control Center (Modules)
 Maintainer: Ntonia
@@ -49535,6 +50166,24 @@ MD5sum: 72047c32e6c59f0b6d5fb0604eaff0e0
 SHA1: e2ecc5573b1e39ef63e8c1a22a13d892654fd83b
 SHA256: 55e39b74a8425b1f1eb8a8d00f9a8ac23734d63baac89ff2a95d3a576f45dae7
 SHA512: 8d780b8bcd8ebc36a368194bf15db8ea37dff1be29b1117cc66e2cf2b1eacdc27ab21d07a6ce43a5980086d233473f5c03237da3b759f7b41e0cd728128390c0
+Description: 自定义多少时间锁屏控制中心模块
+Name: 自动锁定cc模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Author: Ntonia
+
+Package: com.minis.cclighttime
+Architecture: iphoneos-arm64e
+Version: 0.1.19
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 244
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.minis.cclighttime_0.1.19_iphoneos-arm64e_1a4385579d4cebd6c948ffbf52663773c01c1a403c50cfcd23383ca6255991e5.deb
+Size: 33108
+MD5sum: 08ccf35bb5fa70ecfd601e82d274b037
+SHA1: 2b301f351d95c8b906c621d4b5c33ad1ab4eda5d
+SHA256: 1a4385579d4cebd6c948ffbf52663773c01c1a403c50cfcd23383ca6255991e5
+SHA512: 23c6f547dd33eccea490b5fb78c40c79d23afb8d9285a535e6782276b0d62dafb5a9fa84b631b2be7ed5f747c4387c5b73191a38fe9bb278d5fbec1422f133c4
 Description: 自定义多少时间锁屏控制中心模块
 Name: 自动锁定cc模块
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
@@ -62818,6 +63467,26 @@ SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
 Icon: https://huayuarc.github.io/icon/Amber.jpg
 
 Package: com.ps.amber
+Architecture: iphoneos-arm64
+Version: 1.4.2
+Section: Tweaks
+Maintainer: PoomSmart
+Installed-Size: 308
+Depends: mobilesubstrate, gsc.camera-flash, firmware (>= 7.0)
+Filename: debs/iphoneos-arm64/com.ps.amber_1.4.2_iphoneos-arm64_446f2a850eadb464004406e9c8953108bdc36bb1c5ab06f68341f52cc21958a7.deb
+Size: 11104
+MD5sum: 3c3c9cebfb69c610fc76a1da766b44ee
+SHA1: 3579b73b964947680020ee371c3ec4a408924d40
+SHA256: 446f2a850eadb464004406e9c8953108bdc36bb1c5ab06f68341f52cc21958a7
+SHA512: ad5f7940b8c3987849efd5e01425e2a6d633b1f7af8bd0a942ad923428ea7d52ab4b8065f5c56fca17ff4fbafff265d78f39bce0f91eddb77f500385a053ac8e
+Description: Amber-ifies your flashlight LEDs.
+Name: Amber 暖色手电筒
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/amber.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
+icon: https://huayuarc.github.io/icon/amber.jpg
+
+Package: com.ps.amber
 Architecture: iphoneos-arm64e
 Version: 1.2.0
 Section: Tweaks
@@ -62900,6 +63569,27 @@ Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/amber.html
 SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
 Icon: https://huayuarc.github.io/icon/Amber.jpg
+
+Package: com.ps.amber
+Architecture: iphoneos-arm64e
+Version: 1.4.2
+Section: Tweaks
+Maintainer: PoomSmart
+Installed-Size: 308
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, gsc.camera-flash, firmware (>= 7.0)
+Filename: debs/iphoneos-arm64e/com.ps.amber_1.4.2_iphoneos-arm64e_7803c7b9d9a97abb67141ddee48e6ba5a02198a57adc7bbe24707e8ad1f9c061.deb
+Size: 10892
+MD5sum: 7c9620282a85ef696e8ea8ac77ba9961
+SHA1: d6b100d1d4b4ea6adc78ca47ad2fb9447938fb61
+SHA256: 7803c7b9d9a97abb67141ddee48e6ba5a02198a57adc7bbe24707e8ad1f9c061
+SHA512: deb098b4851eb5590f4d0da82d3b56692462fb88c0deda477d31e2494e5749106668b8b1ce041e024f7fec91306b9c54d60a0fa108776a5a7c1cc55a17535e56
+Description: Amber-ifies your flashlight LEDs.
+Name: Amber 暖色手电筒
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/amber.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/amber.json
+icon: https://huayuarc.github.io/icon/amber.jpg
 
 Package: com.ps.ambercctoggle
 Architecture: iphoneos-arm64
@@ -67588,6 +68278,41 @@ Name: Ultra Switcher
 Author: Ultra Team
 Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
 
+Package: com.rain.120hzpro
+Architecture: iphoneos-arm64
+Version: 2.0.9-11
+Section: Tweaks
+Maintainer: rain
+Installed-Size: 1116
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.rain.120hzpro_2.0.9-11_iphoneos-arm64_bf711201ea3ffbd56113823681130cd6998e84a91f813357d5c7f8abb30be529.deb
+Size: 184908
+MD5sum: 7751348234479d0268a142304ffd5e13
+SHA1: ca20031966459146f5a7d25cd657bf178a563bdd
+SHA256: bf711201ea3ffbd56113823681130cd6998e84a91f813357d5c7f8abb30be529
+SHA512: 3f223e62c6269489910b77f1df3413de56d06f6642e3f9d6c7fb523ddf31f203691bc752fbb39cfe0640fcbd75ea0b63ccc8e099468f314cf8c507bfbc956190
+Description: 强制 120Hz 高帧率
+Name: rain的120hz Pro
+Author: rain
+
+Package: com.rain.120hzpro
+Architecture: iphoneos-arm64e
+Version: 2.0.9-11
+Section: Tweaks
+Maintainer: rain
+Installed-Size: 1116
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.rain.120hzpro_2.0.9-11_iphoneos-arm64e_32d27710bc2d98275dd77163ddc0c26691d706a389927dcf2d3897d48f9cef31.deb
+Size: 179992
+MD5sum: 25be032c4c8a8e62d6a216e2cd88a5e3
+SHA1: 3fc4036861996c94b617e1885d893873e19cbf62
+SHA256: 32d27710bc2d98275dd77163ddc0c26691d706a389927dcf2d3897d48f9cef31
+SHA512: b25dc89fbbd0591df80cd99b0a462f3fdb31c833f21994030ed69a31861535aceb3e9e94ab1ea4dcbe61e26258db615721b54f1b507185fddeabf411ff750771
+Description: 强制 120Hz 高帧率
+Name: rain的120hz Pro
+Author: rain
+
 Package: com.rain.120hzstable
 Architecture: iphoneos-arm64
 Version: 1.3.0
@@ -67840,6 +68565,41 @@ Tag: role::hacker, purpose::extension
 Name: Rain的通话
 Author: Rain
 
+Package: com.rain.raincontainer
+Architecture: iphoneos-arm64
+Version: 2.9.0-7+debug
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 1956
+Depends: mobilesubstrate, com.opa334.crane
+Filename: debs/iphoneos-arm64/com.rain.raincontainer_2.9.0-7+debug_iphoneos-arm64_4b10a5b3b46320214bbbde03a29f15dec930a832a32a3e7c5de563862a57c150.deb
+Size: 315160
+MD5sum: 64bc1a02bb5aefd49c09cd4cc12f4dc5
+SHA1: 8eacbc879792ecb6bee12f959ec7a8a344f8105c
+SHA256: 4b10a5b3b46320214bbbde03a29f15dec930a832a32a3e7c5de563862a57c150
+SHA512: b81b6bd237a1621aef056fb2e68b2a3b52ecd516cf63b4cb078fc2969212618315f7f246ce247dd248171c4a713f61d13ac7ff95adaae018fda6c7c34a7f5526
+Description: 基于 Crane 开发，感谢作者 opa334 编译开发的优秀插件；需安装原版的 Crane 即可生效
+Name: Rain的容器
+Author: Rain
+
+Package: com.rain.raincontainer
+Architecture: iphoneos-arm64e
+Version: 2.9.0-7+debug
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 1956
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.opa334.crane
+Filename: debs/iphoneos-arm64e/com.rain.raincontainer_2.9.0-7+debug_iphoneos-arm64e_481add322e7581cdeeaeddf712271fb835ceccdc8bd98c7cfa6e1c62e37564f8.deb
+Size: 304112
+MD5sum: 8947b0b33c4159838c9569e50d7823d1
+SHA1: 66a07428ca2985dab0c09612e111decc39646d3f
+SHA256: 481add322e7581cdeeaeddf712271fb835ceccdc8bd98c7cfa6e1c62e37564f8
+SHA512: 2dd3be100e28ccac9ca98ed3642dd56cbbec240a99b2074de3cffdc6e13d492dd2dcb5346225ce9b4fdde95886dacc4fed43f1967443d9ed967f3eb0088c0cba
+Description: 基于 Crane 开发，感谢作者 opa334 编译开发的优秀插件；需安装原版的 Crane 即可生效
+Name: Rain的容器
+Author: Rain
+
 Package: com.rain.raindyn
 Architecture: iphoneos-arm64
 Version: 1.2.0-9+debug
@@ -67899,6 +68659,26 @@ Author: Rain
 icon: https://huayuarc.github.io/icon/cpumhz.jpg
 
 Package: com.rain.rainmhz
+Architecture: iphoneos-arm64
+Version: 6.14.1-1
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 1320
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0), com.opa334.altlist (>= 1.0.4)
+Filename: debs/iphoneos-arm64/com.rain.rainmhz_6.14.1-1_iphoneos-arm64_7215575c18d5a590aeac93b2cff9dc75dc3edd4f4a99800ddda6a2553b026280.deb
+Size: 183752
+MD5sum: 2612ed1934c7532010cd364bc48ae7eb
+SHA1: b153dfa5a698bb09250a536f0859ac753f9127f2
+SHA256: 7215575c18d5a590aeac93b2cff9dc75dc3edd4f4a99800ddda6a2553b026280
+SHA512: 29ad8b1ba6f12a2324f0b221e894500a6ee2c237578ea58ed37bb0bd0be9f3ef0c5e5b383242d7aafa29ecc5a3814949c515f36c66d7d6d989af45c683a6a8b5
+Description: Rain的CPU性能与稳帧控制插件
+ 通过IOKit控制Apple ARM DVFS，支持低发热、均衡、极限性能、智能与稳帧模式
+ 包含动态仪表盘、分级设置、场景预设、温控、性能监控与智能后台管控
+Tag: role::hacker, purpose::extension
+Name: Rain的Mhz
+Author: Rain
+
+Package: com.rain.rainmhz
 Architecture: iphoneos-arm64e
 Version: 6.13.0-1
 Section: Tweaks
@@ -67919,6 +68699,62 @@ Tag: role::hacker, purpose::extension
 Name: Rain的Mhz
 Author: Rain
 icon: https://huayuarc.github.io/icon/cpumhz.jpg
+
+Package: com.rain.rainmhz
+Architecture: iphoneos-arm64e
+Version: 6.14.1-1
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 1320
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0), com.opa334.altlist (>= 1.0.4)
+Filename: debs/iphoneos-arm64e/com.rain.rainmhz_6.14.1-1_iphoneos-arm64e_3151b125347a9f26d8d3c475b4997ed968577a05c8e25cacf9eb2840a4ea41cf.deb
+Size: 178244
+MD5sum: fd5f339ef300c2782464bb3af84f34fd
+SHA1: db377e5a639c3f818b75cd8c18a91a2858fe798a
+SHA256: 3151b125347a9f26d8d3c475b4997ed968577a05c8e25cacf9eb2840a4ea41cf
+SHA512: ba49f9b0ec772d9860d419f8886c735522fcf334e60a0b0cf384936f8ca113a4c7209a002e99a900a92b56b5ed646cbce9b5f34526758ff74640abe55cc7fb23
+Description: Rain的CPU性能与稳帧控制插件
+ 通过IOKit控制Apple ARM DVFS，支持低发热、均衡、极限性能、智能与稳帧模式
+ 包含动态仪表盘、分级设置、场景预设、温控、性能监控与智能后台管控
+Tag: role::hacker, purpose::extension
+Name: Rain的Mhz
+Author: Rain
+
+Package: com.rain.rainscroll
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 412
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.rain.rainscroll_1.0.0_iphoneos-arm64_dc4d438e44cd81dbbb3896325db29e87d3e252172b09b39e8cee2965377f4e90.deb
+Size: 30572
+MD5sum: 656ed094782730a105148a42577a1e41
+SHA1: 6c0a4694fd2573750b39099efa1c44b4ce3d0c74
+SHA256: dc4d438e44cd81dbbb3896325db29e87d3e252172b09b39e8cee2965377f4e90
+SHA512: bb6bccdfae6ec0ee4df9b32799ced0a98037ef6c4ee861e38d4ada0b6b146b8122046b1b5998d2c621ffca9ccab171f771c2411eb33aa5f0cf355b7eed565bc2
+Description: Rain的滚动 v1.0 - 基础自动滚动/智能感知变速/智能吸附段落/潮汐节奏/触觉反馈/睡前阅读/倾斜重力操控/焦点引导线/进度浮窗，共9项功能。
+Name: Rain的滚动
+Author: Rain
+
+Package: com.rain.rainscroll
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 412
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.rain.rainscroll_1.0.0_iphoneos-arm64e_ccda9014936f1f95267d5e092a78a2a213e84394a29b9fdf1dbaad16b643ceb2.deb
+Size: 29976
+MD5sum: 4c96e2402600db75a81e6b6d9e1a4565
+SHA1: 3bd01d51446346195d03d19a62159d02836daab0
+SHA256: ccda9014936f1f95267d5e092a78a2a213e84394a29b9fdf1dbaad16b643ceb2
+SHA512: aae4f4a55e5f4db3e79ca5edc27cbbf8249794ba5f386477fa7d2957e87f53ae1ce7f008b6a0190e5c244a571e61e9e387f027970518ab8f78d37b3a96d460b4
+Description: Rain的滚动 v1.0 - 基础自动滚动/智能感知变速/智能吸附段落/潮汐节奏/触觉反馈/睡前阅读/倾斜重力操控/焦点引导线/进度浮窗，共9项功能。
+Name: Rain的滚动
+Author: Rain
 
 Package: com.rain.wallpapergenerator
 Architecture: iphoneos-arm64
@@ -95579,6 +96415,26 @@ Author: XUUᶻ
 icon: https://huayuarc.github.io/icon/douyin.jpg
 
 Package: com.xuuz.douyinhelper
+Architecture: iphoneos-arm64
+Version: 2.3-4
+Priority: optional
+Section: Tweaks
+Maintainer: XUUᶻ
+Installed-Size: 17872
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/com.xuuz.douyinhelper_2.3-4_iphoneos-arm64_9ab3e319e4986f556b77960102470dc0ec41c931751027ebb3afa533fe8bc93c.deb
+Size: 6882600
+MD5sum: bbb13f0e7cf82a553e29a902857933ee
+SHA1: c138b838863922c72adc4e6f2a35bd67753735a1
+SHA256: 9ab3e319e4986f556b77960102470dc0ec41c931751027ebb3afa533fe8bc93c
+SHA512: 3b567ba28503f470bb7a6c49cf0b93b0adade56db3ad3791cada505524c212401df6042fe4e935daf8b791acf0248d0dad9c65626d43dc48c55cf1160ae83562
+Homepage: https://tc.uddz.cc/xuuz
+Description: 三指长按/设置页面/长按视频/聊天界面➕菜单 调出！
+Name: 抖音助手
+Author: XUUᶻ
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.xuuz.douyinhelper
 Architecture: iphoneos-arm64e
 Version: 2.2-4
 Priority: optional
@@ -95759,6 +96615,27 @@ MD5sum: 9a15c7de11445db043749fed3f6584ba
 SHA1: 39052a7a1022c0835eba1a9ea9c7a51a22655b60
 SHA256: afe8f38b43750907de1daaa41866328fb4c3c89e0d13b89ac9f272f74ceddeab
 SHA512: 0209b83ed05b5742a37dd5df90d51ed1170ad46c21f25f65b6e207fac51c8ac61f2ccc35311e1976fe1e7abe41d8f81668d2509e1b2ef0188387a5676c9a0214
+Homepage: https://tc.uddz.cc/xuuz
+Description: 三指长按/设置页面/长按视频/聊天界面➕菜单 调出！
+Name: 抖音助手
+Author: XUUᶻ
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.xuuz.douyinhelper
+Architecture: iphoneos-arm64e
+Version: 2.3-4
+Priority: optional
+Section: Tweaks
+Maintainer: XUUᶻ
+Installed-Size: 17872
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.xuuz.douyinhelper_2.3-4_iphoneos-arm64e_1c0109ee5efe9c803c26effd8c4bdd60f1cb818987154074403828022891f7f0.deb
+Size: 6889072
+MD5sum: 9f2c4ad828b5aa276c98d8a2380ab84b
+SHA1: 276da9bed8b5f9ec69cef8262d750ebc73e83d0c
+SHA256: 1c0109ee5efe9c803c26effd8c4bdd60f1cb818987154074403828022891f7f0
+SHA512: ac80708e9e7f4f9186143c1bf57c0e8f1de68cf8ae533d4c6f3c149b635edd845d88f889dd5030c61ff1c17eccc8077d3a6741e08fd28d0e56ec05977a858eeb
 Homepage: https://tc.uddz.cc/xuuz
 Description: 三指长按/设置页面/长按视频/聊天界面➕菜单 调出！
 Name: 抖音助手
@@ -97974,6 +98851,24 @@ Author: ZengNiu
 
 Package: com.zengniu.splitview
 Architecture: iphoneos-arm64
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 6766
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.zengniu.splitview_5.4.8_iphoneos-arm64_b180108d2f91253f4af8479447e1785492565114ad91efbd3195de3bd3c0407e.deb
+Size: 1501000
+MD5sum: 1940efe71e8f683da0f529a44cc90cfe
+SHA1: 7b2d49aa4ac0bb8fd139a1b2e1b04bbcad90ff96
+SHA256: b180108d2f91253f4af8479447e1785492565114ad91efbd3195de3bd3c0407e
+SHA512: 71ff74d2c7f346e1f374a61453a2c3d9e89bc7cafa0acf26db6b50f6326f5fcdf7b365d3d7f8e46c1124e6fe1b00cc582800c08c3cb0632ec8ed13d865595ac6
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+
+Package: com.zengniu.splitview
+Architecture: iphoneos-arm64
 Version: 6.6.7
 Section: Tweaks
 Maintainer: ZengNiu
@@ -98202,6 +99097,24 @@ MD5sum: 203a14533bc13d3524ff63df4e180544
 SHA1: 2d1b7004ff4d88a5c6418ed52813dde1b47c7623
 SHA256: 8509ee15b45f44f8a1fcf1aa746ff2a76993506c12d5915c3e957852decdcb45
 SHA512: d3cdab44dc11dec7d43afeb2e7cb050039d8f58a4cc893f31367b48cd2b15bc4628448231f92df8ac42a2d86304a41aa0100f0a73c02fe8bbd4cb8076d67e808
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+
+Package: com.zengniu.splitview
+Architecture: iphoneos-arm64e
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 3437
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.zengniu.splitview_5.4.8_iphoneos-arm64e_9d356a96353f730eac6acca3508f7961018ecdb903692c6e51caac9446278653.deb
+Size: 964508
+MD5sum: c5f24b7af5c27fa6a5d08ddfb7dacdfc
+SHA1: bc2f1899e5885b402c1faae0c0837ab4045eaf9d
+SHA256: 9d356a96353f730eac6acca3508f7961018ecdb903692c6e51caac9446278653
+SHA512: d9ac041a719a30dcf7b100a40162ce89d5110877925214ef8b0e55fabb7429903f46e88822fe32a2d7fc90bdbeec3f7c6392d76447e00223582deb704c611ddf
 Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
 Name: 曾牛-分屏🐮
 Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
@@ -121150,6 +122063,24 @@ Name: Airaw (CarPlay)
 Author: Dcsyhi
 
 Package: xyz.cypwn.airdrop16
+Architecture: iphoneos-arm64
+Version: 1.0.4k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.snail.airdrop16.global
+Filename: debs/iphoneos-arm64/xyz.cypwn.airdrop16_1.0.4k_iphoneos-arm64_aa3f0e971726be718c3cd7942702bcc3b766fcd9533c14f508f6124190d012c8.deb
+Size: 191044
+MD5sum: 032d4a5b1dd45e607f3856937b6ec030
+SHA1: d64f93edcb2fabc7ec709854d80a8b3c4e31d1c5
+SHA256: aa3f0e971726be718c3cd7942702bcc3b766fcd9533c14f508f6124190d012c8
+SHA512: 327a004520d6901566b0ecc68eed8ff02c30b2c074c4287cd3781a01c85b90425eb0b899273314c266e61a38af429eb11f2ce0f777c8858a30f5f27ddbbcdc88
+Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible.
+Icon: https://repo.cypwn.xyz/packages/AirDrop16-Rootless/icon.png
+Name: AirDrop16
+Author: Snail
+
+Package: xyz.cypwn.airdrop16
 Architecture: iphoneos-arm64e
 Version: 1.0.4k
 Section: Tweaks
@@ -121162,6 +122093,25 @@ MD5sum: e8f1da97b3aeda27815c1ba9bec7b58d
 SHA1: 50ac844c1de2f8dddab8910b1fbc24df8aa51d06
 SHA256: b39e4742896ee905ce635b731cdf53b3478f3902605115a8a94b66b169b0425a
 SHA512: 4f2ef8a582dac69742cbf57138ac7152bf2ebf306860c5a5ddc1aedff6c017162829f2c6254d715625f2d3a526f3fcbcc3be59e8785f3d287ead0e6e05bc30a0
+Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible.
+Icon: https://repo.cypwn.xyz/packages/AirDrop16-Rootless/icon.png
+Name: AirDrop16
+Author: Snail
+
+Package: xyz.cypwn.airdrop16
+Architecture: iphoneos-arm64e
+Version: 1.0.4k
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.snail.airdrop16.global
+Filename: debs/iphoneos-arm64e/xyz.cypwn.airdrop16_1.0.4k_iphoneos-arm64e_b1ce7e84720d55f26bae351e5db0ab9cf91d0ff9ce9ebcf26783d8dbf916a872.deb
+Size: 191496
+MD5sum: a0bd99319c96bb612951694aeb1138ab
+SHA1: f6261bc30af05d06f686bdd98fa34ac7446f996c
+SHA256: b1ce7e84720d55f26bae351e5db0ab9cf91d0ff9ce9ebcf26783d8dbf916a872
+SHA512: 4035fccf0f96c3991bbcf9bb97d1a5b63bbd2ff0faef68e5aeaae9201fb1568ea886b07d4ed95919f2e9d0a75bca86d7273fa8c7073d7dbbe28286a30a4ca749
 Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible.
 Icon: https://repo.cypwn.xyz/packages/AirDrop16-Rootless/icon.png
 Name: AirDrop16
@@ -121418,6 +122368,95 @@ Description: 为每个应用程序定制多达30个设置，在干净友好的�
 Icon: https://repo.cypwn.xyz/packages/Appaze3-Rootless/icon.png
 Author: AnthoPak
 Name: Appaze 3
+
+Package: xyz.cypwn.applecard
+Architecture: iphoneos-arm64
+Version: 3.3.3-end
+Section: Tweaks
+Maintainer: CyPwn
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/xyz.cypwn.applecard_3.3.3-end_iphoneos-arm64_75fcbb23811e225da0bccd2948bc8555519285c9875a4cbceb01d4a1a1b3e87d.deb
+Size: 409820
+MD5sum: 31522a8242c7a04208443d00a41e687f
+SHA1: 3bae032661fe829274cc45be87bf1e10a1b8c23c
+SHA256: 75fcbb23811e225da0bccd2948bc8555519285c9875a4cbceb01d4a1a1b3e87d
+SHA512: 39df3477213821c6d8b69e18121b1f78360290b89d37aa794598ca75d6ed5dd2ae8ce4bcd08f02e5aeec0f3d9c83ede9d01bba4b408db289b05fcf3ca04a295a
+Description: Superior iOS Multitasking. Outperforms O2 with instant responsiveness!
+ 1. **Getting Started**:
+ - Summoning the Disc: Swipe from either edge of your screen (right to left, or left to right), about 1 inch above the bottom of your screen
+ - Accessing Settings: Quickly drag the disc to the opposite edge of the screen. For example, if you summoned from the right edge, quickly drag the disc to the left edge
+ - Adding Apps: In settings, tap the star in the disc center to select apps for the disc
+ - Apps in the disc can be opened as floating windows or stay on screen as small circle icons
+ 2. **Quick Controls**:
+ - A quick side swipe (same area as disc summon) shows/hides all windows and circle icons
+ 3. **Using the Disc**:
+ - Start at screen edge, drag to center, then drag finger to an app to open it in a floating window
+ - In Settings Mode:
+ - Fast disc rotation: Changes disc size and app capacity
+ - Normal rotation: Adjusts app positions in the disc
+ 4. **Window Controls**:
+ - Close Window: Quick upward slide on bottom bar
+ - Full Screen: Quick downward slide on bottom bar
+ - Background Mode: Quick tap on bottom bar for circle icon
+ - Move Window: Drag any window edge
+ - Resize Window: Hold edges or drag corners
+ 5. **Circle Icon Mode**:
+ - Quick tap: Reopens floating window
+ - Long press: Removes from screen
+ 6. **Smart Features**:
+ - Notification-triggered windows
+ - Smart window sizing
+ - Screen rotation support
+ - Keyboard-aware positioning
+ - And more to discover...
+Icon: https://repo.cypwn.xyz/packages/AppLecard-Rootless/icon.png
+Name: App Lecard
+Author: Crassna
+
+Package: xyz.cypwn.applecard
+Architecture: iphoneos-arm64e
+Version: 3.3.3-end
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/xyz.cypwn.applecard_3.3.3-end_iphoneos-arm64e_1c6970287c8505264856d8b0cae7a838967a78813fac410f93af3951f0dd3d62.deb
+Size: 401088
+MD5sum: e85efbb6958ea96e2ab29a9248dc3565
+SHA1: c61ad8a58ea5ce63ef987f98c5da358f5ea1332a
+SHA256: 1c6970287c8505264856d8b0cae7a838967a78813fac410f93af3951f0dd3d62
+SHA512: a875d7aad78f43525a2b4bdff6ca7144387bbf0b8e6af0229c852693b0fd8edc6715b7eb55103fffbef828005be17629f59116f7901b0ad7ac7725ec83402bf3
+Description: Superior iOS Multitasking. Outperforms O2 with instant responsiveness!
+ 1. **Getting Started**:
+ - Summoning the Disc: Swipe from either edge of your screen (right to left, or left to right), about 1 inch above the bottom of your screen
+ - Accessing Settings: Quickly drag the disc to the opposite edge of the screen. For example, if you summoned from the right edge, quickly drag the disc to the left edge
+ - Adding Apps: In settings, tap the star in the disc center to select apps for the disc
+ - Apps in the disc can be opened as floating windows or stay on screen as small circle icons
+ 2. **Quick Controls**:
+ - A quick side swipe (same area as disc summon) shows/hides all windows and circle icons
+ 3. **Using the Disc**:
+ - Start at screen edge, drag to center, then drag finger to an app to open it in a floating window
+ - In Settings Mode:
+ - Fast disc rotation: Changes disc size and app capacity
+ - Normal rotation: Adjusts app positions in the disc
+ 4. **Window Controls**:
+ - Close Window: Quick upward slide on bottom bar
+ - Full Screen: Quick downward slide on bottom bar
+ - Background Mode: Quick tap on bottom bar for circle icon
+ - Move Window: Drag any window edge
+ - Resize Window: Hold edges or drag corners
+ 5. **Circle Icon Mode**:
+ - Quick tap: Reopens floating window
+ - Long press: Removes from screen
+ 6. **Smart Features**:
+ - Notification-triggered windows
+ - Smart window sizing
+ - Screen rotation support
+ - Keyboard-aware positioning
+ - And more to discover...
+Icon: https://repo.cypwn.xyz/packages/AppLecard-Rootless/icon.png
+Name: App Lecard
+Author: Crassna
 
 Package: xyz.cypwn.arthurbrowserpro
 Architecture: iphoneos-arm64e
@@ -122899,6 +123938,43 @@ Description: 自定 iOS 设置页面。Customize the iOS settings page.
 Icon: https://repo.cypwn.xyz/packages/SettingsRevamp-Rootless/icon.png
 Name: SettingsRevamp
 Author: SOPPPra
+
+Package: xyz.cypwn.snapper3
+Architecture: iphoneos-arm64
+Version: 1.2.1k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Conflicts: com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.jontelang.snapper3
+Filename: debs/iphoneos-arm64/xyz.cypwn.snapper3_1.2.1k_iphoneos-arm64_f5829f24cc33c797999da927369e096c43f92127eb620e4762a8ba12b8fb51f2.deb
+Size: 1031904
+MD5sum: 0efee6da9c440be3ab7140531a1d3348
+SHA1: 59312743ec81c9042d7874c40a105660518ddb2b
+SHA256: f5829f24cc33c797999da927369e096c43f92127eb620e4762a8ba12b8fb51f2
+SHA512: 27fa4eafa95772a51c2be53736c7f92ab462d8acf0beeb5bc044c3823fe486ecaebacd922cb22964aa01e74698fc5c679616724ae9484d0cd5eb9266a8e75d56
+Description: Pin screenshots on the screen.
+Icon: https://repo.cypwn.xyz/packages/Snapper3-Rootless/icon.png
+Name: Snapper 3
+Author: Jonathan Winger-lang
+
+Package: xyz.cypwn.snapper3
+Architecture: iphoneos-arm64e
+Version: 1.2.1k
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Conflicts: com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.jontelang.snapper3
+Filename: debs/iphoneos-arm64e/xyz.cypwn.snapper3_1.2.1k_iphoneos-arm64e_2d9aa1b1eb32c377c372e8e9989e5f4987d9570b5b84f3f0584bac4eae871d46.deb
+Size: 1028504
+MD5sum: 719d9f371242b589aab825423cdd17d2
+SHA1: 039653ad961b01f48143ef986d965f9e604975db
+SHA256: 2d9aa1b1eb32c377c372e8e9989e5f4987d9570b5b84f3f0584bac4eae871d46
+SHA512: a6159a72aad95c84d8648a5d177307aa1f2bbf0c9f32dc54b3a590bf878626074d148f83ef6649a61c3ab5c02715a7dc20dc6d6de4aa78a8012d6d9c866b42dd
+Description: Pin screenshots on the screen.
+Icon: https://repo.cypwn.xyz/packages/Snapper3-Rootless/icon.png
+Name: Snapper 3
+Author: Jonathan Winger-lang
 
 Package: xyz.cypwn.sneakycam
 Architecture: iphoneos-arm64
