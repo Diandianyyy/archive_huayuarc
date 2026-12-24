@@ -7044,6 +7044,48 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/appicon.png
 
 Package: com.axs.appicondance
+Architecture: iphoneos-arm64
+Version: 5.2.0-8
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 648
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.axs.appicondance_5.2.0-8_iphoneos-arm64_0d44ee663db01a0da840b7daa9ba47b977fe7cdb5a18a9269682814233462250.deb
+Size: 123880
+MD5sum: 791baabcc19b581ebceb3828deaeed07
+SHA1: 2dc13ce06149b121f2915c63ceb1048864fe1e71
+SHA256: 0d44ee663db01a0da840b7daa9ba47b977fe7cdb5a18a9269682814233462250
+SHA512: 58d83b79b73a5c3e56219bda9927b3e956ac0823bdbe93e757b96c60318674f8fd2d88216630f89c9c27bc3d9459af24b595cb94a9ba8a6dc121664e5eb85618
+Description: SpringBoard 主屏特效合集：主屏列队舞动、摇晃打篮球与主屏圣诞树
+ * 开启“主屏图标浮动”后，主屏与 Dock 图标持续波浪列队舞动。
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Name: AppiconDance
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+
+Package: com.axs.appicondance
+Architecture: iphoneos-arm64
+Version: 5.2.0-9
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 732
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.axs.appicondance_5.2.0-9_iphoneos-arm64_063b97669c2e03ec2d30643333cdfc19f991c654ade1e103644ea9570ed8d469.deb
+Size: 149684
+MD5sum: fb792de581a25da2f10e3644a7fd4bf3
+SHA1: 1e89776ea4639a4cdc171bc0a6277e3faa259f1f
+SHA256: 063b97669c2e03ec2d30643333cdfc19f991c654ade1e103644ea9570ed8d469
+SHA512: cc40bd99c6548f90417d0b9283766030b5ebbd2fa51e39b2dc41115e591d61063606257b5a564d3918fbce7a6504bdd4f2f8ed76c3f018fd312e03d60f8fc6eb
+Description: SpringBoard 主屏特效合集：主屏列队舞动、摇晃打篮球与主屏圣诞树
+ * 开启“主屏图标浮动”后，主屏与 Dock 图标持续波浪列队舞动。
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Name: AppiconDance
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+
+Package: com.axs.appicondance
 Architecture: iphoneos-arm64e
 Version: 5.2.0-5
 Section: Tweaks
@@ -7079,6 +7121,50 @@ SHA1: 853b7a606b9813bb18c5915d57993494104d2abd
 SHA256: f8426c73fd99407e428a9c96ce9c915872ba4c742322751ac524bf7872a12dcc
 SHA512: 8cd67e7be8fc57ad7ca18b299d190207be3a5749420fea72fe82f6264d40ee0844436c286b134697913e1ea051a09ef3e2742e9914f3782a7a4a3ed873740946
 Description: SpringBoard 主屏特效合集：摇晃手机打篮球，以及主屏圣诞树
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Name: AppiconDance
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+
+Package: com.axs.appicondance
+Architecture: iphoneos-arm64e
+Version: 5.2.0-8
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 648
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.axs.appicondance_5.2.0-8_iphoneos-arm64e_e903defb4dda57d3e9f323903d9917cf175154b956a64d26cd206d48c8c280f2.deb
+Size: 122240
+MD5sum: 5084e819cc03a352b3c3e6758f1385c8
+SHA1: 08eefddf59190fa761b415548be6aadfa0c2c064
+SHA256: e903defb4dda57d3e9f323903d9917cf175154b956a64d26cd206d48c8c280f2
+SHA512: a3ae63377d535bca6ca2a6860cf473b8c734b6ce2215d997092acb3835838c583e415c1b5722a0fbeb423661dd92594465703e713ba9472f43bb5a3b979d8e1c
+Description: SpringBoard 主屏特效合集：主屏列队舞动、摇晃打篮球与主屏圣诞树
+ * 开启“主屏图标浮动”后，主屏与 Dock 图标持续波浪列队舞动。
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Name: AppiconDance
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+
+Package: com.axs.appicondance
+Architecture: iphoneos-arm64e
+Version: 5.2.0-9
+Section: Tweaks
+Maintainer: Axs
+Installed-Size: 732
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.axs.appicondance_5.2.0-9_iphoneos-arm64e_48422d733e8051efb0bb38eee5734967754979a41a29ec233f097539ec1973f2.deb
+Size: 150332
+MD5sum: 4e58196067c467fb6aeaaf7f95143f25
+SHA1: 40e86db6277c2764f4164ad527a71f8c411d6cc6
+SHA256: 48422d733e8051efb0bb38eee5734967754979a41a29ec233f097539ec1973f2
+SHA512: ea952516cbf88098bd54bfcaac78e430153eb1ec08c33cfae99be61ed61b0c4cc9bc531727ed63398bb96df7628f742acbbfb0ec7a0c7b0ecbbef5c57e649ee0
+Description: SpringBoard 主屏特效合集：主屏列队舞动、摇晃打篮球与主屏圣诞树
+ * 开启“主屏图标浮动”后，主屏与 Dock 图标持续波浪列队舞动。
  * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
  * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
 Name: AppiconDance
@@ -29156,6 +29242,24 @@ Author: DYins
 icon: https://huayuarc.github.io/icon/douyin.jpg
 
 Package: com.dyins.tweak
+Architecture: iphoneos-arm
+Version: 1.2.1
+Section: Tweaks
+Maintainer: DYins
+Installed-Size: 20426
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm/com.dyins.tweak_1.2.1_iphoneos-arm_e2d5a6e98fa8ce18691be7ce547638603c5b1a817f61463282ef878b614a1194.deb
+Size: 7547316
+MD5sum: e2804ca261c9c5ac7768cd6cc234a632
+SHA1: 1a219e6f279e7ff29d175b38bb18042a9ee181f3
+SHA256: e2d5a6e98fa8ce18691be7ce547638603c5b1a817f61463282ef878b614a1194
+SHA512: b20339c9308fc716efd3c9c0b63db9c12117ae9624edc12307679286f7feee99b2856c5879e1d29d7635f2917d5b59677b23cdf20233e74ad5e4a4fb93deb870
+Description: Douyin Ins/X Style & Enhancement Tweak
+Name: DYins
+Author: DYins
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.dyins.tweak
 Architecture: iphoneos-arm64
 Version: 1.1.6
 Section: Tweaks
@@ -29174,6 +29278,24 @@ Author: DYins
 icon: https://huayuarc.github.io/icon/douyin.jpg
 
 Package: com.dyins.tweak
+Architecture: iphoneos-arm64
+Version: 1.2.1
+Section: Tweaks
+Maintainer: DYins
+Installed-Size: 20426
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.dyins.tweak_1.2.1_iphoneos-arm64_898b51ce193b0828db1a43b764e809b0ed4403d483eccae0ea4362395370ca1e.deb
+Size: 7545760
+MD5sum: 6f9997c95a18e11f23f7ce238f83358b
+SHA1: 29aa5adcb284a01b3a97367ce14a7c3396926902
+SHA256: 898b51ce193b0828db1a43b764e809b0ed4403d483eccae0ea4362395370ca1e
+SHA512: 652b9991f9ef38b3ce1028f5b70d8ad6c9fd6d9b0afc275d68d81a5360f85db9f81c54238890fa686f08f1b813cddd6a80fc14cfec138c2f282a596410017dfa
+Description: Douyin Ins/X Style & Enhancement Tweak
+Name: DYins
+Author: DYins
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.dyins.tweak
 Architecture: iphoneos-arm64e
 Version: 1.1.6
 Section: Tweaks
@@ -29187,6 +29309,25 @@ SHA1: 3b990405d09f11e181289de1249523cff1d293be
 SHA256: 62798322fdad8755d86d8b9a7640f01d51745f082c76c82cf8e9c8ff666ef244
 SHA512: 0b462a30b4d197b8767752026e6de9a4f01e89073a0b0ed988a41d6afa48ee334e9584faa4d52902f04297644a85e428dfdcf7c93734d20df9e00e10b74b0187
 Description: DYins Douyin enhancement tweak
+Name: DYins
+Author: DYins
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.dyins.tweak
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Section: Tweaks
+Maintainer: DYins
+Installed-Size: 20426
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.dyins.tweak_1.2.1_iphoneos-arm64e_c78bf0561cdfdb1355a51e25356491e54e5cd1c637682db6cbf8a3f3988e68eb.deb
+Size: 7546096
+MD5sum: 96aa4222b38dd8dda65c557a21e8204a
+SHA1: 4fc1588341932214acd83187ca698febe6a49b7e
+SHA256: c78bf0561cdfdb1355a51e25356491e54e5cd1c637682db6cbf8a3f3988e68eb
+SHA512: 84f11b12446a2e6086492fc2fd3622b5e836d0d52a5b3ff28b48fcde8bed0fd9074dafaf8fa38d0a8b0ab44755f112c4b5ab4f0b67a567fa5d44243f76944282
+Description: Douyin Ins/X Style & Enhancement Tweak
 Name: DYins
 Author: DYins
 icon: https://huayuarc.github.io/icon/douyin.jpg
@@ -44302,6 +44443,24 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
 
 Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64
+Version: 0.4.28-test
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 548
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.bordermarquee_0.4.28-test_iphoneos-arm64_a81d05f793e643cbf63a9fa3c619dfccae78e82c0b61857129aa464e1e90832c.deb
+Size: 135044
+MD5sum: abb038591279ca0f673963d65d183722
+SHA1: 331c58538242d9c5860a44c03759f85b39c53d9c
+SHA256: a81d05f793e643cbf63a9fa3c619dfccae78e82c0b61857129aa464e1e90832c
+SHA512: 3073b38c5038d92add5722cd08996a4fdef0b26148f8ad16e1777e85d617dd9e1da87a60b29bd0dae42615f99d597110a22edb21d995e182bf61d030c6a0cfb5
+Description: 屏幕内边缘四周跑马灯带，圆角跟随屏幕曲率；13 种灯效：彩色渐变 / 呼吸 / 追光流星 / 霓虹 / 氛围 / 爆闪 / 流水 / 屏幕流水灯 / 常亮静止 / 七彩呼吸 / 七彩爆闪 / 七彩渐变 / 七彩追光流星，流水支持全彩 / 暖色 / 冷色 / 荧光配色，七彩模式七色自动切换；可调快慢、灯条长短、宽度、光点与间隙、离边距离、顶部避让、光晕、方向、整体缩放、圆角、呼吸频率、亮度倍率、预设色与 RGB 自定义色。触发场景：常亮 / 仅充电 / 通知提醒；通知专用色、仅主屏 / 仅锁屏、夜间定时熄灭或降亮微光、低电量红闪、全屏 App 自动隐藏、灵动岛避让。设置页预览随模式刷新，按模式条件显隐，可恢复默认。覆盖层不拦截触控，CAAnimation 低功耗渲染。适配 iOS 15.0–17.3.1，rootless / roothide 双架构。
+Name: 季伯灯
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
+Package: com.jiboteng.bordermarquee
 Architecture: iphoneos-arm64e
 Version: 0.4.16-test
 Section: Tweaks
@@ -44318,6 +44477,24 @@ Description: 屏幕内边缘四周跑马灯带，圆角跟随屏幕曲率；13 �
 Name: 季伯灯
 Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
+
+Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64e
+Version: 0.4.28-test
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 548
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.bordermarquee_0.4.28-test_iphoneos-arm64e_91c88ad77171e07f7cfaf9878a61880305149366d1afa9676e8a6d1f14b4d379.deb
+Size: 135140
+MD5sum: 37f7d6ea73c31bddbeab9d12ca10e1b8
+SHA1: 8fa92d5deb799efabde9c3ac57d642199b1b60ef
+SHA256: 91c88ad77171e07f7cfaf9878a61880305149366d1afa9676e8a6d1f14b4d379
+SHA512: 49c807315ccd469c365cfaceb19a7dc2b72b7e5b53c379db0f7fb37733d752fd8d64b0b6639633eb3da0a905255011608b264230ebb59ed72ca5a30bf34b5075
+Description: 屏幕内边缘四周跑马灯带，圆角跟随屏幕曲率；13 种灯效：彩色渐变 / 呼吸 / 追光流星 / 霓虹 / 氛围 / 爆闪 / 流水 / 屏幕流水灯 / 常亮静止 / 七彩呼吸 / 七彩爆闪 / 七彩渐变 / 七彩追光流星，流水支持全彩 / 暖色 / 冷色 / 荧光配色，七彩模式七色自动切换；可调快慢、灯条长短、宽度、光点与间隙、离边距离、顶部避让、光晕、方向、整体缩放、圆角、呼吸频率、亮度倍率、预设色与 RGB 自定义色。触发场景：常亮 / 仅充电 / 通知提醒；通知专用色、仅主屏 / 仅锁屏、夜间定时熄灭或降亮微光、低电量红闪、全屏 App 自动隐藏、灵动岛避让。设置页预览随模式刷新，按模式条件显隐，可恢复默认。覆盖层不拦截触控，CAAnimation 低功耗渲染。适配 iOS 15.0–17.3.1，rootless / roothide 双架构。
+Name: 季伯灯
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
 Package: com.jiboteng.jiboyetai
 Architecture: iphoneos-arm64
@@ -62909,6 +63086,88 @@ Name: Picsew-cc模块
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 Author: Ntonia
 
+Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Utilities
+Maintainer: Ntonia
+Installed-Size: 3492
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Recommends: com.opa334.ccsupport
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/iphoneos-arm64/com.ntonia.screenshottools_1.0.1_iphoneos-arm64_5bdc43f1f7af1c54863b8c6a682eb19e826ceb41decae9aab6db9a4e367d8f5c.deb
+Size: 689532
+MD5sum: 46a1cedeb9567a1ec66d6cd26efa1978
+SHA1: f245ded8da1920b4c0ba3c9236d31911226c5e7e
+SHA256: 5bdc43f1f7af1c54863b8c6a682eb19e826ceb41decae9aab6db9a4e367d8f5c
+SHA512: 38a41f5a17feca7acb7678665a3d39e8e84f55bd78c49806480379648cc9c6d0590cee07553f1eba54c018668f0cdf4a2a117af24f8639ec57ed66af27ac366a
+Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
+Name: 截图工具
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
+
+Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Utilities
+Maintainer: Ntonia
+Installed-Size: 3492
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Recommends: com.opa334.ccsupport
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/iphoneos-arm64e/com.ntonia.screenshottools_1.0.1_iphoneos-arm64e_0455de0d2dcf862f319e50957901a4855896b526a6126cf1bfc5ce89e493ef65.deb
+Size: 689908
+MD5sum: 67022b727a8661f12e9f814fa0e26eb6
+SHA1: 9fb19607a8755d22b4f2909be80e8e4a95c6e576
+SHA256: 0455de0d2dcf862f319e50957901a4855896b526a6126cf1bfc5ce89e493ef65
+SHA512: 8f3e95b7d9836605536ae98dba0f789e52cda8e353566c4a1f111cf2ca05a0243037ce1cca13925bda3882b54d45589322f77c1e4f9e8d0704491091dc21f1f7
+Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
+Name: 截图工具
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Utilities
+Maintainer: Ntonia
+Installed-Size: 33976
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
+Replaces: com.minis.scrollshotcc, com.minis.picsewcc
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc_1.0_iphoneos-arm64_63e1629b48fcb065d2ad48d942ae816b2d80b225c4e912d716def353b8eceda4.deb
+Size: 30631128
+MD5sum: e44ce0654f8c61512e7b02f30737b657
+SHA1: 64d63c95d7fa3a6f52cb509bd5dcac9f60c6d2fb
+SHA256: 63e1629b48fcb065d2ad48d942ae816b2d80b225c4e912d716def353b8eceda4
+SHA512: 0924fdcad797df1290470037b533c85527103260d9e70362bade7290b9d2104b8e93572704a2deb6e90b7c5a3892ae5efb4449ef8ab12bc14b1eb8f7a26db5ad
+Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑完需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Utilities
+Maintainer: Ntonia
+Installed-Size: 33976
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
+Replaces: com.minis.scrollshotcc, com.minis.picsewcc
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc_1.0_iphoneos-arm64e_1c502dc6724e907fe2985b0acbd348e60f463228b460421d2f309dc03814b8f8.deb
+Size: 30630036
+MD5sum: 68070a85ba660dd7504e42471495e97d
+SHA1: 1738d062b4c88e70bc67b4935f0af15238105ee9
+SHA256: 1c502dc6724e907fe2985b0acbd348e60f463228b460421d2f309dc03814b8f8
+SHA512: c4978c958e1a2483c940b2d20d8975131df3288cda82bd39474a011d536896e87c1b510c4be17d16adfca18de60091fc8d850a42be59b0343563af91d83982a2
+Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑完需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Author: Ntonia
+
 Package: com.oakstheawesome.solo
 Architecture: iphoneos-arm64
 Version: 1.0.1-12
@@ -68277,6 +68536,41 @@ Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 
 Name: Ultra Switcher
 Author: Ultra Team
 Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+
+Package: com.radioclean.tweak
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Section: Tweaks
+Maintainer: RadioClean
+Installed-Size: 136
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.radioclean.tweak_1.0.8_iphoneos-arm64_38a711076e0404a330ab3b11c7749a19fa591b4e422c0e0971f943df1fb72313.deb
+Size: 22216
+MD5sum: c41282177f4b2f9b15238b8c2834e892
+SHA1: 0d36cef04318b12e1d67f6339c6146b4628f91c8
+SHA256: 38a711076e0404a330ab3b11c7749a19fa591b4e422c0e0971f943df1fb72313
+SHA512: 26eb82c155454700cc53533a1034ebb7ef119384c2fdda135910e9739a9ab7af625211a7ad493f573a71d09487c7f3050f0566c4700560ca2278adf4a2c21532
+Description: 去开屏广电2.3.3 Experimental UI rebuild
+Author: RadioClean
+Icon: https://huayuarc.github.io/icon/guangdian.jpg
+Name: RadioClean
+
+Package: com.radioclean.tweak
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: Tweaks
+Maintainer: RadioClean
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.radioclean.tweak_1.0.8_iphoneos-arm64e_63a704221884aa6bd5706e3c2ad0236149289a6c0e867fc7e69d1fdadcc23574.deb
+Size: 22168
+MD5sum: 3f0dbbd538e2957af001eb600e2d7b23
+SHA1: e4281f97c68b38d37e8c7c7756e390860835de8a
+SHA256: 63a704221884aa6bd5706e3c2ad0236149289a6c0e867fc7e69d1fdadcc23574
+SHA512: 7de7136473f68154cb30f5e74f803791735167e2196783444d0b9a7a2f191c194b80e9e5d8f75a9a70f8ab870d7b2f52219365b442e0f82f872ffff0a8ac8022
+Description: 去开屏广电2.3.3 Experimental UI rebuild
+Name: RadioClean
+Author: RadioClean
+icon: https://huayuarc.github.io/icon/guangdian.jpg
 
 Package: com.rain.120hzpro
 Architecture: iphoneos-arm64
@@ -122064,6 +122358,23 @@ Author: Dcsyhi
 
 Package: xyz.cypwn.airdrop16
 Architecture: iphoneos-arm64
+Version: 1.0.3k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, xyz.cypwn.snail
+Filename: debs/iphoneos-arm64/xyz.cypwn.airdrop16_1.0.3k_iphoneos-arm64_ce263cf5cb1175795c9a9a24db25d7e612bd812de43412f9781e822374c55fea.deb
+Size: 199020
+MD5sum: e5c1daca57a65163b3af1c51f00005b2
+SHA1: 84cd1e214c0a5985958671492db78d6af2f0a978
+SHA256: ce263cf5cb1175795c9a9a24db25d7e612bd812de43412f9781e822374c55fea
+SHA512: 1a41ea4e92b8ddefba59bd3fdf558af2e9168a8e29955e2ad75564957acc2a580f7bfa573185246db7828366bded091884e919631ef30fece3fe1ed56698e650
+Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible. Cracked by CBZ!
+Name: AirDrop16
+Author: Snail
+Icon: https://media.havoc.app/650a624d48133b152a213cb3
+
+Package: xyz.cypwn.airdrop16
+Architecture: iphoneos-arm64
 Version: 1.0.4k
 Section: Tweaks
 Maintainer: CyPwn
@@ -122079,6 +122390,24 @@ Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS
 Icon: https://repo.cypwn.xyz/packages/AirDrop16-Rootless/icon.png
 Name: AirDrop16
 Author: Snail
+
+Package: xyz.cypwn.airdrop16
+Architecture: iphoneos-arm64e
+Version: 1.0.3k
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, xyz.cypwn.snail
+Filename: debs/iphoneos-arm64e/xyz.cypwn.airdrop16_1.0.3k_iphoneos-arm64e_c5969f051b92d729fdd638ba62b3ce80b042c202e6de589566fe4fd2e07fdab8.deb
+Size: 197168
+MD5sum: 47062628e67904b6a8420fd43afa41a3
+SHA1: 75407d8f86570775e7e488af2a195b9f772a1123
+SHA256: c5969f051b92d729fdd638ba62b3ce80b042c202e6de589566fe4fd2e07fdab8
+SHA512: e7daec3d95aa0c7251de4fffcf8c616e7876f27531adbc50ed4ccb7fa39a7a238347e9fe29b7eae54cf845f9b4b738dc47463c41170571829ba640e8f9cf7513
+Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible. Cracked by CBZ!
+Name: AirDrop16
+Author: Snail
+Icon: https://media.havoc.app/650a624d48133b152a213cb3
 
 Package: xyz.cypwn.airdrop16
 Architecture: iphoneos-arm64e
