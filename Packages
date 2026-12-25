@@ -23287,6 +23287,24 @@ Name: DasX
 Author: crctdd
 
 Package: com.crctdd.dasx
+Architecture: iphoneos-arm64
+Version: 0.0.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: debs/iphoneos-arm64/com.crctdd.dasx_0.0.5_iphoneos-arm64_bfefabc3e1bcdcca754e9aeade5e151e412236973ead65c0c7c2a712029082ef.deb
+Size: 6804
+MD5sum: d5ecedc63bc8d2aa1d28426e55398c56
+SHA1: 294968338c8a19de4e69bd29d40565789ff976e7
+SHA256: bfefabc3e1bcdcca754e9aeade5e151e412236973ead65c0c7c2a712029082ef
+SHA512: 68fa07a7cd8a292e8a1cde7766dd6e194a2a62b9249e204a0ab3215ced815e2785cf5bacfbef0d37737db29cdd61b89ab33626d8fcd92a5541beea42e0d167d7
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Name: DasX
+Author: crctdd
+
+Package: com.crctdd.dasx
 Architecture: iphoneos-arm64e
 Version: 0.0.3
 Section: Tweaks
@@ -23300,6 +23318,24 @@ MD5sum: 11716e527875b40acf931ad5364a39ed
 SHA1: c58a2f218af007e563d7aa0788f21fb013288133
 SHA256: 56dd063da58c73acd73b1b45a2e0b0cf4e5b6fce19f77a0b0dbd83ffa1af9247
 SHA512: afbf879a1435dc55c90d16ab01464336d19411c8868f62d91e7cad01fb884ed034b934ec4f2050f1c1d32c3213c3b0e5c0d6ca673bb055f40aa6b2a933da2937
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Name: DasX
+Author: crctdd
+
+Package: com.crctdd.dasx
+Architecture: iphoneos-arm64e
+Version: 0.0.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: debs/iphoneos-arm64e/com.crctdd.dasx_0.0.5_iphoneos-arm64e_042bceeb15e11684efdbcb26dbe1cb364a06215112cb41062e08f1a79758d4a0.deb
+Size: 6748
+MD5sum: 7f52e1474fe0e52475ba0e182972d1db
+SHA1: 7e15ad60cc2cd95012290c5ff9462dcb0d086351
+SHA256: 042bceeb15e11684efdbcb26dbe1cb364a06215112cb41062e08f1a79758d4a0
+SHA512: fc926a6040e57ab8517aaffa17e724e225ce6ec10da610cabb5b9798c9d876b6e9648bf3fb867e30b4da30b0d8ed51f2139ef86c1ab483b43f62a9631fdaadef
 Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
 Name: DasX
 Author: crctdd
@@ -38664,6 +38700,74 @@ SHA512: c1872b4bef7c78a3a08b65c641c8c13835cc1f77022daf784e05558255faa90d7a72ee0c
 Description: On-device iOS control CLI
 Name: icli
 
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm64
+Version: 1.2
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 130
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/iphoneos-arm64/com.icraze.boringsslcertfix_1.2_iphoneos-arm64_0860a39775d191006c791c1b9784a94aa9011901234d359075bdc532b6b98969.deb
+Size: 3228
+MD5sum: 2d98b1e985c37579722ae54372fa0cd9
+SHA1: f411e6d70ecb4bf70233f54682a689cbe54ca06b
+SHA256: 0860a39775d191006c791c1b9784a94aa9011901234d359075bdc532b6b98969
+SHA512: 97e3e71df433706c31d081b5df2300dd0cab513aab5b14019f5936496ea9bdcccc2877a19da8aa5f9e016f43d19a8d2cc1b103aed5d407f39667858c025acade
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm64e
+Version: 1.2
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/iphoneos-arm64e/com.icraze.boringsslcertfix_1.2_iphoneos-arm64e_3628f94c0cb4b6c8d681bfd581b97c373e6e02c800196c1a2ddbbf36a03b8b3f.deb
+Size: 3344
+MD5sum: e9a5155c5a7b619e10c4b25924143261
+SHA1: 2dc0465d1804928796eebc05e5f08e1aa47e9572
+SHA256: 3628f94c0cb4b6c8d681bfd581b97c373e6e02c800196c1a2ddbbf36a03b8b3f
+SHA512: a9036540797f6cfce88b7c080a66d7ecb15fe48c8db3b3937a955af3802d330e0a0861eed81dfedac6e0a41e0a09acd3d23f1d65830ca255894ddd7b3ee1ad00
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Name: BoringSSLCertFix
+Author: iCraze
+
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 162
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.icraze.mobilebackupfix_1.0_iphoneos-arm64_1fb1610898cb4287d46f940e0be4dd9d3c1b60ee051504545975cf34e856dd61.deb
+Size: 3624
+MD5sum: 488f9bcff38072678ed2606884f4163c
+SHA1: 9401cf83a839a900c1b9e16b3e45acfd9092cbc9
+SHA256: 1fb1610898cb4287d46f940e0be4dd9d3c1b60ee051504545975cf34e856dd61
+SHA512: 03e86fed111b705f4551290692277df2af784f787e2dcd4cb1a647d993c950167ba9ca6c30e701849688b1cbd9ed4d7fbef22d638690b6191c92eb01b3600ffc
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
+
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e_f51455f5e3cd2fd33b642e13fde5caef362793ce823dc9779a2e4acf89e902a7.deb
+Size: 3796
+MD5sum: 038652fe915b288cf8798b8cbc8e45b6
+SHA1: 6f7c09b1c7cf671526516b96cd4f76cb280ab7aa
+SHA256: f51455f5e3cd2fd33b642e13fde5caef362793ce823dc9779a2e4acf89e902a7
+SHA512: 52536669582f6e6a68df15e51d08a107f96bc4df24ffe305280691662b9d49506d5053dbd7ff3eee97dca74e8d26dfbd04e1e70072a7768018d5dffd0507982f
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Name: MobileBackupFix
+Author: iCraze
+
 Package: com.icraze.noticopy15
 Architecture: iphoneos-arm64
 Version: 1.1
@@ -40796,6 +40900,26 @@ Author: iosdump
 icon: https://huayuarc.github.io/icon/SFSymbolReplacer.png
 
 Package: com.iosdump.sfsymbolreplacer
+Architecture: iphoneos-arm64
+Version: 1.0.9
+Section: Tweaks
+Maintainer: iosdump
+Installed-Size: 848
+Provides: com.zxms.sfsymbolreplacer
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
+Conflicts: com.zxms.sfsymbolreplacer
+Replaces: com.zxms.sfsymbolreplacer
+Filename: debs/iphoneos-arm64/com.iosdump.sfsymbolreplacer_1.0.9_iphoneos-arm64_55e51a4f2fe05b8211d2a83e94930c5550ba8274048333685f51c0445dfd6ee9.deb
+Size: 111900
+MD5sum: 0a6c6eee9fb5a002243548aa6e08f200
+SHA1: 77a44f53a92fba425cafd2a8720596ce167e42aa
+SHA256: 55e51a4f2fe05b8211d2a83e94930c5550ba8274048333685f51c0445dfd6ee9
+SHA512: b381665ce28dbcc2287c667b5d82640ccb979efdbc031520acafe5005941ccce9a2c6ecf67dac81dac1a6c57c7acbc955beea0c58f777975d068d7b62a4be588
+Description: 替换系统 SF 图标。
+Name: SF 图标替换
+Author: iosdump
+
+Package: com.iosdump.sfsymbolreplacer
 Architecture: iphoneos-arm64e
 Version: 1.0.9
 Section: Tweaks
@@ -40815,6 +40939,26 @@ Description: 替换系统 SF 图标。
 Name: SF 图标替换
 Author: iosdump
 icon: https://huayuarc.github.io/icon/SFSymbolReplacer.png
+
+Package: com.iosdump.sfsymbolreplacer
+Architecture: iphoneos-arm64e
+Version: 1.0.9
+Section: Tweaks
+Maintainer: iosdump
+Installed-Size: 832
+Provides: com.zxms.sfsymbolreplacer
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
+Conflicts: com.zxms.sfsymbolreplacer
+Replaces: com.zxms.sfsymbolreplacer
+Filename: debs/iphoneos-arm64e/com.iosdump.sfsymbolreplacer_1.0.9_iphoneos-arm64e_b3b264a84a9b27a98a59690193132e20172dec9597879f451c9e857b1ee11f71.deb
+Size: 109620
+MD5sum: 1881a8cb6999683e9ccc087ec9197d01
+SHA1: 9e795bc2cbbd2e29d95a75af36c1ceab62b9f4c3
+SHA256: b3b264a84a9b27a98a59690193132e20172dec9597879f451c9e857b1ee11f71
+SHA512: 2d35372cc13106f6340b40ee8da1132c359c262b9dec9a12d241b38b0b171f332112f1097af8f91e811b021c3311363ee5751151614749806956ba38356f444c
+Description: 替换系统 SF 图标。
+Name: SF 图标替换
+Author: iosdump
 
 Package: com.iosdump.shellx
 Architecture: iphoneos-arm
@@ -44461,6 +44605,40 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
 Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64
+Version: 0.4.33-test
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 600
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.bordermarquee_0.4.33-test_iphoneos-arm64_b931afab9b36665bbbc8551890035d5af6a901b4c436454a83476fd607052aed.deb
+Size: 145384
+MD5sum: 455664c44c945159c21f4e9df005f0fd
+SHA1: 4800d1053bba19c358d440ab1c04118455f3750b
+SHA256: b931afab9b36665bbbc8551890035d5af6a901b4c436454a83476fd607052aed
+SHA512: c5a972dd21c8d9bb80f8f2c6ec4a053b0001e97d7438867801b87a809c268511450b22f21a95c2c837482e43e4c1dc4ec4f4eb11e3bf3a64493b75c9d10e3500
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。13 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星、常亮静止，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。另有灵动岛环（独立开关，大小与左右上下可调）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64
+Version: 0.4.35-test
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 616
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.bordermarquee_0.4.35-test_iphoneos-arm64_c8916c195db8db4202179ef4f123e7aa5ead377747897e76d3a7a5dedc22d57d.deb
+Size: 147708
+MD5sum: 0d6b937d2d4d9fd58c7db0f12e4aea63
+SHA1: dbbc0bde8e45da8f5ab808b239a60e9074832cab
+SHA256: c8916c195db8db4202179ef4f123e7aa5ead377747897e76d3a7a5dedc22d57d
+SHA512: 256b3d17fb59fc49bdca78e6b423147ec5f4422ea24220b52e78eaf4c1fcaa2adc268da5ef1c60f5c0653454302ee0085af94353da74378d9d03fdbfcdbcea68
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.bordermarquee
 Architecture: iphoneos-arm64e
 Version: 0.4.16-test
 Section: Tweaks
@@ -44496,6 +44674,40 @@ Name: 季伯灯
 Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
+Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64e
+Version: 0.4.33-test
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 600
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.bordermarquee_0.4.33-test_iphoneos-arm64e_b3859cf5aa77f771299c82c25ae0da9f7ee676b41e3af82875b833834fb3bc78.deb
+Size: 145336
+MD5sum: 4fef170ee8011636538b568c2805d970
+SHA1: 5345053fef49454618d7435bf5b44666776d45ba
+SHA256: b3859cf5aa77f771299c82c25ae0da9f7ee676b41e3af82875b833834fb3bc78
+SHA512: 079f96f2b2d68f42e96c750c1557939ec54262452f44c5f422cfd6bacdded637251e57b0bd00500ab3db741519d92f7c8aaffba36184a2da0a8531af0de287da
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。13 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星、常亮静止，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。另有灵动岛环（独立开关，大小与左右上下可调）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64e
+Version: 0.4.35-test
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 616
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.bordermarquee_0.4.35-test_iphoneos-arm64e_377b4aa8b702fecb8e518972e577c8e5a206b9dd74ffb63bbd355b9b8f4d0c6e.deb
+Size: 147668
+MD5sum: 8f5379c2f2e51236750366ea7cf48daa
+SHA1: f9745119e75adb1e0a957532a0cb2b7a0499fc74
+SHA256: 377b4aa8b702fecb8e518972e577c8e5a206b9dd74ffb63bbd355b9b8f4d0c6e
+SHA512: d79154eb3a837c5ce3845e71c54ae2311f7f1d0f38160e125d45c2a5d6f0c28af21b3ab8743295a7e9c52a951287b65d5c58331acf32538ba46a32cfabfa0892
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
 Package: com.jiboteng.jiboyetai
 Architecture: iphoneos-arm64
 Version: 2.0
@@ -44516,6 +44728,42 @@ Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 
 Package: com.jiboteng.jiboyetai
+Architecture: iphoneos-arm64
+Version: 2.1
+Section: Tweaks
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 7996
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.jiboteng.jiboyetai_2.1_iphoneos-arm64_3aca82b7c12ecb33319df3f70f589ef3dcaf8753164fb1c3b961a20bfbc2aa9f.deb
+Size: 3212872
+MD5sum: d14af49446bdbe54bb1f4ea327812bdf
+SHA1: 5381575b5baf0b8bc36770af41882496f20e513e
+SHA256: 3aca82b7c12ecb33319df3f70f589ef3dcaf8753164fb1c3b961a20bfbc2aa9f
+SHA512: cd92418d29f49316cfa66a4c9778887612b2be4536025996190260241d1c5bb99731c340022fc746de59f2900f08cd46fce8367af25454b93562ec0955603030
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Name: 季伯液态 ios 27
+Author: winaviation-tweaks—季伯腾
+
+Package: com.jiboteng.jiboyetai
+Architecture: iphoneos-arm64
+Version: 2.3
+Section: Tweaks
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 3716
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.jiboteng.jiboyetai_2.3_iphoneos-arm64_92208a6739160bf5be8ef52aa837f7035fae9f9f37cfbb0e4151ea58f34897c2.deb
+Size: 969680
+MD5sum: a4db9c5332af6e1b87b2ed2cb495260d
+SHA1: 3b07e211c954639291f747f2d730ca68e4c85493
+SHA256: 92208a6739160bf5be8ef52aa837f7035fae9f9f37cfbb0e4151ea58f34897c2
+SHA512: f6049d8b0e116fc288edf8d924e90caf342fcfabab99937726e5ab12707dd02a5fb73ef8d89deadb453e55ed6d7e6970dea7cce6fb199a4994b06a62f0d02ae0
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Name: 季伯液态 ios 27
+Author: winaviation-tweaks—季伯腾
+
+Package: com.jiboteng.jiboyetai
 Architecture: iphoneos-arm64e
 Version: 2.0
 Section: Tweaks
@@ -44533,6 +44781,42 @@ Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌
 Name: 季伯液态 ios 27
 Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+
+Package: com.jiboteng.jiboyetai
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: Tweaks
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 7980
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.jiboteng.jiboyetai_2.1_iphoneos-arm64e_476ec2a8134c3b2542e534f5eed2220b96273c62880ddded66a648651e9b0a02.deb
+Size: 3212408
+MD5sum: f9838e2c8e0d63b946fef14257ef89a1
+SHA1: b0c5478944053e8cf9a0d7101e3d75aec29ab71c
+SHA256: 476ec2a8134c3b2542e534f5eed2220b96273c62880ddded66a648651e9b0a02
+SHA512: c3ffd9d884f65eccad76c56389728f1a3aa6fecad5bf6ea7bf658e438d53509e4038df139b893d6c842f4f31e4f511a6ab38bc8d62ea03ba655cb642f83b3e57
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Name: 季伯液态 ios 27
+Author: winaviation-tweaks—季伯腾
+
+Package: com.jiboteng.jiboyetai
+Architecture: iphoneos-arm64e
+Version: 2.3
+Section: Tweaks
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 3700
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.jiboteng.jiboyetai_2.3_iphoneos-arm64e_752fee5fa9c76e9f7646a9f53225ea06975e4038db3b3c46b07c0aac94050c6b.deb
+Size: 967172
+MD5sum: af7afefa29904670025281901b690271
+SHA1: a1d518fe3ab5ae2059659b7e120ae7431f61e64d
+SHA256: 752fee5fa9c76e9f7646a9f53225ea06975e4038db3b3c46b07c0aac94050c6b
+SHA512: 6258ba4e1e6466045c2aeaa0bc6825b549c3e1a663496cfd3874bdcec7d34dcf54242174479a2e3f8da055bf93cbea1190da14e8fd9c2849d0d712b897b7c752
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Name: 季伯液态 ios 27
+Author: winaviation-tweaks—季伯腾
 
 Package: com.jiboteng.lockclear
 Architecture: iphoneos-arm64
@@ -44596,6 +44880,46 @@ Author: 季伯腾
 
 Package: com.jiboteng.prefsorganizer
 Architecture: iphoneos-arm64
+Version: 2.0.20
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 896
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: debs/iphoneos-arm64/com.jiboteng.prefsorganizer_2.0.20_iphoneos-arm64_66100cbd6e014c88e18a3c30338dddcf62c90ba73d4b72b5e60868c989fc9369.deb
+Size: 285268
+MD5sum: 28e4599e629b4a7c67cc3c8e1072128f
+SHA1: 68765afe822421615881ad3a75af637620fd9062
+SHA256: 66100cbd6e014c88e18a3c30338dddcf62c90ba73d4b72b5e60868c989fc9369
+SHA512: 5e09106d3f883c174d5a2c4e7d7fffc796233aab5103957a4148d56deaec3a761df21d125557f2d3ba4a5080ebf93fbd0855630224a9b4a6fd9be5f0f242a0f1
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Name: 季伯归类
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/organizer-icon.png
+
+Package: com.jiboteng.prefsorganizer
+Architecture: iphoneos-arm64
+Version: 2.0.23
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 916
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: debs/iphoneos-arm64/com.jiboteng.prefsorganizer_2.0.23_iphoneos-arm64_feecb502c5a9df23926095ba92d27cfff90b25e76b18e45da67136f105594223.deb
+Size: 291844
+MD5sum: 7f8e811280dff17996aebec68cb878df
+SHA1: e2873bb31d6d62f9ce262b153ab014afa4f63047
+SHA256: feecb502c5a9df23926095ba92d27cfff90b25e76b18e45da67136f105594223
+SHA512: 70c31e70fd4c34d945e30f5f93cd02fdf88abb6baf017f43904d9e973b21416984cf7904481c9370945c4005df96b6a5219415d2eb860d5a3c43a4e4a2198ee1
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Name: 季伯归类
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/organizer-icon.png
+
+Package: com.jiboteng.prefsorganizer
+Architecture: iphoneos-arm64
 Version: 2.0.3
 Section: Tweaks
 Maintainer: 季伯腾
@@ -44651,6 +44975,46 @@ Description: 设置首页双归类：插件归类、应用归类与飞行模式�
 Name: 季伯归类
 Author: 季伯腾
 Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+
+Package: com.jiboteng.prefsorganizer
+Architecture: iphoneos-arm64e
+Version: 2.0.20
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 896
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: debs/iphoneos-arm64e/com.jiboteng.prefsorganizer_2.0.20_iphoneos-arm64e_586618b99925f15fc22ae080551c1285d76f6a673c77f542ccad9ac2773711c3.deb
+Size: 285504
+MD5sum: cd57b8490801fc9cd988ba3a1582d731
+SHA1: dac2962d6e89841b0ee9988f4cb0782532709339
+SHA256: 586618b99925f15fc22ae080551c1285d76f6a673c77f542ccad9ac2773711c3
+SHA512: 90245a0aa97dfa53ba267dc65699f21f5037561847132b388c369101e67142c14ec483a342bcc13a44b4d6f425d54b5afd18754b76257a71843603b22f83de78
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Name: 季伯归类
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/organizer-icon.png
+
+Package: com.jiboteng.prefsorganizer
+Architecture: iphoneos-arm64e
+Version: 2.0.23
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 916
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: debs/iphoneos-arm64e/com.jiboteng.prefsorganizer_2.0.23_iphoneos-arm64e_d18116bbb9653e34c65b18ccb55ab892b3ed82c604a9a9b061fd968fe9a5e93f.deb
+Size: 291424
+MD5sum: 5096b2ce353f17f58106bbdb5502dd17
+SHA1: 785e4facaebafa8f4cf25b389c6a1d90f88325f0
+SHA256: d18116bbb9653e34c65b18ccb55ab892b3ed82c604a9a9b061fd968fe9a5e93f
+SHA512: d6ed30f78ecae054cf0cf5ca9d530bd63d9dfd1b2804c473e20ec9ca06ba460dc9bd7a610f0c16ba6f0fc8352dd210a6351c3881e514cd1223268159ffc3f2d4
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Name: 季伯归类
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/organizer-icon.png
 
 Package: com.jiboteng.prefsorganizer
 Architecture: iphoneos-arm64e
@@ -44729,6 +45093,192 @@ Description: 设置首页双归类：插件归类、应用归类与飞行模式�
 Name: 季伯归类
 Author: 季伯腾
 Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64
+Version: 1.3.70
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1912
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64/com.jiboteng.quick_1.3.70_iphoneos-arm64_cd4d2c0e87d76b9b3edc0c1fdc67b6523369f0b5285adccec613368167ed3392.deb
+Size: 462320
+MD5sum: 42e580c6d7b9f8500f9806d76fc8d6c5
+SHA1: dc2f26e47afac8247cac0bc41676b3cce52ef8b3
+SHA256: cd4d2c0e87d76b9b3edc0c1fdc67b6523369f0b5285adccec613368167ed3392
+SHA512: 769eb49d24bd4f19472e16dd907459f3da8fb4d157a80168cd124006ed72debc08d75aa82f7969fb3c24285b0841ef30fcffd4cc8db84f454d3e79b7559f412f
+Description: 此为赞助插件进群找群主获取激活码，不限赞助金额，随意即可。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加两个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64
+Version: 1.3.80
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1992
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64/com.jiboteng.quick_1.3.80_iphoneos-arm64_1fa57979d442fe76916bf9ca1b9571d78643ff4e609b8241937be8a02743aaeb.deb
+Size: 476372
+MD5sum: 2cef84f4581357da45212dbe4a9b8379
+SHA1: f9957a1b702b818804018eba899e22faa482396c
+SHA256: 1fa57979d442fe76916bf9ca1b9571d78643ff4e609b8241937be8a02743aaeb
+SHA512: 24ae19a01e709f442a03d9ac492d3bb090a98372f41e2df0a2923e6fa3741f0c080203e578fd823601f7e4bb081f5d09d68346f31a1d3da2bae7e4bf46cb8d57
+Description: 此为赞助插件进群找群主获取激活码，不限赞助金额，随意即可。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加两个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64
+Version: 1.3.82
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 2000
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64/com.jiboteng.quick_1.3.82_iphoneos-arm64_0a9c72cfd16fe1a0b58b4d9b4b81e474def812dee16bf9a7b855227bcb64f526.deb
+Size: 473436
+MD5sum: ba37cec2b4efc5e431f894ec3b34ae62
+SHA1: 7db85abb1ec52f2d80ba2ede4cbd2276a245fb3d
+SHA256: 0a9c72cfd16fe1a0b58b4d9b4b81e474def812dee16bf9a7b855227bcb64f526
+SHA512: 7650718120da22d6b65713891801be77229a547a71d2c8dbeffe72002202538adae23b95feb241e0c58dfe66ea69c60b944cced047066e6f20408a3de818b389
+Description: 此为赞助插件进群找群主获取激活码，不限赞助金额，随意即可。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加两个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64e
+Version: 1.3.70
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1912
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64e/com.jiboteng.quick_1.3.70_iphoneos-arm64e_20433e929a43bf39b1c2f0d97c8fef0016c2d4c6d53c7f0bb7717a69efa83c35.deb
+Size: 463740
+MD5sum: e2d4163b61e10348c6cd0a4d821101b2
+SHA1: abb69f95f0658d6e5db0aa759aaa21cd9135f5ce
+SHA256: 20433e929a43bf39b1c2f0d97c8fef0016c2d4c6d53c7f0bb7717a69efa83c35
+SHA512: 31634fd02b43b6aa40ae7679d367587187ec94ab2fd949e6369b06c5d8234366263b7ac267838df9653058772b59a2e62effac6f8885b7e3d46741aaa863db52
+Description: 此为赞助插件进群找群主获取激活码，不限赞助金额，随意即可。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加两个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64e
+Version: 1.3.80
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1992
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64e/com.jiboteng.quick_1.3.80_iphoneos-arm64e_4df96a743197e079964eb51fd3799fa710cc6b49581eb4104dc5a7365132230e.deb
+Size: 476952
+MD5sum: cba913d244207f99206dcc5b8c751cde
+SHA1: 4a9a1da0f0cfa72a246941bd6c628e454dab25de
+SHA256: 4df96a743197e079964eb51fd3799fa710cc6b49581eb4104dc5a7365132230e
+SHA512: 49517276df244da04ac52c4691a9c77b6d44b55a932e2bbdbae6db0d94717baf7f04fb5e2da9aa3a38f30ab201d3e2476e39e9a6835c5853a24c28fb24abbd25
+Description: 此为赞助插件进群找群主获取激活码，不限赞助金额，随意即可。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加两个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64e
+Version: 1.3.82
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 2000
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64e/com.jiboteng.quick_1.3.82_iphoneos-arm64e_eaf90c6952b87616c05f1587893865cb0d0336de1635fd265b63ff4876e6cbf3.deb
+Size: 474296
+MD5sum: f23ef5c7f8b2f76e4addee159bf7416c
+SHA1: e38e122e8bcaa5ffaf31b2ec7e09b7684bec96d3
+SHA256: eaf90c6952b87616c05f1587893865cb0d0336de1635fd265b63ff4876e6cbf3
+SHA512: 1520fef4fcb0c986243adc52c9b98efe3f0a6d15f5be5f9ce422b2df99eadd6bb7b30628f53473cbe161910016dd0cffe624228318c8793cffd96d05df5ef6c0
+Description: 此为赞助插件进群找群主获取激活码，不限赞助金额，随意即可。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加两个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
 
 Package: com.jiboteng.screenshot
 Architecture: iphoneos-arm64
@@ -63149,6 +63699,24 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/i
 Author: Ntonia
 
 Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: Utilities
+Maintainer: Ntonia
+Installed-Size: 34180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc_1.1.2_iphoneos-arm64_eeba1cf22a188c4e0fae14afa24cbd4f243add57beffca36f73b3c0eb63f7262.deb
+Size: 30608768
+MD5sum: 492abd9312b92c0b47bec86f3f0c9769
+SHA1: ef9e9ed59c2b5ced2346f6c5b2777f825094e57d
+SHA256: eeba1cf22a188c4e0fae14afa24cbd4f243add57beffca36f73b3c0eb63f7262
+SHA512: 6ece628dc82249db4a6051408213de44775f597bda62c97b390605fe4bf714bc0ccfea1f535f19614fcb8171ceb37d096b679177faaba6890abef15408fe176b
+Description: 启动方式：URL链接与控制中心模块，支持模块素材更换；内置picesw套壳素材204套
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Utilities
@@ -63166,6 +63734,24 @@ SHA512: c4978c958e1a2483c940b2d20d8975131df3288cda82bd39474a011d536896e87c1b510c
 Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑完需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
 Name: 滚动长截图
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Section: Utilities
+Maintainer: Ntonia
+Installed-Size: 34180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc_1.1.2_iphoneos-arm64e_9914f6fde42b38903b17d7ca7b1bbdfad593b7bb4cc52e887b9ee7b3dc144dd3.deb
+Size: 30608252
+MD5sum: fed789a0c32e8dc11928f13bf335097f
+SHA1: 09e715322c77e15dadb18ae45448e050206e6d17
+SHA256: 9914f6fde42b38903b17d7ca7b1bbdfad593b7bb4cc52e887b9ee7b3dc144dd3
+SHA512: 7684f287e7824a3b2a6c2925df2a62b71f78497cbca8463f954df6acdaa6e9aabb48ed078bc56ff9f759123dea37ed571ea469c90be7f3bc49981cce6d14ea02
+Description: 启动方式：URL链接与控制中心模块，支持模块素材更换；内置picesw套壳素材204套
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Author: Ntonia
 
 Package: com.oakstheawesome.solo
@@ -65986,6 +66572,27 @@ Icon: https://qq391160.github.io/repo/icons/thermal.png
 
 Package: com.qq391160.cpucore
 Architecture: iphoneos-arm64
+Version: 2.1.12
+Priority: optional
+Section: Tweaks
+Maintainer: 木子清风
+Installed-Size: 7756
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64/com.qq391160.cpucore_2.1.12_iphoneos-arm64_2f92beec20c9c043d9c1a0ec394c609a5343fe345e9f3e54fd4770a277507a68.deb
+Size: 1545244
+MD5sum: a07f5ee447c461fc679a52b68ac3ed9b
+SHA1: ec4c855b8d07f6eddb8595d3d386edef132d243b
+SHA256: 2f92beec20c9c043d9c1a0ec394c609a5343fe345e9f3e54fd4770a277507a68
+SHA512: 274b3996f1029dfb799cb329ede0945ad3674c1774f27060e879acd9a529d5bf3dc1694a62de60cc2b813f732cddd7b02e69f53cbbaaab298c30cfd017a3ed2d
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: 木子清风
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64
 Version: 2.1.2
 Priority: optional
 Section: Tweaks
@@ -66620,6 +67227,27 @@ SHA512: 8efaedce5c886bf85689a35dfa24edb6904e194f71055bbff2db460c382e0b9f51bc1611
 Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
 Name: CPU智能温控(iOS16/17)
 Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64e
+Version: 2.1.12
+Priority: optional
+Section: Tweaks
+Maintainer: 木子清风
+Installed-Size: 8736
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64e/com.qq391160.cpucore_2.1.12_iphoneos-arm64e_3f71650ef543c9c3a174714595a76faf466cb235a59fcb9621284f15ee75a399.deb
+Size: 1799724
+MD5sum: 422b3111020ce9df24d013289c60f385
+SHA1: 98346dda754282067368c4211890b07e9a8c48f7
+SHA256: 3f71650ef543c9c3a174714595a76faf466cb235a59fcb9621284f15ee75a399
+SHA512: 6d6604d382ac50d2d629f52c9b21512bf2d071ccea643e935a583b79cb83dfb12dad99eeca40c27f9bb5261fe15d980f1b7441788a35df4e7fa8b4b80caf15ef
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: 木子清风
 Icon: https://qq391160.github.io/repo/icons/thermal.png
 
 Package: com.qq391160.cpucore
@@ -68436,6 +69064,49 @@ Description: 一键结束后台 App 释放物理内存，只在设置页点「�
 Name: free memory
 Author: 清野
 icon: https://huayuarc.github.io/icon/freememory.png
+
+Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64
+Version: 4.9.1.1
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 39260
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa
+Replaces: com.mlgm.clippa
+Filename: debs/iphoneos-arm64/com.qy.mlgm.clippa_4.9.1.1_iphoneos-arm64_68cc05bfead47f7af8c9d2325f04b2334be39adb26944bfc8729fec50a32a050.deb
+Size: 32912148
+MD5sum: 982aa8a0fa48a15e4ae3d2090b041602
+SHA1: 8a45517700b562f75781c76052ff866b3b26d781
+SHA256: 68cc05bfead47f7af8c9d2325f04b2334be39adb26944bfc8729fec50a32a050
+SHA512: 26a18109908b096992697de61090acef798d2ef2147dfd02649196a15f1a24154f9205f324e96ab230a11eea739b54fc357a92922ba68f902fa1ee6044fdd715
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 4.9.1.1
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 39320
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa
+Replaces: com.mlgm.clippa
+Filename: debs/iphoneos-arm64e/com.qy.mlgm.clippa_4.9.1.1_iphoneos-arm64e_4dd8a31ce90bd9d2811da5021d64a31dcd7a7fd8b275a1659d786c1c0d876ec8.deb
+Size: 32926636
+MD5sum: 7dfc30c0bcdf9e362471982a54164e9f
+SHA1: d53c45adc1425c84ea588b6cd8ca75f77e644c96
+SHA256: 4dd8a31ce90bd9d2811da5021d64a31dcd7a7fd8b275a1659d786c1c0d876ec8
+SHA512: 544f86980600a7a0f98e427dfda36be2106d0ca81b42ecfa8f52611fb670c8c15e77237a6ce4709600077785be016e872dae9e186611aee9c4a0a907eec5ce78
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.qy.ultraswitcher
 Architecture: iphoneos-arm
@@ -100992,6 +101663,26 @@ icon: https://huayuarc.github.io/icon/swipedeck.png
 
 Package: com.zooah.swipedeck
 Architecture: iphoneos-arm64
+Version: 0.6.9-18
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 8536
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.zooah.swipedeck_0.6.9-18_iphoneos-arm64_ce24848f9f2b7531362d0bedb719cfca8ff4c82b9fadfcb89177b03cc907a7d6.deb
+Size: 2711052
+MD5sum: f5af88f1e3caa23420226083a7bf09be
+SHA1: 57b508e1575d605a1eef8f7a72dbafcdb6f1a462
+SHA256: ce24848f9f2b7531362d0bedb719cfca8ff4c82b9fadfcb89177b03cc907a7d6
+SHA512: 762b906864ae533c0e99bca6a242556ed526ed7daef9bd34c897d1b6d867339d7a382837eb5f6d0b05af5ede06e3c62bb7f41ea265a01603f899635b43c19571
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64
 Version: 0.6.9-6
 Section: Tweaks
 Maintainer: zooah212
@@ -101410,6 +102101,26 @@ MD5sum: eb7da04c09e1b2b6f3e172134f3e239a
 SHA1: c71b118c80a7e44c97ed2fd06b978db704738e88
 SHA256: a77f7e9d69ddee6626f8b4528520b1abfd5e2a4cffc449e4cad44a92a9d9fce2
 SHA512: 5aa845351aff7bc254bde02386ac0d92c29e7cd53e2a93d586453348bc8db7b51d1501778762606a431af39a5816541903695939d247cf57725d63f475dc20ab
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64e
+Version: 0.6.9-18
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 8488
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.zooah.swipedeck_0.6.9-18_iphoneos-arm64e_99978544ea1ef04a63ea136498442af3a75b980fa23b9eb0ac1ff4ff09cb8360.deb
+Size: 2705720
+MD5sum: 70b605a9f69ac7a5be700149c5df0afd
+SHA1: 4dc7a890af1d607985c95b3ee5b02e8fc9ccd7f6
+SHA256: 99978544ea1ef04a63ea136498442af3a75b980fa23b9eb0ac1ff4ff09cb8360
+SHA512: e24a646b2811507eaa52959b0056fdf3419d274593caf77a2c7f1900b493a750a799c5a5ce55d2ab667512d2ed91b703612f643920d4a049facc4ad325707a8d
 Description: Quick action panel accessible by swiping up from the bottom-right corner.
              Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
 Name: SwipeDeck - 快捷助手
@@ -107284,6 +107995,24 @@ Author: Banana
 icon: https://huayuarc.github.io/icon/iPhoneDuoIcon.png
 
 Package: iya.banana.duoicon
+Architecture: iphoneos-arm64
+Version: 0.1.8
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1816
+Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Filename: debs/iphoneos-arm64/iya.banana.duoicon_0.1.8_iphoneos-arm64_58c66666a85eebd7ca9a39e1096a8a46ef1bae67cd0d8fec9a802bda279f994b.deb
+Size: 313856
+MD5sum: d7f400fc4efc245184586362c1f58bfb
+SHA1: 2904d69bb161975832824e4c7605d5c54d0a0c79
+SHA256: 58c66666a85eebd7ca9a39e1096a8a46ef1bae67cd0d8fec9a802bda279f994b
+SHA512: 112663099f8c2bc01070d5d1aeff722f0198b336261c5c72cdb3dab51a9a9044132560839bee7c21d1d7d9187eefbb78d63057331f46dfea60d00d1b76808623
+Description: Lunora 的精简版本，仅包含右侧星环功能。Right-side Orbit and Capsule status icons with native reveal animations.
+Name: Lunora DuoIcon
+Author: Banana
+
+Package: iya.banana.duoicon
 Architecture: iphoneos-arm64e
 Version: 0.1.0
 Section: Tweaks
@@ -107392,6 +108121,24 @@ MD5sum: 4eb66ab98380da24f592f83b53623d3a
 SHA1: c22b78183bd683536ef79dbd518cdd6ccd5a08d4
 SHA256: ae33ce3e467d9f46a0a8919ac674c40b8069a6846102dd465f0e5b0419f3664c
 SHA512: 69b5630ca43108689cf646600309299d3998a0e38f3dee187056109b09e66b633162a8909a5f6c0a8bf3a2fe9134529afc24fd7d02b12bc617420f24eadbe5d8
+Description: Lunora 的精简版本，仅包含右侧星环功能。Right-side Orbit and Capsule status icons with native reveal animations.
+Name: Lunora DuoIcon
+Author: Banana
+
+Package: iya.banana.duoicon
+Architecture: iphoneos-arm64e
+Version: 0.1.8
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 1816
+Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Filename: debs/iphoneos-arm64e/iya.banana.duoicon_0.1.8_iphoneos-arm64e_4b334a8ababf9bf4480e17ccb596c98d7d74a0b967ef9491a46b56576e8630fb.deb
+Size: 314936
+MD5sum: 43e562c53fabfbc76524ed689e61cc4f
+SHA1: 984d6520b49f7c774fcaf4b3fedc9df0b0441eaa
+SHA256: 4b334a8ababf9bf4480e17ccb596c98d7d74a0b967ef9491a46b56576e8630fb
+SHA512: f4bd79416ac68d8656044a540d4385ce055632edc24511fcc1a0d08e648a4f280a71ca3889931be8297d47968611c3a0406bf5c3dff85f34ce2fd9e2022494d2
 Description: Lunora 的精简版本，仅包含右侧星环功能。Right-side Orbit and Capsule status icons with native reveal animations.
 Name: Lunora DuoIcon
 Author: Banana
@@ -107953,6 +108700,23 @@ Author: Banana
 icon: https://huayuarc.github.io/icon/hide2less.png
 
 Package: iya.banana.hide2less
+Architecture: iphoneos-arm64
+Version: 0.1.3
+Section: Utilities
+Maintainer: Banana
+Installed-Size: 580
+Depends: firmware (>= 15.0), dpkg (>= 1.21.18), ldid, shell-cmds
+Filename: debs/iphoneos-arm64/iya.banana.hide2less_0.1.3_iphoneos-arm64_e18001b48574b9cd522766ab1295afda40216815ba9a5ae89f3b7cda5c15cd22.deb
+Size: 162140
+MD5sum: 79e38cc828f0979cb35251e060849351
+SHA1: 195237a5e5fc59bcecc8128faba5036f111f9b75
+SHA256: e18001b48574b9cd522766ab1295afda40216815ba9a5ae89f3b7cda5c15cd22
+SHA512: bfcefa39ec9f3e90a8087ac65caee0a7e007d08c4f4e34660f9204127ed7f1a4a615011c426c714a340c0dd44df9f395094a7187a0c4ad230c83fef921bd491d
+Description: Convert supported RootHide tweak and app packages to Rootless on device.
+Name: Hide2Less
+Author: Banana
+
+Package: iya.banana.hide2less
 Architecture: iphoneos-arm64e
 Version: 0.1.1
 Section: Utilities
@@ -108022,6 +108786,40 @@ SHA512: f27fc5e431ac36c1d9a0e048dc318123b111d8e28b1d730a6626686dc54b915071877671
 Description: 在手机上将受支持的 RootHide 插件和 App包转换为 Rootless 安装包。Convert supported RootHide tweak and app packages to Rootless on device.
 Name: 隐根转无根
 Author: Banana
+
+Package: iya.banana.hide2less
+Architecture: iphoneos-arm64e
+Version: 0.1.3
+Section: Utilities
+Maintainer: Banana
+Installed-Size: 580
+Depends: firmware (>= 15.0), dpkg (>= 1.21.18), ldid, shell-cmds
+Filename: debs/iphoneos-arm64e/iya.banana.hide2less_0.1.3_iphoneos-arm64e_fe637a8d617e989ec59acacc4eb1f5acb73d53fb375c8cd7e81fffe0d68be79f.deb
+Size: 161856
+MD5sum: c1880b498b3b28905d1b406aa7ad20d6
+SHA1: 3b004296bead36e4c72cee3f6b24de6a3117c60d
+SHA256: fe637a8d617e989ec59acacc4eb1f5acb73d53fb375c8cd7e81fffe0d68be79f
+SHA512: 09c715aec7e204f83b820d0b4f606dd2212b298c8a1fd629b42b91056ccac0ff18e98b92ae1ab08d5c2e4f3bc3071be461cece4c64170281c30d8ec0230c8cda
+Description: Convert supported RootHide tweak and app packages to Rootless on device.
+Name: Hide2Less
+Author: Banana
+
+Package: iya.banana.hide2less.compat
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Section: System
+Maintainer: Banana
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/iya.banana.hide2less.compat_0.1.0_iphoneos-arm64_982c2ee420eb2d419849f62ad011bec88a6e8ce0b4a8d061f58f686c5a494b74.deb
+Size: 17204
+MD5sum: a9538b5fd6287ac1f8562b3c77a0cc74
+SHA1: 66fdf1393e1cfc5d3ab5fe5dc6719f953932643a
+SHA256: 982c2ee420eb2d419849f62ad011bec88a6e8ce0b4a8d061f58f686c5a494b74
+SHA512: ea5b374b54dd9c601bf09636d626c04212f964003744757d10533dac93ccecbe7c2c0b6ab082e3848ceeba7e5de0227e35403e13c6f692a00efc3c3c58610aa4
+Description: 为 Hide2Less 转换后的 Rootless 插件提供所需的兼容支持。Shared path API compatibility for packages converted by Hide2Less.
+Name: Hide2Less Compatibility
+Author: Banana
+icon: https://huayuarc.github.io/icon/hide2less.png
 
 Package: iya.banana.hide2less.compat
 Architecture: iphoneos-arm64
