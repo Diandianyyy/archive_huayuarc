@@ -52598,6 +52598,25 @@ Icon: https://mlgm66.github.io/icon/actra.png
 Author: mlgm
 
 Package: com.mlgm.actra
+Architecture: iphoneos-arm64
+Version: 2.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 4420
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: debs/iphoneos-arm64/com.mlgm.actra_2.1_iphoneos-arm64_5cc096f357908188891054372aca30fa9d05478f3ec6f4c777802d99b0c9e56a.deb
+Size: 933428
+MD5sum: d61c4446e382411f7a6a59aa2ebba5df
+SHA1: 65fd9d6f6b142209b94029c08f4d5f16384396fc
+SHA256: 5cc096f357908188891054372aca30fa9d05478f3ec6f4c777802d99b0c9e56a
+SHA512: b5c25eb78649219d5b27b3746fa61165f453140d5b39107d0ab647ecb4b22b53c216ca36edffd169aae5f6e9d52abf45a39401246e7b5cb415694b210b65ad8b
+Description: 手势与事件自动化工具
+Name: Actra
+Icon: https://mlgm66.github.io/icon/actra.png
+Author: mlgm
+
+Package: com.mlgm.actra
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Tweaks
@@ -52820,6 +52839,25 @@ MD5sum: e8b02c2ab76e0e8acd2a268b7724c088
 SHA1: e440e7a2accac7352a98e7a7ade289dfd058023e
 SHA256: 6988c774f0f38a8b12dbe26e7da3c297d1b0311aa2d6afab6ad578f1af27851e
 SHA512: baaae5a47146287141629ca17db34f436ba8282b27db9f6bcf77fbc32999fe19e581f5bd72f36c91ef1193443d01c142a800b8648a4d9c14da3364664c3b929a
+Description: 手势与事件自动化工具
+Name: Actra
+Icon: https://mlgm66.github.io/icon/actra.png
+Author: mlgm
+
+Package: com.mlgm.actra
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 4420
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: debs/iphoneos-arm64e/com.mlgm.actra_2.1_iphoneos-arm64e_d4bfba0970c7996542c2c8be6c9e2abe3ba822bb3e319555c2bd0d4db27906fb.deb
+Size: 934336
+MD5sum: 00ad9623fd44a30b9dd471d742a4689a
+SHA1: 0a698358e064ac26e83f9c68c67ab014080344bb
+SHA256: d4bfba0970c7996542c2c8be6c9e2abe3ba822bb3e319555c2bd0d4db27906fb
+SHA512: 7a7d444e04a9da32533d8cd7909dc36d001c357b7e9aec7444cef9aac6fb88195ac887237a91896414536bd726144379d35c45f36d09244fc1ef38ecefd889d3
 Description: 手势与事件自动化工具
 Name: Actra
 Icon: https://mlgm66.github.io/icon/actra.png
@@ -53926,6 +53964,27 @@ Icon: https://mlgm66.github.io/icon/fila.png
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 
 Package: com.mlgm.fila
+Architecture: iphoneos-arm64
+Version: 1.2.8
+Priority: optional
+Section: Utilities
+Maintainer: mlgm
+Installed-Size: 102172
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0)
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: debs/iphoneos-arm64/com.mlgm.fila_1.2.8_iphoneos-arm64_3bb274b4e723a98123c054238e084f2baa05678f83dbba358832c2c70aa20a38.deb
+Size: 19615184
+MD5sum: bc475c76b32b47c72cefe4825fc943cf
+SHA1: e6ab4956e7b8d926b7a3a90345d3808249f0d04e
+SHA256: 3bb274b4e723a98123c054238e084f2baa05678f83dbba358832c2c70aa20a38
+SHA512: ab8f85f12cc83e244cfcf19605be153188940849af57ff7f059f90fc16d6d8ee9cb281f1db3889bdde90d19af57ce011266beff48cc924816c9c345a009b9890
+Description: Fila 文件管理器典藏版
+Name: Fila
+Icon: https://mlgm66.github.io/icon/fila.png
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: com.mlgm.fila
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Priority: optional
@@ -54004,6 +54063,27 @@ MD5sum: 0ac40e92ee5962842bf47121284570ac
 SHA1: 56bdee3a6d89494ddb43e71711bdeebd50b6af67
 SHA256: 30003979c690faf4b5acdcff5cffedd06c54ad18381b39a7ffd8c2841e975406
 SHA512: f0f1cba783adfa97de15a33f5e2a83e7e098577719ecd98f2c00800a299e041552c9d6d8e3807a2a78609971c82996c91a808f0fae42e078d09b67c3a9e3c6cb
+Description: Fila 文件管理器典藏版
+Name: Fila
+Icon: https://mlgm66.github.io/icon/fila.png
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: com.mlgm.fila
+Architecture: iphoneos-arm64e
+Version: 1.2.8
+Priority: optional
+Section: Utilities
+Maintainer: mlgm
+Installed-Size: 102172
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0)
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: debs/iphoneos-arm64e/com.mlgm.fila_1.2.8_iphoneos-arm64e_18d0dad1c399a574dbbba399dbe113df48b5cd26b0805792635d08e539794852.deb
+Size: 19597912
+MD5sum: 298d001a7cc9cc099a6dc2ca8b51a8b1
+SHA1: 42aba2c8a55c82126349f89ff33c7cd5f8231e65
+SHA256: 18d0dad1c399a574dbbba399dbe113df48b5cd26b0805792635d08e539794852
+SHA512: cc3e516bb2acf70f1d6e025e3309dcc05ddd0a19550d56be8dcf0c6465fd622302a50ff77fd82fb8510ba8d4d14083a04863d4a7b0ad4f95d8a9b20f5e06d04e
 Description: Fila 文件管理器典藏版
 Name: Fila
 Icon: https://mlgm66.github.io/icon/fila.png
@@ -56589,6 +56669,29 @@ Icon: https://mlgm66.github.io/icon/pullover.png
 SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
 
 Package: com.mlgm.pulloverx
+Architecture: iphoneos-arm64
+Version: 2.0.2
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1924
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.opa334.altlist
+Conflicts: com.c1d3r.pulloverpro
+Replaces: com.c1d3r.pulloverpro
+Filename: debs/iphoneos-arm64/com.mlgm.pulloverx_2.0.2_iphoneos-arm64_2ffc246bd62e122dd8561ccb4871aee82bb8886e44ef1b21466f46b09345862e.deb
+Size: 354892
+MD5sum: 607e11675b5b4686cea983b513bc989a
+SHA1: 666c7a7311499ddab6da15d59014ba2c57fd0f65
+SHA256: 2ffc246bd62e122dd8561ccb4871aee82bb8886e44ef1b21466f46b09345862e
+SHA512: 0b797a9562a1b8de70ca35c8bb2569e0e9c9a1dc5fd3d6d2806448dcbbae3c02ed1d4c59f6c2fcc5bfee80303099f1ac6a1cee62865af45c7d47f5688b45f34d
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: mlgm
+dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
+Package: com.mlgm.pulloverx
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Priority: optional
@@ -57083,6 +57186,29 @@ MD5sum: c8107481b57c4b9d2f608938eadb29e1
 SHA1: 9d04df17ea8f196906d93f8bcc4a34a665ab66f5
 SHA256: 3e9b1a3571bd4c0d51e84d17d10811860901e02b8768e815e1ce8f2fa88411e1
 SHA512: 221470d531da602b7ec921ea7cf555acbbbdd059f9f19120e391187855fd31481840d7a5d82f4db6aed25f73e528af437528cdfa2d4e2774ccb2bd912f9b8a75
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: mlgm
+dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
+Package: com.mlgm.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.0.2
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1904
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.opa334.altlist
+Conflicts: com.c1d3r.pulloverpro
+Replaces: com.c1d3r.pulloverpro
+Filename: debs/iphoneos-arm64e/com.mlgm.pulloverx_2.0.2_iphoneos-arm64e_5cee833b3a2bcd9aed3832e384b0de6ae8926bf0f8fb272cb224f24f20ee87eb.deb
+Size: 353220
+MD5sum: b22d16875fff58ea2d1b7d840c5f113c
+SHA1: d5477e357135d5b19867f09d7639dabdadf62a80
+SHA256: 5cee833b3a2bcd9aed3832e384b0de6ae8926bf0f8fb272cb224f24f20ee87eb
+SHA512: 9257ae41bb96caf75c398d99f7f411aad604c48b7f30dfad1c2687487c28914aa1cf538342b9f452e566bb3654c1d51a617bdea25dc22963356dbfe1802136fe
 Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
 Name: PullOver X
 Author: mlgm
@@ -100835,6 +100961,26 @@ Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweij
 SileoDepiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/depiction.json
 
 Package: com.zhaoweijian.camerafullscreen
+Architecture: iphoneos-arm64
+Version: 1.0.3+fix1
+Section: Tweaks
+Maintainer: 赵伟建 <119295327@qq.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64/com.zhaoweijian.camerafullscreen_1.0.3+fix1_iphoneos-arm64_6f4b4460e62a8306f7a463cb88e9fbc8126623a450394cb6d0df961d5cb11464.deb
+Size: 370756
+MD5sum: ac36e8dc4c5685fe911f419472d21779
+SHA1: c90be2460526d623931976c84ce9d96877cd9b8b
+SHA256: 6f4b4460e62a8306f7a463cb88e9fbc8126623a450394cb6d0df961d5cb11464
+SHA512: 6127849bf0314d1b1a8c9a16f652a26b415f4cd680375ff426a397dc27fd7914bbd270971fdbba756561e214634a833a07a93b5dd58d202c36573387b2b66b24
+Homepage: https://github.com/zhaoweijian0403/zhaoweijian
+Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
+Name: 全屏相机优化
+Author: 赵伟建 <119295327@qq.com>
+Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
+Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/
+SileoDepiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/depiction.json
+
+Package: com.zhaoweijian.camerafullscreen
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -100866,6 +101012,26 @@ MD5sum: ced8a052bd7cda67f035ffaac95330ef
 SHA1: f6ac4695423b74530ec3afadd3db10853f0eee1b
 SHA256: b8940bc015c7b4c1580ce74955da01be0d84fd8c83f967d9ce4beed39f71e919
 SHA512: 9f01fd3bc00e4c316c82f39e5a7af4f73bafd64005f3a32ccdb1fe90253b2092422ba0f01938d996c0d2ba4a47aa68b9b3154217f2cc6fbd9129ed20d06f6106
+Homepage: https://github.com/zhaoweijian0403/zhaoweijian
+Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
+Name: 全屏相机优化
+Author: 赵伟建 <119295327@qq.com>
+Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
+Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/
+SileoDepiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/depiction.json
+
+Package: com.zhaoweijian.camerafullscreen
+Architecture: iphoneos-arm64e
+Version: 1.0.3+fix1
+Section: Tweaks
+Maintainer: 赵伟建 <119295327@qq.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64e/com.zhaoweijian.camerafullscreen_1.0.3+fix1_iphoneos-arm64e_4c981f1177517e1543c936ef4e72ec75e9c01171a2ea1f5b2a60cb59cdadff92.deb
+Size: 363292
+MD5sum: b6cb01e7ee6b0e7a8d83240438176093
+SHA1: 481faa7db36f82013559029a8ed730e242eaf954
+SHA256: 4c981f1177517e1543c936ef4e72ec75e9c01171a2ea1f5b2a60cb59cdadff92
+SHA512: efb2295f637aa21ab8d0f54ba00fa17738bb979d3fb6dceae62d20bc62f7a4abdf3bc5b14079fd9ad0d528a121ec9699ee8abd306f0f6ddee6e8837a8a0ec6b2
 Homepage: https://github.com/zhaoweijian0403/zhaoweijian
 Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
 Name: 全屏相机优化
@@ -119903,6 +120069,52 @@ Description: Disassembly and Mach-O symbol tools for Apelin's agent, for roothid
  An agent tool extension for Apelin. It gives the agent two read-only tools: disassemble, which decodes instructions from a Mach-O binary with Capstone, and symbols, which lists a binary's symbol table. It runs as its own process and only when Apelin's agent calls it.
 Name: Apelin Disassembler
 Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.agent-tools.disassembler.png
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: wiki.qaq.apelin.dev
+Architecture: iphoneos-arm64
+Version: 0.4.23
+Priority: optional
+Section: Utilities
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 121300
+Depends: firmware (>= 16.0)
+Conflicts: wiki.qaq.apelin
+Filename: debs/iphoneos-arm64/wiki.qaq.apelin.dev_0.4.23_iphoneos-arm64_47b5e2bcbed1639df2c51768630dc2a7ed45b15fffd972ff47622868b28b3c7c.deb
+Size: 29158696
+MD5sum: 0c0ae06875c3e9334b0169a2ffb1de66
+SHA1: 927001eabe3f1aad365ed00953c2d41997da554f
+SHA256: 47b5e2bcbed1639df2c51768630dc2a7ed45b15fffd972ff47622868b28b3c7c
+SHA512: 1144e1aaa56ec2fb8e34abeb8c3259536d9be64afc180b7ef3ec30e11eeb7d635c0d7f20ec18055527692abd870e73ab9b02e57d2c8534c42e0234cc878108a8
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
+ Apelin is an on-device IDE for jailbroken iOS: an editor and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Apelin
+Icon: https://owngoal-dev.github.io/Apelin/icon.png
+Depiction: https://owngoal-dev.github.io/Apelin/
+SileoDepiction: https://owngoal-dev.github.io/Apelin/depiction.json
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: wiki.qaq.apelin.dev
+Architecture: iphoneos-arm64e
+Version: 0.4.23
+Priority: optional
+Section: Utilities
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 121300
+Depends: firmware (>= 16.0)
+Conflicts: wiki.qaq.apelin
+Filename: debs/iphoneos-arm64e/wiki.qaq.apelin.dev_0.4.23_iphoneos-arm64e_3b24f1bbc761d7737344cc449a28ca9a77b89a46b9b0015484b7fdeb26edb9d9.deb
+Size: 29161032
+MD5sum: 5f1ca48d5de0d3e6a04e9bf506e45abd
+SHA1: 403cb289ac871806b7d74cb9a66c76b307307e67
+SHA256: 3b24f1bbc761d7737344cc449a28ca9a77b89a46b9b0015484b7fdeb26edb9d9
+SHA512: cb1e6eba1cf4cc95fc6a9c30aaaa168dca986e8fe99c93f65584edbf78bb16c21b354ee02b314b6460122d91f807945a24a7c4a8afebdf2beedc3eee665a5046
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
+ Apelin is an on-device IDE for jailbroken iOS: an editor and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Name: Apelin
+Icon: https://owngoal-dev.github.io/Apelin/icon.png
+Depiction: https://owngoal-dev.github.io/Apelin/
+SileoDepiction: https://owngoal-dev.github.io/Apelin/depiction.json
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 
 Package: wiki.qaq.apelin.dev.app
