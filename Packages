@@ -147,6 +147,28 @@ Name: AppSync Unified
 Author: Karen/あけみ, Linus Yang
 
 Package: ai.akemi.appsyncunified
+Architecture: iphoneos-arm64
+Version: 116.1
+Section: Tweaks
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Installed-Size: 668
+Provides: appsync, net.angelxwind.appsyncunified
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5100), firmware (<< 26.0)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Filename: debs/iphoneos-arm64/ai.akemi.appsyncunified_116.1_iphoneos-arm64_6d79828f93b8c070a281617534e5b8dead79c81b8e55beb6c5df4d23356fd325.deb
+Size: 34216
+MD5sum: af8668c7c4034c4a94c71f4a4b21a72b
+SHA1: 5f6eaaf78a5399d83d256d162d809690c1c6810f
+SHA256: 6d79828f93b8c070a281617534e5b8dead79c81b8e55beb6c5df4d23356fd325
+SHA512: e72b030efe67e47626348609c2764fd78dfe602af0e53b10c9e4a8d97c63710fb053fee87972b08fbbe3fa9fe47a7d3b651782c61d17ba7ef8525a1ebb6e7d10
+Homepage: https://cydia.akemi.ai/
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
+Name: AppSync Unified
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+
+Package: ai.akemi.appsyncunified
 Architecture: iphoneos-arm64e
 Version: 116.0
 Section: System
@@ -29476,6 +29498,24 @@ Author: DYins
 icon: https://huayuarc.github.io/icon/douyin.jpg
 
 Package: com.dyins.tweak
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Section: Tweaks
+Maintainer: DyKit
+Installed-Size: 21775
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.dyins.tweak_1.3.0_iphoneos-arm64_406497c6db4b6129989b56fc8c3c0f614134c62dc6bcea376f42ee88bfa72ffb.deb
+Size: 8074588
+MD5sum: 8b9854922eca9b383e2557820a3875e8
+SHA1: cf166d73b38431d5155ffa4e9459835f66ae8c52
+SHA256: 406497c6db4b6129989b56fc8c3c0f614134c62dc6bcea376f42ee88bfa72ffb
+SHA512: 4cbcd48168687099a47d191512e14baeaa7c960ddfb30e1e5071f7a9b5308fbb1a9a8894ba1f83a048d4aeebe4940c40ae8c862742786fa52de25fcc3e4cda8e
+Description: Douyin Ins/X Style & Enhancement Tweak
+Name: DyKit
+Author: DyKit
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.dyins.tweak
 Architecture: iphoneos-arm64e
 Version: 1.1.6
 Section: Tweaks
@@ -44783,6 +44823,23 @@ Name: 季伯灯
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 
 Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64
+Version: 0.4.44
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 692
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.bordermarquee_0.4.44_iphoneos-arm64_33023a82cf19f16eb327afc1415561366e5f4e9a129b24c30a7d1a633f0679af.deb
+Size: 162144
+MD5sum: bd1685bd10089a4115c74fc15668f3b8
+SHA1: 53700a751322922b111c97a02789cb7b9d7c08bc
+SHA256: 33023a82cf19f16eb327afc1415561366e5f4e9a129b24c30a7d1a633f0679af
+SHA512: 97684678de0192a8d710f2e25150d13e843286bf4cd1e7a330918dad91c6e5e72f619906b213c2893654557b071b555abc49c098ff91e98fe32be426c36d0492
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.bordermarquee
 Architecture: iphoneos-arm64e
 Version: 0.4.16-test
 Section: Tweaks
@@ -44849,6 +44906,23 @@ SHA1: f9745119e75adb1e0a957532a0cb2b7a0499fc74
 SHA256: 377b4aa8b702fecb8e518972e577c8e5a206b9dd74ffb63bbd355b9b8f4d0c6e
 SHA512: d79154eb3a837c5ce3845e71c54ae2311f7f1d0f38160e125d45c2a5d6f0c28af21b3ab8743295a7e9c52a951287b65d5c58331acf32538ba46a32cfabfa0892
 Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64e
+Version: 0.4.44
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 692
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.bordermarquee_0.4.44_iphoneos-arm64e_b4b8788093b9712a04f67d15e20d16180f17bac893ae4d05ae3258b4df2edc83.deb
+Size: 162192
+MD5sum: 94230059d2ea547fc335ebc858c5ec30
+SHA1: 7033bd9c611104371400d657c1dc841aac8aea9f
+SHA256: b4b8788093b9712a04f67d15e20d16180f17bac893ae4d05ae3258b4df2edc83
+SHA512: cfb16513a08d27b1e5b83a649470e6b5c688842bac85b350186a1685824ccbaf0d57c4f71d6880e1df83f7105b6755447fdd252c70beb868fe66be065411b273
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
 Name: 季伯灯
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 
@@ -103394,6 +103468,27 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.4.13
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 16223
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm/dev.px86.encore-lite_0.4.13_iphoneos-arm_3d5652f7499ac7fa9993a8ee14965ad976c35825477b5b69cefb6a6757fad7ee.deb
+Size: 2811956
+MD5sum: ccbdaa278eaeb723067ef92f632c4351
+SHA1: bd55114aa03cbd22229874d831832240bb36bfa9
+SHA256: 3d5652f7499ac7fa9993a8ee14965ad976c35825477b5b69cefb6a6757fad7ee
+SHA512: 70f6fc8cb3daa646539342e55d1a252857d969cb68647f2e0dbf853a4bd588cd62a47914e0114359b11429c31679fa6ce1816790b1b7fef427a6e4ac54fcb976
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64
 Version: 0.4.11
 Section: Tweaks
@@ -103436,6 +103531,27 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.4.13
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 16239
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.4.13_iphoneos-arm64_7d46957ea0eb3f8d80aa8dd9df4976583b2be7243e265b5d72c7f1b024561b92.deb
+Size: 2812924
+MD5sum: 910c666cf0ab27c3e6ab1ec31dd2a954
+SHA1: 5fbf9cfff2b50454e73e77a6931fee2c4897e4f5
+SHA256: 7d46957ea0eb3f8d80aa8dd9df4976583b2be7243e265b5d72c7f1b024561b92
+SHA512: cc21995cf2197a3be7b34057aecafbef4b1f504988cc305c05ebb562fdef6b5c0631a241d26e7128543675a8e7206962f8a9abdc6cf147e945be98d04974cae0
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
 Version: 0.4.11
 Section: Tweaks
@@ -103469,6 +103585,27 @@ MD5sum: 2bf5df4fb2f2c210a2c51fc0bdfa95c9
 SHA1: 80fbeb2d5c5acc943d4a94a2d58ece897bfdeff1
 SHA256: cbd0160d3b4477309c40da6bbe29611713a3609a0bb7c158947409a8e5081ff0
 SHA512: a6792ddbf2c25fff0783b6f7e7f2bde201f71eb9dde494848d6cb8098f4a670579a3eff925bf517e847941e378e5072cdbf02bfaaaddf0ce9586546e14797767
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.4.13
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 16239
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.4.13_iphoneos-arm64e_d41ee85c3f0337eef632f3a31617571434b2f638aea125786ef471d1dd8df65d.deb
+Size: 2812320
+MD5sum: df20b50a49e35e2b1ad0a22f93af131d
+SHA1: 86a3d52ee7009865de26d263914253b784d0d28e
+SHA256: d41ee85c3f0337eef632f3a31617571434b2f638aea125786ef471d1dd8df65d
+SHA512: a586c61faf102833a3bff6e12063b204e6d79f32c7760352c548674a411c50037095490becaa6e9721ad81a24f044143a624cea358ac4261b6aff10184f6cb3c
 Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
  Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
  then adapts it on the phone so it opens. This takes a moment after each
@@ -106488,6 +106625,38 @@ SHA256: bb45eb02b2f99a685336d43b09306de80c6844ec1b429005d1fa67b1b8e11de3
 SHA512: c3e5eb2ee59b2b6839dc7c93949e24729c83e1715cb0f44d45c7643abaccde99f92168987a657b2712c80c80b75e6f90beb71d18b2fc4975e53d8ed9006d111f
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Name: 工商银行越狱检测屏蔽
+Author: Junhong
+
+Package: im.mjh.mingcalcunlock
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 136
+Filename: debs/iphoneos-arm64/im.mjh.mingcalcunlock_1.0.0_iphoneos-arm64_a2022ffa93f945cd8ac2276d0daa70387952d4d9e1ede05b52e583175738bb08.deb
+Size: 3152
+MD5sum: f81e2e1d3abde43bbec7ddb6ad9f4fa2
+SHA1: 49d01e76ce0c2dfa45769acfb3dca60bcbcf84a7
+SHA256: a2022ffa93f945cd8ac2276d0daa70387952d4d9e1ede05b52e583175738bb08
+SHA512: 149533fd8fb63cd9026f5f7324444220b6907778fff173ac4f5fa6a56f0cbc643fcc18d40c34d617a9bd402494f9b5690830a9bb761f1c85ae0cc6e2df86857c
+Description: 为小明计算器启用本机永久会员状态。
+Name: 小明计算器 VIP
+Author: Junhong
+
+Package: im.mjh.mingcalcunlock
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 136
+Filename: debs/iphoneos-arm64e/im.mjh.mingcalcunlock_1.0.0_iphoneos-arm64e_c5f7ad705485268008ae716e6be7ff765e8973b48692a76b22ad1def005bc07b.deb
+Size: 3108
+MD5sum: b52b99e65a84dbe7451425ddbbf64260
+SHA1: 6ba713bad1f0d4a18c92f3e47891399fb2afbc87
+SHA256: c5f7ad705485268008ae716e6be7ff765e8973b48692a76b22ad1def005bc07b
+SHA512: 30e3a98c48a588670769aff7c8502a750cac0cbe3423fcca33ddf22c105bbf5de093992a231518c134c49b8871999561ef76d6f364e4c68146fe3c4f15e03a3c
+Description: 为小明计算器启用本机永久会员状态。
+Name: 小明计算器 VIP
 Author: Junhong
 
 Package: im.mjh.myeyeclean
@@ -112099,6 +112268,25 @@ Author: banana
 icon: https://huayuarc.github.io/icon/OpenSpace.png
 
 Package: iya.banana.openspace
+Architecture: iphoneos-arm64
+Version: 0.1.4
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 436
+Depends: firmware (>= 17.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: iya.banana.ios18sb
+Replaces: iya.banana.ios18sb
+Filename: debs/iphoneos-arm64/iya.banana.openspace_0.1.4_iphoneos-arm64_e8ac7806c2207091be4f371d6b014f0e47172db5cf2581be3af7ea2e1faab4ef.deb
+Size: 34948
+MD5sum: b83fb60737d98a207ff47e75e2d2adef
+SHA1: 429e115449cd197be1ef783b09230ce5cd7ba9c7
+SHA256: e8ac7806c2207091be4f371d6b014f0e47172db5cf2581be3af7ea2e1faab4ef
+SHA512: 01ec3fe468bc646ef788deb17683290aee6013d4e5f6776e2fb22c8cb0a24d44ac74d0375fad37e8ffc5a607a1e9b4e824115e64b2a874f760bc31168a7486da
+Description: 在 ios 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切換。Bring free Home Screen placement and native widget resizing to iOS 17 while preserving the system layout.
+Name: OpenSpace
+Author: Banana
+
+Package: iya.banana.openspace
 Architecture: iphoneos-arm64e
 Version: 0.1.3
 Section: Tweaks
@@ -112136,6 +112324,25 @@ SHA512: 8fb0a295454f9ac00578f0921b60bbf69bf71a3447477456fdc1cf27d755925b24bc95a0
 Description: 在 ios 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切换。Bring free Home Screen placement and native widget resizing to iOS 17 while preserving the system layout.
 Name: OpenSpace
 Author: banana
+
+Package: iya.banana.openspace
+Architecture: iphoneos-arm64e
+Version: 0.1.4
+Section: Tweaks
+Maintainer: Banana
+Installed-Size: 436
+Depends: firmware (>= 17.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: iya.banana.ios18sb
+Replaces: iya.banana.ios18sb
+Filename: debs/iphoneos-arm64e/iya.banana.openspace_0.1.4_iphoneos-arm64e_02db4c3c5634db494ea5c45abc22f8f59f5e0b91b7463b840b0cbe5aa3c9c118.deb
+Size: 34872
+MD5sum: ce018246df63d37c42435974c9224325
+SHA1: 98b6fc8d9c3070f6d4a5e031f458fa28169eeb3d
+SHA256: 02db4c3c5634db494ea5c45abc22f8f59f5e0b91b7463b840b0cbe5aa3c9c118
+SHA512: b26568f30f8fe170acfbedecd2f65673b6df035eac33605ed89c547b782fc8ae31f102f5c132e6e95af2b3211d8295fb30cb3378218382e19ad7503c305d50c0
+Description: 在 ios 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切換。Bring free Home Screen placement and native widget resizing to iOS 17 while preserving the system layout.
+Name: OpenSpace
+Author: Banana
 
 Package: iya.banana.pickerwheeldock
 Architecture: iphoneos-arm64
@@ -118291,6 +118498,22 @@ Sileodepiction: https://sini921.github.io/repo/sileodepiction/uncar/js.json
 Author: Elias Limneos <limneoselias@gmail.com>
 
 Package: uuhelper
+Architecture: iphoneos-arm
+Version: 1.1.1
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 392
+Filename: debs/iphoneos-arm/uuhelper_1.1.1_iphoneos-arm_a756be9e55bbb778abd2dcf420990071067ba60287aa1186290589721cee0a98.deb
+Size: 66704
+MD5sum: e75254efaa3a120f1f15f92aea215a98
+SHA1: d35d6d874a1c0039915a739eb589aab68b66f3f5
+SHA256: a756be9e55bbb778abd2dcf420990071067ba60287aa1186290589721cee0a98
+SHA512: 65a8edc08c94dcf8bc5a78ef4e00e523c17be2d85eee9d5c7aff59b436e83740be0bb7c39eaa0d076b85092ab73e1838baa8d6201e266fbbf7f0a067c3b6669f
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
+Name: uu 远控增强
+Author: junhong
+
+Package: uuhelper
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Section: Tweaks
@@ -118399,6 +118622,22 @@ Author: junhong
 icon: https://huayuarc.github.io/icon/uuhelper.jpg
 
 Package: uuhelper
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 392
+Filename: debs/iphoneos-arm64/uuhelper_1.1.1_iphoneos-arm64_39d8c9b34eed3c0ddfa3bcb304c39e367e1badb205b96dbab9e280de793afbcf.deb
+Size: 66764
+MD5sum: 1d67efb4c273e6e374d29581e87c5997
+SHA1: 3526d47041bfc1462cf4f99f68f028459291f48a
+SHA256: 39d8c9b34eed3c0ddfa3bcb304c39e367e1badb205b96dbab9e280de793afbcf
+SHA512: 607060c4cde99b8ff9638a1e8d9c6b53d064e145e55ade57e2abafd3c4059ff57e174da35eff6f44eb53b1d386d2f100865adeda6acac182c9498e2064a73d1b
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
+Name: uu 远控增强
+Author: junhong
+
+Package: uuhelper
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Section: Tweaks
@@ -118505,6 +118744,22 @@ Description: UU 远控显示器快捷切换、常用组合键、显示器视角�
 Name: uu 远控增强
 Author: junhong
 icon: https://huayuarc.github.io/icon/uuhelper.jpg
+
+Package: uuhelper
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 392
+Filename: debs/iphoneos-arm64e/uuhelper_1.1.1_iphoneos-arm64e_0c473d20dc3258acfec56b4dab84869394841a6834e7777103e2cc54e9a37d2a.deb
+Size: 66360
+MD5sum: f5de8c5a308f026fc1af34877b69e392
+SHA1: d08486c3a06821caf7abc03df1901c63c8e7f329
+SHA256: 0c473d20dc3258acfec56b4dab84869394841a6834e7777103e2cc54e9a37d2a
+SHA512: c5ad2f6ea1bb88bbb7bbfd1b4da474395144f9db9d699157dd639091b1740903258cac64bf5172ba6edea755bb10738a34598f616e55a8cd29e1d79946fdd8ab
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
+Name: uu 远控增强
+Author: junhong
 
 Package: wacljcr.batteryanalyzer
 Architecture: iphoneos-arm64
