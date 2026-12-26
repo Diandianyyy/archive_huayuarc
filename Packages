@@ -128,6 +128,25 @@ Author: DaFei
 icon: https://huayuarc.github.io/icon/ClaudeAuth.png
 
 Package: ai.akemi.appsyncunified
+Architecture: iphoneos-arm64
+Version: 116.0
+Section: Tweaks
+Maintainer: CyPwn
+Provides: appsync, net.angelxwind.appsyncunified
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Filename: debs/iphoneos-arm64/ai.akemi.appsyncunified_116.0_iphoneos-arm64_d4b63da87e457ad55183091b4cd404c03d49d442d1892cd99d655ae2d4a5ed69.deb
+Size: 34236
+MD5sum: 0c62d5c334603f5b3afaad002ed5677d
+SHA1: d7d67103d903d6db3f050af49bb4bf268df5ee35
+SHA256: d4b63da87e457ad55183091b4cd404c03d49d442d1892cd99d655ae2d4a5ed69
+SHA512: 719c3d858997e78931f4e2af8e55ef486b26f089c6fb78034f850a66864823f7c89604bd85ea0e3a317466739fdddaac5bf69923997c9adc49b17164499067a6
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Name: AppSync Unified
+Author: Karen/あけみ, Linus Yang
+
+Package: ai.akemi.appsyncunified
 Architecture: iphoneos-arm64e
 Version: 116.0
 Section: System
@@ -9510,6 +9529,23 @@ Name: floatingView
 Author: be-huge
 
 Package: com.be-huge.floating-view
+Architecture: iphoneos-arm64
+Version: 1.6.0-6.1
+Section: Tweaks
+Maintainer: be-huge
+Installed-Size: 3251
+Depends: dev.theos.orion (>= 1.0.0), mobilesubstrate, preferenceloader, firmware (>= 12.2)
+Filename: debs/iphoneos-arm64/com.be-huge.floating-view_1.6.0-6.1_iphoneos-arm64_76de49b979ccb2fe8458bb0e452ba5a0eb2a9e1132a69a58c4c5291414f4166c.deb
+Size: 652424
+MD5sum: acd3cedd8e4625a6b0a58d04a851fa69
+SHA1: df1c3e22c6fbcb1edbdbff8a090fba34a8149a8a
+SHA256: 76de49b979ccb2fe8458bb0e452ba5a0eb2a9e1132a69a58c4c5291414f4166c
+SHA512: e000f72b78f5c1145a7eff9556afac86f4c0042f849660b18a371cbbef390f1831a4c33e6e95b15cad8c1bb9b719c9b70895936381cc7b2599ff25cbb2a11252
+Description: 分屏，不必太复杂，一切从简即可。
+Name: floatingView
+Author: be-huge
+
+Package: com.be-huge.floating-view
 Architecture: iphoneos-arm64e
 Version: 1.6.0-6
 Section: Tweaks
@@ -11230,6 +11266,43 @@ Name: 乌贼本地离线授权
 Author: BVN
 icon: https://huayuarc.github.io/icon/wuzeililiang.jpg
 
+Package: com.bvn.cameradatestamp
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: BVN
+Installed-Size: 360
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.bvn.cameradatestamp__1.0.2_iphoneos-arm64_4250cb2279932b2035f9cde3ba5de01877abc4e7ad81b4fb9ba6363d196076e8.deb
+Size: 58632
+MD5sum: 8e3cfabb6e37ea5b9f6868c18292e920
+SHA1: 7d594539f5a9df12fdfd9179e0898c8473ae913c
+SHA256: 4250cb2279932b2035f9cde3ba5de01877abc4e7ad81b4fb9ba6363d196076e8
+SHA512: e27f13e952127736471a0af8c17984980de4392ae12118ff37804cde4cf16ae2aa8f7bfdcd18974e23557cdefe69c930893e645233e683ace3de04359fc3e1ab
+Description: 原始iPhone相机中的日期和时间标签可以直接拖动和自定义，在照片和视频上盖章，保留原始声音。优化图像处理。
+Name: CameraDateStamp
+Icon: https://bvnrepo.xyz/icon/tinhchinh.png
+Author: BVN
+
+Package: com.bvn.cameradatestamp
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: BVN
+Installed-Size: 360
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.bvn.cameradatestamp__1.0.2_iphoneos-arm64e_5d3364632f98d6c9f214b25ce3e1fdb2080c1f79c849ea1c1bd0c8b71b6d08f7.deb
+Size: 57616
+MD5sum: a3afd3a4ba4fadd5a7366dfe0cd14030
+SHA1: 52281d3306ab862ade4bf9c1e4694f14b950deb4
+SHA256: 5d3364632f98d6c9f214b25ce3e1fdb2080c1f79c849ea1c1bd0c8b71b6d08f7
+SHA512: 6d3a0ecd2b437755a03c2c8a61929b6dad40e25470020bf8d62a57494ab055d7517806b07c6075438949912082b7080881adf252ffb4ab5c23264c09caf4e24e
+Description: 原始iPhone相机中的日期和时间标签可以直接拖动和自定义，在照片和视频上盖章，保留原始声音。优化图像处理。
+Name: CameraDateStamp
+Icon: https://bvnrepo.xyz/icon/tinhchinh.png
+Author: BVN
+
 Package: com.bvn.carbridge13
 Architecture: iphoneos-arm64
 Version: 2.0.18k
@@ -11665,6 +11738,24 @@ Name: TrollOpen
 Icon: https://axs66.github.io/pro/icon/trollopen.png
 
 Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64
+Version: 2.0.2-2
+Section: Tweaks
+Maintainer: Charlie Leung
+Installed-Size: 2141
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.charlieleung.trollopenjb_2.0.2-2_iphoneos-arm64_d3a739cd6753b57c0b72792f2f3c90bd66a4b71330128b5d8d8bdd7b74ce956a.deb
+Size: 539632
+MD5sum: abc10a4aa5b221a4e1ee5314d843310a
+SHA1: 6412cdca8f64ee90670c10769f00bb14e51d66d7
+SHA256: d3a739cd6753b57c0b72792f2f3c90bd66a4b71330128b5d8d8bdd7b74ce956a
+SHA512: 99bfe5fe15cbc39ac70813e9226aee8b4b1c3b626d4973b3df720b36f47e2ab3855d04810a2234f8d27972f40e6fd0b6af9b563994979c8b9b4d22138639005c
+Description: TrollOpen 的越狱版本，支持 ios16 及以上。
+Name: TrollOpen 分屏
+Author: Charlie Leung
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+
+Package: com.charlieleung.trollopenjb
 Architecture: iphoneos-arm64e
 Version: 1.3.7
 Section: Tweaks
@@ -11699,6 +11790,24 @@ SHA512: bfcad3589f8dbe9bb2ec15b825d8fee283d87a7c5ff01f2824913102d7de3c0bf33a37c2
 Description: 内置离线版，在16系统隐根状态测试正常，其他系统自测。
 Name: TrollOpen
 Author: 一刀
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+
+Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64e
+Version: 2.0.2-2
+Section: Tweaks
+Maintainer: Charlie Leung
+Installed-Size: 2141
+Depends: ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.charlieleung.trollopenjb_2.0.2-2_iphoneos-arm64e_3d07349e8d0b430ab12bf6468e23570c7e07dbfb2f659c2c2ec23837d560e3c5.deb
+Size: 547728
+MD5sum: 0081023063c2258473b14b0d26456034
+SHA1: 979345a83e159bec53092f8271eb8b00cc6453cf
+SHA256: 3d07349e8d0b430ab12bf6468e23570c7e07dbfb2f659c2c2ec23837d560e3c5
+SHA512: 4d4fadbb1e394fc2962ea60e52b6d5a713b40fb4cb7a8f09784933a217f2153aab504facd13ffee780de16e8fcb8c8569846329b93eb212f7de9de9cc59ae2a2
+Description: TrollOpen 的越狱版本，支持 ios16 及以上。
+Name: TrollOpen 分屏
+Author: Charlie Leung
 Icon: https://axs66.github.io/pro/icon/trollopen.png
 
 Package: com.charlieleung.watchpairingcompat
@@ -22896,6 +23005,41 @@ Description: Jailbrea!分屏
 Name: App Lecard
 Author: Crassna
 icon: https://huayuarc.github.io/icon/appcardlite.jpg
+
+Package: com.crctdd.audioboost
+Architecture: iphoneos-arm64
+Version: 0.0.2
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.audioboost_0.0.2_iphoneos-arm64_8c601c9b2a974cbb0e152c7e9172a0ea59bb2e9d663d62d1e09b5a6a2f24b99a.deb
+Size: 236144
+MD5sum: 4db1e4a3deeac49852391c4df77ee166
+SHA1: b6319042950bee31d239436edaaedbaa009e9e60
+SHA256: 8c601c9b2a974cbb0e152c7e9172a0ea59bb2e9d663d62d1e09b5a6a2f24b99a
+SHA512: e92d88c2d7792a02764a3803cc03fb9e8c5afe33aa7c5139ceac1a2247c8effc575e078a9312b022e47d5adf5003154cfcd1014e5483c410fcdf4fb93b2c7206
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Name: AudioBoost
+Author: crctdd
+
+Package: com.crctdd.audioboost
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.audioboost_0.0.2_iphoneos-arm64e_45c7127c920b3199769c828f1c33c9b63851457b515e5b0d8d7940a59e073f0f.deb
+Size: 236316
+MD5sum: 46efa1868adf3eccef08daeda02d4c1c
+SHA1: 65cc7fe37d60eb0b3c56c030fd7b9034cba334b6
+SHA256: 45c7127c920b3199769c828f1c33c9b63851457b515e5b0d8d7940a59e073f0f
+SHA512: 55842bd67932e2fff03a047faf314ea4565ec8ee885c1c4badbc5736a11a58db60c73c16eb8ba63aed18dd1edba8447fa0b0e2e1207d139cbdd23913b5b30a53
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Tag: supports::roothide
+Name: AudioBoost
+Author: crctdd
 
 Package: com.crctdd.autocopyverify
 Architecture: iphoneos-arm64
@@ -45096,6 +45240,38 @@ Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organi
 
 Package: com.jiboteng.quick
 Architecture: iphoneos-arm64
+Version: 1.3.100
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 3688
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64/com.jiboteng.quick_1.3.100_iphoneos-arm64_849a6855d3b7f1fc90f9d1170bcdc98154715bf06864745809c5090ac37f54c8.deb
+Size: 905500
+MD5sum: d14b63c8e9dfb6b0bcbe5ceb78afbb99
+SHA1: 9d1bc7e885666c591c71d0a0678c08d3ed713148
+SHA256: 849a6855d3b7f1fc90f9d1170bcdc98154715bf06864745809c5090ac37f54c8
+SHA512: 29e251fbebf8173ff395284e5ccb898bc938295011481c263453400af9e9610d598e01cbe9806d7e647bdd2d18be2c9b5df349cc6cf33be503089fdab5001a36
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64
 Version: 1.3.70
 Section: Tweaks
 Maintainer: 季伯腾
@@ -45180,6 +45356,70 @@ Description: 此为赞助插件进群找群主获取激活码，不限赞助金�
  触感反馈（面板展开、选中、长按）可在设置里开关。
  行高、短柄长度都是滑动条，数值就是实际生效尺寸。
  面板可加两个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64
+Version: 1.3.98
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 3688
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64/com.jiboteng.quick_1.3.98_iphoneos-arm64_12af8f0ac10b16c811421ad59c5a6495dafcf418d0fd989e23d2bbab156006bf.deb
+Size: 902712
+MD5sum: f31620faa89e7aeb8aa7b2e3025f2a75
+SHA1: ed3363cc71b8779d6f35908163c3395b9e71043b
+SHA256: 12af8f0ac10b16c811421ad59c5a6495dafcf418d0fd989e23d2bbab156006bf
+SHA512: 65ed8c6db3453aedab5efc97f96a4f858109eea910c8ffa3ea0cf7fd1bb8441ac75dc87d8c400a31f5677cc1108ecbfc31bdc2e7db02648946eb46f112478399
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64e
+Version: 1.3.100
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 3688
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64e/com.jiboteng.quick_1.3.100_iphoneos-arm64e_26da4df9007022f6908350af18f1337e7d4c94f8c97f01316c7c1476c521b116.deb
+Size: 904208
+MD5sum: b0e6ae0788fc335906c57ca6dc51a320
+SHA1: c3adf79e6e17818e34ad1f2ce3b5bbc761f27815
+SHA256: 26da4df9007022f6908350af18f1337e7d4c94f8c97f01316c7c1476c521b116
+SHA512: 33132eea63bfa69bfa6d25db4f4ad7560959f5abad2f87a1c86773cd4bfebe0ef136da0e1780471fd5e2ca3e4f0bdd4d7ea031cce3d8932a599e3fbe56956cb7
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
  面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
  剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
  面板支持居中显示（横屏 / iPad 更合适）。
@@ -45273,6 +45513,38 @@ Description: 此为赞助插件进群找群主获取激活码，不限赞助金�
  触感反馈（面板展开、选中、长按）可在设置里开关。
  行高、短柄长度都是滑动条，数值就是实际生效尺寸。
  面板可加两个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Name: 季伯快捷
+Author: 季伯腾
+
+Package: com.jiboteng.quick
+Architecture: iphoneos-arm64e
+Version: 1.3.98
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 3688
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/iphoneos-arm64e/com.jiboteng.quick_1.3.98_iphoneos-arm64e_8ba991eafe702a58564bb4453cfb5b05f118476ae72679621667d114ab500588.deb
+Size: 901300
+MD5sum: eaaeb3d819b42cd8cc6a75180e882106
+SHA1: c16e806722ecd9838d0a7ada9efc6903ab74e9aa
+SHA256: 8ba991eafe702a58564bb4453cfb5b05f118476ae72679621667d114ab500588
+SHA512: 94723bbfd7a5c66b92429e20827320332c3ac2df4a8e13fbfae27595649c5146a0a03e941258b68eb6a54e51ddde6ed3a0acc7cffcfffa461663a432635fd580
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
  面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
  剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
  面板支持居中显示（横屏 / iPad 更合适）。
@@ -66593,6 +66865,27 @@ Icon: https://qq391160.github.io/repo/icons/thermal.png
 
 Package: com.qq391160.cpucore
 Architecture: iphoneos-arm64
+Version: 2.1.15
+Priority: optional
+Section: Tweaks
+Maintainer: 木子清风
+Installed-Size: 7756
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64/com.qq391160.cpucore_2.1.15_iphoneos-arm64_dc632265e880521f6eafeacc7ea319fc35c50b1e483289d1e9c0ac067ca9024c.deb
+Size: 1545076
+MD5sum: 655c2eccbda06c7f3f8e270f3ff01f4f
+SHA1: d7cc2ea8d42a9130af1cf772b351e8378f1927fb
+SHA256: dc632265e880521f6eafeacc7ea319fc35c50b1e483289d1e9c0ac067ca9024c
+SHA512: 7eabbe6ca55d1b82f94e3343a86857784c58012dc29afd6734f3436aa42d5a4a29575cb883754a4743461c02a6c69a46d6b5aec7545d8191fdff4e0c33edb1e8
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: 木子清风
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64
 Version: 2.1.2
 Priority: optional
 Section: Tweaks
@@ -67245,6 +67538,27 @@ MD5sum: 422b3111020ce9df24d013289c60f385
 SHA1: 98346dda754282067368c4211890b07e9a8c48f7
 SHA256: 3f71650ef543c9c3a174714595a76faf466cb235a59fcb9621284f15ee75a399
 SHA512: 6d6604d382ac50d2d629f52c9b21512bf2d071ccea643e935a583b79cb83dfb12dad99eeca40c27f9bb5261fe15d980f1b7441788a35df4e7fa8b4b80caf15ef
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: 木子清风
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64e
+Version: 2.1.15
+Priority: optional
+Section: Tweaks
+Maintainer: 木子清风
+Installed-Size: 8736
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64e/com.qq391160.cpucore_2.1.15_iphoneos-arm64e_9ea3cc15d58b983044c3fc969ea7ee952e6275d90c8aaf6477b1b1193ddfff2d.deb
+Size: 1801072
+MD5sum: 357f00abf4ba4f31b2dc4efe6635a3f1
+SHA1: 5321dc52659bc73da5450d256646dacfe65b5bd5
+SHA256: 9ea3cc15d58b983044c3fc969ea7ee952e6275d90c8aaf6477b1b1193ddfff2d
+SHA512: 34b1588f1b4d081291f5c8ec75f727d6940ad0e823e04ba5bb403831b910c099782b7eb2af00d369c8049fb2d1b3dce10a18c2455744cb4044d96a2288d53a29
 Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
 Name: CPU智能温控(iOS16/17)
 Author: 木子清风
@@ -69868,6 +70182,26 @@ Description: 富佬装穷专用插件，假装自己是没岛的穷逼15系统�
 Name: NoIsland
 Author: root
 Icon: https://huayuarc.github.io/icon/lingdd.jpg
+
+Package: com.roothide.patcher
+Architecture: iphoneos-arm64
+Version: 2.1.4-1+debug
+Section: Utilities
+Maintainer: roothide
+Installed-Size: 2456
+Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil(>= 0.2.2), uikittools(>= 2.1.6-4)
+Filename: debs/iphoneos-arm64/com.roothide.patcher_2.1.4-1+debug_iphoneos-arm64_b260a4cbce5348cb426e19f604bbdf36aca8c1d8d8abe3de58cf76d4b40b3839.deb
+Size: 894932
+MD5sum: 2907d320881e6705d519a27f649bdc07
+SHA1: b2b94f56080b7e0b8112b20ec33eedbbaf82fcb1
+SHA256: b260a4cbce5348cb426e19f604bbdf36aca8c1d8d8abe3de58cf76d4b40b3839
+SHA512: c9a0158a0c50673da1bdac9bf5ad6feedde6633f6c3ca98ee42cc67d889da6b97a7387ede3e1268ef96a558f6acff63c86e523a90656b5f2211835b11b837513
+Description: patch rootless package to roothide, not work for all packages.
+Name: RootHide Patcher
+Author: roothide
+Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
+Depiction: https://github.com/roothide/RootHidePatcher
+Support: https://github.com/roothide/RootHidePatcher
 
 Package: com.roothide.patcher
 Architecture: iphoneos-arm64e
@@ -96526,6 +96860,24 @@ Name: 键盘小猫
 
 Package: com.wkk.keyboardcatx
 Architecture: iphoneos-arm64
+Version: 1.0-5+size6persist1
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 1246
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.wkk.keyboardcatx_1.0-5+size6persist1_iphoneos-arm64_6035afe2291fa80c1ac6de942264e91a7bfc1f99f53410289d9476b14272b25f.deb
+Size: 185112
+MD5sum: 456b1e092c78f7e0549c1a44a21c5a70
+SHA1: cd99fbf29561a38c31dc1fa07595213f09dd82d7
+SHA256: 6035afe2291fa80c1ac6de942264e91a7bfc1f99f53410289d9476b14272b25f
+SHA512: aed2b931c7a8415f5f1a31de173e2a57b327da762d681694d1e0a6820f14375fa30233ce72c00411c9f0278dbe0cb2ae01067f557c95d0eccfd1b7db546c0d9a
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Name: 键盘小猫
+Author: wkk
+icon: https://huayuarc.github.io/icon/keyboardcatx.png
+
+Package: com.wkk.keyboardcatx
+Architecture: iphoneos-arm64
 Version: 1.0-5+size6persist1+h2l1
 Section: Tweaks
 Maintainer: wkk
@@ -102317,6 +102669,42 @@ Name: 弹幕助手
 Author: Junhong
 icon: https://huayuarc.github.io/icon/danmutool.jpg
 
+Package: dev.duoya.encorelite-zh
+Architecture: iphoneos-arm64
+Version: 0.2.3
+Section: Tweaks
+Maintainer: 多鸦
+Depends: ellekit
+Filename: debs/iphoneos-arm64/dev.duoya.encorelite-zh_0.2.3_iphoneos-arm64_d99786051f09a89acf30d47e06d7187f5f7d7a2e66a98c0ca95f4b48ad8c8a8a.deb
+Size: 17344
+MD5sum: 6759815369d42c9b0018dfd0526885b5
+SHA1: 60ad92ff98486cd3c6018b33176468f17e8999eb
+SHA256: d99786051f09a89acf30d47e06d7187f5f7d7a2e66a98c0ca95f4b48ad8c8a8a
+SHA512: ab7971856ff0f65b391f5a8fa56abbfc70eb4272f53b5564481b0cd84db0dc3eb08ae6f97ff7405d5d17cdd87742f45b270e8298cae9c584c6dfd68ef229468f
+Description: 适配 Encore Lite 0.4.9 的简体中文汉化补丁。
+ 适用于 Encore Lite 0.4.9，为其控制应用（主页、故障排查、存储的文件、实时日志与各类提示框）、
+ EncoreLaunch 启动提示和 App Store 提示提供简体中文文案。
+Name: Encore Lite 汉化补丁
+Author: 多鸦
+
+Package: dev.duoya.encorelite-zh
+Architecture: iphoneos-arm64e
+Version: 0.2.3
+Section: Tweaks
+Maintainer: 多鸦
+Depends: ellekit
+Filename: debs/iphoneos-arm64e/dev.duoya.encorelite-zh_0.2.3_iphoneos-arm64e_1033252afc065b81fdbc5b51c2a4de5e0964db3fefd99d4893ecdca8ceccc3e8.deb
+Size: 14072
+MD5sum: 0269cc66084cdd00dd464d2d216a150b
+SHA1: 8559b26a7ba56695047d952e73b6db53a9a61da3
+SHA256: 1033252afc065b81fdbc5b51c2a4de5e0964db3fefd99d4893ecdca8ceccc3e8
+SHA512: b0a82ccf20f084459b93eb00288bf2cbbae32a81921d21144878a6cd836ca6f0fb75110e9fa489124c68fb2951a46b4a4d2879e5774b5208fabeb7a416aee954
+Description: 适配 Encore Lite 0.4.9 的简体中文汉化补丁。
+ 适用于 Encore Lite 0.4.9，为其控制应用（主页、故障排查、存储的文件、实时日志与各类提示框）、
+ EncoreLaunch 启动提示和 App Store 提示提供简体中文文案。
+Name: Encore Lite 汉化补丁
+Author: 多鸦
+
 Package: dev.mineek.appstoretroller
 Architecture: iphoneos-arm64
 Version: 0.0.2-1+debug
@@ -102796,6 +103184,132 @@ Description: 设置分类收纳、首页与二级菜单布局、自定义名称�
 Name: 设置插件收纳
 icon: https://huayuarc.github.io/icon/settingsorganizer.png
 Author: MoWang
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.4.11
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15548
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm/dev.px86.encore-lite_0.4.11_iphoneos-arm_3066fff1eeb62154c14bc03adab27f784b1b41c47055961f06126b76b2c55863.deb
+Size: 2717040
+MD5sum: 7d89a0f81742b0a09523565d8a81fe79
+SHA1: 18ab505714dc502c7e31ef2cdd2a45812c4b5496
+SHA256: 3066fff1eeb62154c14bc03adab27f784b1b41c47055961f06126b76b2c55863
+SHA512: f8cbb83b6090d712e80ae4528b5a999bc12e0736625a9100e1541caaf257c11bc6e31152b11316b1423d2586d3fec8af77ccdf38d8a137723dbd6e0333856e0c
+Description: 在 iOS 16 上运行需要 iOS 17 或 18 的 App Store 应用。像往常一样从App Store获取应用程序。Encore Lite允许iOS 16安装它，然后在手机上调整它，以便它打开。每次之后，这需要一点时间。安装或更新，并在此之前打开应用程序。不是每个应用程序。Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.4.12
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15549
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm/dev.px86.encore-lite_0.4.12_iphoneos-arm_4430910766f5f0ebeaa3a9daa5f6123657f85aad0c74baa5c0557ee1e293cc3b.deb
+Size: 2716432
+MD5sum: 2ad9c74e5747de0fe2ae21d434c714e2
+SHA1: c86f8ac7fceb983d226f4a45f43c2b309e4d3392
+SHA256: 4430910766f5f0ebeaa3a9daa5f6123657f85aad0c74baa5c0557ee1e293cc3b
+SHA512: 97ad718ab901bd09a84ed52d592a4d76a16d405ff4b7d115c1e9ff21206895c331e04fa97628254e39920dece3e85ac16af65a4474a08d6439aa99f4df6733a9
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.4.11
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15564
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.4.11_iphoneos-arm64_6f842b30f1704a0678498f1219b9bb291382a7dc1d554d2fe9b210310aad8352.deb
+Size: 2720688
+MD5sum: e1ab5f539cf9dd7d2865b62d3b9bdef3
+SHA1: cd089e004543ec40c865f7881058a916e58e24cf
+SHA256: 6f842b30f1704a0678498f1219b9bb291382a7dc1d554d2fe9b210310aad8352
+SHA512: 271cdaae18cf57d14325768af2f0c7126ea0d9a4571fc9142a56e3db7e2b20e460348d6677998958807fcb93cc70025420b675fbeabd29a3baabc547db78f7fa
+Description: 在 iOS 16 上运行需要 iOS 17 或 18 的 App Store 应用。像往常一样从App Store获取应用程序。Encore Lite允许iOS 16安装它，然后在手机上调整它，以便它打开。每次之后，这需要一点时间。安装或更新，并在此之前打开应用程序。不是每个应用程序。Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.4.12
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15565
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.4.12_iphoneos-arm64_bbdf88549acd54d626ba7b7fdff04ed45457f45afa3b30c07d159ffd8f52d2bf.deb
+Size: 2720688
+MD5sum: 9b981f0063b1c3a09337f01bbddd49d2
+SHA1: a6c5fb2bfecd0236627b6efd3fcb6505deececb1
+SHA256: bbdf88549acd54d626ba7b7fdff04ed45457f45afa3b30c07d159ffd8f52d2bf
+SHA512: 011c0e39af6c819e637d1a318604cc3e3dee8964eeb879ced373c8bdd203eb83f773230c3d8df3b3ff6128ecd5c13d4812f58dc3820e4fd80accf4dfc0de779e
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.4.11
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15565
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.4.11_iphoneos-arm64e_d2a8f9f55209180e4a272c7854209a863b26e4061c72e768243d10786d85404d.deb
+Size: 2721056
+MD5sum: b8de17ce6cda13501718b4ddd8e5b071
+SHA1: 37db9831a0e737d017a6a9e2d7777172be618672
+SHA256: d2a8f9f55209180e4a272c7854209a863b26e4061c72e768243d10786d85404d
+SHA512: 6c497bd4f13ccb1ba9a215f310446361372471b5ba4b576de8081e4ae060e0171396cf056ffb9cd8f445b6a40507f6a87047abf17cddbefd82b46a7a1c57d70e
+Description: 在 iOS 16 上运行需要 iOS 17 或 18 的 App Store 应用。像往常一样从App Store获取应用程序。Encore Lite允许iOS 16安装它，然后在手机上调整它，以便它打开。每次之后，这需要一点时间。安装或更新，并在此之前打开应用程序。不是每个应用程序。Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.4.12
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15565
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.4.12_iphoneos-arm64e_cbd0160d3b4477309c40da6bbe29611713a3609a0bb7c158947409a8e5081ff0.deb
+Size: 2721396
+MD5sum: 2bf5df4fb2f2c210a2c51fc0bdfa95c9
+SHA1: 80fbeb2d5c5acc943d4a94a2d58ece897bfdeff1
+SHA256: cbd0160d3b4477309c40da6bbe29611713a3609a0bb7c158947409a8e5081ff0
+SHA512: a6792ddbf2c25fff0783b6f7e7f2bde201f71eb9dde494848d6cb8098f4a670579a3eff925bf517e847941e378e5072cdbf02bfaaaddf0ce9586546e14797767
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
 
 Package: dylv.deepliquid
 Architecture: iphoneos-arm64
@@ -103493,6 +104007,24 @@ Author: junhong
 icon: https://huayuarc.github.io/icon/fanqiefn.jpg
 
 Package: fanqiefn
+Architecture: iphoneos-arm64
+Version: 3.6.0
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 4888
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/fanqiefn_3.6.0_iphoneos-arm64_865903bbfebcca483fe2518b598a879237bf9cc16ef786d9f37b142e65ec2fc2.deb
+Size: 2130292
+MD5sum: a9e366abb88a50b1c37d0a7cd0de4f43
+SHA1: e8c2db5754a872adcd795b670841aee43f1b8082
+SHA256: 865903bbfebcca483fe2518b598a879237bf9cc16ef786d9f37b142e65ec2fc2
+SHA512: 370953a579f24c44e3a4d6aa7f8fe3e488faeb68e48869fea6b331ac2ce78d5895813cc9acee67ae71084703b24c9839594fdbc0a76fa40522016f02fc6741b1
+Homepage: https://fanqie.weiaifadian.com
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Name: 番茄净化
+Author: junhong
+
+Package: fanqiefn
 Architecture: iphoneos-arm64e
 Version: 3.0.1
 Section: Tweaks
@@ -103681,6 +104213,27 @@ Description: 净化阅读、听书及页面推广内容；支持章末入口管�
 Name: 番茄净化
 Author: junhong
 icon: https://huayuarc.github.io/icon/fanqiefn.jpg
+
+Package: fanqiefn
+Architecture: iphoneos-arm64e
+Version: 3.6.0
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 4872
+Provides: fanqiefn
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: fanqiefn
+Replaces: fanqiefn
+Filename: debs/iphoneos-arm64e/fanqiefn_3.6.0_iphoneos-arm64e_4df049a8467bdaddb7676de375f33acdd5439c91aff8a10cf05db009a4056b1b.deb
+Size: 2120252
+MD5sum: fbe1d4670dd30b082f94ca04c48e1caf
+SHA1: c5062f9032afe584547c5a5879efeab6508c8192
+SHA256: 4df049a8467bdaddb7676de375f33acdd5439c91aff8a10cf05db009a4056b1b
+SHA512: 39097d9c8e02bbbcc4d32d4c000346ef0bc2e0468983314a023ab5799f6f90ca1abe2f42873fdc07b19c13988bd285e3a29d844ecb4a3b7fdb0ae8634c9b3137
+Homepage: https://fanqie.weiaifadian.com
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Name: 番茄净化
+Author: junhong
 
 Package: hongguofn
 Architecture: iphoneos-arm64
@@ -104059,6 +104612,22 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Name: 红果净化
 Author: Junhong
 icon: https://huayuarc.github.io/icon/hongguo.png
+
+Package: hongguofn
+Architecture: iphoneos-arm64
+Version: 2.3.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 14608
+Filename: debs/iphoneos-arm64/hongguofn_2.3.0_iphoneos-arm64_9bd2562bd48d02ec9a4e489a4e08ac5b886c656680070c8cff9180cc6cbda72e.deb
+Size: 7370312
+MD5sum: c6e3825bd65a25b0e40f9e3dcfd2fe00
+SHA1: 21cfac60bb83a8fc0bd35cc6f2fe67ab1fef919b
+SHA256: 9bd2562bd48d02ec9a4e489a4e08ac5b886c656680070c8cff9180cc6cbda72e
+SHA512: b392b126742473bd5e200b22eb8c93bc5d508abd0e4a8e84d71a05fdb3fd7f146a378f2e09538a1fe293006df1e9575836a273a0f50274682bbe01c923aa0ecd
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Name: 红果净化
+Author: Junhong
 
 Package: hongguofn
 Architecture: iphoneos-arm64e
@@ -104453,6 +105022,22 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Name: 红果净化
 Author: Junhong
 icon: https://huayuarc.github.io/icon/hongguo.png
+
+Package: hongguofn
+Architecture: iphoneos-arm64e
+Version: 2.3.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 14672
+Filename: debs/iphoneos-arm64e/hongguofn_2.3.0_iphoneos-arm64e_973de9f9a2c61972f71c6e2f389d7b49ac62bd475c6ec7481f6c01834c0f3c00.deb
+Size: 7409048
+MD5sum: b6ed96cb5972b0ff3c257449324f5d3c
+SHA1: ea2bdc6c855f6eb14db5dfaab07053620ec7c605
+SHA256: 973de9f9a2c61972f71c6e2f389d7b49ac62bd475c6ec7481f6c01834c0f3c00
+SHA512: 4ca9bdba1f1f0dfa905877602b0d9c0a7568df4b8a1f42fadd6b40c75efd9db6a7c569693751d3b51e826b4c3ddd41909b3698f79fa2af691250cd06976bf7d0
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Name: 红果净化
+Author: Junhong
 
 Package: hypicfix
 Architecture: iphoneos-arm64
@@ -116427,6 +117012,40 @@ Description: Optional process and tweak configuration for libhooker on RootHide 
 Name: libhooker Configurator
 Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 
+Package: org.coolstar.sileo
+Architecture: iphoneos-arm64
+Version: 2.5.1
+Section: Tweaks
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/iphoneos-arm64/org.coolstar.sileo_2.5.1_iphoneos-arm64_98878d4b2463d5da2a6dae55c5e29943777ee3b83a8f15858afca1526ea845d6.deb
+Size: 2562492
+MD5sum: e561a285fec33e309f1c27e1c0db381f
+SHA1: 95be38116463b4acba9dc452ef70b8f213ca8a05
+SHA256: 98878d4b2463d5da2a6dae55c5e29943777ee3b83a8f15858afca1526ea845d6
+SHA512: 98826d4c90f642324e748c29ed4eee8fdbcbd06f940e838c60c3dfe4b6d13d339e4fb84bdb6fc76a8c4610c3c97d9bbef58bf1bf501a133e565330f76472c7bb
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Name: Sileo
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+
+Package: org.coolstar.sileo
+Architecture: iphoneos-arm64e
+Version: 2.5.1
+Section: Tweaks
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/iphoneos-arm64e/org.coolstar.sileo_2.5.1_iphoneos-arm64e_8c5b7b0173c6c34c9358139f5e28fef72dd8a599da70605d76e16fc4fc4eb8b6.deb
+Size: 2600808
+MD5sum: 55273f0feb253b552d57daf38cc3eb69
+SHA1: 7231382c1dd5ed0876289b43cb4ad54b3942a461
+SHA256: 8c5b7b0173c6c34c9358139f5e28fef72dd8a599da70605d76e16fc4fc4eb8b6
+SHA512: e882657e732e57d724514493cb0cb820a22205cea0673d1ba424355562df50aca0866f224ff6547b4669e0ff0fa1172bacfb45c91010211db39b2903bc15994d
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Name: Sileo
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+
 Package: org.mlgm.sileo
 Architecture: iphoneos-arm64e
 Version: 2.5.1-18
@@ -123099,6 +123718,47 @@ Name: 小红薯
 Author: 𝙓
 icon: https://huayuarc.github.io/icon/xhs.jpg
 
+Package: xyz.cypwn.5rowpro
+Architecture: iphoneos-arm64
+Version: 1.20.0k
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.pitroytech.5rowpro
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.pitroytech.5row, com.pitroy.fifthrow, com.pitroytech.5rowpro
+Replaces: com.pitroytech.5row, com.pitroy.fifthrow, com.pitroytech.5rowpro
+Filename: debs/iphoneos-arm64/xyz.cypwn.5rowpro_1.20.0k_iphoneos-arm64_b0928f31a8c10160198b5ef051f6e59de47330dd18e9df3eedeee7708f2e2e25.deb
+Size: 105672
+MD5sum: a99a9260069b65601136318cf5ea3aa7
+SHA1: a3299ded2c63d4d624b6b83cfb865bf4a847aadf
+SHA256: b0928f31a8c10160198b5ef051f6e59de47330dd18e9df3eedeee7708f2e2e25
+SHA512: ae4d8c6adb0d7891df9408c0b9629c86aa8a032cdddc127c987e9e95796ec5794be6f72e31210e8893b8484ff9ef570daec5212beed2ba04fb1501c4505d1974
+Description: 解锁iPhone的数字行，以及更多...Unlock the number row for iPhone, and more…
+Icon: https://repo.cypwn.xyz/packages/5RowPro-Rootless/icon.png
+Name: 5Row Pro
+Author: PitroyTech
+
+Package: xyz.cypwn.5rowpro
+Architecture: iphoneos-arm64e
+Version: 1.20.0k
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.pitroytech.5rowpro
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.pitroytech.5row, com.pitroy.fifthrow, com.pitroytech.5rowpro
+Replaces: com.pitroytech.5row, com.pitroy.fifthrow, com.pitroytech.5rowpro
+Filename: debs/iphoneos-arm64e/xyz.cypwn.5rowpro_1.20.0k_iphoneos-arm64e_dee7ae064406a0b62037533335dfe91312f540f537b88c516dae99fe8bd66ed6.deb
+Size: 105768
+MD5sum: 112de1167b97893812023bb5201c95e6
+SHA1: 8828dc836680cd16ba5af5a64e34cd61be10f3ff
+SHA256: dee7ae064406a0b62037533335dfe91312f540f537b88c516dae99fe8bd66ed6
+SHA512: 9eccbe60ac4d683bb9ecc44732e768f23d7bfc6724f1ce45d605421b7a7d8b23b31c8d7d9330b28bc53ceb6b385112621016181d47190a038b4a8187d2df862c
+Description: 解锁iPhone的数字行，以及更多...Unlock the number row for iPhone, and more…
+Icon: https://repo.cypwn.xyz/packages/5RowPro-Rootless/icon.png
+Name: 5Row Pro
+Author: PitroyTech
+
 Package: xyz.cypwn.aerial
 Architecture: iphoneos-arm64e
 Version: 5.1k
@@ -124143,6 +124803,90 @@ Icon: https://repo.cypwn.xyz/packages/CarCast-Rootless/icon.png
 Name: CarCast
 Author: Dcsyhi
 
+Package: xyz.cypwn.cartereq
+Architecture: iphoneos-arm64
+Version: 1.11.4+zh1
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.carterware.cartereq.legacy, com.carterware.cartereq
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.carterware.cartereq.legacy, com.carterware.cartereq
+Replaces: com.carterware.cartereq.legacy, com.carterware.cartereq
+Filename: debs/iphoneos-arm64/xyz.cypwn.cartereq_1.11.4+zh1_iphoneos-arm64_97ceef46a29c5633428b88e60c8c953cc53f599d4de6d1d571403aec6ed1b09d.deb
+Size: 927292
+MD5sum: 4b9db95a0218d41107e139e746efb0a4
+SHA1: fa4d5e569f5071385abb3e1f834f388c792cf783
+SHA256: 97ceef46a29c5633428b88e60c8c953cc53f599d4de6d1d571403aec6ed1b09d
+SHA512: 36c55126d038df25256d60b88f6be74468591644082b5dad452b8e3705843d467a736fcaebab54b8c7f11d8eaaeaaf9306ff056ff2ed7b8748b3c1a7438a9001
+Description: 用于多巴胺的全系统10波段均衡器。带前置放大器的图形均衡器，12个内置预设加上您自己保存的预设，每个输出的自动预设（CarPlay、每个蓝牙设备、扬声器）、应用程序音量（每个应用程序的电平、静音和独奏）、快捷操作、压缩器、耳机交叉馈送和透明限制器。在主屏幕和锁定屏幕上（如果您愿意，也可以在应用程序中）上选择浮动均衡器芯片，带有音量滑块和操作按钮开/关（iPhone 15 Pro）。发现问题了吗？设置→CarterEQ→报告错误直接发送给开发人员。System-wide 10-band equalizer for Dopamine. Graphic EQ with preamp, 12 built-in presets plus your own saved presets, automatic presets per output (CarPlay, each Bluetooth device, speaker), App Volumes (a level, mute and Solo for every app), Shortcuts actions, compressor, headphone crossfeed and a transparent limiter. Optional floating EQ chip on the Home and Lock Screens (or in apps too, if you want) with a volume slider, and Action button on/off (iPhone 15 Pro). Found a problem? Settings → CarterEQ → Report a Bug sends it straight to the developer.
+Icon: https://repo.cypwn.xyz/packages/CarterEQ-Rootless/icon.png
+Name: CarterEQ
+Author: CarterWare
+Image: https://tweaks.carterware.net/icons/cartereq.png?v=20260910c
+
+Package: xyz.cypwn.cartereq
+Architecture: iphoneos-arm64e
+Version: 1.11.4+zh1
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.carterware.cartereq.legacy, com.carterware.cartereq
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.carterware.cartereq.legacy, com.carterware.cartereq
+Replaces: com.carterware.cartereq.legacy, com.carterware.cartereq
+Filename: debs/iphoneos-arm64e/xyz.cypwn.cartereq_1.11.4+zh1_iphoneos-arm64e_c99e463192b2d31f4eb2aef7b6356db977e2b5588f9bc12b10fd56bc7f95ba00.deb
+Size: 910076
+MD5sum: 7b22bca2f7dd7c9bc27dacd6036700ff
+SHA1: 4fab780473ab36db041651fcf007216d69545fe4
+SHA256: c99e463192b2d31f4eb2aef7b6356db977e2b5588f9bc12b10fd56bc7f95ba00
+SHA512: c98943f1c081becd78e1a2170c0b26a920a5d45a0efe2373f2eb77f77bfb555c2d6ee48e60b0786b46edc0d4529ffe87fedc44f12fcd9b4cc2fcc4c4926d51a0
+Description: 用于多巴胺的全系统10波段均衡器。带前置放大器的图形均衡器，12个内置预设加上您自己保存的预设，每个输出的自动预设（CarPlay、每个蓝牙设备、扬声器）、应用程序音量（每个应用程序的电平、静音和独奏）、快捷操作、压缩器、耳机交叉馈送和透明限制器。在主屏幕和锁定屏幕上（如果您愿意，也可以在应用程序中）上选择浮动均衡器芯片，带有音量滑块和操作按钮开/关（iPhone 15 Pro）。发现问题了吗？设置→CarterEQ→报告错误直接发送给开发人员。System-wide 10-band equalizer for Dopamine. Graphic EQ with preamp, 12 built-in presets plus your own saved presets, automatic presets per output (CarPlay, each Bluetooth device, speaker), App Volumes (a level, mute and Solo for every app), Shortcuts actions, compressor, headphone crossfeed and a transparent limiter. Optional floating EQ chip on the Home and Lock Screens (or in apps too, if you want) with a volume slider, and Action button on/off (iPhone 15 Pro). Found a problem? Settings → CarterEQ → Report a Bug sends it straight to the developer.
+Icon: https://repo.cypwn.xyz/packages/CarterEQ-Rootless/icon.png
+Name: CarterEQ
+Author: CarterWare
+Image: https://tweaks.carterware.net/icons/cartereq.png?v=20260910c
+
+Package: xyz.cypwn.drift
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.antonym.drift
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.antonym.drift
+Replaces: com.antonym.drift
+Filename: debs/iphoneos-arm64/xyz.cypwn.drift_1.2.0_iphoneos-arm64_9f4d242c1ddc9c07649a7cb4d93e620d03beb17ff3ef51143dc8d9d95bd1fd9d.deb
+Size: 39188
+MD5sum: e662a09fb0abac60c808f4720a4229c6
+SHA1: ade94b3ab61fc5ed933adb09e9192bac45d34704
+SHA256: 9f4d242c1ddc9c07649a7cb4d93e620d03beb17ff3ef51143dc8d9d95bd1fd9d
+SHA512: 6232a7ce6ebf642d98c966e11b2811a01fb0dc1dfd0d6a1da5af295b3f2bf525934c2add8a6f66dc4dd2a3c45d2af335cd0c7c7c6337028242a96d0aa9aa3eef
+Description: 一个可以容纳您喜欢的应用程序的dock：向左和向右滑动以查看所有应用程序。A dock that holds as many apps as you like: swipe it left and right to see them all.
+Icon: https://repo.cypwn.xyz/packages/Drift-Rootless/icon.png
+Author: Antony .M
+Name: Drift
+
+Package: xyz.cypwn.drift
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.antonym.drift
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.antonym.drift
+Replaces: com.antonym.drift
+Filename: debs/iphoneos-arm64e/xyz.cypwn.drift_1.2.0_iphoneos-arm64e_f87e9271a0737b1d687419f3eecf81fa24fb8ee2680a76fa883dd3b8ef79b6a8.deb
+Size: 38292
+MD5sum: af877f30a638735fd100ad1c4ea23770
+SHA1: 31a254262c2508f4e845e5bcfb7b437c4ae1030c
+SHA256: f87e9271a0737b1d687419f3eecf81fa24fb8ee2680a76fa883dd3b8ef79b6a8
+SHA512: dd6c0743e34dad43771f91ce6c9a42fa7a62a19580d0efe4a1451508282f037dca6fb76f287bfacad453fef44896c6fe1de93c1ab9c191ae5f9b8223bda5f758
+Description: 一个可以容纳您喜欢的应用程序的dock：向左和向右滑动以查看所有应用程序。A dock that holds as many apps as you like: swipe it left and right to see them all.
+Icon: https://repo.cypwn.xyz/packages/Drift-Rootless/icon.png
+Author: Antony .M
+Name: Drift
+
 Package: xyz.cypwn.duodash
 Architecture: iphoneos-arm64
 Version: 1.1.7.2k
@@ -124462,6 +125206,23 @@ Version: 1.1.4k
 Section: Tweaks
 Maintainer: CyPwn
 Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
+Filename: debs/iphoneos-arm64/xyz.cypwn.killbackground13_1.1.4k_iphoneos-arm64_464a656237163686a642b5537f7da1fb2ea258ccf6b684321630ae9184024804.deb
+Size: 293124
+MD5sum: 97ecb1388309e82388d760a7bfd98a9a
+SHA1: 835802afaf460ac000c89e0555e40d9288961e84
+SHA256: 464a656237163686a642b5537f7da1fb2ea258ccf6b684321630ae9184024804
+SHA512: 24305f1295e182f12d97c7ff6b0ee652490509fd7917b253faba43ef40a246911f300813abf78a82f99dfa9f23c795bf4afb9aafca29369b0dfbc80c5f209474
+Description: 用iOS 13到26的风格杀死后台应用程序！Kill background apps with style for iOS 13 to 26! Cracked by Nya
+Icon: https://repo.cypwn.xyz/packages/KillBackground13-Rootless/icon.png
+Author: ichitaso
+Name: KillBackground13
+
+Package: xyz.cypwn.killbackground13
+Architecture: iphoneos-arm64
+Version: 1.1.4k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
 Filename: debs/iphoneos-arm64/xyz.cypwn.killbackground13_1.1.4k_iphoneos-arm64_74a89acad98ee01fce97917aeaa68c67d0cffe832e9791418b2f10c6b6b31a18.deb
 Size: 293216
 MD5sum: ac4c2227a0a0b09409d0341304030d57
@@ -124490,6 +125251,24 @@ Description: Kill background apps with style for iOS 13 to 26! Cracked by Nya �
 Author: ichitaso
 Name: KillBackground13
 icon: https://huayuarc.github.io/icon/KillBackground.png
+
+Package: xyz.cypwn.killbackground13
+Architecture: iphoneos-arm64e
+Version: 1.1.4k
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
+Filename: debs/iphoneos-arm64e/xyz.cypwn.killbackground13_1.1.4k_iphoneos-arm64e_743a80626711b2bc66112e545b8868c3f2848c6676ed0c6e7a61301c041538d1.deb
+Size: 293672
+MD5sum: 40cd2042c4bcf1cdccd15cd5061fd32d
+SHA1: 36bcc11da3118087c3526de542f0b271d2c9ed26
+SHA256: 743a80626711b2bc66112e545b8868c3f2848c6676ed0c6e7a61301c041538d1
+SHA512: f1cdca02358a8b6248dc4c08880e76d1934f10a36bb0b9785995121b989e620d14accf118d8a39ff50e47304f07c2860457168d322730e66fc4e242fad5933a9
+Description: 用iOS 13到26的风格杀死后台应用程序！Kill background apps with style for iOS 13 to 26! Cracked by Nya
+Icon: https://repo.cypwn.xyz/packages/KillBackground13-Rootless/icon.png
+Author: ichitaso
+Name: KillBackground13
 
 Package: xyz.cypwn.killyourapps
 Architecture: iphoneos-arm64
@@ -124978,6 +125757,47 @@ Description: 通过可定制的查看、导航、布局和相册工具增强 App
 Name: PhotosCore
 Author: zjer
 icon: https://huayuarc.github.io/icon/photoscore.png
+
+Package: xyz.cypwn.playnomore
+Architecture: iphoneos-arm64
+Version: 1.12.5k
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Replaces: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Filename: debs/iphoneos-arm64/xyz.cypwn.playnomore_1.12.5k_iphoneos-arm64_b7d7d012c54e9c2504bb64386016800afd38f34e0f78ffeac12bcac5a6dce688.deb
+Size: 425668
+MD5sum: ff4d2524cc935c6949fc30eb03ebdf8a
+SHA1: 30aa3149104724384004c40dc226b22e40289fbd
+SHA256: b7d7d012c54e9c2504bb64386016800afd38f34e0f78ffeac12bcac5a6dce688
+SHA512: 4c5c318dad65c7f944ab7cb43dfd8db99f22855f84d871678f833e4a4ef18d2f8cc24bc1b66a874fe5305fcbe8f19dcf1872d282e225b023634ad249e7efb499
+Description: 观看视频而不分心——自动隐藏用户界面（保留进度条）、智能1080p视频保护程序、减少和隐藏广告、平静启动、播放后停止和Facebook、YouTube、TikTok、Instagram和X的智能文本选择。Watch videos without distractions — Auto-Hide UI (preserving progress bar), Smart 1080p Video Saver, Reduce & Hide Ads, Calm Start, Stop-After-Play & Smart Text Selection for Facebook, YouTube, TikTok, Instagram & X.
+Icon: https://repo.cypwn.xyz/packages/PlayNoMore-Rootless/icon.png
+Name: PlayNoMore
+Author: PitroyTech
+
+Package: xyz.cypwn.playnomore
+Architecture: iphoneos-arm64e
+Version: 1.12.5k
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Replaces: com.pitroytech.fbflow, com.pitroytech.tiktokcalm, com.pitroytech.playnomore
+Filename: debs/iphoneos-arm64e/xyz.cypwn.playnomore_1.12.5k_iphoneos-arm64e_7f6a91e016e7210217256be30ad7701580fb466a2be82cbebec2f8a1acfd4d6f.deb
+Size: 424400
+MD5sum: 875e7458131a8d48e6ce2da867d6eea8
+SHA1: 927146d6d47ac3ce18471d0adb30b105274f6edd
+SHA256: 7f6a91e016e7210217256be30ad7701580fb466a2be82cbebec2f8a1acfd4d6f
+SHA512: 8db6e0e54dd99830d80650e9f9a0763e2de780eb6cdafe2d431af9967b90a4cc7d53cef9115617544b868f4c8f4328a581b3ed00cdf27f530f0c4c766e895bcf
+Description: 观看视频而不分心——自动隐藏用户界面（保留进度条）、智能1080p视频保护程序、减少和隐藏广告、平静启动、播放后停止和Facebook、YouTube、TikTok、Instagram和X的智能文本选择。Watch videos without distractions — Auto-Hide UI (preserving progress bar), Smart 1080p Video Saver, Reduce & Hide Ads, Calm Start, Stop-After-Play & Smart Text Selection for Facebook, YouTube, TikTok, Instagram & X.
+Icon: https://repo.cypwn.xyz/packages/PlayNoMore-Rootless/icon.png
+Name: PlayNoMore
+Author: PitroyTech
 
 Package: xyz.cypwn.python314
 Architecture: iphoneos-arm64
