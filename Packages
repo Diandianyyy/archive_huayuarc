@@ -11832,6 +11832,24 @@ Name: TrollOpen 分屏
 Author: Charlie Leung
 Icon: https://axs66.github.io/pro/icon/trollopen.png
 
+Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64e
+Version: 2.0.2-2
+Section: Tweaks
+Maintainer: 小菜 <xiaocai@local>
+Installed-Size: 2141
+Depends: ellekit, preferenceloader
+Filename: debs/iphoneos-arm64e/com.charlieleung.trollopenjb_2.0.2-2_iphoneos-arm64e_e4ba85774abcf983924271361f095282bd2ad55e51296fdab3534a1169e00dcf.deb
+Size: 548148
+MD5sum: a91b0688fe78af44f175870d6a9f6f68
+SHA1: c722e661616358337f9022520963657b4078efe0
+SHA256: e4ba85774abcf983924271361f095282bd2ad55e51296fdab3534a1169e00dcf
+SHA512: a8016a11d4a5f8ad0f3f9b91b84bd7d73824a8c4e4022d329cdd92050b94bc57c91ceb1a2df23f572d34c14ffe337e1c7b58ffdd3305a30ed5ce228e844eb817
+Description: TrollOpen 的越狱版本，支持 ios16 及以上。
+Name: TrollOpen 分屏
+Author: 小菜
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+
 Package: com.charlieleung.watchpairingcompat
 Architecture: iphoneos-arm64
 Version: 0.1.0
