@@ -47603,6 +47603,22 @@ Description: 轻量级应用锁插件！
 Name: AppLock
 
 Package: com.jumping.applock
+Architecture: iphoneos-arm64
+Version: 1.0.28
+Section: Tweaks
+Maintainer: Jumping <jumping@local>
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jumping.applock_1.0.28_iphoneos-arm64_dc234c89c85f775fe1a14c8cb9fcb47042d98662803a1ffb2696b4b4deaf3bac.deb
+Size: 40512
+MD5sum: 6f9d3487669c54d973a1d3f5f84fbc4b
+SHA1: d1bfa2d6e165f8525d0d841235b4c94bc3f2a330
+SHA256: dc234c89c85f775fe1a14c8cb9fcb47042d98662803a1ffb2696b4b4deaf3bac
+SHA512: c51c2e8936e73a1d6d3c8321ce24dc27273f0af6db2d570b893f8867b188e0dafd653ba318b3f4216e5d9f8bd007911f4fb33e54a39a9673780f4dd047956856
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Name: AppLock
+
+Package: com.jumping.applock
 Architecture: iphoneos-arm64e
 Version: 1.0.23
 Section: Tweaks
@@ -47615,6 +47631,23 @@ MD5sum: abf9ab8a3e87a06920f5d3eccea06458
 SHA1: 198518bcde9ff6df8623c9ae3f1da4ba24c04be1
 SHA256: 2e9bb4c4cfcc610051e4f316445619249d8763ac465da80498b09ca118b1ff49
 SHA512: d58f176bcdef5560a2ab54fbca4264a78d47d2760022a392de4ded2446caa5e87b30cefa6c31b604b806104be6d15d60dfc18dde485269bae98b6f2e216a2785
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Name: AppLock
+
+Package: com.jumping.applock
+Architecture: iphoneos-arm64e
+Version: 1.0.28
+Section: Tweaks
+Maintainer: Jumping <jumping@local>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jumping.applock_1.0.28_iphoneos-arm64e_9942dd0c066143e3b3577e5c613ac6d30d35141379a277efd31fddcaa23a9d9d.deb
+Size: 40300
+MD5sum: 02b94a7a69baf7433ede33821634c200
+SHA1: 580ab91ecf3ef093d07498a28a0ae884618114ff
+SHA256: 9942dd0c066143e3b3577e5c613ac6d30d35141379a277efd31fddcaa23a9d9d
+SHA512: be1790b1cb8330f5d1998b901b4e0ad71ee545a4fda8eaac0f6a2a51c414ad8bc9fdbec8c3b73de5342318ba883b01001f16f1cb3f6756dea56b931dafb1c568
 Description: 轻量级应用锁插件！
  打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
 Name: AppLock
@@ -64189,6 +64222,42 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/i
 Author: Ntonia
 
 Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64
+Version: 1.1.3
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1092
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc_1.1.3_iphoneos-arm64_8ce276c5241922ec89ec18c18cc74b1618e9524c666fb2e0aab86c71a0aa5461.deb
+Size: 244104
+MD5sum: e54b7487d894e4d06347378455f55d6d
+SHA1: 507c75cf634dc6d295ea15f34af7e1ad736478c3
+SHA256: 8ce276c5241922ec89ec18c18cc74b1618e9524c666fb2e0aab86c71a0aa5461
+SHA512: a269a41cec0cc7e948f3438d6adc0ea70a5e5430505789a138a18e85f1d271fc0f698af61b5d01b1c3a5125b3a961f52aa1d874b0374e09ce835875e607a01fd
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64
+Version: 1.1.4
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1124
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc_1.1.4_iphoneos-arm64_e26b21b003538da104cec0307ac3143db3534390c4a9862bae88efacdb89f788.deb
+Size: 256360
+MD5sum: dddfdf097300a9c6b7b17823fb56f4f6
+SHA1: 2187cb7772aa2695e87a442d1a6513ebecb9733f
+SHA256: e26b21b003538da104cec0307ac3143db3534390c4a9862bae88efacdb89f788
+SHA512: 467e1eca84b4d19b1375d4801b875337fd7785bf5d5f4f6f58fbd81c586c9f24c7c8f5c01ad5ef9c72cfa77a79b764e85973cc5c74e93050eb0e52c961940c38
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Utilities
@@ -64225,6 +64294,109 @@ Description: 启动方式：URL链接与控制中心模块，支持模块素材�
 Name: 滚动长截图
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1092
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc_1.1.3_iphoneos-arm64e_b39304eb14e52f5f32cae260a31d2e3234452d0821f67084dbdf7af245a3fa0e.deb
+Size: 244384
+MD5sum: c4b8bfa58f31331aaaad7c744b9a40e2
+SHA1: c777297c0cda5df988957ff83d27cea2506f086d
+SHA256: b39304eb14e52f5f32cae260a31d2e3234452d0821f67084dbdf7af245a3fa0e
+SHA512: 425c2dd7c5151ba094cc079b6c21dfb11292f421832ee1a2e11e9c0ee8c36c5fe1c93c924108c1193eda65f1b5d1a60811fd31624b48519d6df0385d48e9e290
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 1.1.4
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1124
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc_1.1.4_iphoneos-arm64e_e0eeb505c0c514cd9e0213917fe3bac93a5b1d0bf5579180135ca8d004551757.deb
+Size: 256432
+MD5sum: 2931599ba2b866202811976efb4cabfb
+SHA1: 460314c7b49b8e71412cbbc884270c1aa01f392d
+SHA256: e0eeb505c0c514cd9e0213917fe3bac93a5b1d0bf5579180135ca8d004551757
+SHA512: 425b7602045ab93765c26255096fcc9d71c51ef9ca9d618b635e8ff268686926bebcdb1ca5201c30b3cee6f608f93cff0d7d816c45533eedd1eff1c6c136d726
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc.mockups
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: 工具
+Maintainer: Ntonia
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc.mockups_1.0_iphoneos-arm64_211eaecaf70f46e10fdce2b51454ba128eec1e1e9e323db8cdc37e7c58cf803b.deb
+Size: 30381232
+MD5sum: 7ea2935043a09bbb7e2efcbdcd91a0a3
+SHA1: 54737d6c5041b48082aa31dc15166ab587f05164
+SHA256: 211eaecaf70f46e10fdce2b51454ba128eec1e1e9e323db8cdc37e7c58cf803b
+SHA512: 04d18f290520d59137e9f6fdc38241dfa4890683ad985643f6d3d166f5ee0b8517053184258cddf93565c139b3d0a06be8d6923801807368719b38a6567795ed
+Description: 滚动长截图 204 款真机套壳素材资源包（需配合「滚动长截图」插件使用）
+Name: 滚动长截图套壳素材包
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc.mockups
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: 工具
+Maintainer: Ntonia
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc.mockups_1.0_iphoneos-arm64e_aea96e0f0e2d568dfe6229a43ab5b2134ac7e1b314fcc96bcb11ac0c694764d3.deb
+Size: 30380876
+MD5sum: b5cda2f648550e36d3d30aadf9b52591
+SHA1: 02ff3db68454f3886ae096dabcd1a62caa2bc148
+SHA256: aea96e0f0e2d568dfe6229a43ab5b2134ac7e1b314fcc96bcb11ac0c694764d3
+SHA512: ae4feb0a0256a493b58987e311f8b1784a5821d3590000af4dcc8809d0538a816838c27c64da7f603d236ded2c1d720c896db7f6a1015a59c43896000cfdd866
+Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件 ）
+Name: 滚动长截图套壳素材
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+
+Package: com.ntonia.scrollshotccwechat
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: 工具
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotccwechat_1.0_iphoneos-arm64_c8a0908ac287f248b48651d85dfc4b33e5d17bb7155fe23d0e2e93f44fdaa4dc.deb
+Size: 89256
+MD5sum: 768efa7968d892476e9d57a8b7b946da
+SHA1: 096176c5be46902cd4bed5bc96183db6fe8c3512
+SHA256: c8a0908ac287f248b48651d85dfc4b33e5d17bb7155fe23d0e2e93f44fdaa4dc
+SHA512: a14c875ba809841706e0123a6c7392678c0fc20e9dcc718a8f19717ea5fc2a494bbed55878fc255d245b3b53b352bc1e59ecc74e24e2449c1e5105c85ed2da15
+Description: 滚动长截图微信版：注入微信，URL/音量键/手势触发，60fps预览监控，插件收纳兼容，真机套壳与风格模板。
+Name: 滚动长截图-微信版
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+
+Package: com.ntonia.scrollshotccwechat
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: 工具
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotccwechat_1.0_iphoneos-arm64e_2f80cf00dbb5391ce6c0b197474e3608b39287b6374abe478f6bbc991141426c.deb
+Size: 89296
+MD5sum: 87182a987aa83eccdc129068953a786a
+SHA1: 0bd61684ac0e13b00d638092226311bfee1a0ace
+SHA256: 2f80cf00dbb5391ce6c0b197474e3608b39287b6374abe478f6bbc991141426c
+SHA512: ac7d1dfe808ea0f3952faff31e28852d4a47c3c794b6b514bbc5ed7d72382db3b78a97b35a304aa6103cd9efe6df0db3f9dcf1027e1d0374e100803c72fa58ed
+Description: 滚动长截图微信版：注入微信，URL/音量键/手势触发，60fps预览监控，插件收纳兼容，真机套壳与风格模板。
+Name: 滚动长截图-微信版
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 
 Package: com.oakstheawesome.solo
 Architecture: iphoneos-arm64
@@ -83572,6 +83744,40 @@ Name: Stheno 分屏
 Author: Crassna
 icon: https://huayuarc.github.io/icon/Stheno.png
 
+Package: com.stobhk.keyboardprewarm
+Architecture: iphoneos-arm64
+Version: 1.0.15
+Section: Tweaks
+Maintainer: shm
+Installed-Size: 468
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.stobhk.keyboardprewarm_1.0.15_iphoneos-arm64_58af3253a44633e7b694e8d0387760e6999de0fbb959e37c8e37dd2118bfdbe5.deb
+Size: 39272
+MD5sum: 9d8d5705e263b4b0ce2906a2a7b71c4e
+SHA1: a34ff1d716ebec70e9d011bd161f6f20e0c78042
+SHA256: 58af3253a44633e7b694e8d0387760e6999de0fbb959e37c8e37dd2118bfdbe5
+SHA512: 8bbfb227f6891e37924b343c818de64dd0fdf5e0d3552bb701d162ddd8d2e9daa2197dca3fb08bf408de80be7dfd3ab4c70a963288c8fd89534c494bd36b7912
+Description: 注销/重启 SpringBoard 后自动预热所选第三方输入法（iOS 15+，rootless / roothide 双包）
+Name: KeyboardPrewarm
+Author: shm
+
+Package: com.stobhk.keyboardprewarm
+Architecture: iphoneos-arm64e
+Version: 1.0.15
+Section: Tweaks
+Maintainer: shm
+Installed-Size: 468
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.stobhk.keyboardprewarm_1.0.15_iphoneos-arm64e_42d4f6e4d8250895208ef505af4c98d81b62cd3952312d71913844a9981a9f4d.deb
+Size: 39220
+MD5sum: 9a5d2b744bca2b43b0ae2717ce5b1b96
+SHA1: f88e45a87ba6822550fff115bb28077ada599513
+SHA256: 42d4f6e4d8250895208ef505af4c98d81b62cd3952312d71913844a9981a9f4d
+SHA512: 870dec23e40b540034576dd3988878bac07dc6862cc88551d9d57c1725073396caa141a83e1e6e1c96eee7bfec3a6379bdda0461fad33556f1f866eae8ce4bae
+Description: 注销/重启 SpringBoard 后自动预热所选第三方输入法（iOS 15+，rootless / roothide 双包）
+Name: KeyboardPrewarm
+Author: shm
+
 Package: com.subdiox.storeswitcher2
 Architecture: iphoneos-arm64
 Version: 1.0.1
@@ -95484,6 +95690,24 @@ Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
 Name: Auto VPN Control
 
 Package: com.user.autovpncontrol
+Architecture: iphoneos-arm64
+Version: 0.1.1
+Section: Tweaks
+Maintainer: Liv
+Installed-Size: 183
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.user.autovpncontrol_0.1.1_iphoneos-arm64_043ec0a36f164558d49ac959636d534830a3d1122f7b84a958bd5e7f9366c361.deb
+Size: 31308
+MD5sum: 9205f3b21f2cb6dee6c907322ccb1f93
+SHA1: 5dd33dde29ba683eedf778f6519e0cf33b44df5a
+SHA256: 043ec0a36f164558d49ac959636d534830a3d1122f7b84a958bd5e7f9366c361
+SHA512: f9886d6d313580b03d29dc13d28e75c7ec4a6345d0655df4619cdfc8b17b1b13f753b0bbebf78ce5685d1e9e460a84861c9823376d79989f3323e756f69d05ba
+Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
+Author: Liv
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Name: Auto VPN Control
+
+Package: com.user.autovpncontrol
 Architecture: iphoneos-arm64e
 Version: 0.0.1
 Section: Tweaks
@@ -95550,6 +95774,24 @@ MD5sum: 28a3efc55db024eb4fb4beda4f1061a0
 SHA1: 0570c685ca17d7ea86203d169093144b4fc27241
 SHA256: 5956a84c0abfa58ce505e8ac949adc002e8dbf4788196838475d9a30fd4d9c36
 SHA512: 6805253205eab52b5a6d95e0b5689f0ac815834b79d724fda0391b7d3d288632e5cfca5990c43be6de81b7293dd1f1f2a72c502297672943c7180f6a65cbedea
+Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
+Name: Auto VPN Control
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Author: Liv
+
+Package: com.user.autovpncontrol
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Section: Tweaks
+Maintainer: Liv
+Installed-Size: 193
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.user.autovpncontrol_0.1.1_iphoneos-arm64e_3e978c8b8adeca2182d3b62a2394a164b154a1b9eeef97c0c5667bff3bfb30a4.deb
+Size: 30936
+MD5sum: 77be0e6b925cbc6b1f0f70e6d002622d
+SHA1: ad55d576b2398b056db99cca0f476c1cf7d033b4
+SHA256: 3e978c8b8adeca2182d3b62a2394a164b154a1b9eeef97c0c5667bff3bfb30a4
+SHA512: 57ac4c30abae836d4bd1058a3d81863b1ec39a496ee34b9161e9ea82f7c84d88946f0356e7f67906283f691f8051c83f5a5a116e4c5ddba5bf1018afc51c0824
 Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
 Name: Auto VPN Control
 Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
@@ -101040,6 +101282,26 @@ Version: 1.0.3+fix1
 Section: Tweaks
 Maintainer: 赵伟建 <119295327@qq.com>
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64/com.zhaoweijian.camerafullscreen_1.0.3+fix1_iphoneos-arm64_35209301f1c32d67b99f5f80985aff9a5d63d9d7b618a9f53ee891fd33ed6f76.deb
+Size: 370668
+MD5sum: d11e98f5a14b85173e0b09a8142fdf9f
+SHA1: efc34ae3d0d360994e10972437e9a7d35441b306
+SHA256: 35209301f1c32d67b99f5f80985aff9a5d63d9d7b618a9f53ee891fd33ed6f76
+SHA512: f054bc77547d94c6587c9b75f5905b6fad97e4705aecf77f9b572c79448e830c12222bea41bc700c023ffaff12cb2b540bd1f6297d2b9de8c8a47d00bc0a81b8
+Homepage: https://github.com/zhaoweijian0403/zhaoweijian
+Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
+Name: 全屏相机优化
+Author: 赵伟建 <119295327@qq.com>
+Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
+Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/
+SileoDepiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/depiction.json
+
+Package: com.zhaoweijian.camerafullscreen
+Architecture: iphoneos-arm64
+Version: 1.0.3+fix1
+Section: Tweaks
+Maintainer: 赵伟建 <119295327@qq.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Filename: debs/iphoneos-arm64/com.zhaoweijian.camerafullscreen_1.0.3+fix1_iphoneos-arm64_6f4b4460e62a8306f7a463cb88e9fbc8126623a450394cb6d0df961d5cb11464.deb
 Size: 370756
 MD5sum: ac36e8dc4c5685fe911f419472d21779
@@ -101106,6 +101368,26 @@ MD5sum: b6cb01e7ee6b0e7a8d83240438176093
 SHA1: 481faa7db36f82013559029a8ed730e242eaf954
 SHA256: 4c981f1177517e1543c936ef4e72ec75e9c01171a2ea1f5b2a60cb59cdadff92
 SHA512: efb2295f637aa21ab8d0f54ba00fa17738bb979d3fb6dceae62d20bc62f7a4abdf3bc5b14079fd9ad0d528a121ec9699ee8abd306f0f6ddee6e8837a8a0ec6b2
+Homepage: https://github.com/zhaoweijian0403/zhaoweijian
+Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
+Name: 全屏相机优化
+Author: 赵伟建 <119295327@qq.com>
+Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
+Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/
+SileoDepiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/depiction.json
+
+Package: com.zhaoweijian.camerafullscreen
+Architecture: iphoneos-arm64e
+Version: 1.0.3+fix1
+Section: Tweaks
+Maintainer: 赵伟建 <119295327@qq.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64e/com.zhaoweijian.camerafullscreen_1.0.3+fix1_iphoneos-arm64e_58881d4742e8bcf70fc7a901c2cd527cf248793661268678bc0ad32f3413d880.deb
+Size: 363360
+MD5sum: 508e13a0db027b9ae57621930d0756c5
+SHA1: e23bfff7ef277f07b662604d45b7db9aa73ed52d
+SHA256: 58881d4742e8bcf70fc7a901c2cd527cf248793661268678bc0ad32f3413d880
+SHA512: 733addd5c05bbdc849c1c21b7768cd91d35603ded514ab2c1e94cdda4b76b90f66434bba975df11395334df2e24cfb0d86c8a498e931bb63bcac82bfe219f08f
 Homepage: https://github.com/zhaoweijian0403/zhaoweijian
 Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
 Name: 全屏相机优化
@@ -103489,6 +103771,27 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.4.14
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17185
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm/dev.px86.encore-lite_0.4.14_iphoneos-arm_97492a96d603913146f9c6c3219c9fb5c7c8052c1b5e3fa2cfd56af274cf2864.deb
+Size: 2878500
+MD5sum: ef02c11cb59793010297bd67ac193576
+SHA1: 56f327da769e51b0c407f696db5179904df871a0
+SHA256: 97492a96d603913146f9c6c3219c9fb5c7c8052c1b5e3fa2cfd56af274cf2864
+SHA512: 8bff9abe3418cecce908a6018adb2ac551cba32c49484bd3a79b7031ae3a19c3e1dc2aed909800c115b29b61eb3799197fb2dc87a32bd634a73c3d9122c75ef6
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64
 Version: 0.4.11
 Section: Tweaks
@@ -103552,6 +103855,27 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.4.14
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17185
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.4.14_iphoneos-arm64_3b08741918a9c1a350463ebd373e41cba2c170569f13345d90932fb1d5af7b9b.deb
+Size: 2882120
+MD5sum: 4e2ca598a912965dd7c0b5a92fe4a36f
+SHA1: 61a1195037d6c82cb40f32e7b498de5cbaf33e35
+SHA256: 3b08741918a9c1a350463ebd373e41cba2c170569f13345d90932fb1d5af7b9b
+SHA512: 963294fc9168e744200dd8cd3393f99d4d31de6ff42b68304bd7b7cef20a4eaca393d35735ded7e9556f70afdedc8473ea999bec57323833e237d672b230fcaa
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
 Version: 0.4.11
 Section: Tweaks
@@ -103606,6 +103930,27 @@ MD5sum: df20b50a49e35e2b1ad0a22f93af131d
 SHA1: 86a3d52ee7009865de26d263914253b784d0d28e
 SHA256: d41ee85c3f0337eef632f3a31617571434b2f638aea125786ef471d1dd8df65d
 SHA512: a586c61faf102833a3bff6e12063b204e6d79f32c7760352c548674a411c50037095490becaa6e9721ad81a24f044143a624cea358ac4261b6aff10184f6cb3c
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.4.14
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17185
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.4.14_iphoneos-arm64e_18fd97ebf3b893291b8c82f7ae848e51e3b3fb25e26b632730163f6bae9ace32.deb
+Size: 2882464
+MD5sum: 0a49e2276138e686bd47a38e9ddc87d2
+SHA1: fd17d46edb4b6f151a80b6e0a77812a00db4de63
+SHA256: 18fd97ebf3b893291b8c82f7ae848e51e3b3fb25e26b632730163f6bae9ace32
+SHA512: 5282d216ffc7545a327200d9e262ba6496f541f0bbbac1b79e5e021a75f2d2267201e53a9d1b46f45b6d398542252eef1cb4179006ebc056e720972fddd337a4
 Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
  Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
  then adapts it on the phone so it opens. This takes a moment after each
