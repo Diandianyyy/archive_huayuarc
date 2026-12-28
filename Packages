@@ -23064,6 +23064,40 @@ Name: AudioBoost
 Author: crctdd
 
 Package: com.crctdd.audioboost
+Architecture: iphoneos-arm64
+Version: 0.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.audioboost_0.0.3_iphoneos-arm64_5b0a49604d0123d8965b4e01674a7ca2e5eb785a725b127143b2850cab05520c.deb
+Size: 236824
+MD5sum: 2d2770c288a4f7dc2d9c938375e620a7
+SHA1: 64b1df983c9d53b00be78612fd33a2b4e024c7a6
+SHA256: 5b0a49604d0123d8965b4e01674a7ca2e5eb785a725b127143b2850cab05520c
+SHA512: 9707c467970d0a7d34c90637ec337afa03b9f63059083cb24ac1d3827101a9bfa81742037090dd0c503d8c113e0c6457d56234fc62b48f68378589a387814b8c
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Name: AudioBoost
+Author: crctdd
+
+Package: com.crctdd.audioboost
+Architecture: iphoneos-arm64
+Version: 0.0.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.audioboost_0.0.5_iphoneos-arm64_a49d05b75b2ff433fb2af47e77d5030283538610d7e31d9040cbffebf0be857e.deb
+Size: 241000
+MD5sum: e604d1af0632879b735a77cad7f65d95
+SHA1: e93bf6fe0a71e0344a4a01fac8bf49b63bb758c7
+SHA256: a49d05b75b2ff433fb2af47e77d5030283538610d7e31d9040cbffebf0be857e
+SHA512: 8935c289996fba167917c3b392f06f1b064153af4e2008e05ed7ae2eab0b643bce1818948cc4f8a2973d080fecffdec5222003319498610738b8298dab26946f
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Name: AudioBoost
+Author: crctdd
+
+Package: com.crctdd.audioboost
 Architecture: iphoneos-arm64e
 Version: 0.0.2
 Section: Tweaks
@@ -23076,6 +23110,42 @@ MD5sum: 46efa1868adf3eccef08daeda02d4c1c
 SHA1: 65cc7fe37d60eb0b3c56c030fd7b9034cba334b6
 SHA256: 45c7127c920b3199769c828f1c33c9b63851457b515e5b0d8d7940a59e073f0f
 SHA512: 55842bd67932e2fff03a047faf314ea4565ec8ee885c1c4badbc5736a11a58db60c73c16eb8ba63aed18dd1edba8447fa0b0e2e1207d139cbdd23913b5b30a53
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Tag: supports::roothide
+Name: AudioBoost
+Author: crctdd
+
+Package: com.crctdd.audioboost
+Architecture: iphoneos-arm64e
+Version: 0.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.audioboost_0.0.3_iphoneos-arm64e_84b32637ed9bfbd22331536358b9398f883f96d592124e33f7659aa7946aff51.deb
+Size: 236888
+MD5sum: 2abcde0a36faa8a66e1180059307e2ec
+SHA1: f63b100f4e5ae93cc938b819e63a4f98a557a2ee
+SHA256: 84b32637ed9bfbd22331536358b9398f883f96d592124e33f7659aa7946aff51
+SHA512: 9598a2b9c52492dd411baad54beeebca36bbfc181ba4bcaa1800b35c2769b5d31f6b45d2b46a6bca3a802d0c1ad28a55c01576c99c871385655b677c4acaf258
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Tag: supports::roothide
+Name: AudioBoost
+Author: crctdd
+
+Package: com.crctdd.audioboost
+Architecture: iphoneos-arm64e
+Version: 0.0.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.audioboost_0.0.5_iphoneos-arm64e_08b0db8d3b8db626ca1b59a994a07f32a14f5ecefedc1a7c6318ba33ead198cc.deb
+Size: 241408
+MD5sum: 7e80480bd851a1e80377c069f4badcfc
+SHA1: e4c25534094e850a9ec5da5552fa512186ea98eb
+SHA256: 08b0db8d3b8db626ca1b59a994a07f32a14f5ecefedc1a7c6318ba33ead198cc
+SHA512: b486931baed9c9f2c81fee08066f44a37172b584f977d1e1920c0f85cf5f12851eef385caf2e8f91ef6c9fbe4b1f3f2eaf1bfbc74f4b8a3eda91b195897271ab
 Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
 Tag: supports::roothide
 Name: AudioBoost
@@ -25006,6 +25076,23 @@ Name: ShortBar
 Author: crctdd
 
 Package: com.crctdd.shorbar
+Architecture: iphoneos-arm64
+Version: 1.0.9
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 904
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.shorbar_1.0.9_iphoneos-arm64_b5e1116ba26ecb962ca753aa821df970a784ae90650436db204c29960b0097c6.deb
+Size: 158280
+MD5sum: 7c40d398b257a70998909242fda41527
+SHA1: 13f5975a33b9a848d4d94971a8fb4e95795da764
+SHA256: b5e1116ba26ecb962ca753aa821df970a784ae90650436db204c29960b0097c6
+SHA512: 24cf016ba21dced31012330d4d43ca55d0dbd8df451ac4c6b37b165a6476d7b302f7f76f97d42b5ca31c32d39b80765836928779f9277b33e08e6c62f5e8fe9c
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Name: ShortBar
+Author: crctdd
+
+Package: com.crctdd.shorbar
 Architecture: iphoneos-arm64e
 Version: 0.0.7
 Section: Tweaks
@@ -25127,6 +25214,97 @@ SHA512: 91216768fcc7880016687cce2cf3a80ed16a5b24c41c32c7cfa0ba4ebc39a7f1e5ae0be1
 Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Name: ShortBar
 Author: crctdd
+
+Package: com.crctdd.shorbar
+Architecture: iphoneos-arm64e
+Version: 1.0.9
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 904
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.shorbar_1.0.9_iphoneos-arm64e_d4244d78a5d4609e5e8b34d3dcf4099e6befefeb6478190e07b57a708c12e362.deb
+Size: 157564
+MD5sum: 86d5a8f2727001859cf88e8422739731
+SHA1: 0982504e007bca04d0a947730f473ce4b39bad30
+SHA256: d4244d78a5d4609e5e8b34d3dcf4099e6befefeb6478190e07b57a708c12e362
+SHA512: 24a98fb185d1da723ecbc11ff5ccfbacdec5f3bc4de3fa58cc33979163112c60a56ed318bd96fd28eaa47459182d8868f2d53cb3c12e9f1e1c8e12b78b3b79fe
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Name: ShortBar
+Author: crctdd
+
+Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.siripromax_1.0.0_iphoneos-arm64_949c866d4e8ac165d5c79a60aa93aeea527043617b8a09b72ce217c782df85af.deb
+Size: 1221460
+MD5sum: 6590b077af5b9acc6877a7b75aad9faa
+SHA1: 0733f2ccc858ae26e5ac07672799d10993cbb983
+SHA256: 949c866d4e8ac165d5c79a60aa93aeea527043617b8a09b72ce217c782df85af
+SHA512: b2beaefbf934631337bba6199d806de3b6eadfa511523cb2790522d4018691c7dc3602c3bc7ccb3a245efd5b3bb921bc4045d19d7e6399cff12e6541b28dd0c9
+Description: 让Siri接入AI (支持iOS 15-17)
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.siripromax_1.0.1_iphoneos-arm64_91bd4b115339568c3d00732c4ef3084e142f26739a9d4d8b7ae52c0fd8e4d48e.deb
+Size: 1220256
+MD5sum: 869edac712b5cf5d3c2e6d343817e889
+SHA1: e10a3df9895759096cd0d4315a59556efef44775
+SHA256: 91bd4b115339568c3d00732c4ef3084e142f26739a9d4d8b7ae52c0fd8e4d48e
+SHA512: 0aec58c37db30a9f2e6e1501da3452bb1f1b7603e0bf943b1cf6c7897072c705bf4f88d4a1a6d856febf8b44a2affb4de1b35ae0f48a6707a43a53d5b0c88ef4
+Description: 让Siri接入AI (支持iOS 15-17)
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.siripromax_1.0.0_iphoneos-arm64e_69fb4594b7e771adc66710c72fc609683930bf5da217b344c66c2e9ac0c60c76.deb
+Size: 1220928
+MD5sum: 50247cfdbfec5341da294cc75ff53c4c
+SHA1: b8b6289e01bf4d66098cb279d03b093d8d48d238
+SHA256: 69fb4594b7e771adc66710c72fc609683930bf5da217b344c66c2e9ac0c60c76
+SHA512: e8759ba3b1840e05d52da2196fe93d27acb936e7c63b0265d73658cd6f9334c09ccf25557cffa5edeb91efa599f978ff033772b6c9611ad2810042ee8297d490
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.siripromax_1.0.1_iphoneos-arm64e_7ed00ee3362278aa4486b5f8130d6025de2e87d85fe796eefc505b0a42826162.deb
+Size: 1218096
+MD5sum: a2b424290c8c7cc366d04be7ddb2716f
+SHA1: 7e707fcf4ba4226fd3e39ac1b2f11feee7b07fe5
+SHA256: 7ed00ee3362278aa4486b5f8130d6025de2e87d85fe796eefc505b0a42826162
+SHA512: 2fb9b06cf0e85cc1961ef3286151a242a5da29c0494921a78a10e99956ff178bdb8ed2fd798649814dfac44777b06079edd27d95fc30e249a53c1c6a4ac6612a
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64
@@ -26469,6 +26647,30 @@ Name: HomeBackRing Home 键
 Author: 大飞鱼
 
 Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64
+Version: 4.5.2
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1448
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.dafeiyu.homebackring_4.5.2_iphoneos-arm64_e95ca1acabd41142d7443b0b8b29597cfe6725410561eb13ddce913bfa82555c.deb
+Size: 463028
+MD5sum: 277db37433c0b10e200a15643485f883
+SHA1: 188c958cf4ba35734514430b44f424deba517499
+SHA256: e95ca1acabd41142d7443b0b8b29597cfe6725410561eb13ddce913bfa82555c
+SHA512: 96276edbc92eab92c5655111032c736d5ffba071ba9e081c0d5ae268d362939deb375a2f02f94f94aed2fc53b60470c67cfb53d2921a73d1cf44bec0e354f90d
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Name: HomeBackRing
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64e
 Version: 3.19
 Section: Tweaks
@@ -26516,6 +26718,30 @@ Description: 碰 Home 键即可返回上一级，按压等系统原生操作保�
  设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
  支持 rootless 与 roothide，配置修改即时生效。
 Name: HomeBackRing Home 键
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64e
+Version: 4.5.2
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1448
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.dafeiyu.homebackring_4.5.2_iphoneos-arm64e_4da5554206c98d2c3563b9aeb9b6852eff0d1d23c1144a8db87bfe46f337995a.deb
+Size: 463016
+MD5sum: de539c88f97142844ecdec56c207415a
+SHA1: 28641350d92a02519eed2c917d268026620e5bc8
+SHA256: 4da5554206c98d2c3563b9aeb9b6852eff0d1d23c1144a8db87bfe46f337995a
+SHA512: 37ecb9649945889230f821bfae180d6bc8e62fc16982d63560b7f71daed290316cbbde2acf45e62bba1fce0ec66d2728634c063595e360db6009149ca530585a
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Name: HomeBackRing
 Author: 大飞鱼
 
 Package: com.dafeiyu.keybar
@@ -31684,6 +31910,40 @@ SHA512: 11ce6d5f907dd61ad52f01d54e91e885235259708a1677467267057312c953b4b06fdda2
 Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
 Name: ThreadsPulse
 Author: h4x_0x30vm
+
+Package: com.hang.adpicker
+Architecture: iphoneos-arm64
+Version: 1.0-3
+Section: Tweaks
+Maintainer: 航
+Installed-Size: 234
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
+Filename: debs/iphoneos-arm64/com.hang.adpicker_1.0-3_iphoneos-arm64_77532d704f5d72ed14d440a5066f43e9e7e668f230d6aba6f264fb5bbc4e7455.deb
+Size: 26880
+MD5sum: e692f7a265c4457d9b5d543745eb6f88
+SHA1: 07bd35ad0b7b01261fed4791349c3ebc0ffbae7b
+SHA256: 77532d704f5d72ed14d440a5066f43e9e7e668f230d6aba6f264fb5bbc4e7455
+SHA512: a3cd864af21ab416729988f7a57bae83ca40db412b09576e171fe2583c97025557b59fb207257c3e80c4a5fb958ec8c14b15429682f766329ce322c3f4276292
+Description: 为 iOS 17 的隔空投送添加「打开方式」菜单。
+Author: 航
+Name: ADPicker
+
+Package: com.hang.adpicker
+Architecture: iphoneos-arm64e
+Version: 1.0-3
+Section: Tweaks
+Maintainer: 航
+Installed-Size: 272
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
+Filename: debs/iphoneos-arm64e/com.hang.adpicker_1.0-3_iphoneos-arm64e_c0cb10ef1b8f0d8e1cd78ca0cf6ab8001cd793c276f635411dbaf6a025433dfd.deb
+Size: 25848
+MD5sum: 47fb4878a25326c35ac790953b5f7d52
+SHA1: b0a02c64d9554eebf70424dc2e8bb67a60516a40
+SHA256: c0cb10ef1b8f0d8e1cd78ca0cf6ab8001cd793c276f635411dbaf6a025433dfd
+SHA512: 28a814c95f6f38bd549cbcde8d6f56774a82b7c4b85b7a30876fd8c67629d40f7f4c14f241067c210ed8ae31ef8f7ccaaa75f08318adb0eb8fe4c410656cf70b
+Description: 为 iOS 17 的隔空投送添加「打开方式」菜单。
+Name: ADPicker
+Author: 航
 
 Package: com.hang.ccbackground
 Architecture: iphoneos-arm64
@@ -62816,6 +63076,43 @@ Name: QQNotiAvatar
 Author: Netskao
 icon: https://huayuarc.github.io/icon/huayuarc.jpg
 
+Package: com.netskao.storeswitchaccounts
+Architecture: iphoneos-arm64
+Version: 1.1-4
+Section: Tweaks
+Maintainer: Nets
+Installed-Size: 460
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/com.netskao.storeswitchaccounts_1.1-4_iphoneos-arm64_68a11f268dc19752ddc68b6eb1e950f51f9c14903699812c10b91d0a07cb0be2.deb
+Size: 102484
+MD5sum: 287cf085f11623a1ddffeea59b27481e
+SHA1: c5985faf02b91000008a38810c841a0023f4b8bf
+SHA256: 68a11f268dc19752ddc68b6eb1e950f51f9c14903699812c10b91d0a07cb0be2
+SHA512: 1251c35a03874016276d7c8380165096c172a2da6b08540390614fb3278dc6ca34cb24fa71f0eacc1322c2543e5ab9ec7370c5983fea0ed1a72cae4a220e1962
+Description: 方便登录帐户在不同地区之间切换，长按桌面AppStore图标即可切换！
+Name: StoreSwitchAccounts 账号切换
+Author: Netskao
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/storeswitchaccounts.png
+
+Package: com.netskao.storeswitchaccounts
+Architecture: iphoneos-arm64e
+Version: 1.1-4
+Section: Tweaks
+Maintainer: Nets
+Installed-Size: 460
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.netskao.storeswitchaccounts_1.1-4_iphoneos-arm64e_1390f6e72deb4213edc12fed67972d1cc420b866c805dc93c26ff0b80d91b1a4.deb
+Size: 102716
+MD5sum: b700e7b970370f516b571669ee601832
+SHA1: 79aae434099b5bb82ff77d6b7655b4fe2f83ac93
+SHA256: 1390f6e72deb4213edc12fed67972d1cc420b866c805dc93c26ff0b80d91b1a4
+SHA512: 2ca7d362cf67853751355804296a9bd2a9126df5481d468b0d31c037476f2c77958b16a36d13afb3e6e52ffe5e54ab9f612d9054de757b7db7d9960d66109dc8
+Description: 方便登录帐户在不同地区之间切换，长按桌面AppStore图标即可切换！
+Name: StoreSwitchAccounts 账号切换
+Author: Netskao
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/storeswitchaccounts.png
+
 Package: com.netskao.wcdisablehotupdates
 Architecture: iphoneos-arm64
 Version: 1.1-3
@@ -64432,6 +64729,42 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/i
 Author: Ntonia
 
 Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64
+Version: 1.1.6
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 2180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc_1.1.6_iphoneos-arm64_61ac522f586904146d8b077d3a9a0f4fefde3008611d9e7eed101d3b4b098245.deb
+Size: 527284
+MD5sum: d8dfc87a8c2f22359ec177c26a4407ca
+SHA1: a2843dd9e603f45edf136d695ce2137e4c6663d6
+SHA256: 61ac522f586904146d8b077d3a9a0f4fefde3008611d9e7eed101d3b4b098245
+SHA512: a2b0d43c67d22bb70a681726421410a2644f9928ae73c39c6f7123ca17d54cd68debfbeca148b2c0d57fb74f06b3b174cd3fcdcca31f80a7f3245409dbb3f931
+Description: 启动方式：URL链接、控制中心模块、实体按键。点击长截图预览进入编辑界面
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64
+Version: 2.0
+Section: Utilities
+Maintainer: Ntonia
+Installed-Size: 2760
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc_2.0_iphoneos-arm64_65c92d6e22dc292995ed3da22965afa60b9855d86746afb6bcf42d94069f5c7b.deb
+Size: 744000
+MD5sum: 982519c5a5d3390e076fa05e46ff84ab
+SHA1: 3c9e9f4b7f923753afb521674df60155a93dc9bd
+SHA256: 65c92d6e22dc292995ed3da22965afa60b9855d86746afb6bcf42d94069f5c7b
+SHA512: add9d78c4779c60189d0583d1f0b937c9c93fef1a8a5060d4448bc49ed7377048709c021dc19242add9c1e20fc5847786d356a03bcc413483a29db351358d127
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Utilities
@@ -64522,6 +64855,76 @@ Description: 启动方式：URL链接、控制中心模块、实体按键。
 Name: 滚动长截图
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 1.1.6
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 2180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc_1.1.6_iphoneos-arm64e_aa4d84e47d4f949ceec3bbc70029b68433da9cfb096d0fb974d8a670d5e09e8d.deb
+Size: 526852
+MD5sum: 17265a127f362eb50eb0794dd9c234ad
+SHA1: 040fff0510964af3b66c59889f480bc694bfee4b
+SHA256: aa4d84e47d4f949ceec3bbc70029b68433da9cfb096d0fb974d8a670d5e09e8d
+SHA512: 1f5c79b675a99debe529bfcee9829c14659c684b7b1b6837a5fead91af5b5d2ccaaed605ea685d440abf7adbcfb15393c0473651fe07caaffd0f01de093f38c5
+Description: 启动方式：URL链接、控制中心模块、实体按键。点击长截图预览进入编辑界面
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: Utilities
+Maintainer: Ntonia
+Installed-Size: 2760
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc_2.0_iphoneos-arm64e_890a5c16e7220fedb9d0c46b8377ba3ba035818598f958878378f11b57436527.deb
+Size: 744176
+MD5sum: f1d98e42e43433b32809f2347d4679f4
+SHA1: d4bf2a947493eaa3c4c053f74d813ab7d055a227
+SHA256: 890a5c16e7220fedb9d0c46b8377ba3ba035818598f958878378f11b57436527
+SHA512: 9e17d28042ff59131b202c77fb92d27555d435a02ea68e6654057f3e83a34243f9a0a49324f838cccc42845e6ed01414ba30c0c769f4e0960588c9ec99f3254c
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc.global
+Architecture: iphoneos-arm64
+Version: 2.0
+Section: Utilities
+Maintainer: 夕熙
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc.global_2.0_iphoneos-arm64_b3bedcd65bba5fabc97e48fa01e002e66b812f9b6191e33ed7f3e7991eba0cce.deb
+Size: 669660
+MD5sum: ea13e03b878d35112a23254b0012b06f
+SHA1: ba96f3d9ad8c282e2d743ae510027b2f89ee0899
+SHA256: b3bedcd65bba5fabc97e48fa01e002e66b812f9b6191e33ed7f3e7991eba0cce
+SHA512: 4d6a4ab894804c09226dec8ba70a2598131e5b7e85e16154dc615b25344d9a9c4216ebd5d409765080abc3b71502a4184a70db106c7093ecb079230db3955a5f
+Description: 注入任意 App 的滚动长截图，音量双击/摇一摇/三指双击触发/快捷指令URL
+Name: 滚动长截图-全局版
+Author: 夕熙
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+
+Package: com.ntonia.scrollshotcc.global
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: Utilities
+Maintainer: 夕熙
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc.global_2.0_iphoneos-arm64e_4c9e4fade4e73e7cc5b64a64e2be92cf7120c88b57699cb503bad16554e8c7b1.deb
+Size: 669224
+MD5sum: 32ed6a232750206bb9e5ad5f305cc426
+SHA1: ad5cd8c1840131ccbfbf56bb5ebf87b9385e9979
+SHA256: 4c9e4fade4e73e7cc5b64a64e2be92cf7120c88b57699cb503bad16554e8c7b1
+SHA512: 2673188233fc51b349f165389c5df9a1d49c14163f64dbd20e437c075e817cecbd775f7d9ddf3bcc163b12e80d1cec505edd1313d4b9a639d2ea4bca9e98ab61
+Description: 注入任意 App 的滚动长截图，音量双击/摇一摇/三指双击触发/快捷指令URL
+Name: 滚动长截图-注入版
+Author: 夕熙
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 
 Package: com.ntonia.scrollshotcc.mockups
 Architecture: iphoneos-arm64
@@ -83970,6 +84373,44 @@ Description: 注销/重启 SpringBoard 后自动预热所选第三方输入法�
 Name: KeyboardPrewarm
 Author: shm
 
+Package: com.storeswitcher.appstore
+Architecture: iphoneos-arm64
+Version: 1.0.6
+Section: Tweaks
+Maintainer: 0xkuj
+Depends: firmware (>= 11)
+Conflicts: com.yourepo.0xkuj.storeswitcher2rootless
+Filename: debs/iphoneos-arm64/com.storeswitcher.appstore_1.0.6_iphoneos-arm64_82c7e8da7819ebe4a21cd295c67bbe9e29e0400e9679df7e136e3e8bce0ef260.deb
+Size: 23116
+MD5sum: 779b4b7371b447acdac663df84afaf65
+SHA1: 18bd8fd68ff1486ddb66c04746a10db7ca38250e
+SHA256: 82c7e8da7819ebe4a21cd295c67bbe9e29e0400e9679df7e136e3e8bce0ef260
+SHA512: f9fcc7128ef3fc20482bfcb7d97987863c2663708e1462d98c3f7f4b2658c8d2fd205bb72bfd5439a5de7f26c45ed6c910c6e318550abe16282c5c589f6a270b
+Description: 桌面长按 App Store 进行切换账号
+ * Long press the App Store on the desktop to switch accounts
+Name: StoreSwitcher 账号切换
+Author: subdiox & iosdump
+icon: https://TrollStoreX.Github.io/sileodepiction/StoreSwitcher/icon.png
+
+Package: com.storeswitcher.appstore
+Architecture: iphoneos-arm64e
+Version: 1.0.6
+Section: Tweaks
+Maintainer: 0xkuj
+Depends: firmware (>= 11)
+Conflicts: com.yourepo.0xkuj.storeswitcher2rootless
+Filename: debs/iphoneos-arm64e/com.storeswitcher.appstore_1.0.6_iphoneos-arm64e_a53ced6dd8aabdf04c2e12bf68970996372f1f6b324de1d76bc6731f70dd9608.deb
+Size: 22476
+MD5sum: d40e5c59f6742893740d0fc4144e8e86
+SHA1: f8d0629ccd0b755de64e13b91ca58ddbf9ab49c9
+SHA256: a53ced6dd8aabdf04c2e12bf68970996372f1f6b324de1d76bc6731f70dd9608
+SHA512: bf8c9afa94805cc5df12ad533e5633793f3aaf4464e2a13e4a6084f9044de557fd8c59942a5098aad76c8bb69684ea63e7c9086b01532bb83876fe0d58572f1f
+Description: 桌面长按 App Store 进行切换账号
+ * Long press the App Store on the desktop to switch accounts
+Name: StoreSwitcher 账号切换
+Author: subdiox & iosdump
+icon: https://TrollStoreX.Github.io/sileodepiction/StoreSwitcher/icon.png
+
 Package: com.subdiox.storeswitcher2
 Architecture: iphoneos-arm64
 Version: 1.0.1
@@ -102852,6 +103293,26 @@ SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.js
 icon: https://huayuarc.github.io/icon/swipedeck.png
 
 Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64
+Version: 0.7.0-43
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 9932
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.zooah.swipedeck_0.7.0-43_iphoneos-arm64_52fa78ab08bee3cd1024609e868dd74972cf99678284beaf1d896e231f8ae162.deb
+Size: 3023132
+MD5sum: 70d4d8f52f15299b5dc0b522c640e7fc
+SHA1: 0f1975069fab1b6d9a3c9b85aa13bacac155daaa
+SHA256: 52fa78ab08bee3cd1024609e868dd74972cf99678284beaf1d896e231f8ae162
+SHA512: ab87c92b675c8257a978691c9ca4b7a8e555cbd51ab5fc2fb4a16540910799c37f1ded6891d2bb9c803ebe772bee1742b15a953b1a59846881143a7538e48b9d
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
 Architecture: iphoneos-arm64e
 Version: 0.5.2-16
 Section: Tweaks
@@ -103292,6 +103753,26 @@ MD5sum: 9ae6a6f8a7d104cd2f303c436815327c
 SHA1: 00bd90c49a3f3166c18d0c7b3fef0d1f881fbe2b
 SHA256: 3f2851a36e4fc60c800958cf1b42d7f179bd96eb6293e87e3357931ba6e651a3
 SHA512: 2d2f678d782c55643407cb47e67c7a35766e4625ec074a185c660c16081aad2a35e7127dafed94984e0c11d3eaad26afb2604cce34acf96480d3a22844e78438
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+
+Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64e
+Version: 0.7.0-43
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 9912
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.zooah.swipedeck_0.7.0-43_iphoneos-arm64e_96549fcf76c9776fd24b4c399ddc96851831e27f72e0d15ae9a068d769ab69c0.deb
+Size: 3017756
+MD5sum: adc646d69e9bfe8aab0b8a475940dbab
+SHA1: 699864a4a0f09a98043a76904fb287db6598d17b
+SHA256: 96549fcf76c9776fd24b4c399ddc96851831e27f72e0d15ae9a068d769ab69c0
+SHA512: a5d28200b8b1fdf83c6e66c8d046d8ff346adf36533b4aab9203df5a19ffedd4784310854ac2f8cabed8fb2d90d85f09d5adc939d68e4cc779e371df8caa9d57
 Description: Quick action panel accessible by swiping up from the bottom-right corner.
              Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
 Name: SwipeDeck - 快捷助手
@@ -104091,6 +104572,52 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.5.6
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17652
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm/dev.px86.encore-lite_0.5.6_iphoneos-arm_6229041eed4f5781818ad769941bff68fbe777cc3fc7ae57c908094ede1945d8.deb
+Size: 2971068
+MD5sum: c00442eb51bd08d489e3d8b74876cd4c
+SHA1: 0c588db55f43df789729c19206a0fbb89b58b4d6
+SHA256: 6229041eed4f5781818ad769941bff68fbe777cc3fc7ae57c908094ede1945d8
+SHA512: a4846ee80443157fabf59a9ed90ec997a572821848a6236041ff8c25b27ed78ca4ce7d62e4df6b2163f1d04e0ce652c8e29d7b3b510c16d61d6c6eb1fcae0bb4
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.5.7
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17653
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm/dev.px86.encore-lite_0.5.7_iphoneos-arm_e726e9baf1cd8659322a0ca2342f4ba960f5a9875be14909b569f3a2a1a631df.deb
+Size: 2973596
+MD5sum: 8fb25358d3db0f45a103f7cf6946d29c
+SHA1: b6db5ebd628f1c2a9e28931004f05e9ad9a3867d
+SHA256: e726e9baf1cd8659322a0ca2342f4ba960f5a9875be14909b569f3a2a1a631df
+SHA512: 6fd88df25e97d03a10e891fb1010c4d86356cb561c8978a4526542af95698ee41f16b7f8f2dcc127d0b532fad895b1c03a2489ff1dc3ee7ca297683889d09585
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64
 Version: 0.4.11
 Section: Tweaks
@@ -104198,6 +104725,52 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.5.6
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44033
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.5.6_iphoneos-arm64_b3f670c8ea04a61faf2266142ad2f9ef4f299d77efa60792cab15fccbef3bda7.deb
+Size: 5911488
+MD5sum: e83e6157729f9de03fe25ce1771982bd
+SHA1: 7ee93a5352a329d27935d12afffc023948d1b53e
+SHA256: b3f670c8ea04a61faf2266142ad2f9ef4f299d77efa60792cab15fccbef3bda7
+SHA512: 1a56255529b69016a98693de030d90febccdb498cb2d8faf2852a74809cf281a6fa3be62ac2f9fa8545a87208ac6a8767fc367f58ff65104d46f62ec9fd9e5cc
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.5.7
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.5.7_iphoneos-arm64_d75c426a89696a33506420566068f70b2675abc5e50a18ad80e0a5e72a85398c.deb
+Size: 5911164
+MD5sum: fc61f94ab7c76d5c6d4d281a66ff2cce
+SHA1: 94218ceb29b0f62a797270fb57333e778d155e58
+SHA256: d75c426a89696a33506420566068f70b2675abc5e50a18ad80e0a5e72a85398c
+SHA512: 4c11cb9168da64b015840373f0fd5270b257edc4076df9b540ca0f8409213d30534265f98026fc3e7525e13e11e91eeed89304571e1658c234569d2e9dcdcc40
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
 Version: 0.4.11
 Section: Tweaks
@@ -104296,6 +104869,52 @@ MD5sum: 42058556e5b4e82759749cb3065e82d1
 SHA1: 89dd2de14921c8d6b584d8a5056e2865b8589407
 SHA256: 0a2ba33140791d780ffc036a21995a0fc642026778e693635cb1c4b0a5bdeffe
 SHA512: ad590760585b9dfea53c4b5332e7dc8efa6258d5114e565a7e6ca4e6155558cb5b801d80217a8eaf2c27bde7e41640a7292bd842b101ef52b3ffd1cea1527c1d
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.5.6
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.5.6_iphoneos-arm64e_dc80c21f71cb74a03e7911c12b6182629e6dfaba8217ab4d5d56084bd0905a26.deb
+Size: 5905112
+MD5sum: 4d567ae142bcb58c2a502686dcee1728
+SHA1: bfa4191bbc76ed3abeb9cc1872b3ce97a02e592b
+SHA256: dc80c21f71cb74a03e7911c12b6182629e6dfaba8217ab4d5d56084bd0905a26
+SHA512: 8b4270aa638b0fbb5bbc03e8d6eeb6733efabeb3f0ef0c10b95d5457a7ca398d40b6d85fd7d185123f9484164049a5c97aaa0a475db5eb631c51436d289e3621
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.5.7
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.5.7_iphoneos-arm64e_6c9b4805ff697f97de2dd52aa789cc10e1bf8180fe71639eded3ea7d0f971985.deb
+Size: 5910260
+MD5sum: f5dff74687ef9b6c255d1e117810aa20
+SHA1: 6a5cf60bc64429c8e087e847b5cb7aac4b3858a0
+SHA256: 6c9b4805ff697f97de2dd52aa789cc10e1bf8180fe71639eded3ea7d0f971985
+SHA512: 2ae06336004a932db844091dfb1d07719a80b5a468b90d46d8890b0df33373cf5f89e1bfa86937d87b9408e7ffc86133082378cc9acef0c0f8ee1c121a7f7b94
 Description: Run App Store apps that need a newer iOS, up to iOS 18.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
