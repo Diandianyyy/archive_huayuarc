@@ -31638,6 +31638,22 @@ Name: ThreadsPulse
 Author: h4x_0x30vm
 
 Package: com.h4x.threadspulse
+Architecture: iphoneos-arm64
+Version: 1.36.0+2
+Section: Tweaks
+Maintainer: h4x_0x30vm
+Installed-Size: 2732
+Filename: debs/iphoneos-arm64/com.h4x.threadspulse_1.36.0+2_iphoneos-arm64_4a0dceb75a60c3df327e6302b80e30885cdb1e0b76e9894fe9a4627cd8570722.deb
+Size: 907624
+MD5sum: f282b98b6f9699388b0ae8675caa984e
+SHA1: c3096e409dd54db4a0c5286ae52493ad344bc554
+SHA256: 4a0dceb75a60c3df327e6302b80e30885cdb1e0b76e9894fe9a4627cd8570722
+SHA512: e6ab162372f5181269724930f8560f009db9365d6710bd7b18dfaca9b405493d74f74d0b03e26094396bdf80564f795347d7f53c60a31bcf3a6f7bd685d77957
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Name: ThreadsPulse
+Author: h4x_0x30vm
+
+Package: com.h4x.threadspulse
 Architecture: iphoneos-arm64e
 Version: 1.33.0+2
 Section: Tweaks
@@ -31649,6 +31665,22 @@ MD5sum: 2dcee5a854e6689e36e477c8fad4ac07
 SHA1: e9a8f5e092c5d6b47d469d3f4b65b3c1fc90f2aa
 SHA256: fce872e84d11299e020ea6a45f4e969742a72d5cc930ac82a1aeb8f91074b75a
 SHA512: 5bbb6d038edb216ac4b08974702e56e29f33c35a0e3a0c0e532cd219cbbb7bc2e4a1b6ab87074a445dab544ef6148ec54eaa27b9a3c5200c14fbd47ed163bb68
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Name: ThreadsPulse
+Author: h4x_0x30vm
+
+Package: com.h4x.threadspulse
+Architecture: iphoneos-arm64e
+Version: 1.36.0+2
+Section: Tweaks
+Maintainer: h4x_0x30vm
+Installed-Size: 2780
+Filename: debs/iphoneos-arm64e/com.h4x.threadspulse_1.36.0+2_iphoneos-arm64e_0b0fd16d498ba17a514f81de301618748df08ffca3eaa29bfaee83e8918bff68.deb
+Size: 911144
+MD5sum: 9753f075577f72a79b7fc1c765ce75f7
+SHA1: 26d5f904e523e19bdad9db59b7c4223771f7bed5
+SHA256: 0b0fd16d498ba17a514f81de301618748df08ffca3eaa29bfaee83e8918bff68
+SHA512: 11ce6d5f907dd61ad52f01d54e91e885235259708a1677467267057312c953b4b06fdda2d0539d2b659fe2bfaa8873345b3b0e7ca30123ddd17c3eb3e7949f08
 Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
 Name: ThreadsPulse
 Author: h4x_0x30vm
@@ -44943,6 +44975,112 @@ SHA512: cfb16513a08d27b1e5b83a649470e6b5c688842bac85b350186a1685824ccbaf0d57c4f7
 Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
 Name: 季伯灯
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.islandpika
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.islandpika_1.3.0_iphoneos-arm64_4f796609094e6719f31595f3d2160df21cc45133dc44487ddbe7f15dcf9212d5.deb
+Size: 131300
+MD5sum: ee1a768ab0ee8f10fa6447def5c6795c
+SHA1: f9f58cc20a588f59e7445769337c304f528b876c
+SHA256: 4f796609094e6719f31595f3d2160df21cc45133dc44487ddbe7f15dcf9212d5
+SHA512: 5b42eee2f03124be68fd7ec6180ac6257503cc40cd5868c9966997958e838e1cdad91d8e0e470857f7826c40ba639d2e6c83916dbd84510d5f8a7c290a356250
+Description: 灵动岛边框上跑宠物：贴着真实岛边框绕圈，岛被音乐/录屏/来电撑大时跑道跟着变，近大远小带渐变光影。可从相册换成自己的图片，支持调速、调大小；无灵动岛的机型会显示一条模拟岛。适配 iOS 15.0–17.3.1。
+Name: 灵动岛宠物
+Author: 季伯腾
+
+Package: com.jiboteng.islandpika
+Architecture: iphoneos-arm64
+Version: 1.6.1
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 816
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.islandpika_1.6.1_iphoneos-arm64_22ab4326db60f08ebb266ddb58c848cf87e17fa9a763f818c299d0f974ecfc28.deb
+Size: 204148
+MD5sum: 0b28e003758d61ae538e9292f55eda78
+SHA1: f86256cf68d98eea67cff0e7270b9513ad97f58d
+SHA256: 22ab4326db60f08ebb266ddb58c848cf87e17fa9a763f818c299d0f974ecfc28
+SHA512: 7a3375f568bb73c951a55912c9618e1a302d7109e85413d06ed12a2b530d831c5fa83fb955423088113748b1b77be5d75f1054170fd6de28dd5cec11763159d4
+Description: 宠物贴着灵动岛边框绕圈跑，外加锁屏充电、音乐律动、桌面乱跑、通知叼信，全在一个插件里。
+ 岛边框跑宠物：贴着灵动岛的真实边框绕圈，岛被音乐、录屏、来电撑大时跑道跟着变，近大远小，带渐变光影。无灵动岛的机型会显示一条模拟灵动岛（真胶囊圆角）当跑道。
+ .
+ 皮卡丘、开心猪、小恐龙、自定义图片四只独立开关，可以同时出现，也能只留一只。
+ .
+ 锁屏充电宠物：插上充电线从锁屏底部游上来，头顶气泡显示电量，待着冒闪电；拔线或解锁都会游走，只待在锁屏。
+ .
+ 灵动岛律动边框：检测到在放音乐，就沿岛边框画一圈流光和波形条，暂停自动熄灭，岛撑大时边框跟着变。
+ .
+ 桌面乱跑宠物：桌面随机路线走动，走到边转身，偶尔坐下歇一会儿；点它跳一下，拖它跟手，松手跑开，其他区域触摸全部穿透，不挡图标。
+ .
+ 通知叼信：通知横幅出现时，宠物叼着信封从屏幕边跑进来，停两秒再跑走，不拦通知本身的点击，位置压在通知横幅下方。
+ .
+ 互动：点一下跳一下，连点两下冲刺，长按让它停一会儿；充电睡觉冒 Zzz，电量低于 20% 走得慢，放音乐跟着节奏颠。
+ .
+ 自动避让：横屏（相机、视频、横屏游戏）或前台应用是游戏时，宠物、边框、叼信自动收起并暂停动画省电，退出后立刻恢复，不改你的开关；两项可以单独关掉。
+ .
+ 换宠物：相册选图或从剪贴板粘图，建议透明底 PNG，图片自动缩到 256px 解码，不会因为大图进安全模式。设置页还有「恢复默认设置」，改完立刻生效，不用注销。
+ .
+ 适配 iOS 15.0–17.3.1，无根 / 隐根分别出包。
+Name: 灵动岛宠物
+Author: 季伯腾
+
+Package: com.jiboteng.islandpika
+Architecture: iphoneos-arm64e
+Version: 1.3.0
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.islandpika_1.3.0_iphoneos-arm64e_0cf6e586b486e59a5cb303ab477d8d0bb2a12abcd0d43404a96ee7f517f718e1.deb
+Size: 131152
+MD5sum: c33e58b0a9912fa3c1d113feaf24a77c
+SHA1: 249fcce46d715937b62ca0660f6ed77cfc612884
+SHA256: 0cf6e586b486e59a5cb303ab477d8d0bb2a12abcd0d43404a96ee7f517f718e1
+SHA512: 52472664871971f1de689c94de7d296370cd4e6a337b5c663d70f510ba8b4e5a701e3d26a8814e3f477ea1ff479a6ffa679048ea9703b7a3ec7fd1741665ff3e
+Description: 灵动岛边框上跑宠物：贴着真实岛边框绕圈，岛被音乐/录屏/来电撑大时跑道跟着变，近大远小带渐变光影。可从相册换成自己的图片，支持调速、调大小；无灵动岛的机型会显示一条模拟岛。适配 iOS 15.0–17.3.1。
+Name: 灵动岛宠物
+Author: 季伯腾
+
+Package: com.jiboteng.islandpika
+Architecture: iphoneos-arm64e
+Version: 1.6.1
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 816
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.islandpika_1.6.1_iphoneos-arm64e_963ff7de8935c34c9d3193bcb3563b269f266f7912a2727a76d8226a625e02eb.deb
+Size: 204200
+MD5sum: e9c6f38722440f91d04daa957d95d906
+SHA1: 7dad2c2b3c946650486f46c39269ef6490655201
+SHA256: 963ff7de8935c34c9d3193bcb3563b269f266f7912a2727a76d8226a625e02eb
+SHA512: 39d3e040a08d1daa49bce37f1ef144ca2adf45335f752cafb9ef6322b5a19b7f3a67fef243e4f5c4a5e1dad8a49a847a68dad16f8cff509d3db58412cb4a0f56
+Description: 宠物贴着灵动岛边框绕圈跑，外加锁屏充电、音乐律动、桌面乱跑、通知叼信，全在一个插件里。
+ 岛边框跑宠物：贴着灵动岛的真实边框绕圈，岛被音乐、录屏、来电撑大时跑道跟着变，近大远小，带渐变光影。无灵动岛的机型会显示一条模拟灵动岛（真胶囊圆角）当跑道。
+ .
+ 皮卡丘、开心猪、小恐龙、自定义图片四只独立开关，可以同时出现，也能只留一只。
+ .
+ 锁屏充电宠物：插上充电线从锁屏底部游上来，头顶气泡显示电量，待着冒闪电；拔线或解锁都会游走，只待在锁屏。
+ .
+ 灵动岛律动边框：检测到在放音乐，就沿岛边框画一圈流光和波形条，暂停自动熄灭，岛撑大时边框跟着变。
+ .
+ 桌面乱跑宠物：桌面随机路线走动，走到边转身，偶尔坐下歇一会儿；点它跳一下，拖它跟手，松手跑开，其他区域触摸全部穿透，不挡图标。
+ .
+ 通知叼信：通知横幅出现时，宠物叼着信封从屏幕边跑进来，停两秒再跑走，不拦通知本身的点击，位置压在通知横幅下方。
+ .
+ 互动：点一下跳一下，连点两下冲刺，长按让它停一会儿；充电睡觉冒 Zzz，电量低于 20% 走得慢，放音乐跟着节奏颠。
+ .
+ 自动避让：横屏（相机、视频、横屏游戏）或前台应用是游戏时，宠物、边框、叼信自动收起并暂停动画省电，退出后立刻恢复，不改你的开关；两项可以单独关掉。
+ .
+ 换宠物：相册选图或从剪贴板粘图，建议透明底 PNG，图片自动缩到 256px 解码，不会因为大图进安全模式。设置页还有「恢复默认设置」，改完立刻生效，不用注销。
+ .
+ 适配 iOS 15.0–17.3.1，无根 / 隐根分别出包。
+Name: 灵动岛宠物
+Author: 季伯腾
 
 Package: com.jiboteng.jiboyetai
 Architecture: iphoneos-arm64
@@ -64276,6 +64414,24 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/i
 Author: Ntonia
 
 Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64
+Version: 1.1.5
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1204
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc_1.1.5_iphoneos-arm64_502aad50cc688b88ced1b669cb82d98582a61e5a88852066e593ceec33ea678a.deb
+Size: 283504
+MD5sum: 39b95c86d3e08d376a93948b9ae1066f
+SHA1: 796be2858d2a7b563b6593ec4226e7fcefe699e5
+SHA256: 502aad50cc688b88ced1b669cb82d98582a61e5a88852066e593ceec33ea678a
+SHA512: c31c15d0c0902c89d2f6d933cba519b6ecdb5de4d713440fd051271c0c317697097e41a2c0da14ef0dc5f53ae08517d7beb0df002f21ce79912002a9c18fbde9
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Utilities
@@ -64344,6 +64500,24 @@ MD5sum: 2931599ba2b866202811976efb4cabfb
 SHA1: 460314c7b49b8e71412cbbc884270c1aa01f392d
 SHA256: e0eeb505c0c514cd9e0213917fe3bac93a5b1d0bf5579180135ca8d004551757
 SHA512: 425b7602045ab93765c26255096fcc9d71c51ef9ca9d618b635e8ff268686926bebcdb1ca5201c30b3cee6f608f93cff0d7d816c45533eedd1eff1c6c136d726
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 1.1.5
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1204
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc_1.1.5_iphoneos-arm64e_1e372531862e0441d11b0af45296e36f3067a2856a7b9ddea87b0925af65aa66.deb
+Size: 283228
+MD5sum: e3935178918b1eb8eaf8d9b45bd2c809
+SHA1: b37d43ebe8818bed2502a198bc8963d577d6851d
+SHA256: 1e372531862e0441d11b0af45296e36f3067a2856a7b9ddea87b0925af65aa66
+SHA512: 7dfc5e73ba71b5f8fd80201923fdadc50a99dc6a4400772718c18c25e4355f72175ead36ffca29d43f3348fac5c8643bbaf425d6858468b59312d5c8c35aa17e
 Description: 启动方式：URL链接、控制中心模块、实体按键。
 Name: 滚动长截图
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
@@ -92673,6 +92847,46 @@ Name: CopyLite
 Author: Tsangbaby
 Icon: file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
 
+Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 749
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, iya.banana.hide2less.compat (>= 0.1.0)
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: debs/iphoneos-arm64/com.tsangbaby.dragenablerx_1.0.3_iphoneos-arm64_2ac0a8333d340c15647d55e1d8a0287157a3b9c33c05d5b70a791e3f3e71d101.deb
+Size: 165892
+MD5sum: 7f77a9b44be11b2d0f8750883d398d43
+SHA1: d538a54cc4c2f3ad302e24cf757565ed81a587fc
+SHA256: 2ac0a8333d340c15647d55e1d8a0287157a3b9c33c05d5b70a791e3f3e71d101
+SHA512: 425778740b502cb2e0de1c29e0f79dff90b78a1e149a098eee2a9de7feebe0f6463a204b48acc9f09428f1cd796a82133319dd77b77558b2b648ab45760d07ab
+Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
+Author: Tsangbaby
+Name: DragEnablerX
+
+Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 772
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: debs/iphoneos-arm64e/com.tsangbaby.dragenablerx_1.0.3_iphoneos-arm64e_90b1d948c015964fbb7fb10040751208758413c12780ac47f4c7abbce423a871.deb
+Size: 168500
+MD5sum: e8c83cdb97973ea9b21b653c348a6754
+SHA1: 958589dd4a97cd4b8a5d513647f7b95ad357adbf
+SHA256: 90b1d948c015964fbb7fb10040751208758413c12780ac47f4c7abbce423a871
+SHA512: 7f8e47d9153b5de6324358a750eda27819957282bc79dacf6bcafe373a74d82db952cfbe2853e6ca8a25ad510c21c76b9c69888cfd70122a8ea1520b9ebe6b9a
+Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
+Name: DragEnablerX
+Author: Tsangbaby
+
 Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64
 Version: 0.2.3
@@ -97875,6 +98089,50 @@ SHA512: 69b8ad4614e5b2e2ab7a2dd8f06297369b8a3769816611548057ea895169bdb8dcff1ebb
 Description: 微信页面圆角
 Name: 页面圆角
 Author: 剑来
+
+Package: com.xiangketang.akduafix
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Section: Tweaks
+Maintainer: xiangketang
+Installed-Size: 67
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.xiangketang.akduafix_0.1.0_iphoneos-arm64_0da558d9ff8b398263f9c85a90104c3f289ebb1b97ed711b881c0152fd66828c.deb
+Size: 4316
+MD5sum: 49e521ed55a75bbc4d5759f52aa43a26
+SHA1: c99d3326e4394d394a84750819adcdf2a4db4361
+SHA256: 0da558d9ff8b398263f9c85a90104c3f289ebb1b97ed711b881c0152fd66828c
+SHA512: 7aaadcefdbe9c78b223ecb269262966b075a81e340272c6601047147be73f9e9afbca3bc89f7b2604dd0db172af6db4f0d1b019de79f74242e11793a05aca60a
+Description: 修复「设置 / App Store 登录时报 连接 App Store ID 服务器时出错」。
+  原因：iOS 17.2 的 akd 默认 User-Agent 为 akd/1.0 CFNetwork/1490.0.4 Darwin/23.2.0，Apple 的 gsa.apple.com（登录/认证端点）会对这条 UA 直接断开连接。实测同一请求换一个 UA 即恢复正常，问题不在账号、网络或越狱环境。
+  做法：只注入 akd 一个进程，只旁听 NSMutableURLRequest 的 setValue:forHTTPHeaderField:；当请求发往 gsa.apple.com 且不是在设置 User-Agent 时，顺手补一条较新格式的 akd UA。其他 host、其他进程一律不碰，不改系统文件，无轮询、无定时器、无文件读写。
+  效果：设置里的「媒体与购买项目」以及 App Store 账号登录恢复正常，可正常下载、更新 App。
+  适用范围：iOS 17.0 ~ 17.3（CFNetwork 1490.x / Darwin 23.x 的 akd）。
+  一键停摆：在 /var/mobile/Library/Preferences/ 放一个空文件 com.xiangketang.akduafix.off，重启 akd（或注销用户空间）即完全不生效，不必卸载。
+Author: xiangketang
+Name: 应用商店登录修复
+
+Package: com.xiangketang.akduafix
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Section: Tweaks
+Maintainer: xiangketang
+Installed-Size: 360
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.xiangketang.akduafix_0.1.0_iphoneos-arm64e_5623eedaf63947c059fa6b09e34eea1feb4ca55673e9758656a4ff90c8fe1ca9.deb
+Size: 4160
+MD5sum: e790ba626bddb11f003dbc56c2325cb7
+SHA1: 2e13557c97eaf1d0b60312fb0939c06c2ac3bab5
+SHA256: 5623eedaf63947c059fa6b09e34eea1feb4ca55673e9758656a4ff90c8fe1ca9
+SHA512: 46006cc4ec827264c15629fffef0dc3d8c3d1bda4b795d9a9664816e92311ed4436b9c3edbef7f302a8430e17a4de0b41ba908236ec9eb8e8d545228065c757b
+Description: 修复「设置 / App Store 登录时报 连接 App Store ID 服务器时出错」。
+  原因：iOS 17.2 的 akd 默认 User-Agent 为 akd/1.0 CFNetwork/1490.0.4 Darwin/23.2.0，Apple 的 gsa.apple.com（登录/认证端点）会对这条 UA 直接断开连接。实测同一请求换一个 UA 即恢复正常，问题不在账号、网络或越狱环境。
+  做法：只注入 akd 一个进程，只旁听 NSMutableURLRequest 的 setValue:forHTTPHeaderField:；当请求发往 gsa.apple.com 且不是在设置 User-Agent 时，顺手补一条较新格式的 akd UA。其他 host、其他进程一律不碰，不改系统文件，无轮询、无定时器、无文件读写。
+  效果：设置里的「媒体与购买项目」以及 App Store 账号登录恢复正常，可正常下载、更新 App。
+  适用范围：iOS 17.0 ~ 17.3（CFNetwork 1490.x / Darwin 23.x 的 akd）。
+  一键停摆：在 /var/mobile/Library/Preferences/ 放一个空文件 com.xiangketang.akduafix.off，重启 akd（或注销用户空间）即完全不生效，不必卸载。
+Name: 应用商店登录修复
+Author: xiangketang
 
 Package: com.xlzs001.dystorage
 Architecture: iphoneos-arm64
@@ -103810,6 +104068,29 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.5.5
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17316
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm/dev.px86.encore-lite_0.5.5_iphoneos-arm_7ac66e05817ecb7238b6d853571a74cf758454ee9594692d4d9bc25f18633d4f.deb
+Size: 2907136
+MD5sum: 755883a7046c2216252ec2c843e9585d
+SHA1: b29b58ccc925eb8df6873a67874cd4d2c4416040
+SHA256: 7ac66e05817ecb7238b6d853571a74cf758454ee9594692d4d9bc25f18633d4f
+SHA512: 56c9aa9841633b71641322cf8edfe71f58c6ff975937467c4ea56b9d87e73c2aff3dd65799e5e68e4253bcc9e189d98100d39886781dfaf1bb938c3acae7e0b4
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64
 Version: 0.4.11
 Section: Tweaks
@@ -103894,6 +104175,29 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.5.5
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 42890
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.5.5_iphoneos-arm64_97b8b3514e8aee8f4db6af34a353801ff5f7bd159e03b2e17f73f145a3a56a30.deb
+Size: 5498928
+MD5sum: 67edcabceea3eca362e3133112d3caec
+SHA1: 165f7abadd85a8511049b33a1630755b26302e20
+SHA256: 97b8b3514e8aee8f4db6af34a353801ff5f7bd159e03b2e17f73f145a3a56a30
+SHA512: f2b1da578da677fcadf19fbf9e02595d8ce7bb7be053ed5aebabb754919d00aa0690cb4e121d8bf78ca83f23719ae66d7fa986de5a7ee5d458b161201e7c0d64
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
 Version: 0.4.11
 Section: Tweaks
@@ -103971,6 +104275,29 @@ SHA256: 18fd97ebf3b893291b8c82f7ae848e51e3b3fb25e26b632730163f6bae9ace32
 SHA512: 5282d216ffc7545a327200d9e262ba6496f541f0bbbac1b79e5e021a75f2d2267201e53a9d1b46f45b6d398542252eef1cb4179006ebc056e720972fddd337a4
 Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
  Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.5.5
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 42891
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.5.5_iphoneos-arm64e_0a2ba33140791d780ffc036a21995a0fc642026778e693635cb1c4b0a5bdeffe.deb
+Size: 5502628
+MD5sum: 42058556e5b4e82759749cb3065e82d1
+SHA1: 89dd2de14921c8d6b584d8a5056e2865b8589407
+SHA256: 0a2ba33140791d780ffc036a21995a0fc642026778e693635cb1c4b0a5bdeffe
+SHA512: ad590760585b9dfea53c4b5332e7dc8efa6258d5114e565a7e6ca4e6155558cb5b801d80217a8eaf2c27bde7e41640a7292bd842b101ef52b3ffd1cea1527c1d
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
@@ -106162,6 +106489,38 @@ SHA256: 118a2af062bd357dcd1350234ce49d9a1107e35499b532d269dd6099c9c95b26
 SHA512: fabe642a950d999e4efa80f063009d0bc69dc170dff9603f7a327f01a2e36947e3874a108072630eddbd069fbf8a4430333b5d376a65a3dc5ea4cf4aeb220e90
 Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
 Name: 建行越狱检测屏蔽
+Author: Junhong
+
+Package: im.mjh.chatgptencorefix
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 204
+Filename: debs/iphoneos-arm64/im.mjh.chatgptencorefix_1.2.0_iphoneos-arm64_c85cdf2c3792827cf2fa67edab59072a9d6c395b52f604467327759f69924945.deb
+Size: 15960
+MD5sum: 7be73339cadf217aced4472e284b9ae2
+SHA1: 5e5eb9b0112aea8bdbddcfe3983f02b708f9ff5c
+SHA256: c85cdf2c3792827cf2fa67edab59072a9d6c395b52f604467327759f69924945
+SHA512: 96eacb9e11d8594a29b3c9999da4bd1f18ec74446fa5a29736ad0c3031d3eeca98587f567d3f2ef895afbda92fb7d028dea04ba178058f6020701292cb5f72c0
+Description: 修复 Encore 环境下 ChatGPT 的输入框布局、Codex 列表兼容及界面错位问题。
+Name: ChatGPT Encore 修复
+Author: Junhong
+
+Package: im.mjh.chatgptencorefix
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 204
+Filename: debs/iphoneos-arm64e/im.mjh.chatgptencorefix_1.2.0_iphoneos-arm64e_be2751ad6216dbde06f146c152a9036e19ebd2b3e9b00d928dd94dffaaa9c4df.deb
+Size: 15928
+MD5sum: c73456980c0764393e5c15fc613f7dc3
+SHA1: f66163d2d345b9cec61f9f801826b854b692be2b
+SHA256: be2751ad6216dbde06f146c152a9036e19ebd2b3e9b00d928dd94dffaaa9c4df
+SHA512: 39e77d550e7cd552aaafde5370dbf177229f1266fe79f89c2e98f7250b8db5c6c746072aa845b4edb94a1bebb1d21b36a6933a252bd02d0fd0b27c21d17cf72c
+Description: 修复 Encore 环境下 ChatGPT 的输入框布局、Codex 列表兼容及界面错位问题。
+Name: ChatGPT Encore 修复
 Author: Junhong
 
 Package: im.mjh.doleo
