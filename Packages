@@ -31175,6 +31175,25 @@ Author: colorblack
 icon: https://huayuarc.github.io/icon/wifileasekeeper.png
 
 Package: com.exile90.icleanerpro
+Architecture: iphoneos-arm64
+Version: 7.10.0k
+Section: Utilities
+Maintainer: JTISVN Repo
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Conflicts: org.altervista.exilecom.icleaner
+Replaces: org.altervista.exilecom.icleaner
+Filename: debs/iphoneos-arm64/com.exile90.icleanerpro_7.10.0k_iphoneos-arm64_e079e091986fdbc66cf5ea6b82088be24f95d7a279b65692e27e2c595222ebba.deb
+Size: 1101396
+MD5sum: bbfecba72ead873b41c7fccc2e98b450
+SHA1: 20ac25136938391893523c819a5604ae1aa29f67
+SHA256: e079e091986fdbc66cf5ea6b82088be24f95d7a279b65692e27e2c595222ebba
+SHA512: b37151cb881229a88543a7203ff734a1198f1f9afeee220081c641df22b9e1e518007afb48c0c7e640ae226ff83e2e23fd60a7e4484ad8d6f388ddfca80416c7
+Description: 真正的iOS系统清理和管理实用程序。
+Name: iCleaner Pro
+Author: Ivano Bilenchi <support@ib-soft.net>
+Icon: https://jtisvn.github.io/sectionIcons/iCleanerPro.png
+
+Package: com.exile90.icleanerpro
 Architecture: iphoneos-arm64e
 Version: 7.10.0
 Section: Utilities
@@ -31195,6 +31214,26 @@ Name: iCleaner Pro
 Author: Ivano Bilenchi <support@ib-soft.net>
 Depiction: http://ib-soft.net/depictions/?pkgId=com.exile90.icleanerpro
 Icon: https://raw.githubusercontent.com/BarabaVip/Baraba/refs/heads/main/iCleaner.png
+
+Package: com.exile90.icleanerpro
+Architecture: iphoneos-arm64e
+Version: 7.10.0k
+Section: Utilities
+Maintainer: MainRepo
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Conflicts: org.altervista.exilecom.icleaner
+Replaces: org.altervista.exilecom.icleaner
+Filename: debs/iphoneos-arm64e/com.exile90.icleanerpro_7.10.0k_iphoneos-arm64e_9793537819505ec6dd1587270dc12c8962cb0492def15322f4df7f5c7f9f7f32.deb
+Size: 1103176
+MD5sum: d8f244b96cb01f125b51998bdc1e3e1b
+SHA1: 875232a3ae7dfb5862f842feed7865a374e42dae
+SHA256: 9793537819505ec6dd1587270dc12c8962cb0492def15322f4df7f5c7f9f7f32
+SHA512: c182b8cd7f677e76ebcf33ec05a80a20d556eb8347f90eb18a96d097f4a70db408e81f2b53f9ef638797816b2df1bd2da52b8118fbbb2449bbde609b29941cd9
+Description: 真正的iOS系统清理和管理实用程序。
+Name: iCleaner Pro
+Author: Ivano Bilenchi <support@ib-soft.net>
+Icon: https://jtisvn.github.io/sectionIcons/iCleanerPro.png
 
 Package: com.fiore.calculatorhistory
 Architecture: iphoneos-arm64
@@ -117581,6 +117620,23 @@ Description: 密码界面的密码弹跳动画，非常丝滑酷炫！
 Name: PinAnim密码弹跳动画
 Author: sourcelocation
 Icon: https://huayuarc.github.io/icon/PinAnimIcon.png
+
+Package: netskao.3dnetworkfixer-rootless
+Architecture: iphoneos-arm64
+Version: 1.1-8
+Section: Tweaks
+Maintainer: Nets
+Installed-Size: 496
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/netskao.3dnetworkfixer-rootless_1.1-8_iphoneos-arm64_87ff0a8cf54e4ac32e40db7868373d382b81c45fd8150e603cf82e1cc8ac84d0.deb
+Size: 116012
+MD5sum: 80e94ca2cea652488bd6c2f6c9dc5368
+SHA1: 6ac2c1f9af3f331627423f5a05522e189cb1dd49
+SHA256: 87ff0a8cf54e4ac32e40db7868373d382b81c45fd8150e603cf82e1cc8ac84d0
+SHA512: fb03db18d8bf3d8ea763be58b82c547e9cf55f11a6f951b7cadc6989c3648bfd52c39dc365c84b61b3d65910789d68bbf680cb228e20de0f59f8a6d9012b1f19
+Description: 3D桌面菜单，应用程序网络权限的快速修复，支持iOS13-iOS15 3D desktop menu, quick fix for the app networking permissions, Supports iOS13-iOS15
+Author: Netskao
+Name: 3DNetworkFixer
 
 Package: netskao.alipayscan
 Architecture: iphoneos-arm64
