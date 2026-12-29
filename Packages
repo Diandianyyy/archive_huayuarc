@@ -46364,6 +46364,74 @@ Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏
 Name: 季伯分屏
 Author: 季伯腾
 
+Package: com.jiboteng.thermal120
+Architecture: iphoneos-arm64
+Version: 0.2.2
+Section: Tweaks
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 396
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.jiboteng.thermal120_0.2.2_iphoneos-arm64_71768422594a11f8dd39156e2ec06ccde9eb33614e25d8e8654b5a537674f239.deb
+Size: 37608
+MD5sum: 2d10c238c32e52864cef92f9b1d790de
+SHA1: ee9da5d574d7d550fdbddc77dcfdb04e3b8cee33
+SHA256: 71768422594a11f8dd39156e2ec06ccde9eb33614e25d8e8654b5a537674f239
+SHA512: 8a3835a72dd9ae110033afd7792ccdc7affe77435ff9ff98bd3d92c04734f05bf1a62c7f0ebd296dca070fd73ee51bf2dd283243ce6afa154a733c2b2ea36eec
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Name: 季伯温控/120hz
+Author: winaviation-tweaks—季伯腾
+
+Package: com.jiboteng.thermal120
+Architecture: iphoneos-arm64
+Version: 0.2.4
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 504
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.jiboteng.thermal120_0.2.4_iphoneos-arm64_d8016fbc628bdab8368c0d012f124505b80851b17114abb257bde919c73d2590.deb
+Size: 117496
+MD5sum: 61e137d830310925f55cb70dd6a9fa55
+SHA1: 488bcef286c70466364e25da29cce704a9d179ae
+SHA256: d8016fbc628bdab8368c0d012f124505b80851b17114abb257bde919c73d2590
+SHA512: d260f36f5783e460e692f5f4c450ae0449fa5c980880d2ff119d804bfaf1b327157118e1107f2104a5d985ec0d91fd540afc4ecdd0ae0c63a99ee5c6d2947a80
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Name: 季伯温控/120hz
+Author: 季伯腾
+
+Package: com.jiboteng.thermal120
+Architecture: iphoneos-arm64e
+Version: 0.2.2
+Section: Tweaks
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 396
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.jiboteng.thermal120_0.2.2_iphoneos-arm64e_49257a4e399ab4719c7fca208d1a2a60dffb02b3787270684041e55e86e99d48.deb
+Size: 37532
+MD5sum: 2bb08345d634324bd188545186b0e9d3
+SHA1: 3a7d89793eb91f0c5023afc0be2391a7ccb7cf3b
+SHA256: 49257a4e399ab4719c7fca208d1a2a60dffb02b3787270684041e55e86e99d48
+SHA512: abd8ea050ce676f89a1499fb6654036025c4639e949fc8df5f08f6ecfda64fd38bfb6ad1bd54c9f695c71dac9e00a9f00f3e0bf6280f99320c5d406e6472f27c
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Name: 季伯温控/120hz
+Author: winaviation-tweaks—季伯腾
+
+Package: com.jiboteng.thermal120
+Architecture: iphoneos-arm64e
+Version: 0.2.4
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 504
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.jiboteng.thermal120_0.2.4_iphoneos-arm64e_7dc7474d9387f7b6bc4302fdda84b3362ba760030ba807a44ba68c1401315c6d.deb
+Size: 117504
+MD5sum: 156909344ea4837bb0c696356132182f
+SHA1: 5a8a001042d6733fe6d86ca134c8f85c43535525
+SHA256: 7dc7474d9387f7b6bc4302fdda84b3362ba760030ba807a44ba68c1401315c6d
+SHA512: bce14a97db835409932025559bad3c51ce034844ac65cfa45eff5ea014cc016e7bae52ef9774a053e741fd10404ee742ef2aaa7fef58a0a02cb96d42928c6d38
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Name: 季伯温控/120hz
+Author: 季伯腾
+
 Package: com.jiboteng.weatherclock
 Architecture: iphoneos-arm64
 Version: 2.3.14
@@ -70407,6 +70475,27 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64
+Version: 4.9.1.2+fix1
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 46352
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/iphoneos-arm64/com.qy.mlgm.clippa_4.9.1.2+fix1_iphoneos-arm64_91c27ab8573aceda2a413e3874c09326454a3abb231f30898a495ffc69177186.deb
+Size: 37181296
+MD5sum: 4bf738bab5c0c80fbbffc172a11037f6
+SHA1: dfb2b90a98d786b68238befec1a751c464bf7056
+SHA256: 91c27ab8573aceda2a413e3874c09326454a3abb231f30898a495ffc69177186
+SHA512: 4d18297e36c4908e2617b3cfca11be3586345ef80dc984a7ab0eed40b374862bd1f6655cc2bacddcd919db6f45dcbd4bc8d05b1847b16cbf72f65f6fc5a620bb
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.qy.mlgm.clippa
 Architecture: iphoneos-arm64e
 Version: 4.9.1.1
 Priority: optional
@@ -70428,6 +70517,28 @@ Name: Clippa
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 
+Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 4.9.1.2+fix1
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 46352
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/iphoneos-arm64e/com.qy.mlgm.clippa_4.9.1.2+fix1_iphoneos-arm64e_1303796c65f9a6fa86f2b4d35dec59239274d0a337ae12739b51b4200b0a8c00.deb
+Size: 37181576
+MD5sum: 20d86922919cdb8764da6d585526e5c7
+SHA1: 57fad70f09b6beeef4695d6716ea528f897ffb5c
+SHA256: 1303796c65f9a6fa86f2b4d35dec59239274d0a337ae12739b51b4200b0a8c00
+SHA512: daf33687ce36a3fab3a2b372294e9c80d7a3f446a5337eeb60d5a1f1a6947c36435039be3da4f61d13875794feb87952a7ea286003d770342b3579db75b879dc
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
 Package: com.qy.ultraswitcher
 Architecture: iphoneos-arm
 Version: 4.9.1.1
@@ -70444,6 +70555,26 @@ SHA1: 10d3c5d216fde80f8407aa6637819ee1583c7a1e
 SHA256: 2e19d4ba3d2b49049a782170787b91f589eea8048b26fb99d1c942e6b6b4ef86
 SHA512: c87e4ac06d0e67b080749f91dfa26ececd97ce4f20d8dc3b1c789528e90e8a7ff853cc1f6332c81151e3fa2ec19b3cef16c69f9d3cb62ec0b5b5542e6cf2ceb3
 Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Name: Ultra Switcher
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+
+Package: com.qy.ultraswitcher
+Architecture: iphoneos-arm
+Version: 4.9.1.18
+Section: Tweaks
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/iphoneos-arm/com.qy.ultraswitcher_4.9.1.18_iphoneos-arm_c26f0218dcacab8220ae3c77d94ebfbc979e78811955ab3ed871226a9b244a2f.deb
+Size: 1008160
+MD5sum: b0abe79be4f7f4136a73513073f692d5
+SHA1: 6922fd6fcc045642e42faf9b580784dae628509a
+SHA256: c26f0218dcacab8220ae3c77d94ebfbc979e78811955ab3ed871226a9b244a2f
+SHA512: c9f657c7526fd92265adaa6ff3026014714abad0c7a38a967197db1c382c9565022e7afd5395093bbc92e8d1ff407e407f8b59eea10a400629ecbc2c6cefdcb4
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
 Name: Ultra Switcher
 Author: Ultra Team
 Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
@@ -70504,6 +70635,26 @@ SHA1: 403e878f98dfffa2a363a427beff132423b8acb9
 SHA256: d00c9912fb026722becb7cd2b1675e3046b03c6b5501e49d8b5593adf96f28dd
 SHA512: ca74e6fbf05ce0abd12df282fa3c5f964f6186393ec6fe73b6d9b7b0c533274a4daf4e6ebca82f027d790ba310673de456fe870caa90f70bafb71ae321a58f1c
 Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Name: Ultra Switcher
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+
+Package: com.qy.ultraswitcher
+Architecture: iphoneos-arm64e
+Version: 4.9.1.18
+Section: Tweaks
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/iphoneos-arm64e/com.qy.ultraswitcher_4.9.1.18_iphoneos-arm64e_4c36e2fa52264eccad69a6fc788e3d5c4ffd3de10eb40e66f8c1b2d4be76e843.deb
+Size: 1006864
+MD5sum: 5522c13a01123be1ad939a966c1d5234
+SHA1: e54536549f2998eea44d5c07cacaa8f95a8266a6
+SHA256: 4c36e2fa52264eccad69a6fc788e3d5c4ffd3de10eb40e66f8c1b2d4be76e843
+SHA512: 7eb54a26274686ca11faf045931d9ca46c05d429e169d951af4e54e6cd7e5ca56ff13ff8250e0c086f48420de7edf4b8e1e494c854d793ca3f7fe7d72a429ed5
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
 Name: Ultra Switcher
 Author: Ultra Team
 Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
@@ -92754,6 +92905,101 @@ Name: ThemeCore
 Author: SuSuDear
 Icon: https://repo.susubaby.cn/icons/ThemeCore.png
 
+Package: com.t4mag0.sevenfold
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: Applications
+Maintainer: T4MAG0
+Depends: firmware (>= 15.0), uikittools
+Filename: debs/iphoneos-arm64/com.t4mag0.sevenfold_1.0.3_iphoneos-arm64_af305bb642b61e1f87eb634e50b51d670d0baac01a3dfd158f08601b9345449e.deb
+Size: 1035632
+MD5sum: 13e59fa04448ae494fcf3926ab6819e7
+SHA1: e5fb0149d9365d4b8cc012feb9c07277e212a4d0
+SHA256: af305bb642b61e1f87eb634e50b51d670d0baac01a3dfd158f08601b9345449e
+SHA512: a4de31b2de4831395aed6723ab222cae26d4bdc3000f62d5c27b3af5f4dc4f5ead82c90cfaf4d7c65cf6faed0978a5e7b58d98146bdced409ab0b523255a5245
+Description: 自动应用程序签名。Sevenfold 使用您的个人 Apple ID 自动签署侧载应用程序，通过预定的自动续订保持应用程序签名，支持可配置条件和后台签名，即使设备处于锁定状态也能工作。
+  特征：
+  自动签名：使用可配置的 Wi-Fi 安排签名任务，支持充电和重试选项
+  批量签名：同时注册三个应用程序
+  直接安装 IPA：直接通过 Sevenfold 安装 .ipa 文件
+  应用程序 ID 跟踪：监控免费 Apple ID 帐户的应用程序 ID 使用情况
+  共享证书：在您的设备上使用单个签名证书
+  服务器回退：需要时自动回退到备用登录服务器
+  多语言支持：提供九种语言
+  原生 iPad 支持：为 iPad 设计的优化界面
+ Automatic app signing.
+ Sevenfold automates the signing of your sideloaded apps using your personal
+ Apple ID. Keep your apps signed with scheduled automatic renewals,
+ configurable conditions, and background signing—even while your device is
+ locked.
+ .
+ Features
+  • Automatic Signing — Schedule signing tasks with configurable Wi-Fi,
+    charging, and retry options.
+  • Batch Signing — Sign up to three apps simultaneously.
+  • Direct IPA Installation — Install .ipa files directly through Sevenfold.
+  • App ID Tracking — Monitor App ID usage for free Apple ID accounts.
+  • Shared Certificate — Use a single signing certificate across your devices.
+  • Server Fallback — Automatic fallback to an alternative sign-in server
+    when needed.
+  • Multilingual Support — Available in nine languages.
+  • Native iPad Support — Optimized interface designed for iPad.
+ .
+ Requirements
+  • iOS 15 or later
+  • Rootless or RootHide jailbreak
+Name: Sevenfold
+Author: T4MAG0
+Icon: file:///var/jb/Applications/Sevenfold.app/AppIcon60x60@2x.png
+
+Package: com.t4mag0.sevenfold
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: Applications
+Maintainer: T4MAG0
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), uikittools
+Filename: debs/iphoneos-arm64e/com.t4mag0.sevenfold_1.0.3_iphoneos-arm64e_34fc70ac23b668f42c36781d2ae9c5241623c9c70e87d3a73ab00b635a16fdc8.deb
+Size: 1034916
+MD5sum: 11239a6b267f04ef20a82c65bcb267b1
+SHA1: ef78617f8d3eeb361e29b4e458264dc174576b3c
+SHA256: 34fc70ac23b668f42c36781d2ae9c5241623c9c70e87d3a73ab00b635a16fdc8
+SHA512: edb5594feac03c8d14d62c173abaaabc32cf5b9ea5f10133507aaac7e66b9d78e79949c0333a0ab0fd461a3c4acf28fd5b9e65305cdf3be6fbf476e33db63155
+Description: 自动应用程序签名。Sevenfold 使用您的个人 Apple ID 自动签署侧载应用程序，通过预定的自动续订保持应用程序签名，支持可配置条件和后台签名，即使设备处于锁定状态也能工作。
+  特征：
+  自动签名：使用可配置的 Wi-Fi 安排签名任务，支持充电和重试选项
+  批量签名：同时注册三个应用程序
+  直接安装 IPA：直接通过 Sevenfold 安装 .ipa 文件
+  应用程序 ID 跟踪：监控免费 Apple ID 帐户的应用程序 ID 使用情况
+  共享证书：在您的设备上使用单个签名证书
+  服务器回退：需要时自动回退到备用登录服务器
+  多语言支持：提供九种语言
+  原生 iPad 支持：为 iPad 设计的优化界面
+ Automatic app signing.
+ Sevenfold automates the signing of your sideloaded apps using your personal
+ Apple ID. Keep your apps signed with scheduled automatic renewals,
+ configurable conditions, and background signing—even while your device is
+ locked.
+ .
+ Features
+  • Automatic Signing — Schedule signing tasks with configurable Wi-Fi,
+    charging, and retry options.
+  • Batch Signing — Sign up to three apps simultaneously.
+  • Direct IPA Installation — Install .ipa files directly through Sevenfold.
+  • App ID Tracking — Monitor App ID usage for free Apple ID accounts.
+  • Shared Certificate — Use a single signing certificate across your devices.
+  • Server Fallback — Automatic fallback to an alternative sign-in server
+    when needed.
+  • Multilingual Support — Available in nine languages.
+  • Native iPad Support — Optimized interface designed for iPad.
+ .
+ Requirements
+  • iOS 15 or later
+  • Rootless or RootHide jailbreak
+Name: Sevenfold
+Author: T4MAG0
+Icon: file:///Applications/Sevenfold.app/AppIcon60x60@2x.png
+
 Package: com.taikulayyds.rotatefree
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -93348,6 +93594,28 @@ Author: Tsangbaby
 Name: DragEnablerX
 
 Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1048
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: debs/iphoneos-arm64/com.tsangbaby.dragenablerx_1.0.7_iphoneos-arm64_765cae15597352b2c3f797fb8a6eaf42df6222f961ab7386a13271460b507c86.deb
+Size: 331304
+MD5sum: 2070af4214930c2fc57f5759590230e3
+SHA1: 2517accf88e9ef25496ebfe1c5895358af5f8a2a
+SHA256: 765cae15597352b2c3f797fb8a6eaf42df6222f961ab7386a13271460b507c86
+SHA512: fb4846781873e5bc646f0a5ce6fe40e39288d1e4d327be684f7754be653844126771dbcf0ff1c64443db1ae0eef5ffca293cccd6ed95212ea467adc6dfaf0a19
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Name: DragEnablerX
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+
+Package: com.tsangbaby.dragenablerx
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Section: Tweaks
@@ -93366,6 +93634,28 @@ SHA512: 7f8e47d9153b5de6324358a750eda27819957282bc79dacf6bcafe373a74d82db952cfbe
 Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
 Name: DragEnablerX
 Author: Tsangbaby
+
+Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1016
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: debs/iphoneos-arm64e/com.tsangbaby.dragenablerx_1.0.7_iphoneos-arm64e_6e163fd653615246284df25f1a0f1289567706a22dfc0177e0cd2fe4063d8015.deb
+Size: 329896
+MD5sum: d86064a9be200532981776a798493947
+SHA1: 0ad5168a618855a33b5329b8e5243313f7c065c7
+SHA256: 6e163fd653615246284df25f1a0f1289567706a22dfc0177e0cd2fe4063d8015
+SHA512: b0fae7d1930d7b461056d42b14cb72065bb7a77f92a274f30786fd09e467eb0652df9d79786ee636283ae52b4ca97505d51852f062240529a31a99792f655577
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Name: DragEnablerX
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
 
 Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64
@@ -96420,6 +96710,24 @@ Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
 Name: Auto VPN Control
 
 Package: com.user.autovpncontrol
+Architecture: iphoneos-arm64
+Version: 0.3.7
+Section: Tweaks
+Maintainer: Liv
+Installed-Size: 201
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.user.autovpncontrol_0.3.7_iphoneos-arm64_5cdf55d743020637df2fccdb2d0405dd923bb25946e488d98cb49bb0640ef9e3.deb
+Size: 34540
+MD5sum: 368a92d4f4fce96d8c231c5a4c42bb40
+SHA1: f158f05f3eb81de8e4194d0b3dc932554e867686
+SHA256: 5cdf55d743020637df2fccdb2d0405dd923bb25946e488d98cb49bb0640ef9e3
+SHA512: a2aea1b0a0a9c2453176213f8a50716d2f3f2b9250d2e2b892780062e380ba156f8d42059af251cd8488c42aada7835238ede28c2f6dd2f476e777ce4d8998b0
+Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
+Author: Liv
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Name: Auto VPN Control
+
+Package: com.user.autovpncontrol
 Architecture: iphoneos-arm64e
 Version: 0.0.1
 Section: Tweaks
@@ -96504,6 +96812,24 @@ MD5sum: 77be0e6b925cbc6b1f0f70e6d002622d
 SHA1: ad55d576b2398b056db99cca0f476c1cf7d033b4
 SHA256: 3e978c8b8adeca2182d3b62a2394a164b154a1b9eeef97c0c5667bff3bfb30a4
 SHA512: 57ac4c30abae836d4bd1058a3d81863b1ec39a496ee34b9161e9ea82f7c84d88946f0356e7f67906283f691f8051c83f5a5a116e4c5ddba5bf1018afc51c0824
+Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
+Name: Auto VPN Control
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Author: Liv
+
+Package: com.user.autovpncontrol
+Architecture: iphoneos-arm64e
+Version: 0.3.7
+Section: Tweaks
+Maintainer: Liv
+Installed-Size: 212
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.user.autovpncontrol_0.3.7_iphoneos-arm64e_ea607e5233ab0aea2af22c0b0dac0c1fbd8d47b612b14b849a4c1c23181fde33.deb
+Size: 34164
+MD5sum: f26fceefae6e77e2ef3a6263d6c58816
+SHA1: 326c526ca6b3770610fc527a33491f18ad63ab30
+SHA256: ea607e5233ab0aea2af22c0b0dac0c1fbd8d47b612b14b849a4c1c23181fde33
+SHA512: af548273f3e372d26b51013e6a4e53e2bc827b689538b2ab61f68fb72cca1f53cae111e87718775594281f074e5eba3dd850c98ea47d78f602533ba52d526a5d
 Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
 Name: Auto VPN Control
 Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
@@ -105676,6 +106002,24 @@ Name: 番茄净化
 Author: junhong
 
 Package: fanqiefn
+Architecture: iphoneos-arm64
+Version: 3.6.2
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 7588
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/fanqiefn_3.6.2_iphoneos-arm64_c85080b547a7fca8a3d7725028deb79d3fe72c4ecaa50115cc6ec9a270b0a8d0.deb
+Size: 3444696
+MD5sum: c2b4c6ed3ec7250f074e2e2d94df667b
+SHA1: e5b947bc649026605df26a35ebd0aed3546b82dd
+SHA256: c85080b547a7fca8a3d7725028deb79d3fe72c4ecaa50115cc6ec9a270b0a8d0
+SHA512: 3d145af7da65ce1fbc71af2c0cd41b6776182ff9fff23b927fb4f1f3c90c274c19e1957253e2df258e8b7db55561ef2abf0831ba360f67faca5ddee4f2c4962c
+Homepage: https://fanqie.weiaifadian.com
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Name: 番茄净化
+Author: junhong
+
+Package: fanqiefn
 Architecture: iphoneos-arm64e
 Version: 3.0.1
 Section: Tweaks
@@ -105881,6 +106225,24 @@ MD5sum: fbe1d4670dd30b082f94ca04c48e1caf
 SHA1: c5062f9032afe584547c5a5879efeab6508c8192
 SHA256: 4df049a8467bdaddb7676de375f33acdd5439c91aff8a10cf05db009a4056b1b
 SHA512: 39097d9c8e02bbbcc4d32d4c000346ef0bc2e0468983314a023ab5799f6f90ca1abe2f42873fdc07b19c13988bd285e3a29d844ecb4a3b7fdb0ae8634c9b3137
+Homepage: https://fanqie.weiaifadian.com
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Name: 番茄净化
+Author: junhong
+
+Package: fanqiefn
+Architecture: iphoneos-arm64e
+Version: 3.6.2
+Section: Tweaks
+Maintainer: junhong
+Installed-Size: 7556
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64e/fanqiefn_3.6.2_iphoneos-arm64e_2df51f98df2aab88e5a5ec0976a67c555fdb97672661f38bdd4fd03e1cb9ed66.deb
+Size: 3430384
+MD5sum: e154681722db5fc1daa073c83a535bb8
+SHA1: 0cd0d16c8f15d0b1de99ec476e7a8bd99ba397e2
+SHA256: 2df51f98df2aab88e5a5ec0976a67c555fdb97672661f38bdd4fd03e1cb9ed66
+SHA512: 1c01cd50b37d768f5a3311174a21ca2372e859d1bf1842e6715537048a29886992de2813378f2262a97b13d2c9d43248e71b3593ce7d3e71be641bbf2596d5c1
 Homepage: https://fanqie.weiaifadian.com
 Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
 Name: 番茄净化
