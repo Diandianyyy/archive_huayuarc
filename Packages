@@ -25269,6 +25269,24 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 
 Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 7272
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.siripromax_1.0.2_iphoneos-arm64_523fd20b4d2a4864e64c38a63d8fbbc6b0092e8031b766bee93e45aa50a6fd1c.deb
+Size: 1381136
+MD5sum: a34462fde1251f2ac817ab7a5b72d7f7
+SHA1: 1f258b9bce6e8bd2d36cf442a772ae77211ec617
+SHA256: 523fd20b4d2a4864e64c38a63d8fbbc6b0092e8031b766bee93e45aa50a6fd1c
+SHA512: 6dd9e57854903419b76ee431ace7f530948a26c3f7c42a97cd98d6173019415289f6a19f6e9fe280c3f91c5af2b94b39d733a87bb68fa04e7528ef491f4a61e0
+Description: 让Siri接入AI (支持iOS 15-17)
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -25300,6 +25318,25 @@ MD5sum: a2b424290c8c7cc366d04be7ddb2716f
 SHA1: 7e707fcf4ba4226fd3e39ac1b2f11feee7b07fe5
 SHA256: 7ed00ee3362278aa4486b5f8130d6025de2e87d85fe796eefc505b0a42826162
 SHA512: 2fb9b06cf0e85cc1961ef3286151a242a5da29c0494921a78a10e99956ff178bdb8ed2fd798649814dfac44777b06079edd27d95fc30e249a53c1c6a4ac6612a
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 7272
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.siripromax_1.0.2_iphoneos-arm64e_c020e337469934bd593f7d59f6226faacda1dc054a73db0e8d976a1428fd9408.deb
+Size: 1381028
+MD5sum: efee42456883e8e4d67dc6ceeb55a422
+SHA1: 1ccd9e0881b0f101ab1572d0edfd86ede3676f44
+SHA256: c020e337469934bd593f7d59f6226faacda1dc054a73db0e8d976a1428fd9408
+SHA512: a336f5904caa09dccf40041a037df4a53733595a89d36f61565c7eabae00f7637b25675b80f65a590c734c784983047f252e18c8e83d1d3106c720053c96236b
 Description: 让Siri接入AI (支持iOS 15-17)
 Tag: supports::roothide
 Name: SiriProMax
@@ -45001,6 +45038,40 @@ Name: Sundiro BLE Unlock (SpringBoard)
 Author: jibamao
 icon: https://huayuarc.github.io/icon/spsundiro.jpg
 
+Package: com.jibo.jibokeyboard
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 760
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.jibo.jibokeyboard_0.1.0_iphoneos-arm64_b921ae0118074b64b9ff98f778043d54fd36c9dfa129d224deeb7c4b7f749a59.deb
+Size: 76528
+MD5sum: 0108e4a62369cb2e0244ca2f9052afbe
+SHA1: 7e50432ee4b7d603d534ef984dff94191dd2fe87
+SHA256: b921ae0118074b64b9ff98f778043d54fd36c9dfa129d224deeb7c4b7f749a59
+SHA512: 763da211e05a5927b05fcd0dbc763f7db5bcbf2c0153348b46cef36af1f2656b45cd452c20d0897ae4864e8c7acd14cd637c858bf08bd91bb2525ab83056cd0e
+Description: 微信输入法增强：季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/皮肤美化）
+Name: 季伯键盘
+Author: 季伯腾
+
+Package: com.jibo.jibokeyboard
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 760
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.jibo.jibokeyboard_0.1.0_iphoneos-arm64e_19bd94e0d9258a7008ce478b2885cc72189175725e11974e45804edc6bec5e9a.deb
+Size: 76332
+MD5sum: b0dcf48f021e2f4ef2109674772810b2
+SHA1: a2e1c316ef9815211825b0f052cf832c86972d28
+SHA256: 19bd94e0d9258a7008ce478b2885cc72189175725e11974e45804edc6bec5e9a
+SHA512: aa7afe7552ca443ff7caea46b0665d50b760802de25dc695216826cc1444e19024fc3ce23acfe3983da65c49296020c61956b21ef6133fa7277341dc9761a838
+Description: 微信输入法增强：季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/皮肤美化）
+Name: 季伯键盘
+Author: 季伯腾
+
 Package: com.jibo.monitor
 Architecture: iphoneos-arm64
 Version: 1.0.5
@@ -46399,6 +46470,23 @@ Name: 季伯温控/120hz
 Author: 季伯腾
 
 Package: com.jiboteng.thermal120
+Architecture: iphoneos-arm64
+Version: 0.2.5
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 504
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.jiboteng.thermal120_0.2.5_iphoneos-arm64_f2cfbe528cf9ba8a1101ef6a3ee3faa67e56920cef9aa75ac297d3a95430f4ef.deb
+Size: 119256
+MD5sum: f471693654c79405072cf77003dd9ae0
+SHA1: 48a0b9d13029beb353d46fff1b7b466c8d8f0313
+SHA256: f2cfbe528cf9ba8a1101ef6a3ee3faa67e56920cef9aa75ac297d3a95430f4ef
+SHA512: f7d5ad08587f34a50f7698774f4a367c129281248364c96689a82fb3eeb4cc8d74f2d74d363a398ad23f5cb782e287d44f35812efb2f39faee31536d3a9e884c
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Name: 季伯温控/120hz
+Author: 季伯腾
+
+Package: com.jiboteng.thermal120
 Architecture: iphoneos-arm64e
 Version: 0.2.2
 Section: Tweaks
@@ -46428,6 +46516,23 @@ MD5sum: 156909344ea4837bb0c696356132182f
 SHA1: 5a8a001042d6733fe6d86ca134c8f85c43535525
 SHA256: 7dc7474d9387f7b6bc4302fdda84b3362ba760030ba807a44ba68c1401315c6d
 SHA512: bce14a97db835409932025559bad3c51ce034844ac65cfa45eff5ea014cc016e7bae52ef9774a053e741fd10404ee742ef2aaa7fef58a0a02cb96d42928c6d38
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Name: 季伯温控/120hz
+Author: 季伯腾
+
+Package: com.jiboteng.thermal120
+Architecture: iphoneos-arm64e
+Version: 0.2.5
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 504
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.jiboteng.thermal120_0.2.5_iphoneos-arm64e_2062915e3ff0dda458e557f3d706104cd1bd0d9fc2d11454ac8eee72b11e6a3c.deb
+Size: 119144
+MD5sum: 5f23ed6d75432730d3db1fdd79843253
+SHA1: 67a3e0e07446b603a073783e5e885d0e0df4989f
+SHA256: 2062915e3ff0dda458e557f3d706104cd1bd0d9fc2d11454ac8eee72b11e6a3c
+SHA512: a8276e2d34d6b42f12d56526a6faa57a7f7882a225b032012e96003c364b2b46263839145606fb6b7a600241f2435a0a5d03bf9ed5bb92b5ce47856b78dc48f7
 Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
 Name: 季伯温控/120hz
 Author: 季伯腾
@@ -67960,6 +68065,27 @@ Icon: https://qq391160.github.io/repo/icons/thermal.png
 
 Package: com.qq391160.cpucore
 Architecture: iphoneos-arm64
+Version: 2.1.18
+Priority: optional
+Section: Tweaks
+Maintainer: 木子清风
+Installed-Size: 7948
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64/com.qq391160.cpucore_2.1.18_iphoneos-arm64_0e35a096324f797fca1999994bda943e2473a56e16c4a4a4dd007eec8dd9952e.deb
+Size: 1580664
+MD5sum: 237ee8156943410fd2948c79f68b6cd2
+SHA1: b462a71a5679ea782d1cd3a1b7e728b18c120a0f
+SHA256: 0e35a096324f797fca1999994bda943e2473a56e16c4a4a4dd007eec8dd9952e
+SHA512: 2713aca8b443f629e53bbeaedff04fe2b612cd278c809e585be3ec349326aada48fe850e6a46c5158f1f49955cd1e727897ea57ecaeb9fc61d9fa6ce715e65de
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: 木子清风
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64
 Version: 2.1.2
 Priority: optional
 Section: Tweaks
@@ -68633,6 +68759,27 @@ MD5sum: 357f00abf4ba4f31b2dc4efe6635a3f1
 SHA1: 5321dc52659bc73da5450d256646dacfe65b5bd5
 SHA256: 9ea3cc15d58b983044c3fc969ea7ee952e6275d90c8aaf6477b1b1193ddfff2d
 SHA512: 34b1588f1b4d081291f5c8ec75f727d6940ad0e823e04ba5bb403831b910c099782b7eb2af00d369c8049fb2d1b3dce10a18c2455744cb4044d96a2288d53a29
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: 木子清风
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64e
+Version: 2.1.18
+Priority: optional
+Section: Tweaks
+Maintainer: 木子清风
+Installed-Size: 8980
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64e/com.qq391160.cpucore_2.1.18_iphoneos-arm64e_b4e88fe08c1f178a5626a10b667df327a72afdde8787db337f05a23d7f456735.deb
+Size: 1838628
+MD5sum: a79e36eb7172fc4914ad0a646a9de8f5
+SHA1: f903fe0fa59a19de41f4bfdcd64139a107a85974
+SHA256: b4e88fe08c1f178a5626a10b667df327a72afdde8787db337f05a23d7f456735
+SHA512: 66d59eaf7ea0ce158245b191e38e6efed5f8709d2c63b7d8d13438bc6d036adfebd9c0fdabd79ad50263aa7d32e9b88a3d9b12cf7fc3ee85b16779493e408042
 Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
 Name: CPU智能温控(iOS16/17)
 Author: 木子清风
@@ -70496,6 +70643,27 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64
+Version: 4.9.1.8
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 46356
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/iphoneos-arm64/com.qy.mlgm.clippa_4.9.1.8_iphoneos-arm64_52656dbd497e857652126b6574af3bd2a5caed4efdace840c6df5dece3b17448.deb
+Size: 37189108
+MD5sum: bded7d29783a8a43bf3e0142b385bdd4
+SHA1: 30c5e38a32a178c23a4e76877b7bd854abdc4e18
+SHA256: 52656dbd497e857652126b6574af3bd2a5caed4efdace840c6df5dece3b17448
+SHA512: e925328bd8877afe698b7fb43f2067c1a33d53fbe1b939b7595a0f3f3c7f63aed86b4114a4310ec578348305434a3cafe2c08439db2343c18b18111e8805ed7f
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.qy.mlgm.clippa
 Architecture: iphoneos-arm64e
 Version: 4.9.1.1
 Priority: optional
@@ -70534,6 +70702,28 @@ MD5sum: 20d86922919cdb8764da6d585526e5c7
 SHA1: 57fad70f09b6beeef4695d6716ea528f897ffb5c
 SHA256: 1303796c65f9a6fa86f2b4d35dec59239274d0a337ae12739b51b4200b0a8c00
 SHA512: daf33687ce36a3fab3a2b372294e9c80d7a3f446a5337eeb60d5a1f1a6947c36435039be3da4f61d13875794feb87952a7ea286003d770342b3579db75b879dc
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 4.9.1.8
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 46416
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/iphoneos-arm64e/com.qy.mlgm.clippa_4.9.1.8_iphoneos-arm64e_7905f1379d0d286af451ee9082d9dc64041498359022748192aba03589bd4a6e.deb
+Size: 37204300
+MD5sum: 8096e7eeff467351511339517860a501
+SHA1: 95372f108d11e1095eabd0c26870a3b0026ba0f7
+SHA256: 7905f1379d0d286af451ee9082d9dc64041498359022748192aba03589bd4a6e
+SHA512: f768e7174500f4170329d7cb39dd774b00d0f73bb35bf809283fb5ebaab03043ea8b707afe7888dfe68604842f3d8d15eb13ba066cdb691001369f64bc5f69f3
 Description: 截图与悬浮贴图工具。清野二改
 Name: Clippa
 Author: mlgm
@@ -93616,6 +93806,28 @@ Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
 
 Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1256
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: debs/iphoneos-arm64/com.tsangbaby.dragenablerx_1.1.1_iphoneos-arm64_7cdacaf7f2a1d3abe2a25b032501fe8df9d11dc68a1eef0f2c4069c05c0ef0d6.deb
+Size: 389004
+MD5sum: edb9ba7907fdf576d2ca40f1fbc47c2d
+SHA1: c9d71e0e2e3e76f79cb2a881e3372444405df4f4
+SHA256: 7cdacaf7f2a1d3abe2a25b032501fe8df9d11dc68a1eef0f2c4069c05c0ef0d6
+SHA512: a4639f7a99febb33f13f25e56499b8135d002cc20f4b2d748fe61fa33ed8b80c62b6f05080bd78f5cda2309d10f5e98714d76351a59fd544c17803a988f8897d
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Name: DragEnablerX
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+
+Package: com.tsangbaby.dragenablerx
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Section: Tweaks
@@ -93651,6 +93863,28 @@ MD5sum: d86064a9be200532981776a798493947
 SHA1: 0ad5168a618855a33b5329b8e5243313f7c065c7
 SHA256: 6e163fd653615246284df25f1a0f1289567706a22dfc0177e0cd2fe4063d8015
 SHA512: b0fae7d1930d7b461056d42b14cb72065bb7a77f92a274f30786fd09e467eb0652df9d79786ee636283ae52b4ca97505d51852f062240529a31a99792f655577
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Name: DragEnablerX
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+
+Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1256
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: debs/iphoneos-arm64e/com.tsangbaby.dragenablerx_1.1.1_iphoneos-arm64e_93232f7e8020c3d706ee16cf9fa5650ad955176b83a0c0ff242d84255c5bcec7.deb
+Size: 386712
+MD5sum: 362f4a1f40859bfec3f193d0c5adb88b
+SHA1: b8a26964abedb60ca9fa17087ad7c9e9f6226f67
+SHA256: 93232f7e8020c3d706ee16cf9fa5650ad955176b83a0c0ff242d84255c5bcec7
+SHA512: 3458c2acbbe116a251a98f9d3315cf6a4408920d999373ce48f19d66eb17bdc7f41bc629a1ed0cc06b9820189b70b57e734153f5592c5d0c957e65da251127fc
 Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
 Name: DragEnablerX
 Author: Tsangbaby
@@ -98092,6 +98326,33 @@ Author: wkk
 icon: https://huayuarc.github.io/icon/copylogx.png
 
 Package: com.wkk.copylogx
+Architecture: iphoneos-arm64
+Version: 1.2-7
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2740
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.wkk.copylogx_1.2-7_iphoneos-arm64_57fdb84de7f83523c5575025158333d0ba64c64755a28caea27a4d20a472ddbb.deb
+Size: 879824
+MD5sum: f44935f9c9d51c3a111aede5caa541bc
+SHA1: 3d71427fdd5a3bcb1a24862e91898c04bb8750e2
+SHA256: 57fdb84de7f83523c5575025158333d0ba64c64755a28caea27a4d20a472ddbb
+SHA512: 85dbde227ccfc31959a9fe3150d02eba38b80863b92785cae7376ff66c028d0963eb3ac9ac892b561eba24abfeb177447ad47f0db380c1948659da38c3d62bf3
+Description: 剪贴板与复制历史面板插件。从屏幕边缘上滑呼出记录面板，把复制过的文本、图片、文件集中存放并分类收藏；1.2-7 新增删除音效与更细的面板参数。
+  【记录面板】最多记录条数、备注方式（右侧备注或覆盖备注）、收藏与分类排序，默认页面与精细化页面可分别指定
+  【面板外观】竖屏/横屏高度、左右间距、圆角、面板阴影扩散、毛玻璃强度、分类按钮间距，支持面板预览
+  【呼出手势】最小上滑距离（100–300pt）、最小上滑速度、最大横向偏移（0–120pt），可分别调灵敏度与防误触
+  【复制与删除反馈】复制成功提示音与震动、面板呼出震动样式、删除单条或清空时的删除音效（可试听）
+  【内容保存】分别开关保存文本、图像、文件，支持文件重命名、发送时显示原名、显示小黄点提示
+  【使用说明】
+  - 设置路径：设置 → CopylogX
+  - 本版 1.2-7 为无根版（arm64），支持 iOS 15.0 至 17.x
+Name: CopylogX（wkk）
+Author: wkk
+icon: https://huayuarc.github.io/icon/copylogx.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.copylogx.json
+
+Package: com.wkk.copylogx
 Architecture: iphoneos-arm64e
 Version: 1.1-9
 Section: Tweaks
@@ -98127,6 +98388,34 @@ Description: cool！
 Name: CopylogX
 Author: wkk
 icon: https://huayuarc.github.io/icon/copylogx.png
+
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64e
+Version: 1.2-7
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2740
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.wkk.copylogx_1.2-7_iphoneos-arm64e_35a05f5985d6b191e9814c53be3087fb24edd8bedbd9ab7cf9785068b803c957.deb
+Size: 870960
+MD5sum: 322af17fbaeffca5296553440c48c7e9
+SHA1: a2ac88d8b080bb69a64f4a8388a6203d38f9c551
+SHA256: 35a05f5985d6b191e9814c53be3087fb24edd8bedbd9ab7cf9785068b803c957
+SHA512: ff82cd30dff2a74bf2d421ef58dd5bf63350b3b2ccd617091699d9f0a53ffe821103a28ff3d2eb14b33e85dad9c4e9325041b22edc2d873bd9316d81ec1cfaeb
+Description: 剪贴板与复制历史面板插件。从屏幕边缘上滑呼出记录面板，把复制过的文本、图片、文件集中存放并分类收藏；1.2-7 新增删除音效与更细的面板参数。
+  【记录面板】最多记录条数、备注方式（右侧备注或覆盖备注）、收藏与分类排序，默认页面与精细化页面可分别指定
+  【面板外观】竖屏/横屏高度、左右间距、圆角、面板阴影扩散、毛玻璃强度、分类按钮间距，支持面板预览
+  【呼出手势】最小上滑距离（100–300pt）、最小上滑速度、最大横向偏移（0–120pt），可分别调灵敏度与防误触
+  【复制与删除反馈】复制成功提示音与震动、面板呼出震动样式、删除单条或清空时的删除音效（可试听）
+  【内容保存】分别开关保存文本、图像、文件，支持文件重命名、发送时显示原名、显示小黄点提示
+  【使用说明】
+  - 设置路径：设置 → CopylogX
+  - 本版 1.2-7 为无根版（arm64），支持 iOS 15.0 至 17.x
+Name: CopylogX（wkk）
+Author: wkk
+icon: https://huayuarc.github.io/icon/copylogx.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.copylogx.json
 
 Package: com.wkk.fakesignalbar
 Architecture: iphoneos-arm64
@@ -98540,6 +98829,24 @@ Author: wkk
 icon: https://huayuarc.github.io/icon/keyboardx.png
 
 Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64
+Version: 1.2-2end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 604
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/iphoneos-arm64/com.wkk.keyboardx_1.2-2end_iphoneos-arm64_b6444c2ced7f5cadbe279215b44a82eac50a1804d7fbcd15b2c9d572767ad2f1.deb
+Size: 76748
+MD5sum: f5e2c4990c2b0fb78b0524ef8cd3068a
+SHA1: 841fc17ad2bcb2b0194293b2c21f66ec91e63248
+SHA256: b6444c2ced7f5cadbe279215b44a82eac50a1804d7fbcd15b2c9d572767ad2f1
+SHA512: 1c1574ea37bbced374b711783145ba92bfb2bb1be67fdc7143aa9c870cd7130404b73bdab1cd35dc04089bc7b21c77d97fd4f4b74f09a600ca93c2ef4863e786
+Description: 键盘调整。
+Name: KeyboardX
+Author: wkk
+icon: https://huayuarc.github.io/icon/keyboardx.png
+
+Package: com.wkk.keyboardx
 Architecture: iphoneos-arm64e
 Version: 1.2-2end
 Section: Tweaks
@@ -98570,6 +98877,24 @@ MD5sum: 560217dc8e65a05292519801c29c22e0
 SHA1: a18fff96683c47e6792d4409ee6d8885aea2db49
 SHA256: b178a375b8556b262e4beb8c46832a60522196ef12a7f9e24d0233205b14240b
 SHA512: aa59743f731a8d3af2c5fb6580d13cd9c5fcbf5775aae646d1827bbfa9955e6bf6c91042f1a71052a8ebd08eba2017d02d26ad11c85566e56aae4dd9c358f6f3
+Description: 键盘调整。
+Name: KeyboardX
+Author: wkk
+icon: https://huayuarc.github.io/icon/keyboardx.png
+
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64e
+Version: 1.2-2end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 568
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/iphoneos-arm64e/com.wkk.keyboardx_1.2-2end_iphoneos-arm64e_c8f31473e9cd35f231989d7000958736b32a57692c0d1faf633e11fef5d16a1d.deb
+Size: 74688
+MD5sum: 0af936c3756ce9587efc7a102aa56a8a
+SHA1: 8d7464e408a472d77c5c51d88bce9b6281762845
+SHA256: c8f31473e9cd35f231989d7000958736b32a57692c0d1faf633e11fef5d16a1d
+SHA512: f6dcef920c38052b565b738b6957dcb6f0db65d55be57b7592ede80fcac8f9fe1604e76e7d645b1badde2692bb211c849278838496328d29382020b251c657e1
 Description: 键盘调整。
 Name: KeyboardX
 Author: wkk
@@ -98765,12 +99090,50 @@ Maintainer: wkk
 Installed-Size: 2792
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.wkk.clockglass
+Filename: debs/iphoneos-arm64/com.wkk.systembox_1.5-8end_iphoneos-arm64_11124dc8a8b062912bc39c6d1d30d8211340d4c3bd11a441fcc8f94f59d7c03f.deb
+Size: 597520
+MD5sum: 6558df54886c3f91f3484eeb80402fe3
+SHA1: 87e6e7f1cdf77fb11aecc55332fbca10b399774c
+SHA256: 11124dc8a8b062912bc39c6d1d30d8211340d4c3bd11a441fcc8f94f59d7c03f
+SHA512: 5e9642eefe8192a1ba0f7756b068a078b893a83860f9f238a53a1514e0277c2fdadf679ceea9ddc80f3c1b6d4af866a26ab67b2d5a3242affedc81a372de9ba9
+Description: 系统军刀不支持15系统。
+Name: SystemX
+Author: wkk
+icon: https://huayuarc.github.io/icon/systembox.png
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64
+Version: 1.5-8end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
 Filename: debs/iphoneos-arm64/com.wkk.systembox_1.5-8end_iphoneos-arm64_86ada92c34ccf988691c513811e063f3e550ffc5ac586ea83d6e7d797df32be6.deb
 Size: 596712
 MD5sum: 065b315834134829eebb82adccb47307
 SHA1: 316c644dbfe40ac531013c979bff74d6853d6a47
 SHA256: 86ada92c34ccf988691c513811e063f3e550ffc5ac586ea83d6e7d797df32be6
 SHA512: 6b991d14ae9491f8d6f08bbf3d8bf90d0e1f50e4382eca1cf89c3ead733daf0405476bb810cbcd675bddf413fa11868e555989d6b500af20bbf3b340537f5424
+Description: 系统军刀不支持15系统。
+Name: SystemX
+Author: wkk
+icon: https://huayuarc.github.io/icon/systembox.png
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64e
+Version: 1.5-8end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Filename: debs/iphoneos-arm64e/com.wkk.systembox_1.5-8end_iphoneos-arm64e_2501dc3489e58f4806f5d25313be6a239d64f06ea3b08d3578d9bfc1db65b541.deb
+Size: 590552
+MD5sum: fc5215489576e3036f2c308da37769bc
+SHA1: cd108a258c8aea1dabcdbfa7d069d9dc34fb3f54
+SHA256: 2501dc3489e58f4806f5d25313be6a239d64f06ea3b08d3578d9bfc1db65b541
+SHA512: bd9a411fa25f1bd212084aa63a61c8b87c6723b441c0696f34bacf42f0dd8cb73bf8aa6ad470186ae299f4e082c53913dccc44a2c8d9feff83e3532f2f9bd5e9
 Description: 系统军刀不支持15系统。
 Name: SystemX
 Author: wkk
@@ -104983,6 +105346,29 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.6.4
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 48106
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm/dev.px86.encore-lite_0.6.4_iphoneos-arm_0efda4310c607bc461121cda47f049f18145ca36c02a9385c257a225ac84859f.deb
+Size: 9166852
+MD5sum: 0bbccdc3a86420b8696f64f85a248ccf
+SHA1: 3fd21f643fcee96f265ca26ca05a3aba4d0be56f
+SHA256: 0efda4310c607bc461121cda47f049f18145ca36c02a9385c257a225ac84859f
+SHA512: 8169d6efac403b1b1ac0869c0221218766f73c77fd553398aa7b9728f4195f57756699388603988c0fd822790ec517a0cbf4449c90502931ce2c0abe9c20740f
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64
 Version: 0.4.11
 Section: Tweaks
@@ -105136,6 +105522,52 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.6.4
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 76241
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.6.4_iphoneos-arm64_5e82f8ff8208773c840a0c27dacf20fc1852c9e8bfe01a42032bf72a68257335.deb
+Size: 12453496
+MD5sum: fbad81535271c962a27a67d4f99ac460
+SHA1: 57a3c2ebfe9ee4fa312681377f2693a8932745f1
+SHA256: 5e82f8ff8208773c840a0c27dacf20fc1852c9e8bfe01a42032bf72a68257335
+SHA512: f1353f0d74d29ade3dc4e492a437666fabac2058a0dc4aae92f008261c9d5f6cb268b2e7ba14fb930f91cd41f4e749725d85a2272400da8ccd1a0ad0fb48a782
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.6.5
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 76293
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.6.5_iphoneos-arm64_f19d45787ad86ea0e93b0cd15dd6747e06891c9e07e8709e48bdf32ffc53dc5e.deb
+Size: 12476540
+MD5sum: 21d06f55cc14c308a6593b319ca1ee6e
+SHA1: b0c86ebf9a63c075b74ede04bc30198af13a8a54
+SHA256: f19d45787ad86ea0e93b0cd15dd6747e06891c9e07e8709e48bdf32ffc53dc5e
+SHA512: 6622dcd8f8a2458f241f207a9d79d755993348ed80e6291fcc23d82b82eedfaabccc88815756d55f5df7b360efd46b02f3e6f4452d2d31e364618c4d45a0f2f6
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
 Version: 0.4.11
 Section: Tweaks
@@ -105281,6 +105713,52 @@ SHA1: 6a5cf60bc64429c8e087e847b5cb7aac4b3858a0
 SHA256: 6c9b4805ff697f97de2dd52aa789cc10e1bf8180fe71639eded3ea7d0f971985
 SHA512: 2ae06336004a932db844091dfb1d07719a80b5a468b90d46d8890b0df33373cf5f89e1bfa86937d87b9408e7ffc86133082378cc9acef0c0f8ee1c121a7f7b94
 Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.4
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 76258
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.6.4_iphoneos-arm64e_6ea5a426436f3393e8007e0fa81e8133f9ad3af9f415c14a1e896f5f755b7d00.deb
+Size: 12455268
+MD5sum: a0f6816e908a456e3e063c405986ad22
+SHA1: 12b3c5ebb1bc63eaf26c24d34a394d79161c752e
+SHA256: 6ea5a426436f3393e8007e0fa81e8133f9ad3af9f415c14a1e896f5f755b7d00
+SHA512: 307cb727446749f3c0244929b9a9ecaffe0fe24729249eca1c374fadbfab018e1e667aa12dd7321465dfb5374211319bfb62412066282a88d6db3ca32b6599a6
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.5
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 76294
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.6.5_iphoneos-arm64e_4f16d2b470e96b3bbe5543d2c32ef21c3c5da3e168dabcbdbc96bb5d0d80abb8.deb
+Size: 12475784
+MD5sum: 8c61c4a8121890d32e26eea4232f602e
+SHA1: f2eae960d12b00c0255c90327be2733d60569bad
+SHA256: 4f16d2b470e96b3bbe5543d2c32ef21c3c5da3e168dabcbdbc96bb5d0d80abb8
+SHA512: c07ea149ecbb55e374d15eac964134a07b8c520a7ec600c53023311a6d3be8afc5f49551157f398150818c0c57ae35ce75e0838c1792a188c60148fc5cae1a89
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
@@ -108500,6 +108978,38 @@ Description: 喵眼精灵 / 乔安智联去广告：关闭开屏/插屏/信息�
 Name: 喵眼精灵去广告
 Author: Junhong
 icon: https://huayuarc.github.io/icon/myeyeclean.jpg
+
+Package: im.mjh.pressd
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: pressd
+Installed-Size: 804
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/iphoneos-arm64/im.mjh.pressd_1.0.0_iphoneos-arm64_d2350d45f8467194ae904e1d7cfd22e8e4f2312e4a98e1f431960a7a60a7a068.deb
+Size: 110068
+MD5sum: 81e497bcd8bb5feab24a9675797097a0
+SHA1: f666d8aaade07e3e531878cb10c823857dd8998b
+SHA256: d2350d45f8467194ae904e1d7cfd22e8e4f2312e4a98e1f431960a7a60a7a068
+SHA512: e1b82b5572c7f883fbbaffb09d34352797cefe7887eb202fc1931407c47478590853f4bc8b7c1877087702999df7ecf411c3a1d0e4ca94a29f3b515223d9e882
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Name: pressd
+
+Package: im.mjh.pressd
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: pressd
+Installed-Size: 388
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/iphoneos-arm64e/im.mjh.pressd_1.0.0_iphoneos-arm64e_a591c0ccbee8705847afbbe5967a2263ed9a41bf9bd2ffde67e09a8b0bd439b0.deb
+Size: 75272
+MD5sum: 566a551b9e008348a9218a05f8a838a3
+SHA1: 764ace83428bc879d018da52151011ca54d8797a
+SHA256: a591c0ccbee8705847afbbe5967a2263ed9a41bf9bd2ffde67e09a8b0bd439b0
+SHA512: 6dd7653951b8eb30fd8599041708ed7e20dae70df7b176ef51d779a8b180b2eb2572fb6ad2dbc4e6ced4364dea3d8c346ff5f31806dafb1c787586d4725163fe
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Name: pressd
 
 Package: im.mjh.qishuiadkiller
 Architecture: iphoneos-arm64
