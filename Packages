@@ -10251,6 +10251,23 @@ Author: 冰蓝
 Icon: https://huayuarc.github.io/icon/DynamicFX.png
 
 Package: com.binglan.dynamicfx
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Section: 工具
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64/com.binglan.dynamicfx_1.0.8_iphoneos-arm64_32571d348ff8927a6b6695e05da6b2485bf461c7e737d136fe8ce93e3706f3f1.deb
+Size: 107672
+MD5sum: b836c2cb18ca93f58027d2eac21c43fe
+SHA1: 25ecee88d9291eedb7ad5d795a13989c2ca11225
+SHA256: 32571d348ff8927a6b6695e05da6b2485bf461c7e737d136fe8ce93e3706f3f1
+SHA512: 2df926c6592214088cdde240aef463a5c6ccad6dfa2405d0a894b8e085f84a2f892f0d1b11bcdf4eb707dbe428ae84034f19e8332c85eb847cff240d0f31df00
+Description: 视频岛纯净无授权版
+Name: DynamicFX
+Author: 冰蓝
+
+Package: com.binglan.dynamicfx
 Architecture: iphoneos-arm64e
 Version: 1.0.7
 Section: Tweaks
@@ -10268,6 +10285,23 @@ Description: DynamicFX 用于美化 iPhone 灵动岛，支持自定义灵动岛�
 Name: DynamicFX
 Author: 冰蓝
 Icon: https://huayuarc.github.io/icon/DynamicFX.png
+
+Package: com.binglan.dynamicfx
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: 工具
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64e/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e_feab7efc109a8f045c5362223f88d16b141cef3eea9b62617879694bb0dc69a0.deb
+Size: 107804
+MD5sum: 86737f2bf63e621b2f73b50dc6f0d0e8
+SHA1: 2edab8a68b5757f001a9633fcc2bfd7e13e3a001
+SHA256: feab7efc109a8f045c5362223f88d16b141cef3eea9b62617879694bb0dc69a0
+SHA512: 5975aa3a9d65bdf7aa99877c7ad829d63d10aa4b1df91a54c6ed6e77328464b790396e1947f53865151714cf8d258584895412be21f142ddbe40e4b580005587
+Description: 视频岛纯净无授权版
+Name: DynamicFX
+Author: 冰蓝
 
 Package: com.binglan.kongzhidiy
 Architecture: iphoneos-arm64
@@ -10591,6 +10625,24 @@ Author: 冰蓝
 icon: https://huayuarc.github.io/icon/snapframe.png
 
 Package: com.binglan.snapframe
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: 工具
+Maintainer: 冰蓝
+Installed-Size: 2272
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.binglan.snapframe_1.0.2_iphoneos-arm64_addc5ecb3449aefabba052ef5cc877ff0831f8f2e232b6a645e8424c31e8de08.deb
+Size: 434960
+MD5sum: 0eee7bc6fe1524adbac33db6adcb02f9
+SHA1: 83f156ac37f8392bf151f702b26124ccb3abd660
+SHA256: addc5ecb3449aefabba052ef5cc877ff0831f8f2e232b6a645e8424c31e8de08
+SHA512: 3fbc78a59b58a31cb990c5998b3d3a729870c55f451d6ef6070ee6472b848f976ddfcaa9e3f5d1d81505dad972aa7596e250feb36fb833d44526872f7874fb8b
+Description: 全局水印纯净无授权版本
+Name: SnapFrame Lite
+Author: 冰蓝
+
+Package: com.binglan.snapframe
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -10608,6 +10660,24 @@ Description: 全局水印纯净无授权版本
 Name: SnapFrame Lite
 Author: 冰蓝
 icon: https://huayuarc.github.io/icon/snapframe.png
+
+Package: com.binglan.snapframe
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: 工具
+Maintainer: 冰蓝
+Installed-Size: 2272
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.binglan.snapframe_1.0.2_iphoneos-arm64e_c73c6c8ee920fe95b88b883c93b98c1b62d7f798fa8f47551c8d7a918795b6bc.deb
+Size: 437000
+MD5sum: 5ac80cabd74f42485af388e196af37d6
+SHA1: edcf9affc8306a07f0add72162d7ffa22b5643e9
+SHA256: c73c6c8ee920fe95b88b883c93b98c1b62d7f798fa8f47551c8d7a918795b6bc
+SHA512: 72cae8706ac80fc9e80d33baa0ea25308f44d0863d61b605d824af7ac122a2272dcd98df9110078f4977c27a87972e0dc3469bba45abdeaaf8d149a6b51e1cfc
+Description: 全局水印纯净无授权版本
+Name: SnapFrame Lite
+Author: 冰蓝
 
 Package: com.binglanqjsy.deb
 Architecture: iphoneos-arm64
@@ -25287,6 +25357,24 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 
 Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 7336
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.siripromax_1.0.3_iphoneos-arm64_94ccb06304393c97d3a0ad1bb62c102cd26ce00067fb787a44205eeb074500d5.deb
+Size: 1388888
+MD5sum: 109b3ba60f9a20fc9446edd7514dfcd2
+SHA1: 17e9f0a2e809265db82a034d6aec1e8f051f796b
+SHA256: 94ccb06304393c97d3a0ad1bb62c102cd26ce00067fb787a44205eeb074500d5
+SHA512: 506e8612bfeb436b048ea60db8f9620aeef7633b6d58659e1bc25c54fdbfb6a279922fdbbc3dad34b180c2bebac9d1c1f0d6caff08054689976d4074220223d4
+Description: 让Siri接入AI (支持iOS 15-17)
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -25337,6 +25425,25 @@ MD5sum: efee42456883e8e4d67dc6ceeb55a422
 SHA1: 1ccd9e0881b0f101ab1572d0edfd86ede3676f44
 SHA256: c020e337469934bd593f7d59f6226faacda1dc054a73db0e8d976a1428fd9408
 SHA512: a336f5904caa09dccf40041a037df4a53733595a89d36f61565c7eabae00f7637b25675b80f65a590c734c784983047f252e18c8e83d1d3106c720053c96236b
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 7336
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.siripromax_1.0.3_iphoneos-arm64e_25c7fbd035d508d4024e2e86f9ba6b450efb40ba1078e5501b36c1e50e4d62ed.deb
+Size: 1388736
+MD5sum: a9b6813d9210ad04fe270b57d38346ae
+SHA1: 7543e7d02b0c79fb6bf3de5e22f806ff2bfeafcb
+SHA256: 25c7fbd035d508d4024e2e86f9ba6b450efb40ba1078e5501b36c1e50e4d62ed
+SHA512: d8ebca1cf0f045b0bccfe2926b3ee4ebb8a1c8b4a4ec63af736768309ff1d0ff4075e40cd1e467079735f56510b5c65c3a60aeb8c34a739c37b38fc59cce6715
 Description: 让Siri接入AI (支持iOS 15-17)
 Tag: supports::roothide
 Name: SiriProMax
@@ -46487,6 +46594,23 @@ Name: 季伯温控/120hz
 Author: 季伯腾
 
 Package: com.jiboteng.thermal120
+Architecture: iphoneos-arm64
+Version: 0.2.6
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 536
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.jiboteng.thermal120_0.2.6_iphoneos-arm64_aa1e6cb5816e4139aa3ed92dff9d1ca3189899b2ba36c91146d3548f49707559.deb
+Size: 127616
+MD5sum: fd9f45d751e69d869dd4010a883a9dac
+SHA1: b6aef7a2efb7b079c3a4511a1b6619ff41703e43
+SHA256: aa1e6cb5816e4139aa3ed92dff9d1ca3189899b2ba36c91146d3548f49707559
+SHA512: e2ba105a93c2ee840c7f2b61c2ee0dac1110dbac720b7322a726ef2487d857b60cf565a8d84b31317061a8228b47eeadcd0ed72cd0a1dfc70f40b9ea9011c990
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Name: 季伯温控/120hz
+Author: 季伯腾
+
+Package: com.jiboteng.thermal120
 Architecture: iphoneos-arm64e
 Version: 0.2.2
 Section: Tweaks
@@ -46533,6 +46657,23 @@ MD5sum: 5f23ed6d75432730d3db1fdd79843253
 SHA1: 67a3e0e07446b603a073783e5e885d0e0df4989f
 SHA256: 2062915e3ff0dda458e557f3d706104cd1bd0d9fc2d11454ac8eee72b11e6a3c
 SHA512: a8276e2d34d6b42f12d56526a6faa57a7f7882a225b032012e96003c364b2b46263839145606fb6b7a600241f2435a0a5d03bf9ed5bb92b5ce47856b78dc48f7
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Name: 季伯温控/120hz
+Author: 季伯腾
+
+Package: com.jiboteng.thermal120
+Architecture: iphoneos-arm64e
+Version: 0.2.6
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 536
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.jiboteng.thermal120_0.2.6_iphoneos-arm64e_a52567e02c5f72dbd94fd014b6e3bb37821d8696c846de16e22596d9a06f0366.deb
+Size: 127728
+MD5sum: 84611ca4ecfeb88ce4b8d87f2eb349d4
+SHA1: 2d4b216e89fdf796a12d6d4f5fba9a9bc3bf45fb
+SHA256: a52567e02c5f72dbd94fd014b6e3bb37821d8696c846de16e22596d9a06f0366
+SHA512: 55c0b8f92f111a971b5332f0abd8f74779526aaf45733e4fdad10f21cdf498a0686e182bc5692ec78cad43f5048d129a991674b9aa9d184a67be87f6c1624082
 Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
 Name: 季伯温控/120hz
 Author: 季伯腾
@@ -63126,6 +63267,25 @@ Section: Tweaks
 Maintainer: Ntonia
 Installed-Size: 1032
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.netskao.perfectgrabber_2.0_iphoneos-arm64_3c4a9ced9419d1faa7d215d3e63fcefb86336ddaf47f684d505d72b46cc42db5.deb
+Size: 228448
+MD5sum: b85639ed5a671c2b1c1219e5de4cdeca
+SHA1: 4b62d137206d61ec7576b878627fa1a8eed4165f
+SHA256: 3c4a9ced9419d1faa7d215d3e63fcefb86336ddaf47f684d505d72b46cc42db5
+SHA512: 2a736228362551f30c5f8049ceedbd97980fa61bb003a409c2b93e6a765a7b11ead297f0a2c629d70f35aaa2a6028c85d3c9a5a87df8c566b8e12fd3979c3b88
+Description: 在游戏横屏状态下即可呼出
+Name: Ntonia-游戏便捷信息卡片
+Author: Ntonia
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+
+Package: com.netskao.perfectgrabber
+Architecture: iphoneos-arm64
+Version: 2.0
+Section: Tweaks
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: debs/iphoneos-arm64/com.netskao.perfectgrabber_2.0_iphoneos-arm64_a18aa97686d917d6464891595fafa7f9b120961e311a20c7cbe74103dea17677.deb
 Size: 228416
 MD5sum: 3272ba1e2fbab7394a9dafe3f4e87751
@@ -63210,6 +63370,25 @@ Description: 横屏游戏时自动常驻显示时间与电量（单排），支�
 Name: Ntonia-PreferenceLoader
 Author: NetSkao
 icon: https://huayuarc.github.io/icon/NtoniaPGIcon.png
+
+Package: com.netskao.perfectgrabber
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: Tweaks
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.netskao.perfectgrabber_2.0_iphoneos-arm64e_6e263dfa65980aae8ae5f1cad7dae9fa5ddf6a5c12403ef7ab5d027e65171b44.deb
+Size: 228340
+MD5sum: 22acebf0fe420b2f014af005864d36b3
+SHA1: fcdb30ff4ddafa6f1426cc5c0c09712ae4d645ca
+SHA256: 6e263dfa65980aae8ae5f1cad7dae9fa5ddf6a5c12403ef7ab5d027e65171b44
+SHA512: 4cc0409d841d7cc803c3ee326e26d649c26d8e77810ad45f087c27e4ae488f1b77c0d441328014e3ba22663382dde81f08e3d482ab886bfb670a31f0dc3d20f4
+Description: 在游戏横屏状态下即可呼出
+Name: Ntonia-游戏便捷信息卡片
+Author: Ntonia
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
 
 Package: com.netskao.perfectgrabber
 Architecture: iphoneos-arm64e
@@ -64733,6 +64912,164 @@ Name: 隐私总开关
 Author: yzdmm2024
 icon: https://huayuarc.github.io/icon/privacymanager.png
 
+Package: com.ntonia.batterycycletime
+Architecture: iphoneos-arm64
+Version: 5.02
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.ntonia.batterycycletime_5.02_iphoneos-arm64_b06193b156b314f28063f05aef724388251cee072a476edd9e612e17a8de3f07.deb
+Size: 303376
+MD5sum: ff809ba9f6c5de788c3ac1e9f435eebc
+SHA1: 60cb38f89f7950b6cb65c08e549083bd0993dc36
+SHA256: b06193b156b314f28063f05aef724388251cee072a476edd9e612e17a8de3f07
+SHA512: c649a77d8c3de2d6240f231322e31e0f2049b18ca4ad5b0db7a1c61182e5b46e4eaf2d59deef48851146cd584d3cec1dca139d13aadba6dc68d4e86f427d2b9d
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Name: 电池周期
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.ntonia.batterycycletime
+Architecture: iphoneos-arm64e
+Version: 5.02
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.ntonia.batterycycletime_5.02_iphoneos-arm64e_6c28152a24cb0df8535fc7652a6745f36cfe8a25a25de5ac781ddfaf3f1d9161.deb
+Size: 303564
+MD5sum: de04db0ee37dcbbdd9cd37367428cd8f
+SHA1: ae13d4740d763cb56f2a6b7ef64005109ec40ff8
+SHA256: 6c28152a24cb0df8535fc7652a6745f36cfe8a25a25de5ac781ddfaf3f1d9161
+SHA512: a936cf0caa9300481fd243e5a6a42750bb237d7099aa99dca2f53f265e06b20420d7470003230f08a56386ee5a9de6311919602ad9cb5295f6a93e58f75a20b8
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Name: 电池周期
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+
+Package: com.ntonia.cclighttime
+Architecture: iphoneos-arm64
+Version: 0.1.31
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 472
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.cclighttime_0.1.31_iphoneos-arm64_3024ac45437453b80acd7d9ea985533c873b34e299066e6023ed00f74c509f70.deb
+Size: 61144
+MD5sum: 8a67c6d488c24d8564fc73c8dd71df61
+SHA1: 0d314e1beaa029993fc190b6ad0552049e87daab
+SHA256: 3024ac45437453b80acd7d9ea985533c873b34e299066e6023ed00f74c509f70
+SHA512: 9d9105f8420d2283af1bce3e06bf1bd2aad7912f5229b2a47d6287b0d882824dc776e84a6adcf187861e7e96838e610f0176c8ba91ef8007a38c32476d94e222
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Name: 自动锁定cc模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Author: Ntonia
+
+Package: com.ntonia.cclighttime
+Architecture: iphoneos-arm64e
+Version: 0.1.31
+Section: Control Center (Modules)
+Maintainer: Ntonia
+Installed-Size: 472
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.cclighttime_0.1.31_iphoneos-arm64e_30d46858fad7003a94906cb0e8c4d07c467b03865f726cab698dd97c9cf2ebcc.deb
+Size: 53844
+MD5sum: bd4d79578d7cf0f4074f5bea8afffbb3
+SHA1: 62d9b8c9714d979ef713edf849328523c9269f18
+SHA256: 30d46858fad7003a94906cb0e8c4d07c467b03865f726cab698dd97c9cf2ebcc
+SHA512: ae3bfb3d60e91636465947968be3d07d956ee3bb2b20ea7eae4ae775e33e147995a43b41829d3af7f0fa3cff1398c2b31f232a702bae763e19cc69210068fe48
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Name: 自动锁定cc模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Author: Ntonia
+
+Package: com.ntonia.fadetorch
+Architecture: iphoneos-arm64
+Version: 1.7.1
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 652
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Filename: debs/iphoneos-arm64/com.ntonia.fadetorch_1.7.1_iphoneos-arm64_569fa0c6c67f7b19b765ca8abc899cc412b4e8d6ca3ec669586d1ccb7884a920.deb
+Size: 186916
+MD5sum: 30a9db1e34f124e5f5f1de13a031757c
+SHA1: 4db3d4c177c94df7c046090224ef7f7e21c4e001
+SHA256: 569fa0c6c67f7b19b765ca8abc899cc412b4e8d6ca3ec669586d1ccb7884a920
+SHA512: 2d9122f855cd239dfa4fd25b4f2c6491a0393a7a3b9b8cfdaa9643f369fdb9d1dd427a6afded08b8283aa81923456f7ec1852392e9742610a4b435791bcd5755
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Description: 手电筒LED灯调试，多种模式自行测试
+Name: 手电筒调试
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Author: Ntonia
+
+Package: com.ntonia.fadetorch
+Architecture: iphoneos-arm64e
+Version: 1.7.1
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 652
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Filename: debs/iphoneos-arm64e/com.ntonia.fadetorch_1.7.1_iphoneos-arm64e_12341297f1141dde99c519b6402fd85bc81f09145655b3fd1acc843c49aab668.deb
+Size: 186808
+MD5sum: 69794187919d2baae2f1d1b06bf2b2df
+SHA1: 1ec505a0c43f8d49d4e858aa7063556d3ac96be5
+SHA256: 12341297f1141dde99c519b6402fd85bc81f09145655b3fd1acc843c49aab668
+SHA512: e32bfdc0c95bcf1713eac371299e9cef381f11c0e8e76fdec6abeadedc98030f673c10e8db547ee1ef3d0180a03e834488647e9b879904734663381b564eba6e
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Description: 手电筒LED灯调试，多种模式自行测试
+Name: 手电筒调试
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Author: Ntonia
+
+Package: com.ntonia.perfectgrabber
+Architecture: iphoneos-arm64
+Version: 3.0
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.perfectgrabber_3.0_iphoneos-arm64_366d03e7e270b4c43ebcfc7408458699f00d43dca247ffdbcbde7fbdb5e5527f.deb
+Size: 228356
+MD5sum: 8dae25e38c36c2deba3eecbcb796867c
+SHA1: 89aa608027b7037145ebe71235dde0a5f110ada4
+SHA256: 366d03e7e270b4c43ebcfc7408458699f00d43dca247ffdbcbde7fbdb5e5527f
+SHA512: 1d1ed52575e37f9d8c475e6199cfca28cec48cb37b37f80add8d81a0294836565269f8f30aa4915434eea9546f3dc1e3cc2b3651d2afd0d4d8335359ae9562dd
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Name: 游戏便捷卡片
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+
+Package: com.ntonia.perfectgrabber
+Architecture: iphoneos-arm64e
+Version: 3.0
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.perfectgrabber_3.0_iphoneos-arm64e_8c635c9136e40cf06beb7d512668c7612a454202df11a97959865f083062ad34.deb
+Size: 228664
+MD5sum: f489bb146ecd6974d4ab437ff3acacad
+SHA1: f7aad3945067d99a4fbd5ad19bd71b24dd30a302
+SHA256: 8c635c9136e40cf06beb7d512668c7612a454202df11a97959865f083062ad34
+SHA512: dde7080a23563b736c87994fc0d8622c8e0a74fcb86ec2bd00ba37589565a8160031912c70212e4116d390eeab68b73f08d7b8009374a5a2fb67eb9bea2c8ccc
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Name: 游戏便捷卡片
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+
 Package: com.ntonia.picsewcc
 Architecture: iphoneos-arm64
 Version: 1.1.0
@@ -64977,6 +65314,24 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/i
 Author: Ntonia
 
 Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64
+Version: 2.1
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 2760
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc_2.1_iphoneos-arm64_133b099d4193befe46baf8264fe0a34dd652ff9a8bdb43c6a833c33a00f19b57.deb
+Size: 744084
+MD5sum: 8aeb1c72753e2f5e5151393e1aa051a3
+SHA1: e36a2f4108a73d5c59aac1e8bbabe1e5aeca7206
+SHA256: 133b099d4193befe46baf8264fe0a34dd652ff9a8bdb43c6a833c33a00f19b57
+SHA512: 73b85b780a661af2a9aff36f1828b07c5a19a16eef06c3a5617b1027a4a6a1f22d17dfbb3814b4b8592b439aa1bf5346c56878233983ee01a65f74d321773b53
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Utilities
@@ -65104,6 +65459,24 @@ Name: 滚动长截图
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Author: Ntonia
 
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 2760
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc_2.1_iphoneos-arm64e_7a4c44d9405e15ca07eb5913d068e7e538732f7badf0b104fe5670e37e6943a5.deb
+Size: 745064
+MD5sum: 141513cd8c9b88a979131bb5b50eb041
+SHA1: eae642a1892aaa27b00e9383bb895c76a6428fa7
+SHA256: 7a4c44d9405e15ca07eb5913d068e7e538732f7badf0b104fe5670e37e6943a5
+SHA512: 76e18eead8ab7104ec18c48c26106da216fcfdddd5134068bab007ee4a76107088b5a5692ca16d8b965c93c5f8cc8c59efceb7599c89faa94ac9511a93500327
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
 Package: com.ntonia.scrollshotcc.global
 Architecture: iphoneos-arm64
 Version: 2.0
@@ -65122,6 +65495,23 @@ Author: 夕熙
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 
 Package: com.ntonia.scrollshotcc.global
+Architecture: iphoneos-arm64
+Version: 2.1
+Section: 工具
+Maintainer: 夕熙
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotcc.global_2.1_iphoneos-arm64_c2cd88aad688dd940194bb45b032e84531bac1baf1552d47b48a80785114d97e.deb
+Size: 670672
+MD5sum: f240bc7f31451c3daee814173d49239f
+SHA1: 41205bc4dc10209f9784012488f3efc5d2786ffe
+SHA256: c2cd88aad688dd940194bb45b032e84531bac1baf1552d47b48a80785114d97e
+SHA512: 10bfc784409d61eeeed1f93ef29d64bf49f606ba7768bff84d6189ff3acdd56fd0d623b812786397793257b69340a050aac54d8f9ee3f980bc288eee0fc00c1f
+Description: 注入任意 App 的滚动长截图，单指长按/摇一摇/三指双击触发/快捷指令URL
+Name: 滚动长截图-注入版
+Author: 夕熙
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+
+Package: com.ntonia.scrollshotcc.global
 Architecture: iphoneos-arm64e
 Version: 2.0
 Section: Utilities
@@ -65134,6 +65524,23 @@ SHA1: ad5cd8c1840131ccbfbf56bb5ebf87b9385e9979
 SHA256: 4c9e4fade4e73e7cc5b64a64e2be92cf7120c88b57699cb503bad16554e8c7b1
 SHA512: 2673188233fc51b349f165389c5df9a1d49c14163f64dbd20e437c075e817cecbd775f7d9ddf3bcc163b12e80d1cec505edd1313d4b9a639d2ea4bca9e98ab61
 Description: 注入任意 App 的滚动长截图，音量双击/摇一摇/三指双击触发/快捷指令URL
+Name: 滚动长截图-注入版
+Author: 夕熙
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+
+Package: com.ntonia.scrollshotcc.global
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: 工具
+Maintainer: 夕熙
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotcc.global_2.1_iphoneos-arm64e_b5fc09b98e42c423ff9be2ded2980f39221bff197315e2cb6776688281da6679.deb
+Size: 670604
+MD5sum: fd1c24d2724aa0fc5eeef42231824108
+SHA1: f085043938780b7315321014cf21164ca6f2ff31
+SHA256: b5fc09b98e42c423ff9be2ded2980f39221bff197315e2cb6776688281da6679
+SHA512: 04a37d8f3648cec938b6eb50d9b9f8bca0aa6272d02d100b34a4f73ea949f4c33350cf881f646f72f37d9923aceef6f1a712b97afb42334027b73e913f5161d4
+Description: 注入任意 App 的滚动长截图，单指长按/摇一摇/三指双击触发/快捷指令URL
 Name: 滚动长截图-注入版
 Author: 夕熙
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
@@ -65204,6 +65611,42 @@ Description: 滚动长截图微信版：注入微信，URL/音量键/手势触�
 Name: 滚动长截图-微信版
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+
+Package: com.ntonia.zijiushenqi
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 512
+Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit | mobilesubstrate (>= 0.9.7000)
+Filename: debs/iphoneos-arm64/com.ntonia.zijiushenqi_1.0.0_iphoneos-arm64_15b2a5a0647203a6567620d856fed409ddf66422c96b2a78c27f7fa6f1cf7212.deb
+Size: 356064
+MD5sum: 3d5a85500205fb1aa73ddcb365f6fbea
+SHA1: f60ff6b5d88c6906b95de9c7c9c248f2829bd0d7
+SHA256: 15b2a5a0647203a6567620d856fed409ddf66422c96b2a78c27f7fa6f1cf7212
+SHA512: 377693ad0023f02c857133a0f6c3f864bc2e7573def54e164c02e0ed79aebbfa7712ff27e9a3c0c0b9ff649a4a30bda02a497f05b67a65c69f9bd24736336701
+Description: 音量➕与音量➖同时按住5秒进入安全模式进行自救
+Name: 自救神器
+Author: Ntonia
+Icon: https://github.com/Ntonia-ios/repo/blob/main/icon/自救神器.png
+
+Package: com.ntonia.zijiushenqi
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 512
+Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit | mobilesubstrate (>= 0.9.7000)
+Filename: debs/iphoneos-arm64e/com.ntonia.zijiushenqi_1.0.0_iphoneos-arm64e_de527628c4250e0df077472cc08d9e4a9ba96985237decd600269e285eb31c0a.deb
+Size: 356020
+MD5sum: 76ef8e7a5a5f1fe1eaad750e514740f6
+SHA1: 02658100d864719fcec27398043c0403e9694df0
+SHA256: de527628c4250e0df077472cc08d9e4a9ba96985237decd600269e285eb31c0a
+SHA512: 80f734691e6a240de3aece8ba700e12aa435f41eb71d0d28e092d54a24360c304ccffaa18acfa1691252fea500bc06c6fcf247a90b3420a1e49352298e80c8b0
+Description: 音量➕与音量➖同时按住5秒进入安全模式进行自救
+Name: 自救神器
+Author: Ntonia
+Icon: https://github.com/Ntonia-ios/repo/blob/main/icon/自救神器.png
 
 Package: com.oakstheawesome.solo
 Architecture: iphoneos-arm64
@@ -67249,6 +67692,26 @@ Icon: https://qingye-tony.github.io/repo/icons/com.qingye.switchart.png
 
 Package: com.qiop1379.swipeextenderx
 Architecture: iphoneos-arm64
+Version: 1.6.1
+Section: Tweaks
+Maintainer: MiRO <tweaks_support@miro92.com>
+Installed-Size: 614
+Depends: firmware (>=14.0), mobilesubstrate, org.thebigboss.libcolorpicker
+Filename: debs/iphoneos-arm64/com.qiop1379.swipeextenderx_1.6.1_iphoneos-arm64_7d669884d41f416de9462f0704aa218630d7d2b68ed8b95a7b93d1bb8b18caf9.deb
+Size: 93136
+MD5sum: 92226ace4b1ce4c14f279ba228965ebc
+SHA1: 7669e4e1ab24c91da263d7e3a8128e77f8ba1ade
+SHA256: 7d669884d41f416de9462f0704aa218630d7d2b68ed8b95a7b93d1bb8b18caf9
+SHA512: fa4211db165ebdc01c199c4040e874e8f0c27734e5493b7c69446d9e40a0c0df9b49624303af2bdc37dde3ac27de95b06c45d1d90a377c9ca624eb4346b07898
+Description: Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
+Tag: compatible_min::ios14.0
+Author: MiRO <tweaks_support@miro92.com>
+Name: SwipeExtenderX
+Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
+Depiction: https://chariz.com/get/swipeextenderx
+
+Package: com.qiop1379.swipeextenderx
+Architecture: iphoneos-arm64
 Version: 1.6.1~2
 Section: Tweaks
 Maintainer: MiRO <tweaks_support@miro92.com>
@@ -67320,6 +67783,27 @@ MD5sum: 4eb27639ea1717b3aaf24055b8245de9
 SHA1: 34929b12f8325ac29892ccf460d5e6c7def5b1b8
 SHA256: a76e03af786aab9a78b244b5eb0782e398bcc384c070d295665a838d5962ea8c
 SHA512: f963380bf1de24ed06d19c8215959c564719701fcbcc907d18d8b12c986aa0a1451d6e444699b63b12ca68b82ab512ac78bdbd6928c702d6f821c42ebd54aeda
+Description: Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
+Tag: compatible_min::ios14.0
+Author: MiRO <tweaks_support@miro92.com>
+Name: SwipeExtenderX
+Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
+Depiction: https://chariz.com/get/swipeextenderx
+
+Package: com.qiop1379.swipeextenderx
+Architecture: iphoneos-arm64e
+Version: 1.6.1
+Section: Tweaks
+Maintainer: MiRO <tweaks_support@miro92.com>
+Installed-Size: 614
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>=14.0), mobilesubstrate, org.thebigboss.libcolorpicker
+Filename: debs/iphoneos-arm64e/com.qiop1379.swipeextenderx_1.6.1_iphoneos-arm64e_1b9284d7b3fae727442e7365d996f3325f360f8c7c53e643a7742100def125fc.deb
+Size: 86072
+MD5sum: 877342174049c31efd0142bf5c5faafd
+SHA1: a9082556691787a50bd8802c7cf41ff1b26a31ef
+SHA256: 1b9284d7b3fae727442e7365d996f3325f360f8c7c53e643a7742100def125fc
+SHA512: 443cf9be07c78cf841c111cceec3f25140d436af3d7d78688aa92af7cc95a992218f616a039d4cd9b44079358e543f66ecd843dd05db067b39b49c9329f84aeb
 Description: Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
 Tag: compatible_min::ios14.0
 Author: MiRO <tweaks_support@miro92.com>
@@ -70623,6 +71107,48 @@ Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.qy.mlgm.clippa
 Architecture: iphoneos-arm64
+Version: 4.9.1.10
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 46372
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/iphoneos-arm64/com.qy.mlgm.clippa_4.9.1.10_iphoneos-arm64_72037d16cd1de547078ead152982bfec1f0eaa6f13910f490b11dd68fefe8ca9.deb
+Size: 37182780
+MD5sum: 30516ec70913005f66dcf67ccc099774
+SHA1: efb58bc031f864d8d336cd8565a7e5379d8eac67
+SHA256: 72037d16cd1de547078ead152982bfec1f0eaa6f13910f490b11dd68fefe8ca9
+SHA512: da182aee66df270b5d2b54810aaf2337ef8cc3477cd824ed0a1d9df9a86663cb03ab83acd2334ce68b203d0a4313f15447d9cb364f70aeeaa25a060ff94031d9
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64
+Version: 4.9.1.13
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 46372
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/iphoneos-arm64/com.qy.mlgm.clippa_4.9.1.13_iphoneos-arm64_e39afb2defb5bc23b8ca582f47735081f61cc824673560ee9ed6c593e82b892b.deb
+Size: 37182900
+MD5sum: f4096defd8e1a2ff6fddaba43cc61a77
+SHA1: cb13797ef083dc60609fb79af54464ef7572157e
+SHA256: e39afb2defb5bc23b8ca582f47735081f61cc824673560ee9ed6c593e82b892b
+SHA512: 083917c0a50d1950f3737edd67ac86381ebc84fe16a7f3b9fdaa205f5db6594a8128816770dcb3d767030bb773c2c944971e96401778fbafe1fa0feea9b55b3b
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64
 Version: 4.9.1.2+fix1
 Priority: optional
 Section: Tweaks
@@ -70680,6 +71206,50 @@ MD5sum: 7dfc30c0bcdf9e362471982a54164e9f
 SHA1: d53c45adc1425c84ea588b6cd8ca75f77e644c96
 SHA256: 4dd8a31ce90bd9d2811da5021d64a31dcd7a7fd8b275a1659d786c1c0d876ec8
 SHA512: 544f86980600a7a0f98e427dfda36be2106d0ca81b42ecfa8f52611fb670c8c15e77237a6ce4709600077785be016e872dae9e186611aee9c4a0a907eec5ce78
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 4.9.1.10
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 46432
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/iphoneos-arm64e/com.qy.mlgm.clippa_4.9.1.10_iphoneos-arm64e_d3ca78b2580684530d6f0bfe9b9c4983fda528262a2353f8e13aa0e4dc062980.deb
+Size: 37197864
+MD5sum: 024b3bd8cf50f139c37ce1b2a4933536
+SHA1: 7e578bc4aeb661951293d7925f9af5ecd786c53e
+SHA256: d3ca78b2580684530d6f0bfe9b9c4983fda528262a2353f8e13aa0e4dc062980
+SHA512: f8324f3fcb37a8374c9159103ec140c87c57eed2afbb5c92b1bc365cf15fda912c11eba655dc04bcee4871f1ca5062f10c5b1b14b4a7705be52970316c7e64e3
+Description: 截图与悬浮贴图工具。清野二改
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.qy.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 4.9.1.13
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 46432
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/iphoneos-arm64e/com.qy.mlgm.clippa_4.9.1.13_iphoneos-arm64e_5d8777eb9f28e21f33b7bca975f07eda728df02cf85aeb6e0434ef6ff1df33c1.deb
+Size: 37194496
+MD5sum: d41fd7dad3888d1f29d066924e778dc6
+SHA1: 4dbfcc771223f0b0f0929a55140a2b3c3692843b
+SHA256: 5d8777eb9f28e21f33b7bca975f07eda728df02cf85aeb6e0434ef6ff1df33c1
+SHA512: 6bf06585f14c90df6b3e3ad99100bc02bd591c60a148070059fb64ac856e1366a021fc6f2ba08345d5368603d6883beee719e00cb72efde65d3a45a8b87cc20d
 Description: 截图与悬浮贴图工具。清野二改
 Name: Clippa
 Author: mlgm
@@ -75259,6 +75829,76 @@ Description: 控制中心的天气模块。 显示当前天气、温度和每小
 Name: 控制中心天气
 Author: simon
 Icon: https://huayuarc.github.io/icon/CCWeatherModule.png
+
+Package: com.simon.ccweathermodulequ
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Control Center (Modules)
+Maintainer: simon
+Installed-Size: 380
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/iphoneos-arm64/com.simon.ccweathermodulequ_1.0.2_iphoneos-arm64_f33c42e08a17517691155dba99bfd724fcc234163b3cc2c96023dd04a485b5cf.deb
+Size: 88124
+MD5sum: 893bc8263d443605d3d466b097442546
+SHA1: 7afd2dfe2e24ecf007232ae61241f394b5f13860
+SHA256: f33c42e08a17517691155dba99bfd724fcc234163b3cc2c96023dd04a485b5cf
+SHA512: e54a689b2dbbc091f9a19f94168e4451efea93bc93dc05b5c3927c71ff8e4c6fa9d40def421fb1a04a63b35267b23f7ecabc623592ff55cca06d216438c92797
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（区级）
+Name: CCWeather Module（区）
+Author: simon
+
+Package: com.simon.ccweathermodulequ
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Control Center (Modules)
+Maintainer: simon
+Installed-Size: 380
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/iphoneos-arm64e/com.simon.ccweathermodulequ_1.0.2_iphoneos-arm64e_8afcb9605f4178bf83dd82bb5706879d8e219c94266a0cc3f09ff12127b90b13.deb
+Size: 87848
+MD5sum: f4ffdba6e5d771f4dd8b632ac541c7a2
+SHA1: 728c401d71f2718d83a2fd492dc4dd863af3397a
+SHA256: 8afcb9605f4178bf83dd82bb5706879d8e219c94266a0cc3f09ff12127b90b13
+SHA512: b8945a82d2b91acfff25d07054bcfe3aceac516a6870dcb2c3020626de608f4d66ccd367fbfa57870516207d880ab70030842e753e1e0dbc16bbec1a18dbfc29
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（区级）
+Name: CCWeather Module（区）
+Author: simon
+
+Package: com.simon.ccweathermoduleshi
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Control Center (Modules)
+Maintainer: simon
+Installed-Size: 380
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/iphoneos-arm64/com.simon.ccweathermoduleshi_1.0.1_iphoneos-arm64_7191aeccc006016179dbf0f9cbe015f85a8ce46a55692b319f3130e1bd81893a.deb
+Size: 87092
+MD5sum: e9d40ca663734949e552f280c2031b39
+SHA1: 547ba9ebb4408c6b0de246f2457f6b50bc06b350
+SHA256: 7191aeccc006016179dbf0f9cbe015f85a8ce46a55692b319f3130e1bd81893a
+SHA512: c9e444d32d3f52c9f5012ffec835257dc01b211e5c45210154e442d2e74252162cb467010baa03342bc94c5507f9e111c0fd3ef9a7de1cf4c07e0f29adf1ebdf
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（市级）
+Name: CCWeather Module（市）
+Author: simon
+
+Package: com.simon.ccweathermoduleshi
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Control Center (Modules)
+Maintainer: simon
+Installed-Size: 380
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/iphoneos-arm64e/com.simon.ccweathermoduleshi_1.0.1_iphoneos-arm64e_b86758f24fd1a60dcc54d7dcc30332cf8182c3cfe6374184c8154df5c8de3d88.deb
+Size: 86820
+MD5sum: 65e7c3454560b7f98e7089f50d2d9fe3
+SHA1: 8aa00ad4d8648bf2b701663803268fd28123c0af
+SHA256: b86758f24fd1a60dcc54d7dcc30332cf8182c3cfe6374184c8154df5c8de3d88
+SHA512: c5c0ea19a070a30e3d47e30749bf6ec392404c6fa3704024d86c0dddbb443ab3d9f71e27b47691ed978bc0be4d7def165c7bf10e527b48f598b7e4bd22c0028f
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（市级）
+Name: CCWeather Module（市）
+Author: simon
 
 Package: com.simon.controlcenterlayout
 Architecture: iphoneos-arm64
@@ -94120,6 +94760,44 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.3.5
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3652
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.tsangbaby.galaxy_1.3.5_iphoneos-arm64_966f20199b6c398cc5506e39d788fb7c04d4b43cd681dc07eae6406ab87d12cd.deb
+Size: 1013092
+MD5sum: 97c39efd84c570197a38d9f66696e03a
+SHA1: c0a098fd86ee750a5eeb3fc62451579f03699770
+SHA256: 966f20199b6c398cc5506e39d788fb7c04d4b43cd681dc07eae6406ab87d12cd
+SHA512: ddaffdc5128ad189060bdf6d74ead8dc65b48a95837b24ee2848744a6e80dc916c659b813d1266e68d106ea3ddd73c5dce8c984200a8a348f652080b1fcf54ac
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.3.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3652
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.tsangbaby.galaxy_1.3.6_iphoneos-arm64_e6d40ad92cef97a918b6f688b6be5c1207ed7e6a662aa57c7888d5bbcb5d5a96.deb
+Size: 1011448
+MD5sum: 9eac95aea2ff0e495b2792e24fd9f07d
+SHA1: e84dadcc7e9b707bb35dffd116854bc4df6f0b3a
+SHA256: e6d40ad92cef97a918b6f688b6be5c1207ed7e6a662aa57c7888d5bbcb5d5a96
+SHA512: b9f391439800ff808f9424530e14d20109be53f0567b58fcf4aff1df8ac5f7048b4887efb35a2c252f3cb3d0a885e7c8eca50eeb9fcdaab6f65212f460a39cd5
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.2.3
 Section: Tweaks
@@ -94360,6 +95038,44 @@ MD5sum: b5aeeac4f6800c45c36380a28fa373a9
 SHA1: 12b040311f1991469bc4c60c5e9ca6a0ef66f149
 SHA256: 00e48bbfe50c705b385479661dda6d662b885775aeb91ed8dcf8084d81f1fa3a
 SHA512: 8af76926d02a71f832f2c78639c41144f1d8853608145ed1dec5b2ca195322da1072e8a62e701fbeeeb13ca38eed522a023d0fbc452637a346be53ef5e86aabf
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.3.5
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3652
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.tsangbaby.galaxy_1.3.5_iphoneos-arm64e_b22f16a13cbd8b2057837884d3cdd505ea0ecf007618226129f8985414ba1665.deb
+Size: 1012432
+MD5sum: ebb1893382b910ab042f2ca426cbebcf
+SHA1: da4ec9b9c9b30b7dabd8215bd3fe1280718ac621
+SHA256: b22f16a13cbd8b2057837884d3cdd505ea0ecf007618226129f8985414ba1665
+SHA512: 3a29bbe1fb3d506efeb68f5f2b19cd08d5e8709ac5a11d3587081d849e0ead19d2d94b7ef957f774d78987847ddc2bb32450a87b93812b7089fedb7e4688cdca
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.3.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3652
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.tsangbaby.galaxy_1.3.6_iphoneos-arm64e_1c32316a290bcf231ff7e9fb2cd71ccc5299ed2862071a20f4d344a7dc59dbd6.deb
+Size: 1010568
+MD5sum: e69f5f8802f2adb6d6c0d985bc05689d
+SHA1: 47eed64edc10c24793ea7d8cef1e832be890d201
+SHA256: 1c32316a290bcf231ff7e9fb2cd71ccc5299ed2862071a20f4d344a7dc59dbd6
+SHA512: b4d942a2de9e1d88b6dc38a401ea90548e2826927027a1e409a8d3e269b4a7a3b68c598d3265050fb132881dce5edc4c501403afe10e5b880822204ba3054636
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
@@ -100750,6 +101466,44 @@ Name: 快手增强
 Author: ygxmm
 icon: https://huayuarc.github.io/icon/ks.jpg
 
+Package: com.ylr.flowvpn
+Architecture: iphoneos-arm64
+Version: 1.0.21
+Section: Tweaks
+Maintainer: FlowVPN
+Installed-Size: 612
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.ylr.dlowvpn, local.flowvpn.roothide, com.snail.autovpn.global, com.snail.autovpn.rootless, com.snail.autovpn.roothide
+Replaces: com.ylr.dlowvpn, local.flowvpn.roothide
+Filename: debs/iphoneos-arm64/com.ylr.flowvpn_1.0.21_iphoneos-arm64_63ff814049f6c39d5baaf5c69e72f8f35c55207c7a371f3472615cbca3fb7755.deb
+Size: 70388
+MD5sum: deaedad85bc260df9c95a712c69e48e2
+SHA1: b2837c0fb436f72e69e60e6829b1de19eedb618c
+SHA256: 63ff814049f6c39d5baaf5c69e72f8f35c55207c7a371f3472615cbca3fb7755
+SHA512: aaeefaea02765ceacee0fb4e5d6921a82237fdaa8bb7ddd9405a284ec2f0337be16e91a2835d4648b94336a6aab495159da95bc3871b443eeda84930d6b8c62e
+Description: VPN自己选择开与关，这个我是真爱了
+Name: FlowVPN
+Author: ylr
+
+Package: com.ylr.flowvpn
+Architecture: iphoneos-arm64e
+Version: 1.0.21
+Section: Tweaks
+Maintainer: FlowVPN
+Installed-Size: 612
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.ylr.dlowvpn, local.flowvpn.roothide, com.snail.autovpn.global, com.snail.autovpn.rootless, com.snail.autovpn.roothide
+Replaces: com.ylr.dlowvpn, local.flowvpn.roothide
+Filename: debs/iphoneos-arm64e/com.ylr.flowvpn_1.0.21_iphoneos-arm64e_0b463b959a2d4b246f647a05c66e80d94b587391cccfe77751aa94ba6b84b29f.deb
+Size: 68900
+MD5sum: 318251c2aa1e7b07ae108ae67f98f4c8
+SHA1: a18b741dafad19091e2d5e79e16a82331fb5b7aa
+SHA256: 0b463b959a2d4b246f647a05c66e80d94b587391cccfe77751aa94ba6b84b29f
+SHA512: b81757b776bba8f522c13e41795443eef5a89ebf73f9e12fc522f0feb9e3b4387a72b06a51f50bd2aeef61ebed12f2a08b35f7ff420247c792c907e7777ba34a
+Description: VPN自己选择开与关，这个我是真爱了
+Name: FlowVPN
+Author: ylr
+
 Package: com.ylr.wchook
 Architecture: iphoneos-arm64
 Version: 2.2-5
@@ -105369,6 +106123,29 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.6.6
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 49862
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm/dev.px86.encore-lite_0.6.6_iphoneos-arm_6b9e643201d9a55bc8e32ad04804e1afa32e0044f8e377af1699e0a79b92fee1.deb
+Size: 9434364
+MD5sum: aabd77c6257d46176691cd7f4217b207
+SHA1: 6c99c787dc5c901e198f51f748dd1309a86e2010
+SHA256: 6b9e643201d9a55bc8e32ad04804e1afa32e0044f8e377af1699e0a79b92fee1
+SHA512: fbe937a29e8bf6ee6363a42b3d4285c1c6a420cd4f94c48b64dbc94e0e1c002f4cd92debd5d917d95b7f347ed6b5cbbc7393f57ff4914478be42b22909be923a
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64
 Version: 0.4.11
 Section: Tweaks
@@ -105568,6 +106345,29 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.6.6
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78271
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.6.6_iphoneos-arm64_fee5ff5cf9fdf98574db7e9c4429fc58dcf829c8117199847bdf520db16ef793.deb
+Size: 12970984
+MD5sum: fcb6afef4cb1dd6fce112e3bdbbf2849
+SHA1: 781da9d1ed25d0f8739aed0bb734c2f1fe243b95
+SHA256: fee5ff5cf9fdf98574db7e9c4429fc58dcf829c8117199847bdf520db16ef793
+SHA512: 36a406211cb2c8ce9abc76c0d0fcbd6fdad82a581e7243883491ac4a1c294e8b31269bcc7055d7cc1d64c76b508bc2c7581ceff09a29b31931254ff1df14646c
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
 Version: 0.4.11
 Section: Tweaks
@@ -105758,6 +106558,29 @@ MD5sum: 8c61c4a8121890d32e26eea4232f602e
 SHA1: f2eae960d12b00c0255c90327be2733d60569bad
 SHA256: 4f16d2b470e96b3bbe5543d2c32ef21c3c5da3e168dabcbdbc96bb5d0d80abb8
 SHA512: c07ea149ecbb55e374d15eac964134a07b8c520a7ec600c53023311a6d3be8afc5f49551157f398150818c0c57ae35ce75e0838c1792a188c60148fc5cae1a89
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.6
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78272
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.6.6_iphoneos-arm64e_1a0c4f5212396772ee027214c4c678e07fa09b9f5cb8ecbf388ca6af523a4622.deb
+Size: 12985660
+MD5sum: 14ec4b4739081c6f359e148d102d7ed9
+SHA1: 895b7638c362a30a815ec9aa4df08f1096017a56
+SHA256: 1a0c4f5212396772ee027214c4c678e07fa09b9f5cb8ecbf388ca6af523a4622
+SHA512: 7245923890dbe54291820fd2c5bb78b625ddc38199139c5f09cbdc274e7229efba2e1a055b6202f97b1fa55c424e4d9f3aafe78eb36cbae1e395e48e5dfeaf59
 Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
@@ -128716,6 +129539,26 @@ Name: Tethera
 Author: AADiOS
 
 Package: xyz.cypwn.tethera
+Architecture: iphoneos-arm64
+Version: 1.3.1k-zh1
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.aadios.tethera
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.aadios.tethera
+Replaces: com.aadios.tethera
+Filename: debs/iphoneos-arm64/xyz.cypwn.tethera_1.3.1k-zh1_iphoneos-arm64_d054239bd770d4a0306848aa46cfa2bc92878f7582b13618215eada7f906a95b.deb
+Size: 2486284
+MD5sum: ea272432bece845fdc361219350195e3
+SHA1: 03654aecd8309814b41a430bf84d646c56e65a5f
+SHA256: d054239bd770d4a0306848aa46cfa2bc92878f7582b13618215eada7f906a95b
+SHA512: e98f651ac0718461e09a811c90b8b859ff68bd95a14dd960f446b8fb2314c8e1a60141e264de8233297daae550a0b6ea09b36db5dc98f9bf96d3b569f884df28
+Description: 在您的 iPhone 上启用个人热点（简体中文版）
+Icon: https://repo.cypwn.xyz/packages/Tethera-Rootless/icon.png
+Name: Tethera
+Author: AADiOS
+
+Package: xyz.cypwn.tethera
 Architecture: iphoneos-arm64e
 Version: 1.2.0
 Section: Tweaks
@@ -128733,6 +129576,27 @@ Homepage: https://tethera.aadios.dev
 Description: Enables Personal Hotspot on your iPhone. Cracked by trwmd34.
 Depiction: https://repo.cypwn.xyz/depiction/3621
 SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3621
+Icon: https://repo.cypwn.xyz/packages/Tethera-Rootless/icon.png
+Name: Tethera
+Author: AADiOS
+
+Package: xyz.cypwn.tethera
+Architecture: iphoneos-arm64e
+Version: 1.3.1k-zh1
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.aadios.tethera
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.aadios.tethera
+Replaces: com.aadios.tethera
+Filename: debs/iphoneos-arm64e/xyz.cypwn.tethera_1.3.1k-zh1_iphoneos-arm64e_09016ad4f015980e41990f179b6a83e6a4b48e387c54cb0919dfedf87fbff04c.deb
+Size: 2468568
+MD5sum: ecdf1050f6ec3b2a32f8b90d0723c8e3
+SHA1: 85baa3fda79fc0ba2ee193ab05a47936c44403cf
+SHA256: 09016ad4f015980e41990f179b6a83e6a4b48e387c54cb0919dfedf87fbff04c
+SHA512: bb12f3e1134bb6d4a90561a913ad064ad5862324116ed06e4198cfbcf7461d68779a9a808cf2a7cdb1e868828eff79f059a97ebf0e06213373b423d98629bbc8
+Description: 在您的 iPhone 上启用个人热点（简体中文版）
 Icon: https://repo.cypwn.xyz/packages/Tethera-Rootless/icon.png
 Name: Tethera
 Author: AADiOS
