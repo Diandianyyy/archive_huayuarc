@@ -24076,6 +24076,43 @@ Description: 为 Frida 增加启用开关，支持快捷添加 IPv4 / IPv6 网�
 Name: Frida Switch
 Author: crctdd
 
+Package: com.crctdd.hideisland
+Architecture: iphoneos-arm64
+Version: 0.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 876
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
+Filename: debs/iphoneos-arm64/com.crctdd.hideisland_0.0.3_iphoneos-arm64_65e2324e1e52258cf88d185bc92cd6204a9d98004c131d8837753d4885498e52.deb
+Size: 148176
+MD5sum: 34052d86d25f32a295e8a9ddfa5dc47e
+SHA1: e30968508b8723dcee09e2191ef089f02570938f
+SHA256: 65e2324e1e52258cf88d185bc92cd6204a9d98004c131d8837753d4885498e52
+SHA512: b10d01433f3bdbe1f44dd3874ac9070b8fe46011a3b893a517988e7e635b91fe7bd623e00903e3ffa6fa36bad3b7cbdb66c995a0341749cb2763dbaf572abba2
+Description: 禁止上岛。(支持iOS 16-17)
+Name: HideIsland
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
+Author: crctdd
+
+Package: com.crctdd.hideisland
+Architecture: iphoneos-arm64e
+Version: 0.0.3
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 876
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
+Filename: debs/iphoneos-arm64e/com.crctdd.hideisland_0.0.3_iphoneos-arm64e_e5ad63fb4f17ed76ca7d09ddfcd0d715c43ab2b3c3cfcb41beeabb33ed6d837d.deb
+Size: 148668
+MD5sum: f8afe09601667da0c0e24568323d34af
+SHA1: f7860db4f23c3ce6a7f9ffa07e15493c1bf667e0
+SHA256: e5ad63fb4f17ed76ca7d09ddfcd0d715c43ab2b3c3cfcb41beeabb33ed6d837d
+SHA512: bdd51a14c7b9b76a9ae5f338aed91fb75e2c6a301c66eb1062de9eb6ce01b041d0a8db980dfd74e0fef8aa22c31ee939d67fe3afde1ac24ed9655c5d04958f32
+Description: 禁止上岛。(支持iOS 16-17)
+Tag: supports::roothide
+Name: HideIsland
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
+Author: crctdd
+
 Package: com.crctdd.invisinotif
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -25375,6 +25412,24 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 
 Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 8120
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.crctdd.siripromax_1.0.5_iphoneos-arm64_76d01a198baed05c2a6c3e3de05eb453db5637d3579f4d699ffdf1fa58b67ebf.deb
+Size: 1538672
+MD5sum: 0d313c3ff518de2574fa9e75228f9b0c
+SHA1: 1146d9c00a3467cb9387e1bc7245d6ade145e057
+SHA256: 76d01a198baed05c2a6c3e3de05eb453db5637d3579f4d699ffdf1fa58b67ebf
+SHA512: 93ffb46364626d8876f158a8705abb8b68c0996fa3273ac35124a59af71039a87708edf4af09a516489facda10a12278985ece4387971b6b0815fb5ba84e320a
+Description: 让Siri接入AI (支持iOS 15-17)
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -25444,6 +25499,25 @@ MD5sum: a9b6813d9210ad04fe270b57d38346ae
 SHA1: 7543e7d02b0c79fb6bf3de5e22f806ff2bfeafcb
 SHA256: 25c7fbd035d508d4024e2e86f9ba6b450efb40ba1078e5501b36c1e50e4d62ed
 SHA512: d8ebca1cf0f045b0bccfe2926b3ee4ebb8a1c8b4a4ec63af736768309ff1d0ff4075e40cd1e467079735f56510b5c65c3a60aeb8c34a739c37b38fc59cce6715
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 8120
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.crctdd.siripromax_1.0.5_iphoneos-arm64e_46ddfdcd694200e7259b140020b14388bd363c92c22b1bcb50c3111d2c1d4a1a.deb
+Size: 1540136
+MD5sum: f112c632d02ff8e954e3c52b8a3eaa73
+SHA1: cc9c5f9f20e78576fd55e581735cf51ff4b72711
+SHA256: 46ddfdcd694200e7259b140020b14388bd363c92c22b1bcb50c3111d2c1d4a1a
+SHA512: fa57df14ddf7de5a3c99ad95a0dd1cd5d41e297bd637c46c183bf4abc7752d3d8b252feb7935bcca08a829e5030097686360e90353f964aa112aa089072b0bc6
 Description: 让Siri接入AI (支持iOS 15-17)
 Tag: supports::roothide
 Name: SiriProMax
@@ -37857,6 +37931,25 @@ Author: be-huge & doimty
 icon: https://huayuarc.github.io/icon/Insulation.png
 
 Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64
+Version: 1.3.2
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2868
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/iphoneos-arm64/com.huayuarc.insulation_1.3.2_iphoneos-arm64_0c14b8dd4b3a4a35f48a9515cc6a433d03107cb0177f46dda82c64da885e8436.deb
+Size: 328084
+MD5sum: 39c89f8ccb16c0064bca0f8d52567337
+SHA1: 2b9cb9cc1d21b7312ce5fbc887ef471ea406597b
+SHA256: 0c14b8dd4b3a4a35f48a9515cc6a433d03107cb0177f46dda82c64da885e8436
+SHA512: 27c67ab380c8b0d5b95046f36d066980b5618fde1bd62cc2cfdfaa0c97fae2686a86b2c937791691710eca93e5ff9836a8bf21931f75d7eabdc0576ca9ccff01
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
+Package: com.huayuarc.insulation
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Tweaks
@@ -38096,6 +38189,25 @@ MD5sum: 518556e5607451fef18f51f1f801aa5f
 SHA1: a4d72b1d67ebbef3ea30c17375c21456cb370caa
 SHA256: 1245fb6c0f8ba471181d614d8ce0f64faeb71adf56be6d0c5b3f1382eb628764
 SHA512: 982d0ec27d88501292477d69e338cc44f18984bedab7f6e29f65fd99fe2424ccff46ed4f2c7654cf9900ba4abecf4517aee4dd20d46af6a93e98265bb341ca18
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
+Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64e
+Version: 1.3.2
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2816
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/iphoneos-arm64e/com.huayuarc.insulation_1.3.2_iphoneos-arm64e_0637ab7cee7ea6e94a2c3ee8137f6e3567ff5737d0787d964b784a6a3f86c476.deb
+Size: 324808
+MD5sum: 3968831f6a40991bc2fbf89a99205360
+SHA1: 8afba2b706f1b604ec286f46f445e47b447df6cb
+SHA256: 0637ab7cee7ea6e94a2c3ee8137f6e3567ff5737d0787d964b784a6a3f86c476
+SHA512: 52c0fd3727b0ddccd2cd12a2e5617c3520ae6e77712d17e9ab65a1e7079d39d27934d3288d9ef7e7512e77bbac7d37557f0dc96256a9148ad48a94bf5d4a00d6
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
 Name: insulation
 Author: be-huge & doimty
@@ -68697,6 +68809,27 @@ Icon: https://qq391160.github.io/repo/icons/thermal.png
 
 Package: com.qq391160.cpucore
 Architecture: iphoneos-arm64
+Version: 2.1.20
+Priority: optional
+Section: Tweaks
+Maintainer: 木子清风
+Installed-Size: 7964
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64/com.qq391160.cpucore_2.1.20_iphoneos-arm64_6779b7d5eedd41cccce1e092e55db82782206e78d3fe12c35b6eb8575e6434a0.deb
+Size: 1582148
+MD5sum: 3be705cf20a5b9284809b66476ecee60
+SHA1: 72d5ce8b3e808622fbbed8852db86829d7365788
+SHA256: 6779b7d5eedd41cccce1e092e55db82782206e78d3fe12c35b6eb8575e6434a0
+SHA512: f00fe71cf38b0951c1fc68ba25e4d379761d3c6885801ac7178a044ca72e1fdfefec4c87192a321a2e2eae5c83a842f40637a2f3a8f9bc47a2b0393013edee0f
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: 木子清风
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64
 Version: 2.1.8
 Priority: optional
 Section: Tweaks
@@ -69415,6 +69548,27 @@ SHA512: 655d060cbdf48de0afa521435fbfbe661bae779a125acb232877084b614e979836f1ebc4
 Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
 Name: CPU智能温控(iOS16/17)
 Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64e
+Version: 2.1.20
+Priority: optional
+Section: Tweaks
+Maintainer: 木子清风
+Installed-Size: 8980
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/iphoneos-arm64e/com.qq391160.cpucore_2.1.20_iphoneos-arm64e_cf01bd1e9ab4ace29483cbbc1cee6fdd83ca8565d1934306d9f4781ba8b2bef9.deb
+Size: 1844280
+MD5sum: 3c2ad82578e4d900636068504b5a08e4
+SHA1: 1bc4a6578026a0901736118cb13ac77f661f9bdf
+SHA256: cf01bd1e9ab4ace29483cbbc1cee6fdd83ca8565d1934306d9f4781ba8b2bef9
+SHA512: 552274e82a1ee08a26e4a9af6e7d9e96754336c3e9397816e5cd903a0a17e1d2cec41b295080d1f1eb88854c59adf208028dd729d992e8e60a39ad68b672773d
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: 木子清风
 Icon: https://qq391160.github.io/repo/icons/thermal.png
 
 Package: com.qq391160.cpucore
