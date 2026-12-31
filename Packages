@@ -30885,6 +30885,74 @@ Author: evgeniy558
 icon: https://huayuarc.github.io/icon/controlcenter18.png
 SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
 
+Package: com.example.nocallprompt
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Section: Tweaks
+Maintainer: me
+Installed-Size: 163
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.example.nocallprompt_0.2.0_iphoneos-arm64_a3cc2d9cdd92fb9e61465e94e5b6dd5bc39b7b3e8e11c12a9deb10ad0ad1e4e7.deb
+Size: 5384
+MD5sum: d23b034bade285e00c258bfd60686ea5
+SHA1: 2543abc324c100bf2f7597f9d434549612b5fb04
+SHA256: a3cc2d9cdd92fb9e61465e94e5b6dd5bc39b7b3e8e11c12a9deb10ad0ad1e4e7
+SHA512: db885d1e4db8299d4f8da595413820230ab763fb5270ee194603091abb6d508ca7775329c8f93674b1283f518a47f02115a5f99913b7c33846aec18621df4f75
+Description: 跳过ios第三方应用拨号呼叫****的界面，直接拨打电话 Dial without the call confirmation sheet (diagnostic build)
+Author: me
+Name: NoCallPrompt
+
+Package: com.example.nocallprompt
+Architecture: iphoneos-arm64
+Version: 0.3.0
+Section: Tweaks
+Maintainer: me
+Installed-Size: 163
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.example.nocallprompt_0.3.0_iphoneos-arm64_86fa6668c588800eb612264e1dff33639b1d836f15b2a7b49c44b2adfd69a0f0.deb
+Size: 4632
+MD5sum: 42bdcdaebee61d838e9c4ab7d1434a15
+SHA1: 21d5a5ef90035dab151d7ec146300e7a3701434c
+SHA256: 86fa6668c588800eb612264e1dff33639b1d836f15b2a7b49c44b2adfd69a0f0
+SHA512: 4737745d48a6cce7e6034d934e43fb18176dfccc77cdbe1f217c318c8b1b1a9efefaf4eac6db0d178ae4f9b6ecab6a33666b8d3f33ffeee496d9772f2800121b
+Description: 跳过ios第三方应用拨号呼叫****的界面，直接拨打电话 去掉了诊断功能加入的一个自动复制。Dial without the call confirmation sheet (diagnostic build)
+Author: me
+Name: NoCallPrompt
+
+Package: com.example.nocallprompt
+Architecture: iphoneos-arm64e
+Version: 0.2.0
+Section: Tweaks
+Maintainer: me
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.example.nocallprompt_0.2.0_iphoneos-arm64e_32c41356d0270953145d537042c72cde5890f52324a55f53d99e9fcde8460878.deb
+Size: 5264
+MD5sum: d0744e27fb480e7d41ab79399390c02e
+SHA1: a5e103e3d8b0a7ce5978d6adf0481e577a72cb55
+SHA256: 32c41356d0270953145d537042c72cde5890f52324a55f53d99e9fcde8460878
+SHA512: e874fc4676021a56e70d9725951bbc88ab967d480a87f8505ad1a7817d45bbbe3c479bc7b0869e98213a8685555bf069762a539c3030ea98fae112a0d705fd25
+Description: 跳过ios第三方应用拨号呼叫****的界面，直接拨打电话 Dial without the call confirmation sheet (diagnostic build)
+Name: NoCallPrompt
+Author: me
+
+Package: com.example.nocallprompt
+Architecture: iphoneos-arm64e
+Version: 0.3.0
+Section: Tweaks
+Maintainer: me
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.example.nocallprompt_0.3.0_iphoneos-arm64e_ec8823c2ed93d18eaa8c6b8a739e00b267c411a1e3c6014db3327b50601280a4.deb
+Size: 4500
+MD5sum: 6c522e4f219f56081355112e0122de36
+SHA1: 74eea6d8505a2010d91a47b01bf6ec1d08e66d80
+SHA256: ec8823c2ed93d18eaa8c6b8a739e00b267c411a1e3c6014db3327b50601280a4
+SHA512: 2c0ffbae5d09921e1f3ef428c3069a28beb1827e4c338f3a4ac3fad2d400c8a5fa1c75802556e679a4114f073e47a022454b6ca563b1a1572ee033752b555fea
+Description: 跳过ios第三方应用拨号呼叫****的界面，直接拨打电话 去掉了诊断功能加入的一个自动复制。Dial without the call confirmation sheet (diagnostic build)
+Name: NoCallPrompt
+Author: me
+
 Package: com.example.noticelisttweak
 Architecture: iphoneos-arm64
 Version: 1.0.1
@@ -37770,6 +37838,25 @@ Author: be-huge & doimty
 icon: https://huayuarc.github.io/icon/Insulation.png
 
 Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64
+Version: 1.3.1
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2836
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/iphoneos-arm64/com.huayuarc.insulation_1.3.1_iphoneos-arm64_0658037a4513aae978de49180377c89d0ee283def9404594893ab042134d54b1.deb
+Size: 323376
+MD5sum: 5cfddae21560db8b9cf6e8c9ad4acb38
+SHA1: bfd8ef66fae909a52bca1e25d6d2de3717137108
+SHA256: 0658037a4513aae978de49180377c89d0ee283def9404594893ab042134d54b1
+SHA512: bfb13ee6c7b9d4d9dc8d6c25949f5532295ac1c6c56979486ccf79da55b442c1982cbebbcecd2865926ab7ec7557e486cc0aeada0596ca13aed2a81e7b15127b
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
+Package: com.huayuarc.insulation
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Tweaks
@@ -37991,6 +38078,25 @@ SHA1: 4592ff4befa9bb2d4c0d2f25b7b2a660098bb93c
 SHA256: 568b73cde7dc3c7eca7c0d4527ca82e1172549f36186cbe9e959e63e54505c01
 SHA512: 67195a96dafc1e76edae97b0d38d62c8e3cc3ad9caa0fc9b1d47c2b72286c59aab9df8afad3d96f786e3a0d44deb4c4e11e97b4ac89d71605c8d2049bcf80eac
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、性能优先（CLPC 配置档 + 不限频预算），以及 Battman 硬件信息页。
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
+Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64e
+Version: 1.3.1
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2784
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/iphoneos-arm64e/com.huayuarc.insulation_1.3.1_iphoneos-arm64e_1245fb6c0f8ba471181d614d8ce0f64faeb71adf56be6d0c5b3f1382eb628764.deb
+Size: 319412
+MD5sum: 518556e5607451fef18f51f1f801aa5f
+SHA1: a4d72b1d67ebbef3ea30c17375c21456cb370caa
+SHA256: 1245fb6c0f8ba471181d614d8ce0f64faeb71adf56be6d0c5b3f1382eb628764
+SHA512: 982d0ec27d88501292477d69e338cc44f18984bedab7f6e29f65fd99fe2424ccff46ed4f2c7654cf9900ba4abecf4517aee4dd20d46af6a93e98265bb341ca18
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
 Name: insulation
 Author: be-huge & doimty
 icon: https://huayuarc.github.io/icon/Insulation.png
@@ -106368,6 +106474,52 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.6.7
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78732
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.6.7_iphoneos-arm64_349b4036df77aa9e3c677b7dbebb0fa757cbdac793f361c969d200b6b9433584.deb
+Size: 13103068
+MD5sum: d432024a5202f0c815782e76f5b6de05
+SHA1: 6fa8107440a6b8bc1c10cb986bb57a765b4b367d
+SHA256: 349b4036df77aa9e3c677b7dbebb0fa757cbdac793f361c969d200b6b9433584
+SHA512: 973acf3c74d50c1363b5c26827cb786adce9f6666a9831a526f4dcfaa953a103f52b112344ae53a64ac25f1bc7e98ed6885e2a854d8b665a0b30f78946e3d1cc
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.6.8
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78876
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.6.8_iphoneos-arm64_2c61f92b99725c8676214649797593b2c66e8c38469f886c373a60f15cbd821a.deb
+Size: 13145008
+MD5sum: 4aedef3cc1f90259d7bb4354c94b2595
+SHA1: ad0de7b3c2381fd9146952472865be450c80f461
+SHA256: 2c61f92b99725c8676214649797593b2c66e8c38469f886c373a60f15cbd821a
+SHA512: 6c92d7edfa637b8813567a39e12bf0ffa046cbb7f0532a42fb442bc2ffd7d16a1e3935fd923227355e671082d050f200aea63dca6b9c7a6273c2d1dfa79a8282
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
 Version: 0.4.11
 Section: Tweaks
@@ -106581,6 +106733,52 @@ MD5sum: 14ec4b4739081c6f359e148d102d7ed9
 SHA1: 895b7638c362a30a815ec9aa4df08f1096017a56
 SHA256: 1a0c4f5212396772ee027214c4c678e07fa09b9f5cb8ecbf388ca6af523a4622
 SHA512: 7245923890dbe54291820fd2c5bb78b625ddc38199139c5f09cbdc274e7229efba2e1a055b6202f97b1fa55c424e4d9f3aafe78eb36cbae1e395e48e5dfeaf59
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.7
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78733
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.6.7_iphoneos-arm64e_2a4ba456c38344a3a1daed49198847beb5c1fdb27d29abde86d6f179c344bf82.deb
+Size: 13099324
+MD5sum: 73dd0d5d9192dc6b9f8af0dd7ff772ac
+SHA1: 5e7ac6909ab7d86ee9234c256cde7525494bb03d
+SHA256: 2a4ba456c38344a3a1daed49198847beb5c1fdb27d29abde86d6f179c344bf82
+SHA512: c26c077cea93d947cf8c4f56e9a6de92cef5738f2aa84b87542d66667dd30326fe3de834c6c3c00f2b2ff6653c22987192d6b0058c35ff6b33c039b67a429238
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.8
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78877
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.6.8_iphoneos-arm64e_afb983f9b54e3dfd5492974b6f2976b526ae564993968e499589762d0faf4ce1.deb
+Size: 13145152
+MD5sum: bbadd1a1943f1c9645286e884bb5f1a4
+SHA1: 67882e3f1ed91505e2a196f48292a4066db41979
+SHA256: afb983f9b54e3dfd5492974b6f2976b526ae564993968e499589762d0faf4ce1
+SHA512: 3e122e62305847ca22baab4222ed9e70986672ee14a3dc0e41adf667373b7a9c37f5030f85467070014bdae5fe8bb7a629010cbc25012624c7047f3a0568dbfa
 Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
@@ -109819,6 +110017,22 @@ Description: 在相册中手动压缩视频，支持多档体积预估与自定�
 Name: pressd
 
 Package: im.mjh.pressd
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
+Maintainer: pressd
+Installed-Size: 856
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/iphoneos-arm64/im.mjh.pressd_1.1.0_iphoneos-arm64_12e177be26bb1845704212665384db5b3e049f41254035ed82a8a532efcea07f.deb
+Size: 122184
+MD5sum: e73beeb7b669c63af73c9331fd07e459
+SHA1: e749ca1ce999c9536d948dfcb894bd8f23537719
+SHA256: 12e177be26bb1845704212665384db5b3e049f41254035ed82a8a532efcea07f
+SHA512: 8d9b2197e0a028010eb71b20b8dda9c111845ccca4fb988a8265f0f9476eca69aa7d7f1491a919ab27fff5ac8238a008002b9c4cd624d5c48b54b4e23b3e0cc5
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Name: pressd
+
+Package: im.mjh.pressd
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -109831,6 +110045,22 @@ MD5sum: 566a551b9e008348a9218a05f8a838a3
 SHA1: 764ace83428bc879d018da52151011ca54d8797a
 SHA256: a591c0ccbee8705847afbbe5967a2263ed9a41bf9bd2ffde67e09a8b0bd439b0
 SHA512: 6dd7653951b8eb30fd8599041708ed7e20dae70df7b176ef51d779a8b180b2eb2572fb6ad2dbc4e6ced4364dea3d8c346ff5f31806dafb1c787586d4725163fe
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Name: pressd
+
+Package: im.mjh.pressd
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: pressd
+Installed-Size: 424
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/iphoneos-arm64e/im.mjh.pressd_1.1.0_iphoneos-arm64e_6d9c4c7253d9d7c07e13e597d9b1ddf281d65ca49085605071a2c2fedb857835.deb
+Size: 81076
+MD5sum: f22950de6188105b16858dce1e34c730
+SHA1: 2693cca1cbab6b12557b7b8d0cc9842131a61c77
+SHA256: 6d9c4c7253d9d7c07e13e597d9b1ddf281d65ca49085605071a2c2fedb857835
+SHA512: c520dcbf025eedcd0dafab96454f4af87f4308680828028162cf1f0bf0ad2ebac36e79a9266abf3b055ba6293123d829a96581496f4751cb6959455190d77ee8
 Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
 Name: pressd
 
