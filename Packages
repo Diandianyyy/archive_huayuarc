@@ -37950,6 +37950,25 @@ Author: be-huge & doimty
 icon: https://huayuarc.github.io/icon/Insulation.png
 
 Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64
+Version: 1.3.3
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2868
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/iphoneos-arm64/com.huayuarc.insulation_1.3.3_iphoneos-arm64_656469e2caa35566a8d7933b75d0c2a655bdb3bc3c8909d94c71065778b1b9bd.deb
+Size: 328652
+MD5sum: b822b778a5e62f6575c908a2569d4f4f
+SHA1: b7d96285186895a7eb3620b32619c44de8a97e3c
+SHA256: 656469e2caa35566a8d7933b75d0c2a655bdb3bc3c8909d94c71065778b1b9bd
+SHA512: 6b1e6a074c409ac2a3b560cec488125d5bdf1d77bb055040949d94c299fd65ad3f59e9ad58e79693e7e509478a59871eebcece921634d5258af1b98bb7ef52fc
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
+Package: com.huayuarc.insulation
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Tweaks
@@ -38208,6 +38227,25 @@ MD5sum: 3968831f6a40991bc2fbf89a99205360
 SHA1: 8afba2b706f1b604ec286f46f445e47b447df6cb
 SHA256: 0637ab7cee7ea6e94a2c3ee8137f6e3567ff5737d0787d964b784a6a3f86c476
 SHA512: 52c0fd3727b0ddccd2cd12a2e5617c3520ae6e77712d17e9ab65a1e7079d39d27934d3288d9ef7e7512e77bbac7d37557f0dc96256a9148ad48a94bf5d4a00d6
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
+Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64e
+Version: 1.3.3
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2816
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/iphoneos-arm64e/com.huayuarc.insulation_1.3.3_iphoneos-arm64e_4214b78504fe7a2bff49b1b8891a5b298386bf20cb06fe44db1481b391b200bf.deb
+Size: 324892
+MD5sum: 3dc5f009e064556b6336aae8ac662095
+SHA1: f2a541789a0eff2853d39e06473e7fbc79248b66
+SHA256: 4214b78504fe7a2bff49b1b8891a5b298386bf20cb06fe44db1481b391b200bf
+SHA512: b53973410ad5e469e1050fc456a35e7c3fa83d90bda8c5158cb9164dd78ee43d8d91c2031f8b304fa84519fb1ae0f66016b1da75c54c6f1fe63e09ff622351a2
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
 Name: insulation
 Author: be-huge & doimty
@@ -53711,6 +53749,25 @@ Icon: https://mlgm66.github.io/icon/actra.png
 Author: mlgm
 
 Package: com.mlgm.actra
+Architecture: iphoneos-arm64
+Version: 2.2.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 4436
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: debs/iphoneos-arm64/com.mlgm.actra_2.2.1_iphoneos-arm64_1a0ba0a19d8f021fb17cd6ad73b3457739911728fe0e60dacd99b5beb7f3bf93.deb
+Size: 943056
+MD5sum: 25d740de433a1ac4f1de0c943155df30
+SHA1: e4f4e17e8f404b1f2b9bca0ed72152abfe18fe96
+SHA256: 1a0ba0a19d8f021fb17cd6ad73b3457739911728fe0e60dacd99b5beb7f3bf93
+SHA512: a058348875fc62007f259af9f25e740cb674f2b254ba2d32a4b7615eafbc655fe5ca1b9e3f2176f7ef7bab8e4b2b6c76fa993e05e20e0ec0e7e9dbe46499cfd9
+Description: 手势与事件自动化工具
+Name: Actra
+Icon: https://mlgm66.github.io/icon/actra.png
+Author: mlgm
+
+Package: com.mlgm.actra
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Tweaks
@@ -53952,6 +54009,25 @@ MD5sum: 00ad9623fd44a30b9dd471d742a4689a
 SHA1: 0a698358e064ac26e83f9c68c67ab014080344bb
 SHA256: d4bfba0970c7996542c2c8be6c9e2abe3ba822bb3e319555c2bd0d4db27906fb
 SHA512: 7a7d444e04a9da32533d8cd7909dc36d001c357b7e9aec7444cef9aac6fb88195ac887237a91896414536bd726144379d35c45f36d09244fc1ef38ecefd889d3
+Description: 手势与事件自动化工具
+Name: Actra
+Icon: https://mlgm66.github.io/icon/actra.png
+Author: mlgm
+
+Package: com.mlgm.actra
+Architecture: iphoneos-arm64e
+Version: 2.2.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 4436
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: debs/iphoneos-arm64e/com.mlgm.actra_2.2.1_iphoneos-arm64e_56194b1bb92bed388524667ee066daa259d4808e796fef1a2b58ac557bbb9981.deb
+Size: 943028
+MD5sum: 1e83ba4ab199466a93183b58fca2a69d
+SHA1: a0b8c0889a784d81fa2b3cd99f47dbfe872ac4bf
+SHA256: 56194b1bb92bed388524667ee066daa259d4808e796fef1a2b58ac557bbb9981
+SHA512: 758777652ac096c6abbc78777603a92d9856b1d0fa0a158cccb158dbc13eb75479cdcd62e962bca97304c9df2691ce481af16c4c8998d7c8ae663c99802cb6dd
 Description: 手势与事件自动化工具
 Name: Actra
 Icon: https://mlgm66.github.io/icon/actra.png
@@ -54399,6 +54475,25 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.mlgm.clippa
+Architecture: iphoneos-arm64
+Version: 1.4
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5132
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/iphoneos-arm64/com.mlgm.clippa_1.4_iphoneos-arm64_64668c2602248580cf5648e1b123a4fd49d0186db9e57a093527ce3c5e406baa.deb
+Size: 816060
+MD5sum: 295ccdcd336da44b87f9e87c4e461db2
+SHA1: 7d70277d0ced504a30df0bae1e896360959ed89a
+SHA256: 64668c2602248580cf5648e1b123a4fd49d0186db9e57a093527ce3c5e406baa
+SHA512: a7c8c68b6203f9a2bf467f45c4c638d6a0afdf478eb99ce9c58cdd7da5519c1bd78df1ed2730ec0277779094ffd02f97d78d84fa984994b8596c4c5c5209516a
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.mlgm.clippa
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Priority: optional
@@ -54602,6 +54697,25 @@ MD5sum: d1bfafe214bc1b9310d676f1b87c218b
 SHA1: 7d47103384283ba129b7e7b8382b8e11174a6084
 SHA256: c8cc97f77b722f1d076ffe86aae155d19acda43e9fee0c9f26a58beff0c9daf0
 SHA512: c9b6b4fbeea0e584bd97f8f2baf37719e07d87d57033ea8756c00e4e78095c4d66eb478ff38d88e87d9ba97c94be8121d96b8c8a8d83a54d687fa9d30304c213
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 1.4
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5136
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/iphoneos-arm64e/com.mlgm.clippa_1.4_iphoneos-arm64e_4df1d7d965a4ef8e07747eff8d89ac0c2725ed5701f505654c1d33639f1a240b.deb
+Size: 814916
+MD5sum: 958c8e3f34f1f4b3e55987efdc79bedc
+SHA1: 1e4857077354075d19f945aa7130232e062db7a2
+SHA256: 4df1d7d965a4ef8e07747eff8d89ac0c2725ed5701f505654c1d33639f1a240b
+SHA512: dd8262a981bf4e98b89ea9467ce5133e73ae1ff34463ba21954fa49f6da4ca8e1f87906377775a89c3e86297a611dd08559a43ee123807bce22fdab614a2f65f
 Description: 截图与悬浮贴图工具。
 Name: Clippa
 Author: mlgm
@@ -56210,6 +56324,24 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/iwxkb.png
 
 Package: com.mlgm.iwxkb
+Architecture: iphoneos-arm64
+Version: 1.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 472
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3)
+Filename: debs/iphoneos-arm64/com.mlgm.iwxkb_1.2_iphoneos-arm64_c44506e805a098ffe34b0dd0ec41be489602eddd381b015690e04997e8827790.deb
+Size: 54124
+MD5sum: 92b0c635b6634588e7f50dc071bf0d05
+SHA1: 4ef80023ac8eff5b78613e5c44115648245cdaaa
+SHA256: c44506e805a098ffe34b0dd0ec41be489602eddd381b015690e04997e8827790
+SHA512: e62de38ba1ffcf6b6a4cb94758899bab01a9414be27bdc12046651fe292ab14ae9e83154868271eb38d2ca7ba5ff01d645214478223f05b59589f33916c3f00d
+Description: 自定义微信输入法的键盘 Logo、单击和长按动作。
+Name: iWxkb
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/iwxkb.png
+
+Package: com.mlgm.iwxkb
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Tweaks
@@ -56277,6 +56409,24 @@ SHA1: 0bc506cc0272cfd54aac9324208c70dc1f28c629
 SHA256: 46681b45580cc1f333fef61c679883fafafe21546a55884a7f9e564d1b0033d9
 SHA512: b7a015acd3ff61434263aa2ba1c9e6aebd29de353d4f7b1d56b7e2d4c5dba691fcd9f0666a691cf4d8c73d56ac2e4ca820d42b97d2fb3589feee606986dec6eb
 Description: 更换微信输入法 Logo，自定义动作快捷呼出剪贴板。
+Name: iWxkb
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/iwxkb.png
+
+Package: com.mlgm.iwxkb
+Architecture: iphoneos-arm64e
+Version: 1.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 472
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3)
+Filename: debs/iphoneos-arm64e/com.mlgm.iwxkb_1.2_iphoneos-arm64e_12ef13ee3961df4fc8331b5c9db6fab2de34da8e709e61d6b395175839eb9ab7.deb
+Size: 52604
+MD5sum: 553c04274dc1c1dc7cbcc80bbcb00dea
+SHA1: 82407e13a7b7e586c9e7d31e53726cd79e90a18b
+SHA256: 12ef13ee3961df4fc8331b5c9db6fab2de34da8e709e61d6b395175839eb9ab7
+SHA512: d5e9c9ac647cfe2641d7a74135d6aa5a099e0d90de8ebd4f884ae23c09e187545181cd00eb56c6e37ee982a5cf23cae235d4ed907cbd7ca2d7be2bc0c0bc8db4
+Description: 自定义微信输入法的键盘 Logo、单击和长按动作。
 Name: iWxkb
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/iwxkb.png
@@ -58437,6 +58587,24 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/taploom.png
 
 Package: com.mlgm.taploom
+Architecture: iphoneos-arm64
+Version: 1.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1100
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/iphoneos-arm64/com.mlgm.taploom_1.2_iphoneos-arm64_245c9198902f554549dbfe3d511eadadf78fbafc1f35ced8e56d08703d6e693a.deb
+Size: 171564
+MD5sum: fa3ef96f3a53b6603df4d14986f10e92
+SHA1: b508d6b8c564e232982491499d95eb05a241582a
+SHA256: 245c9198902f554549dbfe3d511eadadf78fbafc1f35ced8e56d08703d6e693a
+SHA512: 0216ebd9edfad202e3b38b477aef5a2d423330e80a1e306019b889b89a964b9135d49044257881086f6bce4bb764379ba646f3e069c669cddac8c71e5bdf51af
+Description: 触摸轨迹可视化
+Name: Taploom
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/taploom.png
+
+Package: com.mlgm.taploom
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Section: Tweaks
@@ -58557,6 +58725,24 @@ MD5sum: d5216a6104724b6aea91babf81e41c46
 SHA1: a8bacd5619a19e2b700f3a520c4c0ee6dafeff6b
 SHA256: 1350ddaa8c9b4fa869a1c170763416ad73b0840e67657159271590ac9f9db89e
 SHA512: f1b0f8164e4af2b736c2c7e2c9cda98c2b322e9e79a0463560c8b9e9783e7766bd69d7f00552b08ade27502ec07c53697ac8b0bfd61670f2697ebc2f8628c962
+Description: 触摸轨迹可视化
+Name: Taploom
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/taploom.png
+
+Package: com.mlgm.taploom
+Architecture: iphoneos-arm64e
+Version: 1.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1100
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/iphoneos-arm64e/com.mlgm.taploom_1.2_iphoneos-arm64e_55b25deab47e716ac63c5334a2ddbf3ba83ce1421d5a7985e92af77aedd2125a.deb
+Size: 171376
+MD5sum: a2fc98e21dfff0b6233c99c59e39bbb9
+SHA1: d8c621d00cdcf0ea97d4f4a57b7e9c3ca54eaf14
+SHA256: 55b25deab47e716ac63c5334a2ddbf3ba83ce1421d5a7985e92af77aedd2125a
+SHA512: 2e3805f1868461663b711625d2f93e0c31819465979b489a896160dd173a457122c90e65641b311514943e53091371e3100107c6c216880644f777de999fe442
 Description: 触摸轨迹可视化
 Name: Taploom
 Author: mlgm
@@ -65130,6 +65316,40 @@ Name: 隐私总开关
 Author: yzdmm2024
 icon: https://huayuarc.github.io/icon/privacymanager.png
 
+Package: com.ntonia.airdropdeb2sileo
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 工具
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/iphoneos-arm64/com.ntonia.airdropdeb2sileo_1.0.0_iphoneos-arm64_1ae019fdc449cf685aff7f90d579e53e1ec9ad5fcb064393f28199a73fd4e118.deb
+Size: 210976
+MD5sum: 5052cc6dea697d34b1d1099b7c469d80
+SHA1: 5f016d19b47de8171c8d99c9dcf472d1599593c9
+SHA256: 1ae019fdc449cf685aff7f90d579e53e1ec9ad5fcb064393f28199a73fd4e118
+SHA512: 8f94e53c47978229cf50a2b2a3cb09c7d89e9cafe56030f6c9bdb7d14421b54376f8c181ecbb60cfeec50e609349fca6ef6b41dd4a2ba5371d3306d446dcf736
+Description: 隔空投送deb文件可选择sileo打开
+Name: 隔空投送兼容Sileo
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/AirDropDeb2Sileo-Jailbreak/main/icon.png
+
+Package: com.ntonia.airdropdeb2sileo
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 工具
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/iphoneos-arm64e/com.ntonia.airdropdeb2sileo_1.0.0_iphoneos-arm64e_8e09fe19756fcc0b4d5b5b20d1834ae350dfbb0ec05c7f59eaa6afe9c3cb9c33.deb
+Size: 210940
+MD5sum: ab85aa685e75e2245600226c89a138e6
+SHA1: d3eb085f05e65ef06d477327b119ebe0ead33ee3
+SHA256: 8e09fe19756fcc0b4d5b5b20d1834ae350dfbb0ec05c7f59eaa6afe9c3cb9c33
+SHA512: 0e9559692a607a0366907d092a5192708631376ef12dcd02235ffc85e91ca06bb43cc4d72a89ceccd21db98c3937bc7a0046391dd2a7b522c10d8b68d6b9dceb
+Description: 隔空投送deb文件可选择sileo打开
+Name: 隔空投送兼容Sileo
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/AirDropDeb2Sileo-Jailbreak/main/icon.png
+
 Package: com.ntonia.batterycycletime
 Architecture: iphoneos-arm64
 Version: 5.02
@@ -65363,6 +65583,26 @@ Author: Ntonia
 
 Package: com.ntonia.screenshottools
 Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 8904
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/iphoneos-arm64/com.ntonia.screenshottools_1.0.0_iphoneos-arm64_1490b439971faf4a36fac70a3337ba0c44f935c15c45254d76d25303460ccfbe.deb
+Size: 2263384
+MD5sum: 92b000c4e8cc5d249807df96eff3ea45
+SHA1: 3d961a8aa233ceee9c05f9aebc0227f43cad3d45
+SHA256: 1490b439971faf4a36fac70a3337ba0c44f935c15c45254d76d25303460ccfbe
+SHA512: 48c823a79556090d5f9e3cdf2b0b2ae9339cbc1d6f8eba391a0264cffef273e1e0338ed8fc5e3757949fa21473afcb444526e01d1fbcaadb0f81a6f8984ec2e7
+Description: 截图工具测试版
+Name: ScreenshotTools
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+
+Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64
 Version: 1.0.1
 Section: Utilities
 Maintainer: Ntonia
@@ -65384,6 +65624,26 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/scre
 
 Package: com.ntonia.screenshottools
 Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 8904
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/iphoneos-arm64e/com.ntonia.screenshottools_1.0.0_iphoneos-arm64e_3cfb893442bcc4e45f4c2605229fe06e0c0735eaaa860109ab45ee8241670a30.deb
+Size: 2264412
+MD5sum: b401391e1fc05e98dbbfda99a9c57575
+SHA1: 7561088aec65d8cc0e13602e8ba0f318fc39d42d
+SHA256: 3cfb893442bcc4e45f4c2605229fe06e0c0735eaaa860109ab45ee8241670a30
+SHA512: 4a7495156d934d227adefdec41b00254aefa6c287dc483d57f8615f7bce100a4f95898ff1baa01b0a826acc066e04605c937730abf5930c04e4ce9cc6933caa0
+Description: 截图工具测试版
+Name: ScreenshotTools
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+
+Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64e
 Version: 1.0.1
 Section: Utilities
 Maintainer: Ntonia
@@ -65402,6 +65662,40 @@ Description: 截图预览工具，有套壳、水印、编辑、拼图、长截�
 Name: 截图工具
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
+
+Package: com.ntonia.scrollshotassets
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 工具
+Maintainer: Ntonia
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.ntonia.scrollshotassets_1.0.0_iphoneos-arm64_350697a81e5e9c62cc9f44d372110f92fc3ca453d4e047a5f636c4a1814ea22e.deb
+Size: 30380488
+MD5sum: 176dc2bc83e43ffd136c47984af7272f
+SHA1: 608f062960ae7609fb19c82504901b1a36d4cbcd
+SHA256: 350697a81e5e9c62cc9f44d372110f92fc3ca453d4e047a5f636c4a1814ea22e
+SHA512: 8dd506496e2ff80b530fa6d05ba86ea67f759b994b60c62ec21a9fab1b5a280eaa198872b2f733779fc4c605a1b2fd8564399758cddae618ff25ce09e44066b3
+Description: 滚动长截图真实设备套壳素材（204款），供截图工具选择使用。
+Name: 滚动长截图套壳素材
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+
+Package: com.ntonia.scrollshotassets
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 工具
+Maintainer: Ntonia
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.ntonia.scrollshotassets_1.0.0_iphoneos-arm64e_c8bb2d475974b29d7cf3f183abeac5944e763814eeb95cc6616c31e77a7d42e9.deb
+Size: 30380500
+MD5sum: d29f85535daef82562b54b0fa856e1ab
+SHA1: 8ffc41af2acd71eef959aaae0366d07ee0bb262d
+SHA256: c8bb2d475974b29d7cf3f183abeac5944e763814eeb95cc6616c31e77a7d42e9
+SHA512: 2cfaf2a89634c5d97f50067823e251b3c204fad3b8906b04cf3fd1dd9b4469c087d1bb2ddf8b4a21a12f1f1bbb18f07fe9800e4a38961199c7c6a04f31b9301a
+Description: 滚动长截图真实设备套壳素材（204款），供截图工具选择使用。
+Name: 滚动长截图套壳素材
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 
 Package: com.ntonia.scrollshotcc
 Architecture: iphoneos-arm64
@@ -81558,6 +81852,24 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/cylinderreborn.png
 Author: Ryan Nair & SINI
 
 Package: com.sini921.cylinderreborn
+Architecture: iphoneos-arm64
+Version: 1.2.1-1
+Section: Tweaks
+Maintainer: Ryan Nair & SINI
+Installed-Size: 1808
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.6011), preferenceloader
+Filename: debs/iphoneos-arm64/com.sini921.cylinderreborn_1.2.1-1_iphoneos-arm64_0326fcd0e24ad8df0c33d04eebadd951481b27c790c04a0f48d6c56ead39c478.deb
+Size: 332856
+MD5sum: 6a672236ea7b190ff5dc719e34f93daf
+SHA1: 5f879c8f710b083cceee57150de670ae83eecea9
+SHA256: 0326fcd0e24ad8df0c33d04eebadd951481b27c790c04a0f48d6c56ead39c478
+SHA512: d165c0da16488b054639af8001200e712c67f8c6fef006c46940dbd3e752314f353a75bf88a44e7e568d8112afcd5e6efae41abed8f94fe7fbed0086a8d67d79
+Description: 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。
+Name: CylinderReborn
+Icon: https://sini921.github.io/repo/sileodepiction/icon/cylinderreborn.png
+Author: Ryan Nair & SINI
+
+Package: com.sini921.cylinderreborn
 Architecture: iphoneos-arm64e
 Version: 1.1.2-4
 Section: Tweaks
@@ -81608,6 +81920,24 @@ MD5sum: 6b021fa8a1cf4eb7562bc99f24c078c7
 SHA1: da35579bd777efba5d8c7706c0676cfcdf610276
 SHA256: accd814aca3db3a45757b6dd274172cabd29d8fe7debf6f0b43b2c64ecb44ae8
 SHA512: f69e297291ff69689e8c1ec1aa3fa2e6ecfc88c7f15a6a981f726e25e2d5cfef8a8796d28e585832d44bb77baba62a882855c33464a75bc055e0d185a350730a
+Description: 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。
+Name: CylinderReborn
+Icon: https://sini921.github.io/repo/sileodepiction/icon/cylinderreborn.png
+Author: Ryan Nair & SINI
+
+Package: com.sini921.cylinderreborn
+Architecture: iphoneos-arm64e
+Version: 1.2.1-1
+Section: Tweaks
+Maintainer: Ryan Nair & SINI
+Installed-Size: 1792
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.6011), preferenceloader
+Filename: debs/iphoneos-arm64e/com.sini921.cylinderreborn_1.2.1-1_iphoneos-arm64e_700b5529f76b4dc8f96483973a9e941b742fa99b6e41fefa40f4f90388086701.deb
+Size: 329708
+MD5sum: c5ea35b74b7b8bacccfa1150a0d982dd
+SHA1: 8d3dc0974d6502a00fe79ac68de343305626bd75
+SHA256: 700b5529f76b4dc8f96483973a9e941b742fa99b6e41fefa40f4f90388086701
+SHA512: 8a1d30409ea9b7bdb4a220ea0297564d6d2c3225d460745f56f4e04545b970498ed5902fa2541ec755334f36755ff999ebd9913702bb910fe23582ca626f6808
 Description: 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。
 Name: CylinderReborn
 Icon: https://sini921.github.io/repo/sileodepiction/icon/cylinderreborn.png
@@ -101746,6 +102076,25 @@ Name: FlowVPN
 Author: ylr
 
 Package: com.ylr.flowvpn
+Architecture: iphoneos-arm64
+Version: 1.0.25
+Section: Tweaks
+Maintainer: FlowVPN
+Installed-Size: 612
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.ylr.dlowvpn, local.flowvpn.roothide, com.snail.autovpn.global, com.snail.autovpn.rootless, com.snail.autovpn.roothide
+Replaces: com.ylr.dlowvpn, local.flowvpn.roothide
+Filename: debs/iphoneos-arm64/com.ylr.flowvpn_1.0.25_iphoneos-arm64_fdb7646f1dc5735848df599deed999959b9294cf45d0aa0ea1a53d7e2e4dcbcd.deb
+Size: 76456
+MD5sum: 307b8a78174b0133d553d45b9a5eb07f
+SHA1: 4ae9b1dcd641303250add071c8f0918a05940bbb
+SHA256: fdb7646f1dc5735848df599deed999959b9294cf45d0aa0ea1a53d7e2e4dcbcd
+SHA512: 109bfdfe9cf688bd2b7cc7f05aa00a6e57c0c87824735509a07b0f88db6bcb01467a1a07458fea9f9c5944ffe8b6e6cdeb04bbc0eae3709861ea881366d48b49
+Description: VPN自己选择开与关，这个我是真爱了
+Name: FlowVPN
+Author: ylr
+
+Package: com.ylr.flowvpn
 Architecture: iphoneos-arm64e
 Version: 1.0.21
 Section: Tweaks
@@ -101760,6 +102109,25 @@ MD5sum: 318251c2aa1e7b07ae108ae67f98f4c8
 SHA1: a18b741dafad19091e2d5e79e16a82331fb5b7aa
 SHA256: 0b463b959a2d4b246f647a05c66e80d94b587391cccfe77751aa94ba6b84b29f
 SHA512: b81757b776bba8f522c13e41795443eef5a89ebf73f9e12fc522f0feb9e3b4387a72b06a51f50bd2aeef61ebed12f2a08b35f7ff420247c792c907e7777ba34a
+Description: VPN自己选择开与关，这个我是真爱了
+Name: FlowVPN
+Author: ylr
+
+Package: com.ylr.flowvpn
+Architecture: iphoneos-arm64e
+Version: 1.0.25
+Section: Tweaks
+Maintainer: FlowVPN
+Installed-Size: 612
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.ylr.dlowvpn, local.flowvpn.roothide, com.snail.autovpn.global, com.snail.autovpn.rootless, com.snail.autovpn.roothide
+Replaces: com.ylr.dlowvpn, local.flowvpn.roothide
+Filename: debs/iphoneos-arm64e/com.ylr.flowvpn_1.0.25_iphoneos-arm64e_0d5455fe0c9e6c0af95616efc14da74364c31776a9d870c461e31b0ae1fe844c.deb
+Size: 75292
+MD5sum: d61b7966e971270686e942b98a694b7d
+SHA1: a839b073650213d94833325c367ea464678ebdb3
+SHA256: 0d5455fe0c9e6c0af95616efc14da74364c31776a9d870c461e31b0ae1fe844c
+SHA512: ababe9fad3d3aebae557288cfde5219c3b8b38322942d9be607a1b5b012a59ab77224e63cd1a6edd638ef9e00bee642893d643362e9edfdd90dd8907e37ec9b5
 Description: VPN自己选择开与关，这个我是真爱了
 Name: FlowVPN
 Author: ylr
@@ -106560,6 +106928,52 @@ Author: px86
 
 Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64
+Version: 0.6.10
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 84832
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.6.10_iphoneos-arm64_6c2103c200451b51f92bc62340a2b311a09c7302997c9ce6c4a7a22c087cfe03.deb
+Size: 16038276
+MD5sum: 35e7af4d75514949bd0289b625a6aff8
+SHA1: 75342ef2e014d1eef2182e9c82b9555f01426666
+SHA256: 6c2103c200451b51f92bc62340a2b311a09c7302997c9ce6c4a7a22c087cfe03
+SHA512: e4f34833a5dd974db825684bbd229181420d74b42f27046948cf99ca0e792f185f3afc972c2a94fc8493ce6516c5ec3bd0a87390da697d286c5a4181180d1248
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.6.11
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 85918
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.6.11_iphoneos-arm64_9290e2ecbff829a428000d85a5df8c5bbbedb9db1e54b09802189f2032f94c28.deb
+Size: 16388904
+MD5sum: 52acd5353b0c6443fe1e6faddedede35
+SHA1: 2568da0c67dbb60dec37afd59a70d3ee3cc6107a
+SHA256: 9290e2ecbff829a428000d85a5df8c5bbbedb9db1e54b09802189f2032f94c28
+SHA512: 856cedfd8887386d718268e8c6d787c6c29af4b2c91b7aaf9e962ded989b49c2eb58b49c60cf42f5b9dba85728c7520bb37dbfccc8ae200a98220ebf672a0c13
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
 Version: 0.6.4
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
@@ -106819,6 +107233,52 @@ SHA1: 6a5cf60bc64429c8e087e847b5cb7aac4b3858a0
 SHA256: 6c9b4805ff697f97de2dd52aa789cc10e1bf8180fe71639eded3ea7d0f971985
 SHA512: 2ae06336004a932db844091dfb1d07719a80b5a468b90d46d8890b0df33373cf5f89e1bfa86937d87b9408e7ffc86133082378cc9acef0c0f8ee1c121a7f7b94
 Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.10
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 84833
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.6.10_iphoneos-arm64e_81d9b6d57363e61c9fcdf8d442890b389b9bf05767caf31844308b639e0c8ea0.deb
+Size: 16039216
+MD5sum: ca6bc1a57488be6e161e2aa9301e067f
+SHA1: 4e34c18b67a97fdf0fca8dcdba118f9e2527cd5c
+SHA256: 81d9b6d57363e61c9fcdf8d442890b389b9bf05767caf31844308b639e0c8ea0
+SHA512: b9786261f65ca0fb02fcaa5a98a627d180a74a7289eb31bb84c62e1bb1b00ede58e4a4faf6fe49d2eafad2fe67b5a9f1080e62664cdd7885e0d5493db474345f
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.11
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 85918
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.6.11_iphoneos-arm64e_b378296fef86c9d5ac29b843f301d3ce28a5d590df047175566e1d205cfc9bb2.deb
+Size: 16389704
+MD5sum: a095737172ba453d2dcaaed08b7cdbae
+SHA1: d4e3ea96ed7e19247da150d03ebac5c0e79098e3
+SHA256: b378296fef86c9d5ac29b843f301d3ce28a5d590df047175566e1d205cfc9bb2
+SHA512: 619c1dbea13dd9ce4d87114ab803037eedf886bf2dacc9a0d43b80821afed04849705566b4d4af3195dbe1d5d55f2e9452847fec081a762ae911388448d6cb54
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
@@ -110187,6 +110647,22 @@ Description: 在相册中手动压缩视频，支持多档体积预估与自定�
 Name: pressd
 
 Package: im.mjh.pressd
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: pressd
+Installed-Size: 1092
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/iphoneos-arm64/im.mjh.pressd_1.2.0_iphoneos-arm64_26db9d672f5e40123451bdc11b7fbb742c9694954b73b256a653f8ef6c74d95f.deb
+Size: 179436
+MD5sum: 5918e660b5094649292816dc372db251
+SHA1: 87bec1b263a9bbe42276f15bab66acc0415ddefa
+SHA256: 26db9d672f5e40123451bdc11b7fbb742c9694954b73b256a653f8ef6c74d95f
+SHA512: 177c520942ffe6d7a232c1585caa62e04b9ccd3246fc635fa2e3f2389ed935fe1e90abcd954ce5484dae5c4ba2a9b691d5f9b6237d1c821e23011b3abf54fd38
+Description: 在相册中手动压缩视频与图片（支持实况照片和动图），提供多档体积预估与自定义参数。 / Manually compress videos, photos, Live Photos, and animated GIFs in Photos with size estimates and custom settings.
+Name: pressd
+
+Package: im.mjh.pressd
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
@@ -110216,6 +110692,22 @@ SHA1: 2693cca1cbab6b12557b7b8d0cc9842131a61c77
 SHA256: 6d9c4c7253d9d7c07e13e597d9b1ddf281d65ca49085605071a2c2fedb857835
 SHA512: c520dcbf025eedcd0dafab96454f4af87f4308680828028162cf1f0bf0ad2ebac36e79a9266abf3b055ba6293123d829a96581496f4751cb6959455190d77ee8
 Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Name: pressd
+
+Package: im.mjh.pressd
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: pressd
+Installed-Size: 532
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/iphoneos-arm64e/im.mjh.pressd_1.2.0_iphoneos-arm64e_85487ce378c82a625c968e25d29f8ba07e3f14dbefded6ca7fed915d7bfa6833.deb
+Size: 119472
+MD5sum: de0c0e65274253c573d17b7df8838e2e
+SHA1: fc93fa9cba4b38f86c6fe3b5c51c43c45e8f7fda
+SHA256: 85487ce378c82a625c968e25d29f8ba07e3f14dbefded6ca7fed915d7bfa6833
+SHA512: cee91d56c13fded35d9f7c376024594543c31f7fb20c60288d918a8b4aa7f77397f12ef1ba13c2cbef6fa6a9d5c94ebe82e338d4858b4266ea2cf57705074d21
+Description: 在相册中手动压缩视频与图片（支持实况照片和动图），提供多档体积预估与自定义参数。 / Manually compress videos, photos, Live Photos, and animated GIFs in Photos with size estimates and custom settings.
 Name: pressd
 
 Package: im.mjh.qishuiadkiller
@@ -127701,6 +128193,43 @@ Description: 解锁iPhone的数字行，以及更多...Unlock the number row for
 Icon: https://repo.cypwn.xyz/packages/5RowPro-Rootless/icon.png
 Name: 5Row Pro
 Author: PitroyTech
+
+Package: xyz.cypwn.aemulo
+Architecture: iphoneos-arm64
+Version: 1.2.5k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Conflicts: com.amywhile.aemulotrial, com.amywhile.aemulo
+Filename: debs/iphoneos-arm64/xyz.cypwn.aemulo_1.2.5k_iphoneos-arm64_0d57f8ca9d606f91dd0eb0fc568cd404caf2f49a2c0cc5f63b1f3db9a9a4d0c1.deb
+Size: 618616
+MD5sum: 22bf4e34749644fdd60b2dbf991c4eb7
+SHA1: f0f0b9cb2386fef52f0a2f85e8693561591538bd
+SHA256: 0d57f8ca9d606f91dd0eb0fc568cd404caf2f49a2c0cc5f63b1f3db9a9a4d0c1
+SHA512: e7388035d59a18adc26557a967c7e2291d2969620d23a37d582b868c2e8c058c93bd53f8c0d14a0210fa7cf203797bf097f9da17a907a825920becbb8424a453
+Description: NFC Frickery
+Icon: https://repo.cypwn.xyz/packages/Aemulo-Rootless/icon.png
+Name: Aemulo(NFC)
+Author: Amy While
+
+Package: xyz.cypwn.aemulo
+Architecture: iphoneos-arm64e
+Version: 1.2.5k
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Conflicts: com.amywhile.aemulotrial, com.amywhile.aemulo
+Filename: debs/iphoneos-arm64e/xyz.cypwn.aemulo_1.2.5k_iphoneos-arm64e_7f634d6d033430335cdb44115c3a698bfbc4a11b483c69e1ba90febe00acb6cb.deb
+Size: 618704
+MD5sum: ada9beacf6df071c6ac8217417e554eb
+SHA1: 55942e5b17c775c7ed604ab309c9d4e8a9ab97b4
+SHA256: 7f634d6d033430335cdb44115c3a698bfbc4a11b483c69e1ba90febe00acb6cb
+SHA512: 07869d4ddd1d9e7a3ceced12a32ffa5a308b1a5fbd1910cd3958ff961dd7b297eb840846888194d36cd26569c05f81e2595452072d0c3e4e73774770103622c9
+Description: NFC Frickery
+Icon: https://repo.cypwn.xyz/packages/Aemulo-Rootless/icon.png
+Name: Aemulo(NFC)
+Author: Amy While
 
 Package: xyz.cypwn.aerial
 Architecture: iphoneos-arm64e
