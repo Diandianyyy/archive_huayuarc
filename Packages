@@ -9504,6 +9504,24 @@ Section: Tweaks
 Maintainer: be-huge
 Installed-Size: 3360
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/iphoneos-arm64/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64_47d8e55f7e55db60ef2497598339ac4065b2273a91e53e13e5bc542c0d0352e5.deb
+Size: 660908
+MD5sum: 6fe37850bd818bf177844adba9db4b9c
+SHA1: 78ce8ccf2bb2518d70209455c663d47f00c3201a
+SHA256: 47d8e55f7e55db60ef2497598339ac4065b2273a91e53e13e5bc542c0d0352e5
+SHA512: 9e27943935d4bd1eea153547ae243a20d233eec247a32952edd06f2ec26db209ad42c6f0d4858a2702501183e9e772ec47493a973c902c4fa6033ca3930a5d44
+Description: 分屏，不必太复杂，一切从简即可。（无验证免费了）
+Name: floatingView
+Author: be-huge
+Icon: https://s1.imagehub.cc/images/2025/01/11/a6ee9b7d3555d062c59b68c2c71c7406.png
+
+Package: com.be-huge.floating-view
+Architecture: iphoneos-arm64
+Version: 1.6.0-6
+Section: Tweaks
+Maintainer: be-huge
+Installed-Size: 3360
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Filename: debs/iphoneos-arm64/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64_52799dfaa6ab8c7ad1e2aa1f22129e7555d4d4c867500452848dc474243074d0.deb
 Size: 661332
 MD5sum: b615fa0bceba7103e3a16bcfc8b587a2
@@ -9638,6 +9656,25 @@ Name: floatingView
 Author: be-huge
 icon: https://huayuarc.github.io/icon/floating-view.jpg
 SileoDepiction: https://raw.githubusercontent.com/Wkkyy00/SileoDepiction/refs/heads/main/floatingView.json
+
+Package: com.be-huge.floating-view
+Architecture: iphoneos-arm64e
+Version: 1.6.0-6
+Section: Tweaks
+Maintainer: be-huge
+Installed-Size: 3360
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/iphoneos-arm64e/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e_cfdf473e0425bcd6995803489c908a0d17110d744c328216e07657611c9abdfb.deb
+Size: 648748
+MD5sum: 94e56d0aa3c45d77909d2c6e6b006982
+SHA1: 71535c8dded1fdb7246bde11a1d7260f5bf75852
+SHA256: cfdf473e0425bcd6995803489c908a0d17110d744c328216e07657611c9abdfb
+SHA512: b624f404bcbf0346d3c65df43d415dff5dc9159a2cc956f9d7764484a0f2814470629b110409ce13aca86d956fc3a6d81e2af8d5c5510d85586b597e1df0119d
+Description: 分屏，不必太复杂，一切从简即可。（无验证免费了）
+Name: floatingView
+Author: be-huge
+Icon: https://s1.imagehub.cc/images/2025/01/11/a6ee9b7d3555d062c59b68c2c71c7406.png
 
 Package: com.be-huge.floating-view
 Architecture: iphoneos-arm64e
@@ -11848,6 +11885,24 @@ Author: Charlie Leung
 Icon: https://axs66.github.io/pro/icon/trollopen.png
 
 Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64
+Version: 2.0.3
+Section: Tweaks
+Maintainer: 小菜 <xiaocai@local>
+Installed-Size: 2133
+Depends: ellekit, preferenceloader, com.opa334.altlist
+Filename: debs/iphoneos-arm64/com.charlieleung.trollopenjb_2.0.3_iphoneos-arm64_cf449772f61e7f708b55b1fab09d0b259dc55ce53d6ba0afb38a08a9d9fdb658.deb
+Size: 539504
+MD5sum: 64d3b6b835e97f4c3a218a586d93ffcb
+SHA1: 973977ab0da03ab805a36f27dda6244151b6d862
+SHA256: cf449772f61e7f708b55b1fab09d0b259dc55ce53d6ba0afb38a08a9d9fdb658
+SHA512: e62a63471863816c581ce5726b1a556d37a08da59ee66ad6ed1de30f08d4be6540749d742a7d8307d23ef8384a95f1b1edd146e2356341e613bb7de94f022c43
+Description: TrollOpen 的越狱版本，支持 ios16 及以上。
+Author: 小菜
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+Name: TrollOpen 分屏
+
+Package: com.charlieleung.trollopenjb
 Architecture: iphoneos-arm64e
 Version: 1.3.7
 Section: Tweaks
@@ -11915,6 +11970,24 @@ MD5sum: a91b0688fe78af44f175870d6a9f6f68
 SHA1: c722e661616358337f9022520963657b4078efe0
 SHA256: e4ba85774abcf983924271361f095282bd2ad55e51296fdab3534a1169e00dcf
 SHA512: a8016a11d4a5f8ad0f3f9b91b84bd7d73824a8c4e4022d329cdd92050b94bc57c91ceb1a2df23f572d34c14ffe337e1c7b58ffdd3305a30ed5ce228e844eb817
+Description: TrollOpen 的越狱版本，支持 ios16 及以上。
+Name: TrollOpen 分屏
+Author: 小菜
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+
+Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64e
+Version: 2.0.3
+Section: Tweaks
+Maintainer: 小菜 <xiaocai@local>
+Installed-Size: 2141
+Depends: ellekit, preferenceloader, com.opa334.altlist
+Filename: debs/iphoneos-arm64e/com.charlieleung.trollopenjb_2.0.3_iphoneos-arm64e_fbdab3a740160795f9cd5186acb16373bf96ead25b4fae86d84d0d63afd0ae0e.deb
+Size: 548264
+MD5sum: cc8f26338a3415f61914e5ac64055388
+SHA1: b3cfd5ce40cb1ff1e88dae0075be7178dba64039
+SHA256: fbdab3a740160795f9cd5186acb16373bf96ead25b4fae86d84d0d63afd0ae0e
+SHA512: f6ab85231f63e9bb691b58f3e5c62109606a8611a6cefe6ae627e816af705a05a1f24caa40eff60ed6711ccc00c80c45eebbcbcbc0d28606f4b6c90880fee5cc
 Description: TrollOpen 的越狱版本，支持 ios16 及以上。
 Name: TrollOpen 分屏
 Author: 小菜
@@ -25523,6 +25596,41 @@ Tag: supports::roothide
 Name: SiriProMax
 Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.springflow
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 172
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/com.crctdd.springflow_0.0.1_iphoneos-arm64_2b350b7405668ffee35e35560188553b396a70e6fb940e182a3e254db2516817.deb
+Size: 7964
+MD5sum: c9a5eb4d90c2589e196f668d3273b87d
+SHA1: 1e39c30f242f0dbc0da1b275f9504f68c051f788
+SHA256: 2b350b7405668ffee35e35560188553b396a70e6fb940e182a3e254db2516817
+SHA512: e94d0462f3ea7721eca959ef1bb2e6f8f7ebe8bdb22caa1bf66477966d7e70aee57971574d6a4df0c5aadd9fef3654b073e6a8892857012de12ef43bb5c0f34f
+Description: 优化打开应用 / 返回桌面的过渡动画；无设置项。(支持iOS 15-17)
+Name: SpringFlow
+Author: crctdd
+
+Package: com.crctdd.springflow
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 172
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.crctdd.springflow_0.0.1_iphoneos-arm64e_e93cefdd0938f416f2ed6ddf2257ebaa77f316a65750b76a047480189e8ea33f.deb
+Size: 7912
+MD5sum: 04c96b575b6739bcf5918663a404f84c
+SHA1: aa2e6bac23907b6e02cc3479aac9a5cdd29b07ec
+SHA256: e93cefdd0938f416f2ed6ddf2257ebaa77f316a65750b76a047480189e8ea33f
+SHA512: 36562cacb58af246a59c0842166aecd5dfaae60da599375fa5cc9f3dee39f172b919995d64f13693edd74d53b344e22d916be7299b5421287f2d12d02e2e2262
+Description: 优化打开应用 / 返回桌面的过渡动画；无设置项。(支持iOS 15-17)
+Tag: supports::roothide
+Name: SpringFlow
+Author: crctdd
 
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64
@@ -45623,6 +45731,23 @@ Name: 季伯灯
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 
 Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64
+Version: 0.4.47
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 696
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.bordermarquee_0.4.47_iphoneos-arm64_18bcc687c1ceebaed0614d9738c1e1930724f062653cfac507fc422891e4c597.deb
+Size: 168260
+MD5sum: 872122430d87bce6729f60283dc4193c
+SHA1: 41b7db71e6f307bace371c776d2c3983a564d814
+SHA256: 18bcc687c1ceebaed0614d9738c1e1930724f062653cfac507fc422891e4c597
+SHA512: 2ae622d694780b72515a77ece5301b92bcc650fbe7bd13ae2e5af33bdefa95596908250622c79aa56322d0091703e9985669609c80218bc02d29e76f2f47c273
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.bordermarquee
 Architecture: iphoneos-arm64e
 Version: 0.4.16-test
 Section: Tweaks
@@ -45705,6 +45830,23 @@ MD5sum: 94230059d2ea547fc335ebc858c5ec30
 SHA1: 7033bd9c611104371400d657c1dc841aac8aea9f
 SHA256: b4b8788093b9712a04f67d15e20d16180f17bac893ae4d05ae3258b4df2edc83
 SHA512: cfb16513a08d27b1e5b83a649470e6b5c688842bac85b350186a1685824ccbaf0d57c4f71d6880e1df83f7105b6755447fdd252c70beb868fe66be065411b273
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64e
+Version: 0.4.47
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 696
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.bordermarquee_0.4.47_iphoneos-arm64e_fef9444acf2449a49605429ba1354afa5c852b94b34f30bf89099105374d782b.deb
+Size: 168252
+MD5sum: f323225c40d4e292352bca7740c97d92
+SHA1: 7b5df325e9f0afd68cbfbe5a1aeca767dc205100
+SHA256: fef9444acf2449a49605429ba1354afa5c852b94b34f30bf89099105374d782b
+SHA512: 2430f3a7123057ace66d522b25fc232da51a125c71483f6bc155f8de707112788624c012028cf9dd91a4023b882dbc369674f476de85af1868182398e6f49ffb
 Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
 Name: 季伯灯
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
@@ -47209,6 +47351,33 @@ SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.js
 Author: 季伯腾
 
 Package: com.jiboteng.weatherclock
+Architecture: iphoneos-arm64
+Version: 2.4.2
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 2080
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jiboteng.weatherclock_2.4.2_iphoneos-arm64_91578f9b344a3ca535f0e23de5317d53f45585cce921b293c29090ba6f5e49da.deb
+Size: 319984
+MD5sum: 85ae622ed5fb9b9fd485edb7f05bc4f4
+SHA1: 3b550aaf1ba27cc4371e8ccc02afe96ab033ba45
+SHA256: 91578f9b344a3ca535f0e23de5317d53f45585cce921b293c29090ba6f5e49da
+SHA512: ad3e190f0714f477f9b10538cac2649fecfb108b70901ef62ce3debdcd7e0a421d76416c7329a64eb27948475b2ad23d6d50995a1f3bbb14751fedf2a43d8e8d
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 2.4.2：修带灵动岛机型「点岛有时候呼不出来」——拦截窗口改挂进系统岛所在场景、层级抬到弹窗级，岛热区默认宽度对齐真机岛体；窗口不再因任意场景失活被拆，2 秒复查自动校正场景与层级。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Name: 时间卡片
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Author: 季伯腾
+
+Package: com.jiboteng.weatherclock
 Architecture: iphoneos-arm64e
 Version: 2.3.14
 Section: Tweaks
@@ -47448,6 +47617,33 @@ Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动�
  外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
  其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
  2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Name: 时间卡片
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Author: 季伯腾
+
+Package: com.jiboteng.weatherclock
+Architecture: iphoneos-arm64e
+Version: 2.4.2
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 2080
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jiboteng.weatherclock_2.4.2_iphoneos-arm64e_8eb0504528fef4af2484543f5d7d44272c332d42bd0a9188619c7fd3ecac52b7.deb
+Size: 318436
+MD5sum: e9a4d6189fc69337c7251be80431da26
+SHA1: eac3a7413d308916fcb12e5c1a75e30dda7a91fd
+SHA256: 8eb0504528fef4af2484543f5d7d44272c332d42bd0a9188619c7fd3ecac52b7
+SHA512: 327aae6ed38f457787f8aa4d414bac9f224f749cac3349e044edc27e3368feb4a703b89bb2f23092e108a01a2d8c2cd0258a68664b91ff49fac50b69bdc21b50
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 2.4.2：修带灵动岛机型「点岛有时候呼不出来」——拦截窗口改挂进系统岛所在场景、层级抬到弹窗级，岛热区默认宽度对齐真机岛体；窗口不再因任意场景失活被拆，2 秒复查自动校正场景与层级。
  适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
 Name: 时间卡片
 Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
@@ -50006,6 +50202,24 @@ Package: com.liuf.ldd
 Architecture: iphoneos-arm64
 Version: 2.0.0
 Section: Tweaks
+Maintainer: Liuf
+Installed-Size: 452
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.liuf.ldd_2.0.0_iphoneos-arm64_93668707cd9d63d11173ebf544f53d4c3d1fdfcef99246555a7c4d55a974409c.deb
+Size: 37944
+MD5sum: 5809143b3ecf59f079a11bea3e62ae91
+SHA1: 3cb3cd3eda5c31cd9b71abe238cdd4122e91b80e
+SHA256: 93668707cd9d63d11173ebf544f53d4c3d1fdfcef99246555a7c4d55a974409c
+SHA512: abecaf39f10a8b55a3dec19d9c8192dc0194fd3892bdc62c4b9eeaff6ada2e95225973c2c1b07e471b85152cb008c6d9343b3157d4b1a12714d94b2bab92fdc0
+Description: 自定义灵动岛背景边框背景!
+Name: 灵动岛背景边宽自定义
+Author: Liuf
+Icon: https://axs66.github.io/pro/icon/ldd.png
+
+Package: com.liuf.ldd
+Architecture: iphoneos-arm64
+Version: 2.0.0
+Section: Tweaks
 Maintainer: liuf <1602389292>
 Installed-Size: 452
 Depends: mobilesubstrate
@@ -50019,6 +50233,25 @@ Description: 自定义灵动岛背景边框背景!
 Name: Liuf's 灵动岛
 Author: liuf <1602389292>
 icon: https://huayuarc.github.io/icon/ldd.png
+
+Package: com.liuf.ldd
+Architecture: iphoneos-arm64e
+Version: 2.0.0
+Section: Tweaks
+Maintainer: Liuf
+Installed-Size: 452
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.liuf.ldd_2.0.0_iphoneos-arm64e_c04205ea2a85bc6e2056fcdc36fb3914ec71b41fdf748e68ce6ef03fa85a8ec0.deb
+Size: 38084
+MD5sum: 71385e39fe9fa408f014eaaed0ba2b5f
+SHA1: 2b32856a78656defeb681fa539d36b9e6fdc4fa7
+SHA256: c04205ea2a85bc6e2056fcdc36fb3914ec71b41fdf748e68ce6ef03fa85a8ec0
+SHA512: f43961fb6296e1ca06726cfeec31cb3c8cb3df2ae9aa900f4f57f61e03a2d79794f1eaf9b24270ceed3e360eb9f268d1b8c33d7159b2ab9e7cd92e9b19e1fc34
+Description: 自定义灵动岛背景边框背景!
+Name: 灵动岛背景边宽自定义
+Author: Liuf
+Icon: https://axs66.github.io/pro/icon/ldd.png
 
 Package: com.liuf.ldd
 Architecture: iphoneos-arm64e
@@ -65623,6 +65856,27 @@ Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
 
 Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 9036
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/iphoneos-arm64/com.ntonia.screenshottools_1.0.3_iphoneos-arm64_d28bc0adac5ebe38c7e6f5e88f57e7e4cd0111b5c66d06b2f4bb3e3bbce1c81b.deb
+Size: 2300940
+MD5sum: ff6d0c5d429648d738906c67a0a45c5a
+SHA1: c2ccd789645b2e29124e2c7c4d9eae30ada1d9e2
+SHA256: d28bc0adac5ebe38c7e6f5e88f57e7e4cd0111b5c66d06b2f4bb3e3bbce1c81b
+SHA512: 63f64ee58b49c55c8a5a062895a2c4b6ad09dc20385072678e2c070b998131a0ab477d358e624e24771f41c4a3b54ef46fcf9ce8d9032a2d34867e23ec8fcb22
+Description: 截图工具测试版
+Name: ScreenshotTools
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+
+Package: com.ntonia.screenshottools
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: 工具
@@ -65662,6 +65916,27 @@ Description: 截图预览工具，有套壳、水印、编辑、拼图、长截�
 Name: 截图工具
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
+
+Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 9036
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/iphoneos-arm64e/com.ntonia.screenshottools_1.0.3_iphoneos-arm64e_7ca9d8740df473ca972cbc6d92162a71dbb05902cf37553e4e85c20f3bd2f507.deb
+Size: 2300344
+MD5sum: d6931398de011f6b8af6f23eb311b847
+SHA1: 265ad645fb4b2ff5a5fe15ed1ef21e5934462eac
+SHA256: 7ca9d8740df473ca972cbc6d92162a71dbb05902cf37553e4e85c20f3bd2f507
+SHA512: ce14affadaeb8e89dd681fc87f28a36c4445d113a74ba4c7c985be0659d2865b61d181b02c03c2c8f9e9c4441e3673891d5c77b63ca45b1be2817b8dfdc2188e
+Description: 截图工具测试版
+Name: ScreenshotTools
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
 
 Package: com.ntonia.scrollshotassets
 Architecture: iphoneos-arm64
@@ -76565,6 +76840,42 @@ Author: Simon
 icon: https://huayuarc.github.io/icon/dynamicislandanimation.jpg
 
 Package: com.simon.dynamicislandanimation
+Architecture: iphoneos-arm64
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 432
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.simon.dynamicislandanimation_1.1.8_iphoneos-arm64_f2f928a9d6d0f09ca0d0b5ac229a46eb044d973d9416b1ea8058d1cffdbbf1ea.deb
+Size: 29100
+MD5sum: 7cc0687be103435a4818fab0a9399760
+SHA1: 62f1d011d6aca60520e16f6ec99db9d56b18fd2e
+SHA256: f2f928a9d6d0f09ca0d0b5ac229a46eb044d973d9416b1ea8058d1cffdbbf1ea
+SHA512: 895f679a5f108cdd1108c974f523932090151a551e1764bfb6ba5affa3d3f4220f6bf299cf53df56de37c12611386739450a5e1be625b803e8e459d9a812c727
+Description: 用于灵动岛专辑及屏幕录制动态跳舞动画整合 无需挂载不再卑微！
+Name: 灵动岛跳舞动画PLUS
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/dynamicislandanimation.png
+
+Package: com.simon.dynamicislandanimation
+Architecture: iphoneos-arm64
+Version: 2.4
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 560
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.simon.dynamicislandanimation_2.4_iphoneos-arm64_443bb622f9df74de2e6e4638be95630fef1d188a128289ce3f7bd45bd45e0b7f.deb
+Size: 80444
+MD5sum: c7492eeed66e873f7f64d709e82a1b0b
+SHA1: 7852ebc2d146f2b8f8d7b467823acc73b460093b
+SHA256: 443bb622f9df74de2e6e4638be95630fef1d188a128289ce3f7bd45bd45e0b7f
+SHA512: 16e6525532ede46405a4c59891da39560f9684c6aea8409ce6d2a90bca2931aee9935064e90770db5b535ab829dd1b29ff6d2516077bcb042baa0a29d745ae59
+Description: 用于灵动岛专辑及屏幕录制动态跳舞动画整合 无需挂载不再卑微！
+Name: 灵动岛跳舞动画PLUS
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/dynamicislandanimation.png
+
+Package: com.simon.dynamicislandanimation
 Architecture: iphoneos-arm64e
 Version: 1.1.8
 Section: Tweaks
@@ -76583,6 +76894,79 @@ Name: 灵动岛跳舞动画PLUS
 Author: Simon
 icon: https://huayuarc.github.io/icon/dynamicislandanimation.jpg
 
+Package: com.simon.dynamicislandanimation
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 432
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.simon.dynamicislandanimation_1.1.8_iphoneos-arm64e_d6558be02bce576b975fbe4efca318f6d42385435e437464de7dbe6b221fb82d.deb
+Size: 28840
+MD5sum: b61a6ebdb5023414c905e0c77b5d8d2b
+SHA1: f85c67f6bcfb0359df8aca386fed63031fe49538
+SHA256: d6558be02bce576b975fbe4efca318f6d42385435e437464de7dbe6b221fb82d
+SHA512: fd146bd6f4c96086300fcf21e32c68ec426b9c071d2493a5816d1fdbb1b881ac6051d69b9639906211ec11b927ee1fbf187b86e1aee3037b72a20083a2ee983a
+Description: 用于灵动岛专辑及屏幕录制动态跳舞动画整合 无需挂载不再卑微！
+Name: 灵动岛跳舞动画PLUS
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/dynamicislandanimation.png
+
+Package: com.simon.dynamicislandanimation
+Architecture: iphoneos-arm64e
+Version: 2.4
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 560
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.simon.dynamicislandanimation_2.4_iphoneos-arm64e_d5fd6bcbb6fd7377d87491cbeb69746368541357b69f0782c1834012f025e5eb.deb
+Size: 78976
+MD5sum: 95412c64bc066d2ef9b6a12ee785d579
+SHA1: 2c5f8fa0220e36b5aed200473324919d7db82433
+SHA256: d5fd6bcbb6fd7377d87491cbeb69746368541357b69f0782c1834012f025e5eb
+SHA512: 6c9656fdd52124413424c042bb6b17f00348b2a2fadf02983eb65baec64dd011a492da35704c27cf5c8a38eb9af4fc6befb5e3c95a0d9dc6de4051f8c889d1dc
+Description: 用于灵动岛专辑及屏幕录制动态跳舞动画整合 无需挂载不再卑微！
+Name: 灵动岛跳舞动画PLUS
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/dynamicislandanimation.png
+
+Package: com.simon.llswitch
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: Simon <qiaozhani000@163.com>
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.simon.llswitch_1.0_iphoneos-arm64_e9c8b36a56cb1308706c539e969f2535ea7ed1226eefefbc163a6d43d9527f86.deb
+Size: 16240
+MD5sum: f2e2eaffb49a31cf40527dbb42ee1239
+SHA1: 64a33632d78d787848c8163a924a74dcd97206fd
+SHA256: e9c8b36a56cb1308706c539e969f2535ea7ed1226eefefbc163a6d43d9527f86
+SHA512: cebd168e6110603a67c543aab1d7a5e1032bb4ce911753c35ad58b759ead39285340e6b68a47df84fe19961bc0de20491cc39ffbd2fe79566ffdeb1e225dba3d
+Description: 把开关变成无聊的表情  开关不再卑微！
+Name: 笑脸开关
+Author: Simon <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/llswitch.png
+
+Package: com.simon.llswitch
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: Simon <qiaozhani000@163.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.simon.llswitch_1.0_iphoneos-arm64e_75042adcdc5efef8ea53537762f5d1f95474906fc173bcb7d9d5320d26e56118.deb
+Size: 16096
+MD5sum: e364d4e906063a9a8e330c81d39e9e06
+SHA1: 065213440d206f803b2984d6877f08e95dd92024
+SHA256: 75042adcdc5efef8ea53537762f5d1f95474906fc173bcb7d9d5320d26e56118
+SHA512: ab2e65cde00b9604e8003e0a0759398e26a0faeec8efda6870ee4ce7a9cb7fbc9e796ee702b7bb9dffb0216c85d2e9c5ba7a84b344a33578d0f782e45b6ea22a
+Description: 把开关变成无聊的表情  开关不再卑微！
+Name: 笑脸开关
+Author: Simon <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/llswitch.png
+
 Package: com.simon.musiclizi
 Architecture: iphoneos-arm64
 Version: 1.1.8
@@ -76600,6 +76984,43 @@ Description: 用于灵动岛粒子动画
 Name: 粒子动画
 Icon: https://huayuarc.github.io/icon/CCMusic.png
 Author: Simon
+
+Package: com.simon.musiclizi
+Architecture: iphoneos-arm64
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 396
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.simon.musiclizi_1.1.8_iphoneos-arm64_4251d1e651ead76e2d5cbdb38101185c76a9c0fd851ecbcebbff25d6380d55c2.deb
+Size: 23500
+MD5sum: e43bd99018e65458977d1c4d240b673e
+SHA1: a4d91b555d2f9f24b73fab3f9153b12e77a7c4a5
+SHA256: 4251d1e651ead76e2d5cbdb38101185c76a9c0fd851ecbcebbff25d6380d55c2
+SHA512: c0bc61632a8f1a8a4400966daca7465886a2f73712281dacc5217a7c83f76526fae181489282c68cd3c7fcd8f71e259dddb38183ec355afa1c6515f02931839d
+Description: 用于灵动岛粒子动画
+Name: 粒子动画
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/musiclizi.png
+
+Package: com.simon.musiclizi
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Simon
+Installed-Size: 396
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.simon.musiclizi_1.1.8_iphoneos-arm64e_afde49cbdfd302bec30fae28448966ce1380a3cdf73d93b6d994ba8431eaa2d0.deb
+Size: 23436
+MD5sum: c136ba115a400ff98a2957494f0db95a
+SHA1: 3668a004682559635b4b986d471e6749093c8185
+SHA256: afde49cbdfd302bec30fae28448966ce1380a3cdf73d93b6d994ba8431eaa2d0
+SHA512: 91d4520069ee041344f60f182b98d126cefaea3148ee93265dffb700467b0b45c08e6a868e0be719974b786b712c61f19716a1b1d816f6746d2be482268a3627
+Description: 用于灵动岛粒子动画
+Name: 粒子动画
+Author: Simon
+Icon: https://axs66.github.io/pro/icon/musiclizi.png
 
 Package: com.simon.spectrums
 Architecture: iphoneos-arm64
@@ -86257,6 +86678,43 @@ Name: native-island-notifier
 Author: sunshinesong
 icon: https://huayuarc.github.io/icon/dynamicnotland.jpg
 
+Package: com.sunshinesong.recorder-bubble
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: sunshinesong
+Installed-Size: 304
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/iphoneos-arm64/com.sunshinesong.recorder-bubble_0.0.1_iphoneos-arm64_eed513c1ac4079bd0bc01e656de69a8ec62b8d3bcf330d21f10874706ddfa590.deb
+Size: 41792
+MD5sum: f3be5140dbc0fc711fce0e8500d7a163
+SHA1: 7f564ce1223cc40f636ac719ddc8fd93ca74a9e7
+SHA256: eed513c1ac4079bd0bc01e656de69a8ec62b8d3bcf330d21f10874706ddfa590
+SHA512: e431abba053d4226e865c83041fa1ee46071ecbaf9d670146cdf4cfb6e99d2686d562b6b59cb60aa93c0af2300940fefe3c569196e2a7c18833e4a260fc5a03a
+Description: 无设置项，当录制屏幕时，显示一个花瓣悬浮球指示器。
+Name: 录屏花瓣
+Author: sunshinesong
+Icon: https://axs66.github.io/pro/icon/huaban.png
+
+Package: com.sunshinesong.recorder-bubble
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: sunshinesong
+Installed-Size: 304
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/iphoneos-arm64e/com.sunshinesong.recorder-bubble_0.0.1_iphoneos-arm64e_457a155263f1bb1c8ff997e07c4ece79f07088d69286772d0534850e14a2fc35.deb
+Size: 41108
+MD5sum: 4f436f33f448ea6143c2496d2e3af1f4
+SHA1: 4a0fb6f54260c196c929dde3fd139e5a1ecd3d7a
+SHA256: 457a155263f1bb1c8ff997e07c4ece79f07088d69286772d0534850e14a2fc35
+SHA512: 36fe6a7293191904aab409eb428a8cfb3be4f4ebd70f2d4e13bada2303eb7b8cd3899605e0ff1faed27e85fe83d5bda3c1ad9d6b3f5c79f63f282881a82c8e91
+Description: 无设置项，当录制屏幕时，显示一个花瓣悬浮球指示器。
+Name: 录屏花瓣
+Author: sunshinesong
+Icon: https://axs66.github.io/pro/icon/huaban.png
+
 Package: com.sunshinesong.split-view-pro
 Architecture: iphoneos-arm64
 Version: 1.3.7
@@ -94782,6 +95240,41 @@ Name: CCAudioPlay 播放器美化
 Author: thefool
 icon: https://huayuarc.github.io/icon/CCAudioPlay.png
 
+Package: com.tiaotiao.betteruiswitch
+Architecture: iphoneos-arm64
+Version: 1.1
+Section: Tweaks
+Maintainer: TiaoTiao <qiaozhani000@163.com>
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/iphoneos-arm64/com.tiaotiao.betteruiswitch_1.1_iphoneos-arm64_b3af16f7184db8766a4148869ecb701e7b5c64760d524da989956a4d63cd1fe6.deb
+Size: 58492
+MD5sum: eb82155a374f7fe9258c9d1f88ec3805
+SHA1: 445c4f4c1a3ae12aeeea43c4ecf4bda5c50ec9d9
+SHA256: b3af16f7184db8766a4148869ecb701e7b5c64760d524da989956a4d63cd1fe6
+SHA512: 26d1a3760ebbebffe75a0effb4296c7f3e75eef68d372ae2a5de76588d46761f147ea3cfb90c48baa6653d8afc8b672d849c6fe99253143e20fa58187a1775b0
+Description: 给手机上的功能开关添加一个特效。这开关名称吾称之为淫荡开关。
+Name: 淫荡开关
+Author: TiaoTiao <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/ydkg.png
+
+Package: com.tiaotiao.betteruiswitch
+Architecture: iphoneos-arm64e
+Version: 1.1
+Section: Tweaks
+Maintainer: TiaoTiao <qiaozhani000@163.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/iphoneos-arm64e/com.tiaotiao.betteruiswitch_1.1_iphoneos-arm64e_fbe3282761e914b6e7172ed573fb28dabb4917b8e398c959196c3a95cc19ef07.deb
+Size: 58920
+MD5sum: b125a763f7f2457e9a82376df0ba2352
+SHA1: a9f6abeb7c986b8f585fad10527592db6d831f76
+SHA256: fbe3282761e914b6e7172ed573fb28dabb4917b8e398c959196c3a95cc19ef07
+SHA512: f70168ae2cec033db4a0a2c3a9c54c6d2cb5da35393ade039369289310f65aa990362bc87896eb5016f3722ca70a95ed7f764f9d3ff4e837b136b41c75e09c77
+Description: 给手机上的功能开关添加一个特效。这开关名称吾称之为淫荡开关。
+Name: 淫荡开关
+Author: TiaoTiao <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/ydkg.png
+
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64
 Version: 5.0.1
@@ -101939,6 +102432,43 @@ Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
 Name: cc播放器
 Author: 夜辰
 
+Package: com.yechen.dynamicislandring
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
+Maintainer: 夜辰
+Installed-Size: 428
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64/com.yechen.dynamicislandring_1.1.0_iphoneos-arm64_ed188a68f5b21431628207766456d5a91b007d5084e5db13cab5a6421ce8d183.deb
+Size: 46300
+MD5sum: f13cd79a4e2bc4970afd3888d0876eb7
+SHA1: 9ace3703e2085207dbdb8b6cc724045b0d8218a9
+SHA256: ed188a68f5b21431628207766456d5a91b007d5084e5db13cab5a6421ce8d183
+SHA512: 9c0d37707a127d4cb244ca90f4ceac02528c47a0369173a5bfd50e64101cbbf255d229d807876356b6e1b7c4f74f6e7df6650a5f2d862740188eb6d485bc5e94
+Description: 灵动岛音乐进度环增强插件
+Name: 灵动岛进度环
+Author: 夜辰
+Icon: https://axs66.github.io/pro/icon/dynamicislandring.png
+
+Package: com.yechen.dynamicislandring
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: 夜辰
+Installed-Size: 428
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/iphoneos-arm64e/com.yechen.dynamicislandring_1.1.0_iphoneos-arm64e_33b3c64e923425b80b27773a6fee6bdfece5eceb462ecbb4dbff396a39b47a18.deb
+Size: 45352
+MD5sum: 8b3c444190fc67a9821c1059f27ca96c
+SHA1: 2be941c6d6aeffef8db682391c2f1c55931eeed5
+SHA256: 33b3c64e923425b80b27773a6fee6bdfece5eceb462ecbb4dbff396a39b47a18
+SHA512: f164fbc510eee00774be86cfa34132c0953eb74b0ce08e3a4515bc55cb2e077776822d398fd5a6994fa38ecb1da9f1ea24347a67cef5830384493fea722df9b1
+Description: 灵动岛音乐进度环增强插件
+Name: 灵动岛进度环
+Author: 夜辰
+Icon: https://axs66.github.io/pro/icon/dynamicislandring.png
+
 Package: com.ygxmm.hg999
 Architecture: iphoneos-arm
 Version: 5.2.0-96
@@ -106974,6 +107504,52 @@ Author: px86
 
 Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64
+Version: 0.6.12
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 86014
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.6.12_iphoneos-arm64_2be5da6c700b0d7f2c8e71bca3bbd5dd1a87f8211ca6be13a0b19d1573ae5689.deb
+Size: 16410812
+MD5sum: 54a0af58c86458f5935c00cef972a9bb
+SHA1: 3d94035d7b7553bd8cf70ffe5ca857f5977fcf32
+SHA256: 2be5da6c700b0d7f2c8e71bca3bbd5dd1a87f8211ca6be13a0b19d1573ae5689
+SHA512: 2e9f7795a8da617d61416c78adeea4d6486e8edb06d714e6c5154479d0d77631143e98777fe9af0ab23368ae35190224dde49e69ca1db7d5699bfff438dab39a
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.6.14
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 86031
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.6.14_iphoneos-arm64_22df97fb12774668d00aa1a1deb39549f6037243f63d435daee4c649ee2dea69.deb
+Size: 16416064
+MD5sum: 3dec2761d46b6c1502a5bc755fd682ee
+SHA1: 6804a6fa868bdddbd6c5e8f6f6eb3e3694c8786a
+SHA256: 22df97fb12774668d00aa1a1deb39549f6037243f63d435daee4c649ee2dea69
+SHA512: 047cda1dafc9f2874ed4e57ea8105f7bf20e7981b294e7856d470c8f9e809689440e5786b77b2a96f3aedefb2920d8e46381f4f74f1d1bcc8d3a0002ce1a4143
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
 Version: 0.6.4
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
@@ -107278,6 +107854,52 @@ MD5sum: a095737172ba453d2dcaaed08b7cdbae
 SHA1: d4e3ea96ed7e19247da150d03ebac5c0e79098e3
 SHA256: b378296fef86c9d5ac29b843f301d3ce28a5d590df047175566e1d205cfc9bb2
 SHA512: 619c1dbea13dd9ce4d87114ab803037eedf886bf2dacc9a0d43b80821afed04849705566b4d4af3195dbe1d5d55f2e9452847fec081a762ae911388448d6cb54
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.12
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 86015
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.6.12_iphoneos-arm64e_2781b3872abd7cdb0b61e12ad10cde30c2fd6f6a23eb26be358d758c4b3a7757.deb
+Size: 16410508
+MD5sum: ec395725d6a1ef2525f2d365f9a325be
+SHA1: 6901c614f8c7346928348f970439b483b22a78ae
+SHA256: 2781b3872abd7cdb0b61e12ad10cde30c2fd6f6a23eb26be358d758c4b3a7757
+SHA512: bb23daaeffd5a9f7217d05a9be985d579f8d9e3ed024eab2022bedbaa10241e3b4e90d693c89b09656e165fdceba2234c6f2b505c09aba6c44a62005b2409fe7
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.14
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 86032
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.6.14_iphoneos-arm64e_5b0db1d948152554a38650f7e3cf3be59d853e3cc2907011bdcbadd65a2ba9ac.deb
+Size: 16412068
+MD5sum: dd2831a977d527a3b17d7abe98a052e6
+SHA1: 94696543c6a897d8588865c16b83100eee646760
+SHA256: 5b0db1d948152554a38650f7e3cf3be59d853e3cc2907011bdcbadd65a2ba9ac
+SHA512: ab76606b632ba37315406e45969840ebb90a714eec7d9e5b7ab5931b1b7786c2b58baeff340392fb6fd7f646043f9dded082b609ebd05010bd95f26819449363
 Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
@@ -118031,6 +118653,22 @@ Name: NOMO 解锁PRO
 Author: yqcrack
 icon: https://huayuarc.github.io/icon/nomo.jpg
 
+Package: local.filza-urlscheme
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Utilities
+Maintainer: Local Build <local@localhost>
+Depends: firmware (>= 15.0), uikittools | uicache
+Filename: debs/iphoneos-arm64/local.filza-urlscheme_1.0.0_iphoneos-arm64_0442d9b3b3a695e440d1490190e8b387eb16154c5c6b0bd6a1dd4636a0875fc7.deb
+Size: 6712
+MD5sum: 335b2643ced6295d963f863421007047
+SHA1: b65d85ef95e596617967c54ec38167843e80370c
+SHA256: 0442d9b3b3a695e440d1490190e8b387eb16154c5c6b0bd6a1dd4636a0875fc7
+SHA512: eea9cf7914432b046c4c8dff7db160b13a4f8c3e3cfe018f6502e4fecd000cb3a0bf61a82ea424b5001a54969e4b41efed1e797b67bc7c2222c44b96423f28bd
+Description: Register filza:// for the installed Filza File Manager.
+ Requires Filza in the standard Applications directory.
+Name: Filza URL Scheme
+
 Package: local.jibo.batteryicon
 Architecture: iphoneos-arm64
 Version: 0.4.5
@@ -128252,6 +128890,24 @@ Name: Aerial
 Author: uz.ra
 
 Package: xyz.cypwn.airaw
+Architecture: iphoneos-arm64
+Version: 1.7.1
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, preferenceloader, firmware (>=14.0), com.opa334.ccsupport
+Conflicts: jp.dcsyhi.airaw
+Filename: debs/iphoneos-arm64/xyz.cypwn.airaw_1.7.1_iphoneos-arm64_f93a0491640444672220ba58f5674388481367aa15efae06131d22cb64d2ac8a.deb
+Size: 8484660
+MD5sum: e0de2f8e35cf4bf0cb3e20cd6e9f9ba5
+SHA1: 8aeb1fd0317e1374af6fc34d9078244aa672b11f
+SHA256: f93a0491640444672220ba58f5674388481367aa15efae06131d22cb64d2ac8a
+SHA512: f4289cf77d5f57fc367692830f7bb29f17dba5851d07099aae120ac8961bc525b18c1e13966088839e7cbb0855a953d8b4be7cef53dca5c81eb1bb6f71aca2ad
+Description: 一款Carplay拓展插件，可以政壁紙，辻不是全屏显示的软件变成全屏，配合 carbrige 插件使用，改图标个数比例，有汽车的人会用的到，原价4美元，小组件好像不行！大家可以下载体验一下这个功能菜单，有经济能力的购买正版，支持作者！An awesome CarPlay tweak.
+Icon: https://repo.cypwn.xyz/packages/Airaw-Rootless/icon.png
+Name: Airaw (CarPlay)
+Author: Dcsyhi
+
+Package: xyz.cypwn.airaw
 Architecture: iphoneos-arm64e
 Version: 1.6.5
 Section: Tweaks
@@ -130429,6 +131085,80 @@ Description: Discretely take a photo or record a video from anywhere, even with 
 Name: SneakyCam 隐私相机
 Author: Spark
 icon: https://huayuarc.github.io/icon/SneakyCam.png
+
+Package: xyz.cypwn.splitnative
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, firmware (>=16.0), xyz.cypwn.airaw (>=1.7.0)
+Conflicts: jp.dcsyhi.airaw.splitnative
+Filename: debs/iphoneos-arm64/xyz.cypwn.splitnative_1.0_iphoneos-arm64_ef76583675176a79b646cd5323e83e097e35c1300662beba6596ef10943e3955.deb
+Size: 27876
+MD5sum: dc6dc8f3a23c897c2d1570283d846ad8
+SHA1: b5f784d12ab2f7432997ebff9e5ec83da54fa750
+SHA256: ef76583675176a79b646cd5323e83e097e35c1300662beba6596ef10943e3955
+SHA512: e093d187caec6ada3d3cc9090cd1df9a0a73887d220efaa4640c97d7c7b94c246aeadefae0dff0f6ca31058c4cbb94bcbd850fc4e59604118767fd2d37e37aa6
+Description: 原生CarPlay应用程序（地图、音乐......）的分屏浏览。需要Airaw和iOS 16+。仅从Airaw打开设置。Split View for native CarPlay apps (Maps, Music, …). Requires Airaw and iOS 16+. Settings open from Airaw only.
+Icon: https://repo.cypwn.xyz/packages/AirawSplitViewNative-Rootless/icon.png
+Name: Airaw Split View Native
+Author: Dcsyhi
+
+Package: xyz.cypwn.splitnative
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>=16.0), xyz.cypwn.airaw (>=1.7.0)
+Conflicts: jp.dcsyhi.airaw.splitnative
+Filename: debs/iphoneos-arm64e/xyz.cypwn.splitnative_1.0_iphoneos-arm64e_dc7cb6b5ba29c7aaba56c4f7d0e058f7d970a21669fe2c7cb9991c27670b14d8.deb
+Size: 28224
+MD5sum: d7a516614cbac30f77bdbd47944b1cac
+SHA1: 22bbc1a215bd3bd890b1e6599d85c12fa8b6e301
+SHA256: dc7cb6b5ba29c7aaba56c4f7d0e058f7d970a21669fe2c7cb9991c27670b14d8
+SHA512: cae1356aebabc32d476d1f8aa47b93649c3f97916b2e3299d688bcfaf88d42a6d3ed840febe272330c48d0d0c8ab281b9f72c6949b98fbe4153b856b10fd0a98
+Description: 原生CarPlay应用程序（地图、音乐......）的分屏浏览。需要Airaw和iOS 16+。仅从Airaw打开设置。Split View for native CarPlay apps (Maps, Music, …). Requires Airaw and iOS 16+. Settings open from Airaw only.
+Icon: https://repo.cypwn.xyz/packages/AirawSplitViewNative-Rootless/icon.png
+Name: Airaw Split View Native
+Author: Dcsyhi
+
+Package: xyz.cypwn.splitstandard
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate, firmware (>=16.0), xyz.cypwn.airaw (>=1.7.0)
+Conflicts: jp.dcsyhi.airaw.splitstandard
+Filename: debs/iphoneos-arm64/xyz.cypwn.splitstandard_1.0_iphoneos-arm64_3c4c759473e4f6437f6a84bf656ab66998e421e4b783ff8d0e2a0e49d42ee975.deb
+Size: 20612
+MD5sum: 2e171d270a3d3e2cc589c33e5ccc8f10
+SHA1: 0cc3f48429ace10ca606bb55b866c04f64226c12
+SHA256: 3c4c759473e4f6437f6a84bf656ab66998e421e4b783ff8d0e2a0e49d42ee975
+SHA512: a63881982e6b412d349f14a22b66d2a7f3800e279ec6e84507f4755647122141fec1b143e2c88fa9d27bc275d4372e904b5d2c2e6312240a103fd5f28d4539de
+Description: 非原生CarPlay应用程序（CarCast/CarBridge）的分屏视图。需要Airaw和iOS 16+。仅从Airaw打开设置。Split View for non-native CarPlay apps (CarCast / CarBridge). Requires Airaw and iOS 16+. Settings open from Airaw only.
+Icon: https://repo.cypwn.xyz/packages/AirawSplitViewStandard-Rootless/icon.png
+Name: Airaw Split View Standard
+Author: Dcsyhi
+
+Package: xyz.cypwn.splitstandard
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>=16.0), xyz.cypwn.airaw (>=1.7.0)
+Conflicts: jp.dcsyhi.airaw.splitstandard
+Filename: debs/iphoneos-arm64e/xyz.cypwn.splitstandard_1.0_iphoneos-arm64e_36ee9319a3230ec56f176568931cde74c0714e8ab09ebfcc58f8a169cfc63de9.deb
+Size: 20964
+MD5sum: 9f0f35ca3c3378c744d12e2b794e4284
+SHA1: ab757e67cae249f2fe4bb61ca2076c477226d06a
+SHA256: 36ee9319a3230ec56f176568931cde74c0714e8ab09ebfcc58f8a169cfc63de9
+SHA512: 2d1b7fc95300ae4a276ac1b9758ce8e2ca076d34c7c705ba9e5c4d3c2770baad912373514c4d72c22ec1f359d4e98aa484da2ae807992fcf3d2f48709813d881
+Description: 非原生CarPlay应用程序（CarCast/CarBridge）的分屏视图。需要Airaw和iOS 16+。仅从Airaw打开设置。Split View for non-native CarPlay apps (CarCast / CarBridge). Requires Airaw and iOS 16+. Settings open from Airaw only.
+Icon: https://repo.cypwn.xyz/packages/AirawSplitViewStandard-Rootless/icon.png
+Name: Airaw Split View Standard
+Author: Dcsyhi
 
 Package: xyz.cypwn.tethera
 Architecture: iphoneos-arm64
