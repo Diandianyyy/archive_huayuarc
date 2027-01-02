@@ -36628,6 +36628,82 @@ Author: Huayuarc
 Sileodepiction: https://huayuarc.github.io/sileodepiction/qqjlq/js.json
 icon: https://huayuarc.github.io/icon/CydiaIcon.png
 
+Package: com.huayuarc.aaaaaaaaaa
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: QQ交流群：797075691
+Maintainer: Huayuarc
+Depends: sudo
+Filename: debs/iphoneos-arm64/com.huayuarc.aaaaaaaaaa_0.0.1_iphoneos-arm64_ca82c81526a20fa720fb2354fb5eeab8f23902082f6037cbde05413e72616449.deb
+Size: 848
+MD5sum: 2cc21b052eb0f28ebeb076bd5c83dcbc
+SHA1: 4fafec63f9b19c511815bc625c6f349ff03f40b3
+SHA256: ca82c81526a20fa720fb2354fb5eeab8f23902082f6037cbde05413e72616449
+SHA512: b248e4acf2a56ec726101a289258ac8cbfa2ae024cd398ee666790cf3e79aef6ab8833c7cab4cc0d88d18ab7f5017633ee2db9d23e4cbc0b812d4845aebc4bd5
+Description: QQ交流群：797075691
+Tag: cydia::commercial
+Name: A
+Author: Huayuarc
+SileoDepiction: https://huayuarc.github.io/sileodepiction/qqjlq/js.json
+https: //huayuarc.github.io/icon/CydiaIcon.png
+
+Package: com.huayuarc.aaaaaaaaaa
+Architecture: iphoneos-arm64
+Version: 0.0.2
+Section: QQ交流群：797075691
+Maintainer: Huayuarc
+Depends: sudo
+Filename: debs/iphoneos-arm64/com.huayuarc.aaaaaaaaaa_0.0.2_iphoneos-arm64_4f6ecd5e5e010318905dc43da997bf5890ac4a599f7720e09ec3834f15bcd794.deb
+Size: 844
+MD5sum: ab0f08d992841a9dbcaa030eb7a99f6a
+SHA1: e04c10a0af76a684e9a6e612a7f4de2abaad0f27
+SHA256: 4f6ecd5e5e010318905dc43da997bf5890ac4a599f7720e09ec3834f15bcd794
+SHA512: 768a5438c5ae1ec96d34f32f549beb27d2ba5eb9b7dc11609d20c08670480211eb437128147d6eb41f37c2085905a26ca98aa14f24fb7d1b936f1683f189914d
+Description: QQ交流群：797075691
+Tag: cydia::commercial
+Name: A
+Author: Huayuarc
+SileoDepiction: https://huayuarc.github.io/sileodepiction/qqjlq/js.json
+Icon: https://huayuarc.github.io/icon/CydiaIcon.png
+
+Package: com.huayuarc.aaaaaaaaaa
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: QQ交流群：797075691
+Maintainer: Huayuarc
+Depends: sudo
+Filename: debs/iphoneos-arm64e/com.huayuarc.aaaaaaaaaa_0.0.1_iphoneos-arm64e_fc3630f9eb1cd3e170085276d169a8717f16059885a40ec2f02d80452a1bd3e5.deb
+Size: 848
+MD5sum: 832c34f22a415ca9db6b7ed24af6941c
+SHA1: 87c94cc50fda0c9a72e80634aa755fbc9564d990
+SHA256: fc3630f9eb1cd3e170085276d169a8717f16059885a40ec2f02d80452a1bd3e5
+SHA512: 38cb3c02775d021cdbbdcc1df66ec18f30359e951eeed7b764b301a31209fa068cd8c1299ffe77202068f715441700c78de8760eda1ff20e773d5104dc0f43af
+Description: QQ交流群：797075691
+Tag: cydia::commercial
+Name: A
+Author: Huayuarc
+SileoDepiction: https://huayuarc.github.io/sileodepiction/qqjlq/js.json
+https: //huayuarc.github.io/icon/CydiaIcon.png
+
+Package: com.huayuarc.aaaaaaaaaa
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Section: QQ交流群：797075691
+Maintainer: Huayuarc
+Depends: sudo
+Filename: debs/iphoneos-arm64e/com.huayuarc.aaaaaaaaaa_0.0.2_iphoneos-arm64e_26312b194e7b84f4339882bd2cb87b15a7ba74737fbb54f800cfe0ca97d095f9.deb
+Size: 848
+MD5sum: ad8ae9dde539f36c1fa7bf79dcb49b48
+SHA1: 8c2d1131f825410c10449198f149636a4b132547
+SHA256: 26312b194e7b84f4339882bd2cb87b15a7ba74737fbb54f800cfe0ca97d095f9
+SHA512: df2a01d7d9ece65d19174ab925a315856050f9ef8c1d48e1dcfcc186ed987c33b587930b4ccf167bafaaf3ece09e0b3530cbd9debd90320a5e40674151945023
+Description: QQ交流群：797075691
+Tag: cydia::commercial
+Name: A
+Author: Huayuarc
+SileoDepiction: https://huayuarc.github.io/sileodepiction/qqjlq/js.json
+Icon: https://huayuarc.github.io/icon/CydiaIcon.png
+
 Package: com.huayuarc.acesecuritybypass
 Architecture: iphoneos-arm64
 Version: 0.0.1-rootless
@@ -38472,6 +38548,40 @@ Author: Huayuarc,roothide
 icon: https://huayuarc.github.io/icon/roothide.jpg
 Depiction: https://github.com/roothide/RootHideManagerApp
 Support: https://github.com/roothide/RootHideManagerApp
+
+Package: com.huayuarc.networkfixer
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: Huayuarc
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 17.4)
+Conflicts: netskao.3dnetworkfixer-rootless
+Filename: debs/iphoneos-arm64/com.huayuarc.networkfixer_1.0_iphoneos-arm64_2ccc12f0b1ffa0fb63721df402300a0afacd70d986b32f9ffcd1a7bbbd399890.deb
+Size: 9948
+MD5sum: 911934b9f8bf0519f99228bca134503d
+SHA1: 16efd13613013cb8c6fb38951ee364f97a9a6231
+SHA256: 2ccc12f0b1ffa0fb63721df402300a0afacd70d986b32f9ffcd1a7bbbd399890
+SHA512: b7262d49879d053c3bc7f33eab7d0900e890751135c2184ab41abbba9953047795ef0867271e5600a4381c7b61c12c350f0b19ed645ebdab97d8c745ee65dec2
+Description: 长按桌面图标菜单修复 App 无线数据权限（无线局域网与蜂窝数据），无图标无设置。支持 rootless 与 roothide。
+Name: NetworkFixer 联网修复
+Author: Huayuarc
+
+Package: com.huayuarc.networkfixer
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: Huayuarc
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 17.4)
+Conflicts: netskao.3dnetworkfixer-rootless
+Filename: debs/iphoneos-arm64e/com.huayuarc.networkfixer_1.0_iphoneos-arm64e_f81588a032711bfdabf5ad13d9b3d74925e6c37cac6542b8a3ade232c5f0419e.deb
+Size: 9936
+MD5sum: d4a058617fe6ef859c6966ae0edcc3cd
+SHA1: 979c8de2cddef4760807b148ae55b0cdd638a0c1
+SHA256: f81588a032711bfdabf5ad13d9b3d74925e6c37cac6542b8a3ade232c5f0419e
+SHA512: fe9f184275177603e77dc7b2ea83397f03df96aea9ecf6e85a9f523bca4e06e865f9ae05e72595ae9e93d0837597b687ee24a881308e3d0eea7866c6273a8cf1
+Description: 长按桌面图标菜单修复 App 无线数据权限（无线局域网与蜂窝数据），无图标无设置。支持 rootless 与 roothide。
+Name: NetworkFixer 联网修复
+Author: Huayuarc
 
 Package: com.huayuarc.picturemodule16
 Architecture: iphoneos-arm64
@@ -45057,6 +45167,23 @@ Icon: https://eleveny123.github.io/site/events/gta6-2026/evocenter-icon-192.png
 Depiction: https://eleveny123.github.io/legacy.html
 SileoDepiction: https://eleveny123.github.io/EvoCenter/native-legacy.json?v=4.2.0-beta.1&r=beta42-20261117
 
+Package: com.jiang.tweakscope
+Architecture: iphoneos-arm64e
+Version: 1.3.3
+Section: Tweaks
+Maintainer: kanuo
+Installed-Size: 1064
+Depends: firmware (>= 16.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/iphoneos-arm64e/com.jiang.tweakscope_1.3.3_iphoneos-arm64e_2fa34de984838195d60478cc80ce32b257942d6dce604ac5feb8cb0a50be42e4.deb
+Size: 302612
+MD5sum: 83d297668b4951e387b7046694869bca
+SHA1: abea170e32b378c4811cbe8e82ee5ac818462419
+SHA256: 2fa34de984838195d60478cc80ce32b257942d6dce604ac5feb8cb0a50be42e4
+SHA512: 862bafd4f15900a5a8b5d7f203236aa95dadb0bc40248481dc03f2b0ff69c890479aba9db683f5c22a1fe94231cb0fe2ebd8c1bfcc1fcd846d1b86385dd4844c
+Description: Per-tweak runtime, CPU sampling and energy-estimate profiler for SpringBoard
+Name: TweakScope
+Author: kanuo
+
 Package: com.jibamao.gaodeclean
 Architecture: iphoneos-arm64
 Version: 0.9.110+trial71
@@ -45565,6 +45692,23 @@ Name: 季伯键盘
 Author: 季伯腾
 
 Package: com.jibo.jibokeyboard
+Architecture: iphoneos-arm64
+Version: 0.3.56-1
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1648
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.jibo.jibokeyboard_0.3.56-1_iphoneos-arm64_e5b526ded4dafd7754239e1af7e520ff73c6f1c8dc68dd4aae04b527a17d2a8e.deb
+Size: 427464
+MD5sum: 78c2fb1c31ee1fa0a1ca0f2f5a94fce8
+SHA1: a079d9735e8bdfc4f901e2f38b162124bd86d11f
+SHA256: e5b526ded4dafd7754239e1af7e520ff73c6f1c8dc68dd4aae04b527a17d2a8e
+SHA512: 7e941100a10aed35ccd997832dcfc4fad608ac91b1867a0aec9e16bcb9bf121c7770eaf29208d8f9573cf572a7a880e7917c96d491e7051b0355e70354177fa2
+Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
+Name: 季伯键盘
+Author: 季伯腾
+
+Package: com.jibo.jibokeyboard
 Architecture: iphoneos-arm64e
 Version: 0.1.0
 Section: Tweaks
@@ -45578,6 +45722,23 @@ SHA1: a2e1c316ef9815211825b0f052cf832c86972d28
 SHA256: 19bd94e0d9258a7008ce478b2885cc72189175725e11974e45804edc6bec5e9a
 SHA512: aa7afe7552ca443ff7caea46b0665d50b760802de25dc695216826cc1444e19024fc3ce23acfe3983da65c49296020c61956b21ef6133fa7277341dc9761a838
 Description: 微信输入法增强：季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/皮肤美化）
+Name: 季伯键盘
+Author: 季伯腾
+
+Package: com.jibo.jibokeyboard
+Architecture: iphoneos-arm64e
+Version: 0.3.56-2
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1648
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.jibo.jibokeyboard_0.3.56-2_iphoneos-arm64e_ba0915539719345935b8b72ec5564e3eefc3652c67a13456b3728d0e1f69ff78.deb
+Size: 426924
+MD5sum: 25b9122e3a0ae544ad41fcfc0e34260d
+SHA1: 1957415e15012c256187627e4ec2f24c8df5755e
+SHA256: ba0915539719345935b8b72ec5564e3eefc3652c67a13456b3728d0e1f69ff78
+SHA512: 7998b1680e6a9929eed5a942f79eb454b04b9fdefb01983ca2300fe0ded6eda2d69b044ba5c17e1171eed988f9c404bc8e399449ffc9d61a7ec79e1f1ace54f0
+Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
 Name: 季伯键盘
 Author: 季伯腾
 
@@ -46950,6 +47111,23 @@ Name: 季伯分屏
 Author: 季伯腾
 
 Package: com.jiboteng.split
+Architecture: iphoneos-arm64
+Version: 1.0.10
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1708
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/iphoneos-arm64/com.jiboteng.split_1.0.10_iphoneos-arm64_899cf812a6094e6ee5314cb9260bbefad81348db135bdf0c2c5523cc403f4e0e.deb
+Size: 500476
+MD5sum: 77c062bd4b3f9532c8f521fd798bea21
+SHA1: 4c3ae7e30dfb3aeb445e5983871e49708aae1a0b
+SHA256: 899cf812a6094e6ee5314cb9260bbefad81348db135bdf0c2c5523cc403f4e0e
+SHA512: 7c607bb0f77d5ff92bf068ac331294dceaa2ece058188c5fe9ca5cde49070c6df7ea0596aec8fd167b5b1cae945de308b4d9782cee737dfadaf863e8bbc9868b
+Description: 从屏幕边缘短柄呼出面板，选个应用就能上下分屏、悬浮小窗或全屏打开。
+Name: 季伯分屏
+Author: 季伯腾
+
+Package: com.jiboteng.split
 Architecture: iphoneos-arm64e
 Version: 0.7.8
 Section: Tweaks
@@ -47009,6 +47187,23 @@ Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏
  强校验的应用改走系统原生窗格：由系统正规启动后再缩放其窗口，
  不再把桌面带崩。
  适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。
+Name: 季伯分屏
+Author: 季伯腾
+
+Package: com.jiboteng.split
+Architecture: iphoneos-arm64e
+Version: 1.0.10
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 1972
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/iphoneos-arm64e/com.jiboteng.split_1.0.10_iphoneos-arm64e_c427938d499f0e9d432c24a7d4e05e8971daf06b026e68c3e8954ef11d96d3a9.deb
+Size: 500404
+MD5sum: 1a3998cab9086e4185bc08582f11c3f0
+SHA1: 8029e48c4703a677c48cc33dc95417e8349be39d
+SHA256: c427938d499f0e9d432c24a7d4e05e8971daf06b026e68c3e8954ef11d96d3a9
+SHA512: 6a70d86c8a56e5002e6e5c9aff1fe651813a50be5fd6c01e94084bc5825412b3a651147f1cc8de391cda89a1fe6c743e24638dbfad46bed2279cb8f535d0fbab
+Description: 从屏幕边缘短柄呼出面板，选个应用就能上下分屏、悬浮小窗或全屏打开。
 Name: 季伯分屏
 Author: 季伯腾
 
@@ -65984,6 +66179,27 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1
 SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
 
 Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 7160
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/iphoneos-arm64/com.ntonia.screenshottools_1.0.4_iphoneos-arm64_570165f31304f5c6613282a068a66ed2e817dc7942e7f2e016665577aa190f71.deb
+Size: 2397704
+MD5sum: 8837bf806f733b556c99e5b083403494
+SHA1: afe5079b8550cb269d667a845f77fca11315f9f6
+SHA256: 570165f31304f5c6613282a068a66ed2e817dc7942e7f2e016665577aa190f71
+SHA512: 21e625bc00e42f27e1509992f8baf45ecbe68cac1314338be1e9ec2d731b43edb5574d4378dfa0cb0fef49fd643949e47ed11d3ed8aa72ccbdca508d87ccc260
+Description: 截图工具测试版
+Name: ScreenshotTools
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+
+Package: com.ntonia.screenshottools
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: 工具
@@ -66039,6 +66255,27 @@ MD5sum: d6931398de011f6b8af6f23eb311b847
 SHA1: 265ad645fb4b2ff5a5fe15ed1ef21e5934462eac
 SHA256: 7ca9d8740df473ca972cbc6d92162a71dbb05902cf37553e4e85c20f3bd2f507
 SHA512: ce14affadaeb8e89dd681fc87f28a36c4445d113a74ba4c7c985be0659d2865b61d181b02c03c2c8f9e9c4441e3673891d5c77b63ca45b1be2817b8dfdc2188e
+Description: 截图工具测试版
+Name: ScreenshotTools
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+
+Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 7160
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/iphoneos-arm64e/com.ntonia.screenshottools_1.0.4_iphoneos-arm64e_398749478aec338980a65d88812b833c988b7dbf4c82e3f8427e0d6692b9d410.deb
+Size: 2397196
+MD5sum: 22c114b25386e328a4542a370d3634fb
+SHA1: 418b54ee43f88cc02152b6cfe6c84425a296ff54
+SHA256: 398749478aec338980a65d88812b833c988b7dbf4c82e3f8427e0d6692b9d410
+SHA512: 1280f7236ec7633cb27d24f91c0a69f9121cf1352f16b38c23b54f3223fe272d8ee355c4b52e7816b47df4e335e0fca03415b0bec6da396a4dabc020050190b3
 Description: 截图工具测试版
 Name: ScreenshotTools
 Author: Ntonia
@@ -96438,6 +96675,90 @@ Description: 调整系统键盘按键圆角与键盘面板顶部圆角，并为�
 Name: GlassBoard
 Author: Tsangbaby
 
+Package: com.tsangbaby.lucent
+Architecture: iphoneos-arm64
+Version: 0.6.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.tsangbaby.lucent_0.6.1_iphoneos-arm64_079142af6fa12bb920b176920bb3782b2f72ccaf78ba882ba89f1b9282ce6e23.deb
+Size: 83484
+MD5sum: 2e52d2810997795e142504a3e0197fce
+SHA1: dd9c1b027d8708b1012f1a02481e3cff72017a8d
+SHA256: 079142af6fa12bb920b176920bb3782b2f72ccaf78ba882ba89f1b9282ce6e23
+SHA512: 9f9d2a56d46a60fcaf682b63c68976e318905666fba843265e3c8e279120f3e6640de45e5c2cced152bc100c97d35254ad20903a4deb20aadadfa6f9aec89430
+Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide / Rootless）。
+ - 打开 iPad 样式悬浮 Dock，显示最近使用，App 内上滑呼出
+ - Dock、文件夹、通知换成实时液态玻璃，参数可调
+ - 可选陀螺仪高光
+Name: Lucent
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Lucent.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
+
+Package: com.tsangbaby.lucent
+Architecture: iphoneos-arm64
+Version: 0.6.5
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.tsangbaby.lucent_0.6.5_iphoneos-arm64_51ca51029b10c06a7a5f6394b6f5d3b5926d86daef59721ff130002cfb699106.deb
+Size: 110520
+MD5sum: ca33668058b558ea0b700bcbd73e1296
+SHA1: ca6bb37eaf04596a45e3e4fce64dc3ec4423dd34
+SHA256: 51ca51029b10c06a7a5f6394b6f5d3b5926d86daef59721ff130002cfb699106
+SHA512: 5355cbb0b14e5daa93ea563e5ebdca90c477153f3231e566e0245165d752862de21d5628f4cb6657902dd4e1ab10c8e0efa9c16d47b0e7a5d650bfe005177190
+Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide / Rootless）。
+ - 打开 iPad 样式悬浮 Dock，显示最近使用，App 内上滑呼出
+ - Dock、文件夹、通知换成实时液态玻璃，参数可调
+ - 可选陀螺仪高光
+Name: Lucent
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Lucent.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
+
+Package: com.tsangbaby.lucent
+Architecture: iphoneos-arm64e
+Version: 0.6.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.tsangbaby.lucent_0.6.1_iphoneos-arm64e_34371a3dd1760ef81b95d5fe48635bdda1fd3dd9766662bde7813dae6a28c110.deb
+Size: 83588
+MD5sum: 90791c316b2a37a852aacae55746a7a4
+SHA1: e75a35b75560550cc856488987910a2ae0579f9a
+SHA256: 34371a3dd1760ef81b95d5fe48635bdda1fd3dd9766662bde7813dae6a28c110
+SHA512: 50b53859ddc525dabb3ce0895a3d3f58ca993c78fba24b18051267c8cacf51e084263d2c832711af4fb2f226127300c933c0a3aa86220cdd2e24c9877945b180
+Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide / Rootless）。
+ - 打开 iPad 样式悬浮 Dock，显示最近使用，App 内上滑呼出
+ - Dock、文件夹、通知换成实时液态玻璃，参数可调
+ - 可选陀螺仪高光
+Name: Lucent
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Lucent.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
+
+Package: com.tsangbaby.lucent
+Architecture: iphoneos-arm64e
+Version: 0.6.5
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.tsangbaby.lucent_0.6.5_iphoneos-arm64e_48c504707576925dd87864723e0c8f93d82171b115bd70a56382bc75df765061.deb
+Size: 109920
+MD5sum: 4bb6954109bd99c13d2e1a587dfbdf4f
+SHA1: 8b5d6685b56b49754ba6ded1d99d9da3e43f976b
+SHA256: 48c504707576925dd87864723e0c8f93d82171b115bd70a56382bc75df765061
+SHA512: edc59ab5a88cc519a79d8884f976aa01ddcbd26e9a74a15ec83536e47e26fe6ec41a0a3a4d305289262a4051aaf60fb476f7a61fb42865acfe4904e2b3efaf3e
+Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide / Rootless）。
+ - 打开 iPad 样式悬浮 Dock，显示最近使用，App 内上滑呼出
+ - Dock、文件夹、通知换成实时液态玻璃，参数可调
+ - 可选陀螺仪高光
+Name: Lucent
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Lucent.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
+
 Package: com.tsangbaby.merrychristmas
 Architecture: iphoneos-arm64
 Version: 0.3.0
@@ -98457,6 +98778,25 @@ Description: 主屏蹦迪：让主屏图标站起来打篮球、跳椅子舞和�
  主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
 Name: SpringDance
 Author: Tsangbaby
+
+Package: com.tsangbaby.statusbar27
+Architecture: iphoneos-arm64e
+Version: 0.1.8
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 564
+Depends: firmware (>= 15.0), firmware (<< 17.0), ellekit | mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.tsangbaby.statusbar27_0.1.8_iphoneos-arm64e_9d2607a7e1cfa4d4046dd5ff1e8d44f084603391aa172455925ceb94f6fe49bf.deb
+Size: 88960
+MD5sum: 6d62782ebe3b786b0706b65c2e7185ef
+SHA1: c5631e5dd59127127d573d64f7590b5669dc4952
+SHA256: 9d2607a7e1cfa4d4046dd5ff1e8d44f084603391aa172455925ceb94f6fe49bf
+SHA512: 4d28175adc9cd042f2014d6dadc953a1fdd95bfe0fdcee463095662aed56d014f87105fc0dd1ae6fca3ace84e896ef690c89c9ab59d6f14a8062fc724a23754b
+Description: iOS 27 style signal, Wi-Fi and battery icons for iOS 15-16 (RootHide).
+Name: StatusBar27 (iOS 15-16)
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/StatusBar27.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.statusbar27/depiction.json
 
 Package: com.tsangbaby.statusbarspeed
 Architecture: iphoneos-arm64e
@@ -103430,6 +103770,29 @@ Author: 泽哥有道理
 Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
 
 Package: com.zege.liquidglaze
+Architecture: iphoneos-arm64
+Version: 2.0.0-356+rootless
+Section: Tweaks
+Maintainer: 泽哥有道理
+Installed-Size: 15048
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Filename: debs/iphoneos-arm64/com.zege.liquidglaze_2.0.0-356+rootless_iphoneos-arm64_e2d38d3dcbb735e7ecf493d04d66dfc96d64a8429093fa0b399d1721173127cb.deb
+Size: 5504704
+MD5sum: 520e28220d3989fab6a0e2bb68c014a6
+SHA1: 3d5d7a0a3ab34582c6aa4ec7eabe4356987bf644
+SHA256: e2d38d3dcbb735e7ecf493d04d66dfc96d64a8429093fa0b399d1721173127cb
+SHA512: b5c2de37bdb92587a4168838cfbc6d4f7b46ed96faf515c9969951484f3ce4a177614d76bd7fe805329f6c607d7195a6cbbe3e49240a39b79b06fcbf2ad24d79
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
+Name: 液态琉璃 Liquid Glaze
+Author: 泽哥有道理
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+
+Package: com.zege.liquidglaze
 Architecture: iphoneos-arm64e
 Version: 2.0.0-150
 Section: Tweaks
@@ -103606,6 +103969,46 @@ Name: 液态琉璃 Liquid Glaze
 Author: 泽哥有道理
 Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
 
+Package: com.zege.liquidglaze
+Architecture: iphoneos-arm64e
+Version: 2.0.0-356
+Section: Tweaks
+Maintainer: 泽哥有道理
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Filename: debs/iphoneos-arm64e/com.zege.liquidglaze_2.0.0-356_iphoneos-arm64e_9cc18c24f6a02a250dfb1e5c1b38cfef3cbb1dca32fc1543a538d8e9494da68a.deb
+Size: 5492964
+MD5sum: 74e405132399a7bbc9e29469501b88a0
+SHA1: 12293b029055d15952378a674e609b668f2ccce8
+SHA256: 9cc18c24f6a02a250dfb1e5c1b38cfef3cbb1dca32fc1543a538d8e9494da68a
+SHA512: 96a6b4b82291c4065a715429cc4227061acd5af3f178b27c0b795fb5eec63221fa487ff843eeaabc1c895fc8b171079eb8045686ce75aed213dc2efe4fa33287
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
+Name: 液态琉璃 Liquid Glaze
+Author: 泽哥有道理
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+
+Package: com.zege.sileobackground
+Architecture: iphoneos-arm64
+Version: 1.1.6
+Section: Tweaks
+Maintainer: 泽哥
+Installed-Size: 260
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64/com.zege.sileobackground_1.1.6_iphoneos-arm64_0626de626f70b2a927823c9c26c94a96e64c2456de60e2df88261855d10438b7.deb
+Size: 26228
+MD5sum: a4c81ee610ba3a38906cec906b04694c
+SHA1: a96a73b8c68f3df9d1c60c701868dc97b3d5d8f1
+SHA256: 0626de626f70b2a927823c9c26c94a96e64c2456de60e2df88261855d10438b7
+SHA512: c26863fa890eb1e6e419d0f2e606efd7b3b87f2733ff9506a595b37b03ed0e0af132dd8e21408f18440658300a898194f6eeb094c48aeebeacd83291d3fbaf8f
+Description: 给 Sileo 加整页自定义背景图（三指双击相册导入）。1.1.6：底部悬浮栏液态玻璃保留；日期小标题/分组头灰块继续透明化。
+Name: Sileo 背景图
+Icon: https://MrSuuu.github.io/Sileo/depictions/icon-sileobackground.png
+Author: 泽哥
+
 Package: com.zege.sileobackground
 Architecture: iphoneos-arm64
 Version: 1.1.6
@@ -103619,6 +104022,24 @@ MD5sum: f140b55e0c6e77bc1d7ad5ae909d8c98
 SHA1: 1f4b3a691c7f76ab76576f0f6b6a46fb3dae8f3f
 SHA256: b462d5cad2e39acbd12216ccd30b5e1ccf146093bd2469156fd5ca61cc436584
 SHA512: 29c30a0b0292303c1e646405d35f08c53ccddc561408430b6e5eb35665e605925ba1b40102df06b53f46803647e903223488d50d4cb8d8940bfa73765ee7801f
+Description: 给 Sileo 加整页自定义背景图（三指双击相册导入）。1.1.6：底部悬浮栏液态玻璃保留；日期小标题/分组头灰块继续透明化。
+Name: Sileo 背景图
+Icon: https://MrSuuu.github.io/Sileo/depictions/icon-sileobackground.png
+Author: 泽哥
+
+Package: com.zege.sileobackground
+Architecture: iphoneos-arm64e
+Version: 1.1.6
+Section: Tweaks
+Maintainer: 泽哥
+Installed-Size: 260
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.zege.sileobackground_1.1.6_iphoneos-arm64e_2cb86ed2d86fb31c403d26a767dbb06f3f013ac67aff8c0851f78b3f5530463b.deb
+Size: 26188
+MD5sum: ba177c12c9706e74ef9914a4295de466
+SHA1: 63468a6529f35e5fb32ceddd6b4b479e6b2858e3
+SHA256: 2cb86ed2d86fb31c403d26a767dbb06f3f013ac67aff8c0851f78b3f5530463b
+SHA512: a2b65c80dd0555d3a93e534da1844134e15a0a0aca907717d503772b3510d5b11e93ac402f19825710567daa7360e7d9d897a54589d2895ea4da23b8314a448e
 Description: 给 Sileo 加整页自定义背景图（三指双击相册导入）。1.1.6：底部悬浮栏液态玻璃保留；日期小标题/分组头灰块继续透明化。
 Name: Sileo 背景图
 Icon: https://MrSuuu.github.io/Sileo/depictions/icon-sileobackground.png
@@ -103781,6 +104202,39 @@ Description: 27Home
 Name: 27Home
 Author: ngkhoi&泽哥
 Icon: https://MrSuuu.github.io/Sileo/depictions/icon-home27.png
+
+Package: com.zegeyoudaoli.liquidalass
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 泽哥有道理
+Depends: mobilesubstrate, firmware (>= 17.0)
+Filename: debs/iphoneos-arm64/com.zegeyoudaoli.liquidalass_1.0.0_iphoneos-arm64_0465de85cab8c4eab4fd195c7088edba10905ad615fabeb9b5fd60ab7b3e6a75.deb
+Size: 12892
+MD5sum: d0ee93004e7d0067a394572f4d84fa0a
+SHA1: 5d90006ca65407bfeff48861f7dc611e7a3b5590
+SHA256: 0465de85cab8c4eab4fd195c7088edba10905ad615fabeb9b5fd60ab7b3e6a75
+SHA512: e9e7adce8454fedd0904f84f257fe65f1532768daf27e30534ff37757ddc4c8f920712de13b57345e0257ef1de630f5087e14fd9bd9674fdaf079432884fbcd7
+Description: 为 iOS 17+ 设备弹窗添加 iOS 26 液态玻璃效果。支持 Relaxin/roothide 越狱环境。
+Name: 液态半透弹窗
+Author: 泽哥有道理
+
+Package: com.zegeyoudaoli.liquidalass
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 泽哥有道理
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 17.0)
+Filename: debs/iphoneos-arm64e/com.zegeyoudaoli.liquidalass_1.0.0_iphoneos-arm64e_2e3e81897237916327c285088a39df1f1e7a56ea58f1a11edba31fcbb734b5ee.deb
+Size: 13236
+MD5sum: 235a095905dd8b871f9a0cb1e97113ce
+SHA1: 736eb8cdc50c37874d41bcfa2835fae521231f11
+SHA256: 2e3e81897237916327c285088a39df1f1e7a56ea58f1a11edba31fcbb734b5ee
+SHA512: 986d694da7d45629c8462ca71044684d82c78438e08ec6ca8aa647d93863f1a0fa08a53d688897dba59d0066f1bf6a5397a89c2948c9b2d1a5213abd8e1a4475
+Description: 为 iOS 17+ 设备弹窗添加 iOS 26 液态玻璃效果。支持 Relaxin/roothide 越狱环境。
+Name: 液态半透弹窗
+Author: 泽哥有道理
 
 Package: com.zegeyoudaoli.liquidass27
 Architecture: iphoneos-arm64
@@ -107808,6 +108262,29 @@ Name: Encore Lite
 Author: px86
 
 Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.7.3
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 99216
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64/dev.px86.encore-lite_0.7.3_iphoneos-arm64_0b2c42fd3b5c6b55a2aa369cabf5d2ee0c51eb1b6a32e42e00e5fdf0150283e9.deb
+Size: 19438024
+MD5sum: aebca4f9531f2740ccadc420ae68d776
+SHA1: 7e4b47bb58fa2cdb21a08314ddfeb4d5d00ac651
+SHA256: 0b2c42fd3b5c6b55a2aa369cabf5d2ee0c51eb1b6a32e42e00e5fdf0150283e9
+SHA512: ca83a3c3fc94e12c09a25dbda7bbf139942e7c47c9f821b56ffd9e43a015eaf37ca57c6f6e875039ca74a1e46b5adddaf1c1f5547951dff4e08104d473d4c4e7
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
 Architecture: iphoneos-arm64e
 Version: 0.4.11
 Section: Tweaks
@@ -108159,6 +108636,29 @@ MD5sum: bbadd1a1943f1c9645286e884bb5f1a4
 SHA1: 67882e3f1ed91505e2a196f48292a4066db41979
 SHA256: afb983f9b54e3dfd5492974b6f2976b526ae564993968e499589762d0faf4ce1
 SHA512: 3e122e62305847ca22baab4222ed9e70986672ee14a3dc0e41adf667373b7a9c37f5030f85467070014bdae5fe8bb7a629010cbc25012624c7047f3a0568dbfa
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.7.3
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 99217
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/iphoneos-arm64e/dev.px86.encore-lite_0.7.3_iphoneos-arm64e_aa08f4b1ce2764413f25bd84c8ab7f84fffd80e1a901e0444b64bef125ad50d3.deb
+Size: 19441252
+MD5sum: 4691c0201111891003148b58fcbcc3bc
+SHA1: 009e1a93911e53389a8ffbd3a8a8d07460b7feb8
+SHA256: aa08f4b1ce2764413f25bd84c8ab7f84fffd80e1a901e0444b64bef125ad50d3
+SHA512: ab2a09e210580622002375a7f8dcd35c3bca1f5051aec2655198364e59f317e0e2482aece6a5df9a8715a73285f6f6e3089267c2e3020a6b84a4a993ab5456f1
 Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
