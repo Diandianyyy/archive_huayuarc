@@ -38077,6 +38077,25 @@ Author: be-huge & doimty
 icon: https://huayuarc.github.io/icon/Insulation.png
 
 Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64
+Version: 1.3.4
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2868
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/iphoneos-arm64/com.huayuarc.insulation_1.3.4_iphoneos-arm64_48ca440e4362c5f43cdfb3402f0d56e5c103009aa72ca20d1d97b243abbfd918.deb
+Size: 331280
+MD5sum: 1162f264a66f484e5ef733bd0f8e479f
+SHA1: 6f5dfb78e3f1a9cec545cef60f315941f2b97077
+SHA256: 48ca440e4362c5f43cdfb3402f0d56e5c103009aa72ca20d1d97b243abbfd918
+SHA512: bc4aa1914392fd98159b4d70f664df3b7c8e0e6554572fe7d66091a04937a1851b0a3a2ee67c87496b10814d65d0d422e6d531ae71e5ee9f10a40cb132522944
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
+Package: com.huayuarc.insulation
 Architecture: iphoneos-arm64e
 Version: 1.0
 Section: Tweaks
@@ -38354,6 +38373,25 @@ MD5sum: 3dc5f009e064556b6336aae8ac662095
 SHA1: f2a541789a0eff2853d39e06473e7fbc79248b66
 SHA256: 4214b78504fe7a2bff49b1b8891a5b298386bf20cb06fe44db1481b391b200bf
 SHA512: b53973410ad5e469e1050fc456a35e7c3fa83d90bda8c5158cb9164dd78ee43d8d91c2031f8b304fa84519fb1ae0f66016b1da75c54c6f1fe63e09ff622351a2
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
+Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64e
+Version: 1.3.4
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2816
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/iphoneos-arm64e/com.huayuarc.insulation_1.3.4_iphoneos-arm64e_e8c40451399500ff87d8b0cff3e5b26ec3cda991c898edadb0cf859282eff51f.deb
+Size: 327480
+MD5sum: b9c4d799fe79a14f8fdf071eb71ba32b
+SHA1: 257cf958f0ad4cf46d8d444acb1af8c70547c2d9
+SHA256: e8c40451399500ff87d8b0cff3e5b26ec3cda991c898edadb0cf859282eff51f
+SHA512: f854adb9feea40fb6213cef7ed61c48103e2c6d3c351fb016624b8e44665fe9f68061b79d1b6a7a6a45fb6e2bbcb4d79e98e944537f14d989ec5a439e54df046
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
 Name: insulation
 Author: be-huge & doimty
@@ -45748,6 +45786,23 @@ Name: 季伯灯
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 
 Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64
+Version: 0.4.47
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 696
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64/com.jiboteng.bordermarquee_0.4.47_iphoneos-arm64_2b375dd6425208e8521b1e81062a05e308910021c2c1b487c9b0255d7d068355.deb
+Size: 168420
+MD5sum: 910bff60daf00615d4deb5a744b615a5
+SHA1: ead124cc8357ba8cc7d77253ead1002c627dad4a
+SHA256: 2b375dd6425208e8521b1e81062a05e308910021c2c1b487c9b0255d7d068355
+SHA512: 85598ab68c2012b6010291ac59c3bf07675f02c8fa77636c33a4465ab86ca818fd38da084f153a25323f3eb0d2c3fa1a25e3291ecaedb9ae2b6edb60a1da6e4c
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.bordermarquee
 Architecture: iphoneos-arm64e
 Version: 0.4.16-test
 Section: Tweaks
@@ -45830,6 +45885,23 @@ MD5sum: 94230059d2ea547fc335ebc858c5ec30
 SHA1: 7033bd9c611104371400d657c1dc841aac8aea9f
 SHA256: b4b8788093b9712a04f67d15e20d16180f17bac893ae4d05ae3258b4df2edc83
 SHA512: cfb16513a08d27b1e5b83a649470e6b5c688842bac85b350186a1685824ccbaf0d57c4f71d6880e1df83f7105b6755447fdd252c70beb868fe66be065411b273
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Name: 季伯灯
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+
+Package: com.jiboteng.bordermarquee
+Architecture: iphoneos-arm64e
+Version: 0.4.47
+Section: Tweaks
+Maintainer: 季伯腾
+Installed-Size: 696
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/iphoneos-arm64e/com.jiboteng.bordermarquee_0.4.47_iphoneos-arm64e_88b6cc4409d9b9dec21e33d72063b78f23c182f65d45f42e06e46ec64eefc33c.deb
+Size: 168304
+MD5sum: 5eb66084802ada564a113a79f19cc229
+SHA1: bd0275a1bb00fbed2801a24148b87225a632401b
+SHA256: 88b6cc4409d9b9dec21e33d72063b78f23c182f65d45f42e06e46ec64eefc33c
+SHA512: b101230d795fc8abf3539bc4bafe4fbc1e972b0926bbefa9452cb043f77c2dbb43053234811b3a222992a7c7ccca6a6e534ad8fc87df7ed2524cf401d7cc888d
 Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
 Name: 季伯灯
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
@@ -51323,6 +51395,23 @@ Version: 1.2.6
 Section: Tweaks
 Maintainer: Mallin
 Depends: firmware (>= 15.0), mobilesubstrate | substitute | libhooker | ellekit, com.opa334.ccsupport, preferenceloader
+Filename: debs/iphoneos-arm64/com.mallin.tunnelsharevpn_1.2.6_iphoneos-arm64_35c478d299745badf0c1db66fd530c293741d78340b8f11e81978261647b7a35.deb
+Size: 170064
+MD5sum: e32a412ac43c11662bec06d79c74b7b9
+SHA1: 30105352b12391e83c917ec5504b7366d8f8e648
+SHA256: 35c478d299745badf0c1db66fd530c293741d78340b8f11e81978261647b7a35
+SHA512: ee6e686955f22ba3f5ff931d15c12026b26ccfab6a6d5b57f26ed9866146751c8ed79b5b69ef5e02c67b28909866e9ff7d1c3b3ef16e49dd0c1b8afbfb008aa2
+Description: 该插件能够实现该手机的科学上网功能直接通过热点形式分享给其他设备，在“设置-控制中心”添加快捷键，即可实现一键操作，目前测试使用Shadowrocket科学上网，只用于科研与查阅外网资料！
+Name: VPN 共享
+Author: Mallin
+Icon: https://mallinrepo.pages.dev/depictions/tunnelsharevpn/icon.png
+
+Package: com.mallin.tunnelsharevpn
+Architecture: iphoneos-arm64
+Version: 1.2.6
+Section: Tweaks
+Maintainer: Mallin
+Depends: firmware (>= 15.0), mobilesubstrate | substitute | libhooker | ellekit, com.opa334.ccsupport, preferenceloader
 Filename: debs/iphoneos-arm64/com.mallin.tunnelsharevpn_1.2.6_iphoneos-arm64_dd58c2a6ed9ec9a8823f3b1a9581c334da83facba458b1ab489652d19a929ed5.deb
 Size: 170192
 MD5sum: c2c3bdfc7d3adf6e1a5862208e019f6a
@@ -51385,6 +51474,24 @@ SHA256: 103f1eab5a41e6b9ffae2aa0136175f8d69626c7b63e2ce33e8c2d6cb6d475a3
 SHA512: d9c63160e21ef15cb79c31aedd32bf7e8750f9ed96a12e802f49fffc836d34d06fcc71ca64ab2a48de81098c830f34c515ef2e353f494d03db5f26f082cafa71
 Description: 该插件能够实现该手机的科学上网功能直接通过热点形式分享给其他设备，在“设置-控制中心”添加快捷键，即可实现一键操作，目前测试使用Shadowrocket科学上网，只用于科研与查阅外网资料！
 Name: TunnelShareVPN
+Author: Mallin
+Icon: https://mallinrepo.pages.dev/depictions/tunnelsharevpn/icon.png
+
+Package: com.mallin.tunnelsharevpn
+Architecture: iphoneos-arm64e
+Version: 1.2.6
+Section: Tweaks
+Maintainer: Mallin
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate | substitute | libhooker | ellekit, com.opa334.ccsupport, preferenceloader
+Filename: debs/iphoneos-arm64e/com.mallin.tunnelsharevpn_1.2.6_iphoneos-arm64e_85117ac14041d9cbad67c97b506ef57600335e5bbbc351f488d3f5556112186e.deb
+Size: 166588
+MD5sum: 47305bb4f3f7ca0148c65ef702f06e17
+SHA1: 729c4a292293a604ee41ee3e32d92983d0971d1d
+SHA256: 85117ac14041d9cbad67c97b506ef57600335e5bbbc351f488d3f5556112186e
+SHA512: 6c9bb6b5b39c94785fbc4f439c17d4227c03fb15d0bf5e4008499792d7ab178c9073bdf94f75bd6a219ca3bd13efce10912fc4f57dedca49ab7614e78df0b117
+Description: 该插件能够实现该手机的科学上网功能直接通过热点形式分享给其他设备，在“设置-控制中心”添加快捷键，即可实现一键操作，目前测试使用Shadowrocket科学上网，只用于科研与查阅外网资料！
+Name: VPN 共享
 Author: Mallin
 Icon: https://mallinrepo.pages.dev/depictions/tunnelsharevpn/icon.png
 
@@ -84919,6 +85026,43 @@ SHA1: de707d913e0547b8d6dd60104d6681e996cbff78
 SHA256: 631bbd947f3bd6bd847a25f41b8a4e8e54aeb7382574cfb94e5bd695c058f0f1
 SHA512: 9ec605de533822d87422793c06ea14cd579e1203018bae1a434c0b36cca681f79450b020e9591692ea2d826f46def88f5513d4018ff0482f5410fd20510fb1e9
 Description: 抖音优化 交流版 28.35（免授权·完整版）。玻璃拟态、语音朗读、视频统计等，联网功能较多，仅自用。
+Name: 抖音优化
+Author: siwenjiajia
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.siwenjiajia.tweak.dy414
+Architecture: iphoneos-arm64
+Version: 41.4.0
+Section: Tweaks
+Maintainer: siwenjiajia
+Installed-Size: 19532
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/iphoneos-arm64/com.siwenjiajia.tweak.dy414_41.4.0_iphoneos-arm64_7e2831022a7fa1d007dc25fbe1e156ee27d06954bc33c8c88f6806c85b95475d.deb
+Size: 6728920
+MD5sum: 7b3c38b204470501b8cb8156ae80a903
+SHA1: 0cd91a622e7251468b19680750d4131aecd2c7c4
+SHA256: 7e2831022a7fa1d007dc25fbe1e156ee27d06954bc33c8c88f6806c85b95475d
+SHA512: 0ad4fe5e3deb5660c1b86c32b46f03842347b6b478591a2e01ae17aa6c4c0e8e25ab15feaac6bbab0c415a5a4a17e0cd5f4dceea73da5ed68caf75054ce4857b
+Description: 抖音优化插件
+Name: 抖音优化
+Author: siwenjiajia
+icon: https://huayuarc.github.io/icon/douyin.jpg
+
+Package: com.siwenjiajia.tweak.dy414
+Architecture: iphoneos-arm64e
+Version: 41.4.0
+Section: Tweaks
+Maintainer: siwenjiajia
+Installed-Size: 19532
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/iphoneos-arm64e/com.siwenjiajia.tweak.dy414_41.4.0_iphoneos-arm64e_861b6f88321404e36ab9dd1d7e16cacbd1f517c0c16c27b7ba09164ff88e2166.deb
+Size: 6727516
+MD5sum: fccbd5feb51056e94e5ef8d370de606a
+SHA1: 16b323ed65e366bd232b8675ea50b748ec460578
+SHA256: 861b6f88321404e36ab9dd1d7e16cacbd1f517c0c16c27b7ba09164ff88e2166
+SHA512: 46859611a1dca1a463f9d0c708760299fabe5fb4d16e18845046d7d7a3567b000d76c3fdf03453f27255d174f9d857b94c8ad12935ff736182d98b82453ee0ec
+Description: 抖音优化插件
 Name: 抖音优化
 Author: siwenjiajia
 icon: https://huayuarc.github.io/icon/douyin.jpg
